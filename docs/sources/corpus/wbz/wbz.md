@@ -267,13 +267,16 @@ WB vol. 1, p. 386 (the 1996 print, about ll. 6, 12 and 14), the household round'
 
 ## <a id="wbz-i602"></a>wbz:i602 WB vol. 1, pp. 453–454: the thirty's count of pebbles on the Zhol print (question 304)
 
-*Read: machine, 2026-10-25.*
+*Read: machine, 2026-10-25 (the Zhol scan read again by Yigdzin-1 and MITRA 2026-11-29; the places below not settled by eye).*
 
 > …སུམ་སྟོང་བརྒྱ་དང་ལྔ་བཅུ་རུ། །འབྱོར་ཀྱང་སྤྲོས་དོར་སྙིང་པོ་ནི། །རྩ་རྡེལ་ཉིས་བརྒྱ་བཞི་བཅུ་དང་། །ཁྱུང་གི་ཞལ་ཤེས་མན་ངག་གི། །རྡེའུ་སུམ་བརྒྱ་དགུ་བཅུ་ཐམ། །བསྡོམས་པས་དྲུག་བརྒྱ་སུམ་ཅུ་རུ། །མ་ནོར་གཏན་ཕབ་དེ་ཡང་ནི། … དེ་ལྟར་རྡེལ་གྲངས་ཉིས་བརྒྱ་དང་། །བཞི་བཅུ་རྩ་གཅིག་གཏན་འབེབས་ཡིན། །
 
 … to 3,150, if spread out; but dropping the spreading and keeping the essence, the root pebbles are two hundred and forty, and the pebbles of Khyung's oral instruction three hundred and ninety, in all six hundred and thirty, settled without error … So the count of the pebbles is settled at two hundred and forty-one.
 
 WB vol. 1, p. 453, l. 3 to p. 454, l. 2 (the 1996 print), on the Zhol blocks: WBZ img. 602 (I1KG1710, 3758 px; folio lines 1 and 6; p. 454 begins at l. 6), read by Yigdzin-1 (RD50, 2026-10-25) and the last line looked at by eye at 2.5×, where the cursive letters of «བཞི་བཅུ་རྩ་གཅིག» fit the machine reading but are not read stroke by stroke: hence *machine*. It is the same wording as the 1996 print and the Gser thang reprint (I3CN5028 img. 449, l. 2, read by eye at 3×): «ཉིས་བརྒྱ་དང་། བཞི་བཅུ་རྩ་གཅིག», not «བཞི་བཅུ་ཐམ» (forty full) as in the 390, and the tens-and-one form WB writes elsewhere (the 1996 etext: «ལྔ་བཅུ་རྩ་གསུམ» 53, «དྲུག་ཅུ་རྩ་གཅིག» 61, «བདུན་ཅུ་རྩ་གཅིག» 71). Three prints, one count: the 241 is not a misprint of one of them.
+
+Checked again 2026-11-29 on the same image (3758 px), Yigdzin-1 over the whole folio and MITRA as witness (`align_flags.py` of this passage against Yigdzin-1: no syllable of the quoted text differs, only the stretch between the two quotations is left out). `disagree.py` of the two readers flags two places inside the quotation: «འབྱོར» (MITRA «འཁྱོར») and «རྩ» in «རྩ་རྡེལ» (MITRA drops it); both were cropped at 5–8× (l. 1, about 0.3 along) and not decided on the cursive hand, so the reading stays *machine*. The 1996 etext (IE0OPI51524892, p. 453) reads «རྩ་རྗེལ་ཉིས་བརྒྱ་བཞི་བཅུ་དང»: «རྗེལ» there, «རྡེལ» in both readings of the Zhol image; the 1996 etext writes both «རྗེལ་གྱི་གྲངས» (p. 453, l. 3) and «རྡེལ་གྲངས» (the closing couplet), so the spelling is not settled by that print either, and the count (240 and 390, 630, then 241) does not depend on it.
+
 
 ## <a id="wbz-i605-607"></a>wbz:i605-607 WB vol. 1, pp. 455 and 457: the thirty's «ban de sngags pha» and «lnga 'dra» (question 305)
 
@@ -287,13 +290,23 @@ WB vol. 1, p. 455 («བརྗེ[?]་སྔགས[?]་པ» in the 1996 print
 
 ## <a id="wbz-i608-627"></a>wbz:i608-627 WB vol. 1, pp. 457–471: the thirty's doubtful words by Yigdzin-1 on the Taikhang (question 305)
 
-*Read: machine, 2026-10-23.*
+*Read: scan, 2026-11-29 (flags only).*
 
-> …[img. 608] །མ་ཉེས་མགོ་ནས་ཁམ་ཆུ་དང་། … [img. 612] །རྟ་ཞག་སྔོན་པོའི་ཕྱི་ལ་ནི། … །གཡང་ལུག་སྟར་ཐག་ཆད་མ་ཆད། … [img. 613] །ཡལ་གྱིས་འབར་ནས་ཐུམས་ཀྱིས་ཤི། … །ཁྱད་པར་རོལ་པོ་ཁ་ནག་གཉན། … [img. 614] །ཐེ་ཁྱིམ་བཙུན་མོའི་གདོང་ཐུག་ནས། … །བསྟན་མའི་སྣེ་ལ་མ་ཕོག་བཟང་། … [img. 615] །སྲིབས་ནས་གདགས་སྲིབས་ཕྱོགས་ནི་ཡང་། … [img. 624] །ནག་ན་བྱེ་བས་འབུང་སྐྱས་འདེབས། … [img. 627] །ནག་ན་ཟས་ནོར་སྲིས་ཕྱེད་ནི། …
+> …[img. 608] །མ་ཉེས[?/མཉེས]་མགོ་ནས་ཁ་མཆུ་དང་། … [img. 612] །རྟ་ཞག་སྔོན་པོའི་ཕྱི་ལ་ནི། … །གཡང་ལུག་སྟར[?/སྟད]་ཐག་ཆད་མ་ཆད། … [img. 613] །ཡལ་གྱིས་འབར་ནས་ཐུམས་ཀྱིས་ཤི། … །ཁྱད་པར་རོལ་པོ་ཁ་ནག་གཉན། … [img. 614] །ཐེ་ཁྱིམ་བཙུན་མོའི་གདོང་ཐུག་ནས། … །བསྟན་མའི་སྣ་ལ་མ་ཕོག་བཟང་། … [img. 615] །སྲིབས་ནས་གདགས་སྲིབས་ཕྱོགས་ནི་ཡང་། … [img. 624] །ནག་ན་བྱེ་བས་འབུང[?/འཕུང]་སྐྱས་འདེབས། … [img. 627] །ནག་ན་ཟས་ནོར་སྲིས་ཕྱེད་ནི། …
 
-The rest of question 305's doubtful words of WB vol. 1, pp. 457–471, in Yigdzin-1's reading of the Taikhang reproduction (I5877 img. 625, 629–632, 641, 644 = WBZ img. 608, 612–615, 624, 627; 2400 px), not checked on the scan: a machine reading, kept here as the next reader's starting point. Against the 1996 print it reads p. 457 «མ་ཉེས་མགོ་ནས་ཁམ་ཆུ» and p. 460 «རྟ་ཞག་སྔོན་པོ» as printed; p. 461 «ཡལ་གྱིས་འབར་ནས་ཐུམས་ཀྱིས་ཤི» and «རོལ་པོ་ཁ་ནག་གཉན» as printed, and «ལུག་སྟར་ཐག», a sheep's tether, where the question has «དྲ་སྟར»; p. 462 «ཐེ་ཁྱིམ་བཙུན་མོ», «བསྟན་མ» and «སྲིབས་ནས» as printed, with «གདགས་སྲིབས» beside it; p. 467 «འབུང» as printed («བྱེ་བས་འབུང་སྐྱས་འདེབས»); p. 471 «ཟས་ནོར་སྲིས་ཕྱེད», where the 1996 print has «སྲིས་སྤྱད». «ཁ་ལན» (p. 461), «ཆད་ཁར་བཏང་བ» (p. 468) and «བུ་མོ་བློན་པོ» (p. 471; Yigdzin-1 «གུ་མོ» across a line break) were not found or not clear in the machine reading.
+The rest of question 305's doubtful words of WB vol. 1, pp. 457–471, in Yigdzin-1's reading of the Taikhang reproduction (I5877 img. 625, 629–632, 641, 644 = WBZ img. 608, 612–615, 624, 627; 2400 px), not checked on the scan: a machine reading, kept here as the next reader's starting point. Against the 1996 print it reads p. 457 «མ་ཉེས་མགོ་ནས་ཁམ་ཆུ» and p. 460 «རྟ་ཞག་སྔོན་པོ» as printed; p. 461 «ཡལ་གྱིས་འབར་ནས་ཐུམས་ཀྱིས་ཤི» and «རོལ་པོ་ཁ་ནག་གཉན» as printed, and «ལུག་སྟར་ཐག», a sheep's tether, where the question has «དྲ་སྟར»; p. 462 «ཐེ་ཁྱིམ་བཙུན་མོ», «བསྟན་མ» and «སྲིབས་ནས» as printed, with «གདགས་སྲིབས» beside it; p. 467 «འབུང» as printed («བྱེ་བས་འབུང[?/འཕུང]་སྐྱས་འདེབས»); p. 471 «ཟས་ནོར་སྲིས་ཕྱེད», where the 1996 print has «སྲིས་སྤྱད». «ཁ་ལན» (p. 461), «ཆད་ཁར་བཏང་བ» (p. 468) and «བུ་མོ་བློན་པོ» (p. 471; Yigdzin-1 «གུ་མོ» across a line break) were not found or not clear in the machine reading.
 
 … from the head of the faultless, «kham chu» … behind the blue horse-stake (?) … whether the sheep's tether of fortune is cut or not … burning by «yal», died by «thums» … above all the black-mouthed «rol po» spirit … meeting the face of the «the khyim» lady … the end of the «bstan ma» not struck: good … from the shady side, the direction of «gdags srib» … if black, by the opening, «'bung skyas» is laid … if black, food and wealth halved by the sri …
+
+Read again 2026-11-29 on the Zhol print itself (I1KG1710, 3758 px, WBZ img. 608, 612, 613, 614, 615, 624, 627), the passages above no longer carried by the Taikhang's reading: Yigdzin-1 over each folio, the quoted stretches aligned syllable by syllable against it. Six stretches agree with the Taikhang reading syllable for syllable (img. 612 «རྟ་ཞག་སྔོན་པོའི་ཕྱི་ལ་ནི» and p. 461's «ཡལ་གྱིས་འབར་ནས་ཐུམས་ཀྱིས་ཤི», «ཁྱད་པར་རོལ་པོ་ཁ་ནག་གཉན», img. 614 «ཐེ་ཁྱིམ་བཙུན་མོའི་གདོང་ཐུག་ནས», img. 615 «སྲིབས་ནས་གདགས་སྲིབས་ཕྱོགས་ནི་ཡང», img. 627 «ནག་ན་ཟས་ནོར་སྲིས་ཕྱེད་ནི»); these were not looked at by eye on the Zhol scan, which is the work still to do before the passage is *scan*. Five places differ, and the counts of spellings settle one:
+
+- img. 614, l. 5: «བསྟན་མའི་སྣེ་ལ» (Taikhang, Yigdzin-1) against «བསྟན་མའི་སྣ་ལ» (Zhol, Yigdzin-1). BDRC's exact-phrase search finds «བསྟན་མའི་སྣ་ལ» in five etexts of WB: the 1996 setting (I1KG12906), the Gser thang reprint (I3CN5028), the Zhol copy of 2000 (I4CZ74285), I4717 and I1KG81102; «བསྟན་མའི་སྣེ་ལ» in none. The 1996 etext has it twice (the first of the two pair lines and the black one). The text above is corrected to «སྣ»: the end of the *bstan ma* is not struck, the same as in the 1996 print.
+- img. 608, l. 2: «ཁམ་ཆུ» (Taikhang, Yigdzin-1) against «ཁ་མཆུ» (Zhol, Yigdzin-1; MITRA reads «མཉེས་མགོ་ནས་ཁ་མཆུ་དང» too, the only one of its pages here that finished besides img. 602). The 1996 etext reads «ཁམི་ཆུ་དང», which fits neither. On the Zhol scan at 5–8× the stretch after «ནས» is a ཁ, then a round letter and a ཆུ with its hooked vowel, three clusters, not two: «ཁ་མཆུ», quarrel (ཁ་མཆུ, kha mchu), read with fair confidence and taken into the text; the Gser thang etext (I3CN5028) has «ཁམ་ཆུ་དང» at about the place, so the two prints differ here. The same line's «མ་ཉེས» (Taikhang, 1996 etext) against «མཉེས» (Yigdzin-1 on the Zhol): the tsheg between ma and nya is not visible on the scan; not settled.
+- img. 612, l. 3: «གཡང་ལུག་སྟར་ཐག» (Taikhang) against «སྟད» (Zhol); both letters cropped at 5×, not decided; BDRC has neither phrase.
+- img. 624, l. 1: «འབུང» (Taikhang, 1996) against «འཕུང» (Zhol); cropped at 5×, not decided; BDRC has neither phrase.
+
+The passage is therefore *scan* only for the flags above; the six agreeing stretches and the unsettled places are unseen.
+
 
 ## <a id="wbz-i631"></a>wbz:i631 WB vol. 2, p. 4: the first circle's luck remedy (question 369)
 
