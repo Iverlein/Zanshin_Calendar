@@ -1509,8 +1509,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch12-wheels.md](claims/wb1-ch12-wheels.md) | claim, list | The wheels of WB ch. 12 in order: turtle, lion throne, parasol, great mutual, Brahma, the mansions' syllables | cites wb.1:p91, wb.1:p92, wb.1:p93, wb.1:p94, wb.1:p95, wb.1:p96, wb.1:p103; feeds — |
 | [claims/wb1-ch13-charts-reprint-eye-read.md](claims/wb1-ch13-charts-reprint-eye-read.md) | claim, note | Ch. 13 charts pp. 136-147: what the reprint gives by eye beyond the etext | cites wb.1:p136b, wb.1:p136-147; feeds — |
 | [claims/wb1-ch13-heading-rows-black-destroyer.md](claims/wb1-ch13-heading-rows-black-destroyer.md) | claim, note | Ch. 13, pp. 142-143: the heading rows are the black earth-destroyer's dates by time of day, 28 of 30 dates settled by the verse | cites wb.1:p142h; feeds — |
-| [claims/wb1-ch13-model-almanac-box-endings.md](claims/wb1-ch13-model-almanac-box-endings.md) | claim, note | The model almanac's day boxes: the oval's element and object follow the date's place; the framed words follow nothing found | cites wb.1:p154, wb.1:p155d, wb.1:p156d, wb.1:p157d, wb.1:p166d, wb.1:p158d, wb.1:p159d, wb.1:p160d, wb.1:p161d, wb.1:p162d, wb.1:p163d, wb.1:p164d; feeds — |
-| [claims/wb1-ch13-model-almanac-box.md](claims/wb1-ch13-model-almanac-box.md) | claim, note | What a day box of the model almanac holds, and what was read | cites wb.1:p154, wb.1:p154c, wb.1:p165; feeds — |
+| [claims/wb1-ch13-model-almanac-box-endings.md](claims/wb1-ch13-model-almanac-box-endings.md) | claim, note | The model almanac's day boxes: the oval's element and object follow the date's place; the framed words follow nothing found | cites wb.1:p154, wb.1:p155d, wb.1:p156d, wb.1:p157d, wb.1:p166d, wb.1:p158d, wb.1:p159d, wb.1:p160d, wb.1:p161d, wb.1:p162d, wb.1:p163d, wb.1:p164d, wb.1:p167-171l; feeds — |
+| [claims/wb1-ch13-model-almanac-box.md](claims/wb1-ch13-model-almanac-box.md) | claim, note | What a day box of the model almanac holds, and what was read | cites wb.1:p154, wb.1:p154c, wb.1:p165, wb.1:p154l, wb.1:p156-166l, wb.1:p167-171l; feeds — |
 | [claims/wb1-ch13-model-almanac-layout.md](claims/wb1-ch13-model-almanac-layout.md) | claim, note | The model almanac: twelve months of thirty boxes, five to a row | cites wb.1:p154, wb.1:p165; feeds — |
 | [claims/wb1-ch13-model-almanac-mewa-numerals.md](claims/wb1-ch13-model-almanac-mewa-numerals.md) | claim, note | The model almanac's mewa numerals rise one a date and a month starts three higher: p. 156 read, p. 154 box 1 is 1 | cites wb.1:p156e, wb.1:p154-166m, wb.1:p154, wb.1:p156; feeds — |
 | [claims/wb1-ch13-model-almanac-page-allocation.md](claims/wb1-ch13-model-almanac-page-allocation.md) | claim, note | Which almanac boxes stand on which page, pp. 165-171 | cites wb.1:p156, wb.1:p165, wb.1:p166-171; feeds — |
@@ -1663,7 +1663,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kgy/kgy.md](corpus/kgy/kgy.md) | corpus | KGY | 1 passages: 1 etext |
 | [corpus/kho/kho.md](corpus/kho/kho.md) | corpus | KHO | 4 passages: 4 machine |
 | [corpus/kls/kls.md](corpus/kls/kls.md) | corpus | KLS | 1 passages: 1 etext |
-| [corpus/kp/kp.md](corpus/kp/kp.md) | corpus | KP, the *Kun phan me long*: its prose | 44 passages: 31 scan, 13 machine |
+| [corpus/kp/kp.md](corpus/kp/kp.md) | corpus | KP, the *Kun phan me long*: its prose | 49 passages: 36 scan, 13 machine |
 | [corpus/kpd/kpd.md](corpus/kpd/kpd.md) | corpus | KPD | 1 passages: 1 scan |
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
 | [corpus/ksl/ksl.md](corpus/ksl/ksl.md) | corpus | KSL | 2 passages: 2 etext |
@@ -1778,8 +1778,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 19 passages: 13 scan, 6 machine |
-| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 15 passages: 11 scan, 4 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 20 passages: 15 scan, 5 machine |
+| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 15 passages: 13 scan, 2 machine |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
 | [corpus/wb/ch07.md](corpus/wb/ch07.md) | corpus | WB ch. 7 | 7 passages: 7 scan |
@@ -1787,7 +1787,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 12 passages: 12 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 111 passages: 89 scan, 22 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 114 passages: 92 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -2980,6 +2980,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | open; cites wb.2:p271 |
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
+| [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | open; cites wb.1:p156-166l, wb.1:p167-171l |
 
 <!-- end pool index -->
 
