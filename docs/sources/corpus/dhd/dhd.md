@@ -108,6 +108,13 @@ Question: Which view of the 13 that IDP gives for PT 55 holds the dream text
   parked domain) gave nothing. No Tibetan of PT 55 IX, no Stein or IOL dream
   manuscript and no Tibetan Zhou gong found.
 
+- Fourth attempt 2026-11-29: otdo.aa.tufs.ac.jp (browser: connection closed) and
+  idp.bl.uk (browser: SOCKS connection failed) did not serve; two web searches
+  (PT 55 with Crescenzi and Torricelli; a Biblissima IIIF manifest of PT 55) found
+  only bibliographic records, the Biblissima index lists manifests of other Pelliot
+  tibétain shelfmarks (20, 25, 26, 856-891) but none for 55. No Tibetan of PT 55 IX
+  was reached, so no passage was written.
+
 - Old Tibetan Documents Online (otdo.aa.tufs.ac.jp): server refused the
   connection (2026-11-10), so the transcription could not be reached.
 - Gallica: blocked by its security service for automated browsers (HTTP 403),
