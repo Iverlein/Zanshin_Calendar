@@ -1533,6 +1533,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-month-heads-stacked-figures-4th-5th.md](claims/wb1-ch13-month-heads-stacked-figures-4th-5th.md) | claim, note | The stacked figures of the 4th and 5th heads, read in part | cites wb.1:p162s; feeds — |
 | [claims/wb1-ch13-month-heads-weekday-lines-7th-10th.md](claims/wb1-ch13-month-heads-weekday-lines-7th-10th.md) | claim, note | The 7th head's weekday line has 3 twice and no 4; the 10th's reads 5 1 3 / 6 / 0 / 2 4 | cites wb.1:p167b, wb.1:p171b; feeds — |
 | [claims/wb1-ch13-month-heads-weekday-lines.md](claims/wb1-ch13-month-heads-weekday-lines.md) | claim, note | The weekday lines of the 2nd to 6th heads and the wrapped line | cites wb.1:p158-159, wb.1:p160, wb.1:p162, wb.1:p163, wb.1:p165b, wb.1:p157, wb.1:p159z; feeds — |
+| [claims/wb1-ch13-oval-charts-labels.md](claims/wb1-ch13-oval-charts-labels.md) | claim, note | Ch. 13: the Taikhang oval charts are not the ring charts of pp. 136-141; their nine labels | cites wb.1:p161t, wb.1:p162t, wb.1:p158t; feeds — |
 | [claims/wb1-ch13-reprint-gap.md](claims/wb1-ch13-reprint-gap.md) | claim, note | The Gser thang reprint lacks pp. 167-174 of WB vol. 1 | cites wb.1:p154; feeds — |
 | [claims/wb1-ch13-ring-chart-woodcuts.md](claims/wb1-ch13-ring-chart-woodcuts.md) | claim, note | Ch. 13 pp. 136-141: the figures of the twelve ring-chart woodcuts | cites wb.1:p136w; feeds — |
 | [claims/wb1-ch13-strip-charts-are-the-twelve-months.md](claims/wb1-ch13-strip-charts-are-the-twelve-months.md) | claim, table | Ch. 13, pp. 142-147: the strip charts are the twelve months, their captions the nāga planet's turning dates | cites wb.1:p142-147r; feeds — |
@@ -1788,7 +1789,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 12 passages: 12 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 115 passages: 93 scan, 22 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 118 passages: 96 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -1814,7 +1815,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 55 scan, 6 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 64 passages: 37 scan, 27 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 25 passages: 19 scan, 5 machine, 1 etext |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 26 passages: 19 scan, 6 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
