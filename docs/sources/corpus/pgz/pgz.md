@@ -23,6 +23,14 @@ text's order, each under its id, with its `*Read:*` line.
 
 (Ch. 1; printed p. 9, image 19. ⟨ ⟩ encloses the interlinear small letters, which the 1992 edition sets in the running text: «ལུག་ལོ་ཟླ་བ་གཉིས་པ་ཡོས་བུ་ཟླ་བའི་ཉི་ཤུ་ལྔ་ནས», «ལུག་ལོ་ཟླ་བ་གསུམ་པའི་ཚེས་བཅུ་གསུམ་གྱི་ནངས་པར», «དེའི་ཚེས་བཅོ་ལྔའི་ཐོ་རངས་སྐྱ་རེངས་ཤར་ཙམ་ན་སྐུ་བལྟམས», etext pp. 264-265.) "Then from the twenty-fifth of the hare month (ཡོས་བུ་ཟླ་བ, yos bu zla ba) ⟨in the second month of the sheep year (ལུག་ལོ, lug lo)⟩ the mother heard [the child in the womb] counting «A» and reciting the Hārinīsā; on the morning of the third of the dragon month (འབྲུག་གི་ཟླ་བ, 'brug gi zla ba) ⟨of the sheep year⟩ it called «Mother» and said that the clothes for it should be new white cotton, perfumed with incense and bdellium and anointed with fragrance; the cloth was made ready so. Then on the fifteenth ⟨of the third month of the sheep year (ལུག་ལོ་ཟླ་བ་གསུམ་པ, lug lo zla ba gsum pa)⟩, as dawn broke, she was born (སྐུ་བལྟམས, sku bltams), and the house filled with fragrance and incense smoke …" The main line names the months by their animals (the hare month, the dragon month); the notes give the year as a sheep year and number the months second and third. The 1992 edition has the thirteenth of the third month for the morning of the call, where the 2016 main line has the third of the dragon month; the element of the year is given by neither.
 
+## <a id="pgz-p9b"></a>pgz:p9b The morning of the call «Mother»: the 13th of the third month in four other etexts, the 3rd only in the 2016 print
+
+*Read: etext, 2026-11-29.*
+
+> ལུག་ལོ་ཟླ་བ་གསུམ་པའི་ཚེས་བཅུ་གསུམ་གྱི་ནངས་པར། ཨ་མ་ཟེར་ནས་འབོད་དེ།
+
+BDRC full-text search, 2026-11-29: the phrase «ལུག་ལོ་ཟླ་བ་གསུམ་པའི་ཚེས་བཅུ་གསུམ་གྱི་ནངས་པར» (the sheep year, the third month, on the morning of the thirteenth) stands, with the following «a ma zer nas 'bod de» (called «Mother»), in four etexts: the 1992 Mtsho sngon mi rigs print of the life of Pha dam pa and Ma gcig lab sgron (MW1KG14796), the *Gzan skyur* commentary «Mkha' 'gro bye ba'i gsang lam» in two copies (MW3CN8036, and MW3CN2459 in the *Mkha' 'gro'i chos mdzod chen mo*), and Mu med ye shes mtsho mo's life in the same collection (MW3CN2459_BBD9E7). The 2016 Ser gtsug edition (MW1KG24644, series Gangs can khyad nor dpe tshogs 45) reads «'brug gi zla ba'i tshes gsum lug lo'i gyi nang par a ma zer nas 'bod de», with the 13th's «bcu» missing and the dragon month for «zla ba gsum pa»; the third month is the dragon month, so the month is the same and only the day differs. Snippets of search-only etexts; the scan of none was opened.
+
 ## <a id="pgz-p43"></a>pgz:p43 Ch. 2: at forty-one, Tārā's empowerment on the evening of the eighth of the last spring month
 
 *Read: scan, 2026-11-24 (RD411): read on the scan (image 53).*
@@ -38,3 +46,11 @@ text's order, each under its id, with its `*Read:*` line.
 > … དེ་ནས་མ་ཅིག་དགུ་བཅུ་གོ་དགུ་ལ་ ⟨སྐུ་འཁྲུངས་པ་ནས་དབུ་སྐྲ་བཀྲུ་བ་སོགས་ལས་བྱེད་མ་མྱོང་ཀྱང་ … གནག་ཅིང་སྣུམ་པའོ།⟩ །སྐུ་བདེ་བར་གཤེགས། སྲས་གྲུབ་པ་བཞི་བཅུ་རྩ་གཉིས་ལ་ཕྱིན་དུས་རྐྱེན་གྱིས་དད་པས་མའི་དྲུང་དུ་ཕྱིན་པས། …
 
 (Ch. 2, its close; printed p. 65, image 75. ⟨ ⟩ encloses the interlinear small letters, of which only the opening and the close are quoted: that from her birth she had never washed her hair or the like, yet it stayed without fault, glossy and black. The 1992 edition sets «མ་ཅིག་དགུང་ལོ་དགུ་བཅུ་གོ་དགུ་ལ་སྐུ་བདེ་བར་གཤེགས» without the note, etext pp. 329-330.) "Then Machig, at ninety-nine (དགུ་བཅུ་གོ་དགུ, dgu bcu go dgu), passed into bliss (སྐུ་བདེ་བར་གཤེགས, sku bde bar gshegs). Her son Grub pa, when he reached forty-two, came to faith through a circumstance and went to his mother …" No year, month or day of the passing is given. The chapter ends on p. 66 with the note that from «Bod chos rgya la dar bar byas» onward the text is not the root text but was composed by Nam mkha' rgyal mtshan.
+
+## <a id="pgz-p65b"></a>pgz:p65b Machig at ninety-nine in four more prints; no ninety-five, no day of her passing in BDRC's search
+
+*Read: etext, 2026-11-29.*
+
+> དེ་ནས་མ་ཅིག་དགུང་ལོ་དགུ་བཅུ་གོ་དགུ་ལ་སྐུ་བདེ་བར་གཤེགས།
+
+BDRC full-text search, 2026-11-29: «དགུང་ལོ་དགུ་བཅུ་གོ་དགུ་ལ་སྐུ་བདེ་བར་གཤེགས» (at the age of ninety-nine she passed into bliss) stands in three etexts: the Gser thang Bla rung lnga rig Buddhist college print of the life of Pha dam pa sangs rgyas and Ma gcig lab sgron (MW3CN4777), the 1992 Mtsho sngon print (MW1KG14796) and the Gzan skyur commentary «Mkha' 'gro bye ba'i gsang lam» (MW3CN8036); the 2016 Ser gtsug print (MW1KG24644) has «ma cig dgu bcu go dgu la». So the Chöd houses' own prints, the Gser thang college's among them, read ninety-nine; the ninety-five of the Blue Annals (dsn.2:i477-478) stands against them. Phrases for ninety-five («མ་ཅིག་དགུ་བཅུ་རྩ་ལྔ», «མ་ཅིག་དགུང་ལོ་དགུ་བཅུ་རྩ་ལྔ») 0 hits; for a day of her passing («མ་ཅིག་ལབ་སྒྲོན་གྱི་འདས་མཆོད» and the dus mchod phrases) 0 hits. Snippets of etexts; no scan opened.

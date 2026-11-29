@@ -954,6 +954,26 @@ ezs:
   locator: page
   notes: "the OCR is very rough; the 夢の論 and 夢はんじ stand on frames 30-32 after the lamp-wick omens, the 節分 article on frame 10"
 
+kdh:
+  title: "骨董集 (Kottōshū), Santō Kyōden's antiquarian essays on old customs, with pictures"
+  author: "岩瀬醒 (山東京伝) 著, illustrations by 喜多武清, 歌川豊広 and 岩瀬京山 by the NDL record; the NDL dates the print 文化12 (1815)"
+  edition: "NDL Digital Collections pid 2563728 (文化12), found by the NDL Lab full-text search (lab.ndl.go.jp/dl/api/book/search, keyword 胡瓜の牛); read as the search's OCR snippet only; the API's page field is 1 for every 和古書 hit and the frame was not located (the fulltext-json route answered empty for this pid)"
+  licence: "public-domain (Edo print); the NDL's OCR text used for facts and a short quotation"
+  rank: 3
+  role: source
+  locator: page
+  notes: "an Edo text that names the cucumber ox (q1368); the frame of the line and the page image were not opened"
+
+sck:
+  title: "双蝶記 (Sōchōki), a gōkan by Santō Kyōden, pictures by Utagawa Toyokuni"
+  author: "山東京伝 作, 歌川豊国 画; the NDL dates the print 文化10 (1813)"
+  edition: "NDL Digital Collections pid 2554018 (6 vols, 文化10), found by the NDL Lab full-text search (keyword 茄子の牛); read as the search's OCR snippet only; the API's page field is 1 and the frame was not located"
+  licence: "public-domain (Edo print); the NDL's OCR text used for facts and a short quotation"
+  rank: 3
+  role: source
+  locator: page
+  notes: "an Edo text that names the aubergine ox and the melon horse among the offerings of the spirit shelf (q1368); the line was not checked on the page image"
+
 ktr:
   title: "Rgyud bzhi'i 'grel chen (the great commentary on the Four Tantras), in the Gsung 'bum of Khro ru Mkhan po Tshe rnam"
   author: "Khro ru Mkhan po Tshe rnam (1928-2005, by BDRC; a modern author)"
