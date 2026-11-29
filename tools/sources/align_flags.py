@@ -49,7 +49,10 @@ def passage_text(pid, nth=1, root="."):
         sys.exit(f"{pid}: quoted in {len(quoted)} place(s), no number {nth}")
     q = quoted[nth - 1]
     body = []
-    for line in (Path(root) / q["file"]).read_text().splitlines()[q["line"]:]:
+    lines = (Path(root) / q["file"]).read_text().splitlines()
+    # kb.py counts a corpus file's lines after its frontmatter
+    skip = lines.index("---", 1) + 1 if lines and lines[0] == "---" else 0
+    for line in lines[skip + q["line"]:]:
         if line.startswith("#"):
             break
         if line.startswith(">"):
