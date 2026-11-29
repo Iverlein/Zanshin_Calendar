@@ -310,6 +310,14 @@ are ch. 25's, the illness reckoning's, root count.
 Read in full in [The other reckonings (RD17)](#the-other-reckonings-rd17)
 below, with the notes' sections 7 and 8.
 
+*Read: scan, 2026-11-29 (p. 473, the imprint page of the 1996 print, I1KG12906 img. 483, read by eye; pp. 453–472 are the passages of [corpus/wb/ch26.md](corpus/wb/ch26.md), state scan).*
+
+The reprint I3CN5028 has no counterpart of this page (its img. 468 is the back cover: the publisher's line «བླ་རུང་གཞུང་ལས་དོ་དམ་ཁང་ནས་འགྲེམ་སྤེལ་བྱས།», "issued by the Bla rung office", and a seal). The 1996 print's p. 473, read with Yigdzin-1 and cut at 3–4× from the scan (the lines of the top block and of the title block; the number before the title and the small print of the edition are not told apart):
+
+> ཕུག་ལུགས་རྩིས་ཀྱི་ལེགས་བཤད་བཻ་ཌཱུར་དཀར་པོ་བཞུགས་སོ། (སྟོད་ཆ།) སྡེ་སྲིད་སངས་རྒྱས་རྒྱ་མཚོས་བརྩམས། ཀྲུང་གོའི་བོད་ཀྱི་ཤེས་རིག་དཔེ་སྐྲུན་ཁང་གིས་བསྐྲུན། མཚོ་སྔོན་ཞིང་ཆེན་ཞིན་ཧྭ་དཔེ་ཚོང་ཁང་གིས་བཀྲམ། མཚོ་སྔོན་མི་རིགས་པར་ཁང་གིས་དཔར་བཏབ།
+
+The *Phugpa Reckoning's Good Exposition, the White Beryl* (the first part), composed by Sde srid Sangs rgyas rgya mtsho; produced by the China Tibetan Studies Publishing House, distributed by the Qinghai Xinhua Bookshop, printed by the Qinghai Nationalities Press; the page also carries the credit lines of the editors (a first line «…གཟིགས་བྱང་། གྲགས་པ»), the year 1996 and the ISBN 7-80057-136-X/Z·79 (price 32.50). Doubts: the first word of each credit line and the names after it are the machine's and were not told by eye; the first of the two year lines and the month words are not read.
+
 - **What it reckons.** Fifteen Chinese and fifteen Tibetan starting points
   (སྐོར་འགོ, skor 'go), each a pair of year animals in an element relation
   to the person's own (p. 453, Yigdzin-1 and the etext): the Chinese from
