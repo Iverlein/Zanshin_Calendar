@@ -1536,6 +1536,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-oval-charts-labels.md](claims/wb1-ch13-oval-charts-labels.md) | claim, note | Ch. 13: the Taikhang oval charts are not the ring charts of pp. 136-141; their nine labels | cites wb.1:p161t, wb.1:p162t, wb.1:p158t; feeds — |
 | [claims/wb1-ch13-reprint-gap.md](claims/wb1-ch13-reprint-gap.md) | claim, note | The Gser thang reprint lacks pp. 167-174 of WB vol. 1 | cites wb.1:p154; feeds — |
 | [claims/wb1-ch13-ring-chart-woodcuts.md](claims/wb1-ch13-ring-chart-woodcuts.md) | claim, note | Ch. 13 pp. 136-141: the figures of the twelve ring-chart woodcuts | cites wb.1:p136w; feeds — |
+| [claims/wb1-ch13-strip-cells-template.md](claims/wb1-ch13-strip-cells-template.md) | claim, note | Ch. 13: what the Taikhang strip charts' cells hold, and that they share a template | cites wb.1:p158r, wb.1:p158x, wb.1:p158g, wb.1:p158h, wb.1:p159w; feeds — |
 | [claims/wb1-ch13-strip-charts-are-the-twelve-months.md](claims/wb1-ch13-strip-charts-are-the-twelve-months.md) | claim, table | Ch. 13, pp. 142-147: the strip charts are the twelve months, their captions the nāga planet's turning dates | cites wb.1:p142-147r; feeds — |
 | [claims/wb1-ch13-strip-charts-eye-p142.md](claims/wb1-ch13-strip-charts-eye-p142.md) | claim, note | Ch. 13 strip charts: p. 142 legible by place on the reprint, p. 147 mostly empty cells | cites wb.1:p142e, wb.1:p147e; feeds — |
 | [claims/wb1-ch13-strip-charts-eye-p143-144.md](claims/wb1-ch13-strip-charts-eye-p143-144.md) | claim, note | Ch. 13 strip charts: pp. 143-144 read by place, the same few names in the cells | cites wb.1:p143e, wb.1:p144e; feeds — |
@@ -1789,7 +1790,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 12 passages: 12 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 118 passages: 96 scan, 22 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 123 passages: 101 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -1810,7 +1811,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 48 passages: 24 scan, 15 machine, 9 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 54 passages: 26 scan, 19 machine, 9 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 55 scan, 6 machine, 7 etext |
