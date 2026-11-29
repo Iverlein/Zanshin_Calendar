@@ -692,6 +692,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/kp-year-ring-offsets-against-wb.md](claims/kp-year-ring-offsets-against-wb.md) | claim, table | KP's year ring: the lords keep WB's offsets from the year in six panels; Se-lo, Phe'u and Kungs-myul do not | cites kp:i87b, kp:i87c, kp:i88c, wb.2:p177-189; feeds RD4 |
 | [claims/kp-year-ring-rat-panel-against-wb.md](claims/kp-year-ring-rat-panel-against-wb.md) | claim, table | KP's year ring, Rat panel: thirteen lords in WB's places, four differ | cites kp:i87b, wb.2:p177-189; feeds RD4 |
 | [claims/ktd-dudjom-dreams-and-their-times.md](claims/ktd-dudjom-dreams-and-their-times.md) | claim, note | Dudjom Rinpoche's dreams in his biography carry their hour (dawn, evening), day (tenth, fourteenth, fifteenth) and repeats (KTD) | cites ktd:i181-184, ktd:i185-187; feeds RD363 |
+| [claims/ktd-dudjom-gro-bzhin-tenth-1972-in-the-apps-reckoning.md](claims/ktd-dudjom-gro-bzhin-tenth-1972-in-the-apps-reckoning.md) | claim, note | Dudjom Rinpoche's work of the tenth of 'gro bzhin at 69: 19 August 1972 in the app's Phugpa reckoning; the 29th of the month of miracles at 35 not converted without a month number | cites ktd:i201-202, ktd:i192, wb.1:p166c; feeds RD363, T6.4 |
+| [claims/ktd-dudjom-last-days-after-the-night-of-the-second-month.md](claims/ktd-dudjom-last-days-after-the-night-of-the-second-month.md) | claim, note | Dudjom Rinpoche's last days in KTD: foreign doctors soon after, many weeks of rites, a return to his bed after some days, with no date | cites ktd:i211, ktd:i210; feeds RD363, T6.4 |
+| [claims/ktd-dudjom-works-dated-by-age-and-year.md](claims/ktd-dudjom-works-dated-by-age-and-year.md) | claim, note | Dudjom Rinpoche's treasure-text arrangements are dated by his age and the year's animal, a month named in four of them and a day in two (KTD) | cites ktd:i192, ktd:i194, ktd:i195, ktd:i197, ktd:i199, ktd:i201-202; feeds RD363, T6.4 |
 | [claims/ktd-name-given-by-dakini-in-father-dream.md](claims/ktd-name-given-by-dakini-in-father-dream.md) | claim, note | Dudjom Rinpoche's name from his father's dream before the birth; birth on the tenth day (KTD) | cites ktd:i36-37; feeds RD363 |
 | [claims/ktd-night-of-dreams-stone-treasure-next-morning.md](claims/ktd-night-of-dreams-stone-treasure-next-morning.md) | claim, note | A night of dreams with signs, a stone treasure taken out next morning, a helper by name (KTD) | cites ktd:i31; feeds RD363 |
 | [claims/kyureki-festival-things-what-sources-support.md](claims/kyureki-festival-things-what-sources-support.md) | claim, list | What the sources support of the nine 旧暦 festivals' things for their frames | cites ; feeds ROADMAP T6.3 |
@@ -1673,7 +1676,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
 | [corpus/ksl/ksl.md](corpus/ksl/ksl.md) | corpus | KSL | 2 passages: 2 etext |
 | [corpus/ksr/ksr.md](corpus/ksr/ksr.md) | corpus | KSR, the lives of Dkon mchog 'phan dar and Kong sprul Yon tan rgya mtsho | 1 passages: 1 etext |
-| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 8 passages: 8 scan |
+| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 15 passages: 15 scan |
 | [corpus/ktr/ktr.md](corpus/ktr/ktr.md) | corpus | Khro ru Mkhan po Tshe rnam, Rgyud bzhi'i 'grel chen, the great commentary on the Four Tantras (modern author) | 6 passages: 6 etext |
 | [corpus/kzl/kzl.md](corpus/kzl/kzl.md) | corpus | KZL | 3 passages: 1 scan, 1 machine, 1 etext |
 | [corpus/lbm/lbm.md](corpus/lbm/lbm.md) | corpus | lbm | 1 passages: 1 etext |
