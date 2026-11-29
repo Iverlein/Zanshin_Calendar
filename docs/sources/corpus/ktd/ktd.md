@@ -64,6 +64,16 @@ Facts only, in my own words (modern copyrighted work; the Tibetan is held to the
 
 Facts only, in my own words (modern copyrighted work; the Tibetan is held to the dating clause). Image 195 (printed p. 185): the Lama's practice text Dngos grub 'dod 'jo'i dga' ston, written by Jigdral Yeshe Dorje (འཇིགས་བྲལ་ཡེ་ཤེས་རྡོ་རྗེ, 'jigs bral ye shes rdo rje) when he had reached the age of 48, in the year the print names «རབ་རྒྱལ» (Rab rgyal, a year name, as printed), at the time of the going summer (འགྲོ་དབྱར, 'gro dbyar) while living in a feast of glory (དཔལ་དགའ་སྟོན, dpal dga' ston), the words «རྒྱུ་མི་རྒྱུའི» (as printed) coming between the year and the season. No month number and no day number is given. Age 48 is 1951 by the count that gives the birth year as age 1; the year's animal is not named on the page and the app's check of 1951 was not completed, so it is not claimed here. The earlier lines of the page (on the treasure cycles and the building at Bu chu rig 'dzin dga' tshal) are not read here.
 
+## <a id="ktd-i196"></a>ktd:i196 The treasure-text arrangements: a work of the age of 49, the water dragon year, at the pleasure grove of Ra sa 'Phrul snang
+
+*Read: scan.*
+
+> ...དགུང་ལོ་༤༩་ཆུ་ཕོ་འབྲུག་ལོར་ར་ས་འཕྲུལ་སྣང་གི་སྐྱེད་མོས་ཚལ་དུ་སྦྱར་བར་མཛད།
+
+*Read: scan, 2026-11-29 (flags only): BDRC I1GS105464 image 196 (printed p. 186), lines 4-5; Yigdzin-1 over the page; the dating clause read syllable by syllable by eye in two half-line tiles at 0.9x of the 3264 px page (clean print).*
+
+Facts only, in my own words (modern copyrighted work; the Tibetan is held to the dating clause). Image 196 (printed p. 186): the Bla ma tshe dpag med practice text Tshe dpag med sbrags sgrub kyi phrin las 'chi med grub pa'i dga' ston was composed at the age of 49 (དགུང་ལོ, dgung lo), in the water male dragon year (ཆུ་ཕོ་འབྲུག་ལོ), at the pleasure grove (སྐྱེད་མོས་ཚལ, skyed mos tshal) of Ra sa 'Phrul snang. No month and no day number. The same age and year as the works of images 197-198 on the age-1-at-birth count (1952). The next work on the page, Phrin las rnam par rol pa'i rgyan, was made at Lha lung Rab rgyas gling when this practice was newly begun there, at the urging of the tenth Gsung sprul Padma ngag dbang chos kyi rgyal mtshan (on Yigdzin-1 only; no date).
+
 ## <a id="ktd-i197"></a>ktd:i197 The treasure-text arrangements: works of the age of 49, the water dragon year, the second in the autumn month
 
 *Read: scan, 2026-11-29 (flags only): BDRC I1GS105464 image 197 (printed p. 187), lines 3 and 15-16; Yigdzin-1 over the page; the dating clauses read syllable by syllable by eye in half-line tiles at 0.8x of the 3264 px page (the print is clean and large); the rest of the page compared with Yigdzin-1 at tile scale only or not looked at, and the names of works, places and persons in the English that lie outside the quoted clauses stand on Yigdzin-1.*
@@ -80,6 +90,16 @@ Facts only, in my own words (modern copyrighted work; the Tibetan is held to the
 > ...མ་འཁྲུལ་བར་དགུང་ལོ་༥༡་ཤིང་ཕོ་རྟ་ལོའི་ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོར། གངས་ཅན་རྡོ་གདན་ར་སའི་འདུན་སར་མཛད།
 
 Facts only, in my own words (modern copyrighted work; the Tibetan is held to the dating sentence). Image 199 (printed p. 189): the arrangement of the Bla ma dgongs 'dus fulfilment rite from the treasure of Sangs rgyas gling pa, titled Rig pa 'dzin pa'i lam bzang, was made at the age of 51, in the wood male horse year (ཤིང་ཕོ་རྟ་ལོ), in the first completion (རྫོགས་པ་དང་པོ, rdzogs pa dang po: read as the first fullness, the print's word; its sense is not settled) of the month Nag pa (ནག་པ་ཉ་བ, nag pa nya ba, the full-moon month named for the Nag pa mansion), at the council hall of Rdo gdan Ra sa in Lhasa. Age 51 and the wood horse agree on the age-1-at-birth count (1954 is the wood horse); the app's computation names 15 June 1954 a Wood Horse year (royal year 2081). The Phugpa month number of the Nag pa month is not given on the page and is not computed here.
+
+## <a id="ktd-i200"></a>ktd:i200 The treasure-text arrangements: a work of the age of 52 in the year Myos byed, at Bsam yas
+
+*Read: scan.*
+
+> ...དགུང་ལོ་༥༢ མྱོས་བྱེད་ཀྱི་ལོར། དཔལ་བསམ་ཡས་མི་འགྱུར་ལྷུན་གྱིས་གྲུབ་པའི་གཙུག་ལག་ཁང་ཆེན་པོ་རུ་མཛད།
+
+*Read: scan, 2026-11-29 (flags only): BDRC I1GS105464 image 200 (printed p. 190), line 11; Yigdzin-1 over the page; the dating clause read syllable by syllable by eye in two half-line tiles at 0.9x of the 3264 px page (clean print).*
+
+Facts only, in my own words (modern copyrighted work; the Tibetan is held to the dating clause). Image 200 (printed p. 190): after a list of the Kagyed (བཀའ་བརྒྱད, bka' brgyad) treasure cycles gathered into one heart-essence of the Bde gshegs bka' brgyad, the work that follows is dated at the age of 52 (དགུང་ལོ་༥༢), in the year named «མྱོས་བྱེད» (Myos byed, a year name, as printed; not computed here), at the great temple of Dpal Bsam yas Mi 'gyur lhun gyis grub pa. The age agrees with 1955 on the age-1-at-birth count; the print names the year only by this name, no animal and no element, no month and no day. The sentence goes on to the Mchog gling dbang rite arrangement Kun bzang rig 'dzin bla ma'i dgongs rgyan, the clause governing it beginning with the urging of Bla ma O rgyan tshe dbang mchog grub dpal 'bar (on Yigdzin-1 only). Image 198 (printed p. 188) and 193 carry no date beyond the clauses already entered (193, line 1, under i192; 198 finishes the Ra sa 'Phrul snang clause of i197 and names a scribe and urgers without a date).
 
 ## <a id="ktd-i201-202"></a>ktd:i201-202 The treasure-text arrangements: works of the ages 59, 68 (the fifteenth of the earth month) and 69 (the tenth of the month 'gro bzhin)
 
@@ -114,6 +134,16 @@ Facts only, in my own words (modern copyrighted work; the Tibetan is held to the
 > ...མཁའ་འགྲོ་ཐུགས་ཐིག་གི་མཁའ་འགྲོའི་བསུན་བཟློག་བསྡུས་ཙམ་བྱོས་གསུངས། ... དེ་སྐབས་ཞལ་སྤར་བཏང་བ་བཞིན་མི་རིང་བར་ཕྱི་རྒྱལ་གྱི་སྨན་པ་དག་འབྱོར་ནས་སྐུ་ཁམས་ལ་བརྟགས་དཔྱད་བྱས་མཐར་ཡུལ་ལུགས་ལྟར་སྨན་ཁང་དུ་གདན་དྲངས། ... བདུན་ཕྲག་མང་པོ་ལ་བྱས། ཞག་འགའི་རྗེས་སུ་སྐྱབས་རྗེ་མཆོག་སྨན་ཁང་ནས་གཟིམ་གཤག་ཏུ་ཕེབས། དེ་ལྟར་སྐུ་ཚེའི་འདུ་བྱེད་བཏང་ནས་རྔ་ཡབ་དཔལ་རི་པདྨ་འོད་གླིང་དུ་དགོངས་པ་གཏད།
 
 Facts only, in my own words (modern copyrighted work; the Tibetan is held to the clauses that carry time). Image 211 (printed p. 201), after the night of image 210: the rite is to be a short averting rite of the dakini (མཁའ་འགྲོའི་བསུན་བཟློག, mkha' 'gro'i bsun bzlog) from the Mkha' 'gro thugs thig; the text is looked for and he, raising his upper body, points to the book. As he had said, foreign doctors (ཕྱི་རྒྱལ་གྱི་སྨན་པ) arrive soon after (མི་རིང་བར, mi ring bar) and examine him, and he is taken to the hospital (སྨན་ཁང་) in the manner of the country. The news of his illness is sent to the Nyingma colleges of east and west and the pupils gather; the khenpo Dpal ldan shes rab and Gus tshe dbang don rgyal are told by Sangyum Kushok; with the pupils from east and west the practices named (Bsam pa lhun grub, Bar chad lam sel, Sgrol ma, Vajrasattva recitation, life practice, life sutra, the freeing of many thousands of fish) are done for many weeks (བདུན་ཕྲག་མང་པོ, bdun phrag mang po). After some days (ཞག་འགའི་རྗེས་སུ, zhag 'ga'i rjes su: after some days) he returns from the hospital to his bed; so, letting go of the formation of his life, he entrusts his intention at Rnga yab dpal ri Padma 'od gling (the next lines, on image 212, are not read here). The page gives no date, no month and no day number: only the order (soon, many weeks, after some days) and a place.
+
+## <a id="ktd-i212"></a>ktd:i212 Dudjom Rinpoche's last days: about two years in the expanse of the dharmakaya, the pupils received briefly
+
+*Read: scan.*
+
+> ...བཏང་ནས་ལོ་གཉིས་ཙམ་ལ་ཆོས་ཉིད་ཟད་པ་ཆོས་སྐུ་ཁྱབ་བདལ་ཀློང་ལ་བཞུགས་པར་མཛད།
+
+*Read: scan, 2026-11-29 (flags only): BDRC I1GS105464 image 212 (printed p. 202), line 1 only by eye (the right half-line at 0.9x); Yigdzin-1 over the page, the rest at page scale not looked at.*
+
+Facts only, in my own words (modern copyrighted work; the Tibetan is held to the time clause). Image 212 (printed p. 202) continues the last days of image 211. Line 1 closes the sentence of the entrusting of the intention: "after letting go ... for about two years" (ལོ་གཉིས་ཙམ, lo gnyis tsam) he remained in the expanse of the dharmakaya, the exhaustion of phenomena (ཆོས་ཉིད་ཟད་པ, chos nyid zad pa); the first half of the line is on Yigdzin-1 only. The following lines (on Yigdzin-1 only): in that time the pupils who had the chance to come before him were met with a smile, and he said only brief words such as "are you well?"; he spoke of seeing the visions of Guru Rinpoche and, between times, of being "a guest delayed on the road". The page gives no date, month or day; the two years are counted by the print from the entrusting of image 211 and agree in sense with image 215's "some two years more" before 17 January 1987. Then follow verses of lament by the pupils (not read).
 
 ## <a id="ktd-i215"></a>ktd:i215 Dudjom Rinpoche passed on the 18th of the eleventh Tibetan month of the fire-hare year, 17 January 1987 (KTD's life, ch. 10, printed p. 205)
 
