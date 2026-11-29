@@ -1690,7 +1690,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/lsv/lsv.md](corpus/lsv/lsv.md) | corpus | LSV | 1 passages: 1 etext |
 | [corpus/lt/ch-marriage.md](corpus/lt/ch-marriage.md) | corpus | LT, the marriage reckoning: the road of the bride's going | 1 passages: 1 scan |
 | [corpus/lt/ch1-elements.md](corpus/lt/ch1-elements.md) | corpus | LT, the first branch: the elements, the years and the mewa | 1 passages: 1 scan |
-| [corpus/lt/ch4-birth.md](corpus/lt/ch4-birth.md) | corpus | LT, the fourth branch: the life reckoning's practice | 4 passages: 1 scan, 3 etext |
+| [corpus/lt/ch4-birth.md](corpus/lt/ch4-birth.md) | corpus | LT, the fourth branch: the life reckoning's practice | 4 passages: 4 scan |
 | [corpus/lt/ch8-small-reckonings.md](corpus/lt/ch8-small-reckonings.md) | corpus | LT, the eighth branch: the small reckonings, the thirty and the circles | 1 passages: 1 scan |
 | [corpus/lt/lt.md](corpus/lt/lt.md) | corpus | LT, the year's and the sick's reckonings: the preliminaries and the nineteen | 10 passages: 10 scan |
 | [corpus/lth/lth.md](corpus/lth/lth.md) | corpus | Sde srid Sangs rgyas rgya mtsho, Man ngag lhan thabs, the Supplement to the Instruction Tantra (Beijing 2005) | 1 passages: 1 etext |
@@ -2994,6 +2994,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | open; cites ktd:i36-37, ktd:i40 |
 | [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | open; cites ktd:i210 |
 | [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | open; cites ktd:i205-206 |
+| [questions/q1409.md](questions/q1409.md) | question q1409 | KTD i192: «ཤེར་ཕྱོགས» in the dating of the work made at 35 | open; cites ktd:i192 |
+| [questions/q1410.md](questions/q1410.md) | question q1410 | KTD i201: which Phugpa month is the «ས་ཟླ» (earth month) of age 68? | open; cites ktd:i201-202 |
+| [questions/q1411.md](questions/q1411.md) | question q1411 | KTD i202: is «གྲོ་བཞིན་ཟླ་བ» of age 69 the Phugpa 7th month or the next? | open; cites ktd:i201-202 |
+| [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | open; cites ktd:i199 |
+| [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
+| [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | open; cites ktd:i195 |
 
 <!-- end pool index -->
 
