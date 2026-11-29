@@ -1798,10 +1798,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch22.md](corpus/wb/ch22.md) | corpus | WB ch. 22 | 3 passages: 1 scan, 2 machine |
 | [corpus/wb/ch23.md](corpus/wb/ch23.md) | corpus | WB ch. 23, marriage and the road | 6 passages: 6 scan |
 | [corpus/wb/ch24.md](corpus/wb/ch24.md) | corpus | WB ch. 24, obstacles and the Chinese pebbles | 10 passages: 5 scan, 5 machine |
-| [corpus/wb/ch25.md](corpus/wb/ch25.md) | corpus | WB ch. 25, illness | 42 passages: 26 scan, 16 machine |
+| [corpus/wb/ch25.md](corpus/wb/ch25.md) | corpus | WB ch. 25, illness | 42 passages: 31 scan, 11 machine |
 | [corpus/wb/ch26.md](corpus/wb/ch26.md) | corpus | WB ch. 26, the thirty starting points | 33 passages: 33 scan |
-| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 49 passages: 41 scan, 7 machine, 1 etext |
-| [corpus/wb/ch28.md](corpus/wb/ch28.md) | corpus | WB ch. 28, the small signs | 22 passages: 12 scan, 10 machine |
+| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 49 passages: 45 scan, 3 machine, 1 etext |
+| [corpus/wb/ch28.md](corpus/wb/ch28.md) | corpus | WB ch. 28, the small signs | 22 passages: 22 scan |
 | [corpus/wb/ch29-demons.md](corpus/wb/ch29-demons.md) | corpus | WB ch. 29, the third examination: which demon carried it off | 12 passages: 11 scan, 1 machine |
 | [corpus/wb/ch29-funeral.md](corpus/wb/ch29-funeral.md) | corpus | WB ch. 29, examinations 4–8: the funeral share, rebirth, virtue, the corpse, the graves | 6 passages: 6 scan |
 | [corpus/wb/ch29-grave.md](corpus/wb/ch29-grave.md) | corpus | WB ch. 29, the fifteenth examination: the grave | 10 passages: 10 scan |
@@ -1810,7 +1810,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
 | [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 48 passages: 24 scan, 15 machine, 9 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
-| [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 28 scan, 19 machine, 2 etext |
+| [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 55 scan, 6 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 63 passages: 36 scan, 27 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 25 passages: 19 scan, 5 machine, 1 etext |
@@ -2948,12 +2948,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1368.md](questions/q1368.md) | question q1368 | Is the cucumber horse and aubergine ox (精霊馬) of Bon drawn in any Edo-period print or named in an Edo text? | answered; cites kdh:p1, sck:p1 |
 | [questions/q1369.md](questions/q1369.md) | question q1369 | Which days does the Karma Kagyu keep for the passing of Milarepa and Marpa: Milarepa 1/14 and Marpa 1/15 (the Rigpa students' calendar, Jeff Watt, the Tsurphu almanac of 2015), Marpa 1/14 and Milarepa 1/15 (a Kagyu house in Rin chen dbang rgyal's memoir, MW1KG1356), or Milarepa in the third (horse) month (Rta rna dgon; a house in Gtor bshig dang gsar bskrun gyi bang rtsal)? The Karmapa's conference of 2023 set none (claim milarepa-and-marpa-days-differ). | narrowed; cites mtl:p1, rcw:p1, rtd:p604, gtb:p3, kgo:p1 |
 | [questions/q1370.md](questions/q1370.md) | question q1370 | Is the first autumn month (ston zla ra ba) at whose full moon Tsurphu held Gampopa's passing offering (Mtshur phu dgon gyi dkar chag, MW20850) the sixth month of the calendars' 6/15, or another? | narrowed; cites mtk:p1 |
-| [questions/q1371.md](questions/q1371.md) | question q1371 | Is the 3rd Karmapa Rangjung Dorje's day the 14th (the Rigpa students' calendar) or the 10th (Jeff Watt) of the sixth month, and in which reckoning? | open; cites tbc:p1, har:p1 |
+| [questions/q1371.md](questions/q1371.md) | question q1371 | Is the 3rd Karmapa Rangjung Dorje's day the 14th (the Rigpa students' calendar) or the 10th (Jeff Watt) of the sixth month, and in which reckoning? | narrowed; cites tbc:p1, har:p1 |
 | [questions/q1372.md](questions/q1372.md) | question q1372 | In the 2015 Tsurphu almanac (MW2PD17637) the first Karmapa's day is the 3rd of "the reckoners' middle winter month, the earth-mouse month, which farmers and nomads call the monkey month": which Hor month is that in the Tsurphu reckoning, and why would the mouse month be called the monkey month? | narrowed; cites mtl:p2 |
 | [questions/q1373.md](questions/q1373.md) | question q1373 | Who are "the two root lamas" whose yearly remembrance the Mindroling rule-book holds from the 19th to the 29th of the second Hor month (MDB, img. 172), and is it Terdak Lingpa's own day, which the calendars put on 2/2? | narrowed; cites mdb:p172 |
 | [questions/q1374.md](questions/q1374.md) | question q1374 | Who is Rje Bdud 'dul rab brtan, whose passing offering the Mindroling rule-book moved from the Saga month to the ninth month's descent from the gods (MDB, img. 179)? | narrowed; cites mdb:p179 |
 | [questions/q1375.md](questions/q1375.md) | question q1375 | Ka-Nying Shedrub Ling's dates for 2027 (monlam.org) fall one month ahead of the Phugpa reckoning as computed (a doubled second month in 2027) from the third month on: does the Men-Tsee-Khang almanac of 2027 double the second month too, or does the monastery follow another reckoning (Tsurphu)? | answered; cites ksl:p1, ksl:p2 |
-| [questions/q1376.md](questions/q1376.md) | question q1376 | Nyag bla Padma bdud 'dul's day: 4/30 (the Rigpa students' calendar) or 4/18 (Jeff Watt)? | open; cites tbc:p1, har:p1 |
+| [questions/q1376.md](questions/q1376.md) | question q1376 | Nyag bla Padma bdud 'dul's day: 4/30 (the Rigpa students' calendar) or 4/18 (Jeff Watt)? | narrowed; cites tbc:p1, har:p1 |
 | [questions/q1377.md](questions/q1377.md) | question q1377 | Is any day of the year kept for Tilopa and Nāropa in the Karma Kagyu, and with what source? | open; cites — |
 | [questions/q1378.md](questions/q1378.md) | question q1378 | Is the eleventh month of KTD's date for Dudjom Rinpoche's passing (ch. 10, p. 205) the Phugpa calendar's eleventh month, so that a Phugpa 11/18 falls on the day his lineage keeps? | answered; cites ktd:i215, tbc:p1 |
 | [questions/q1379.md](questions/q1379.md) | question q1379 | Rtsa gsum gling pa's birth is given as the twelfth cycle's wood-dog year (1694) by TSL vol. 30's modern editor, as within the eleventh cycle with the year unclear by Jamyang Khyentse Wangpo, and as 1685 in the introduction to KTD's translation on padmasambhava.org; on what does each rest, and which does the lineage at Sgo chen and Padma Samye Ling hold? (tsl.30:i4-5, tsl.30:i565, pbc:p1) | narrowed; cites tsl.30:i4-5, tsl.30:i565, pbc:p1 |
@@ -2979,6 +2979,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1399.md](questions/q1399.md) | question q1399 | The 7th head's 'rI shi' / 'ri ti' | open; cites wb.1:p167c |
 | [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | open; cites wb.2:p271 |
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
+| [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | open; cites wb.2:p16b |
 
 <!-- end pool index -->
 
