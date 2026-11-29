@@ -78,11 +78,13 @@ So LT divides the count by four and allows a remainder of at most three; its ord
 
 ## <a id="lt-p43b"></a>lt:p43b LT: the plank-tree's sixteen starting points by the relation of the one reckoned's element
 
-*Read: etext, 2026-11-06.*
+*Read: scan, 2026-11-29.*
 
-> གཉིས་པ་བརྩི་བྱའི་ཁམས་ཀྱི་དགྲའི། །སྟག་ནས་དུ་ལོན་ཐུར་སྦུབ་འཐབ། །གསུམ་པ་ཁམས་ཀྱི་མ་སྟག་དང་། །བཞི་བ་ཁམས་ཀྱི་བུ་ཡི་སྟག ༈ །ལྔ་བ་གྲོགས་ཀྱི་ཁམས་སྟག་ནས། །དུ་ལོན་ཐུར་སྦུབ་ལོ་འགྲོས་དེའི། །སྲོག་ལུས་དབང་རླུང་བཞི་པོ་ལ། །བརྩི་བྱའི་དེ་བཞིས་སོ་སོར་འཐབ། ༈། དྲུག་པ་ཁམས་ཀྱི་དགྲ་ཡོས་ནས། །གྱེན་བགྲངས་བདུན་པ་གྲོགས་ཡོས་ནས། །ཐུར་སྦུབ་བརྒྱུད་པ་ཁམས་གཅིག་ཡོས། ། དགུ་བ་མ་བུ་གང་རུང་གི། ཡོས་ནས་ཐུར་སྦུབ་སོ་སོར་འཐབ། ། བཅུ་བ་གནམ་ལོའི་ས་ནས་ནི། ། བཅུ་གསུམ་གྱེན་བགྲངས་དེ་སྟེང་ནས། །དུ་ལོན་ཐུར་སྦུབ་འཐབ་པར་བྱ། ༈ ། བཅུ་གཅིག་གནམ་ལོའི་ས་ནས་ནི། །བཅུ་གསུམ་མར་སྦུབ་དེ་སྟེང་ནས། ། བརྩི་བྱའི་དུ་ལོན་གྱེན་བགྲངས་པའི། ། སྲོག་ལུས་དབང་རླུང་བཞི་ལ་འཐབ། ༈ ། བཅུ་གཉིས་ཁམས་ཀྱི་བུ་སྟག་ནས། ། བརྩི་བྱའི་དུ་ལོན་ཐུར་སྦུབ་འཐབ། བཅུ་གསུམ་ཁམས་ཀྱི་མ་སྤྲེལ་ནས། །དུ་ལོན་གྱིན་བགྲངས་འཐབ་པར་བྱ། ༈། བཅོ་ལྔ་མར་ལྔ་དེ་སྟེང་ནས། །དུ་ལོན་གྱེན་བགྲངས་མ་ནོར་འཐབ།
+> གཉིས་པ་བརྩི་བྱའི་ཁམས་ཀྱི་དགྲའི། །སྟག་ནས་དུ་ལོན་ཐུར་སྦུབ་འཐབ། །གསུམ་པ་ཁམས་ཀྱི་མ་སྟག་དང་། །བཞི་བ་ཁམས་ཀྱི་བུ་ཡི་སྟག ༈ །ལྔ་བ་གྲོགས་ཀྱི་ཁམས་སྟག་ནས། །དུ་ལོན་ཐུར་སྦུབ་ལོ་འགྲོས་དེའི། །སྲོག་ལུས་དབང་རླུང་བཞི་པོ་ལ། །བརྩི་བྱའི་དེ་བཞིས་སོ་སོར་འཐབ། ༈། དྲུག་པ་ཁམས་ཀྱི་དགྲ་ཡོས་ནས། །གྱེན་བགྲངས་བདུན་པ་གྲོགས་ཡོས་ནས། །ཐུར་སྦུབ་བརྒྱུད་པ་ཁམས་གཅིག་ཡོས། ། དགུ་བ་མ་བུ་གང་རུང་གི། ཡོས་ནས་ཐུར་སྦུབ་སོ་སོར་འཐབ། ། བཅུ་བ་གནམ་ལོའི་ས་ནས་ནི། ། བཅུ་གསུམ་གྱེན་བགྲངས་དེ་སྟེང་ནས། །དུ་ལོན་ཐུར་སྦུབ་འཐབ་པར་བྱ། ༈ ། བཅུ་གཅིག་གནམ་ལོའི་ས་ནས་ནི། །བཅུ་གསུམ་མར་སྦུབ་དེ་སྟེང་ནས། ། བརྩི་བྱའི་དུ་ལོན་གྱེན་བགྲངས་པའི། ། སྲོག་ལུས་དབང་རླུང་བཞི་ལ་འཐབ། ༈ ། བཅུ་གཉིས་ཁམས་ཀྱི་བུ་སྟག་ནས། ། བརྩི་བྱའི་དུ་ལོན་ཐུར་སྦུབ་འཐབ། བཅུ་གསུམ་ཁམས་ཀྱི་མ་སྤྲེལ་ནས། །དུ་ལོན་གྱེན་བགྲངས་འཐབ་པར་བྱ། ༈། བཅོ་ལྔ་མར་ལྔ་དེ་སྟེང་ནས། །དུ་ལོན་གྱེན་བགྲངས་མ་ནོར་འཐབ།
 
 Lha mo tshul khrims, *Nag rtsis rdel 'grem 'bras bshad* (LT, printed p. 43, etext p. 51): the sixteen starting points of the illness plank-tree, each by the relation of the one reckoned's element. "The second: from the tiger of the enemy of the element of the one reckoned, count the years lived downward and fight. The third: the mother of the element, the tiger; the fourth: the son of the element, the tiger. The fifth: from the tiger of the friend's element, count the years lived downward by the year's course; the life, body, power and wind-horse, these four, are each fought by the four of the one reckoned. The sixth: the enemy of the element, the hare, upward; the seventh: the friend's hare; the eighth: the hare of the same element; the ninth: the hare of mother or son, each downward. The tenth: from the sky year's earth, thirteen, upward, from that downward, fought; the eleventh: from the sky year's earth, thirteen down, from that the years lived up; the twelfth: the son of the element, the tiger, downward; the thirteenth: the mother of the element, the monkey, upward; the fifteenth: five down, from it the years lived upward, fight." (The first is "from the sky year" with the four fought; the fourteenth is not in the stretch quoted.)
+
+Read on the scan, 2026-11-29 (I1KG21886 img. 51, lines 6 to 20 at 1.6×, in four strips). Every syllable from «གཉིས་པ་བརྩི་བྱའི་ཁམས་ཀྱི་དགྲའི» to «དུ་ལོན་གྱེན་བགྲངས་མ་ནོར་འཐབ» stands on the page as quoted, except one: the etext's «གྱིན་བགྲངས» in the thirteenth point is «གྱེན་བགྲངས» on the page (corrected above). The tenth point's «གནམ་ལོའི་ས་ནས» and the eleventh's are both on the page, as are the closing marks between the points. The line after the fifteenth point's second half ends in «བཅུ་» and the page goes on; that is not quoted here and was not read.
 
 ## <a id="lt-p43-44"></a>lt:p43-44 The plank-tree's close and the nineteen of the day and the za ma
 
@@ -99,11 +101,11 @@ LT, the close of the illness plank-tree and the second nineteen (etext pp. 51–
 
 ## <a id="lt-p59"></a>lt:p59 The grave days in the list of the eight great strikes
 
-*Read: machine, 2026-11-01.*
+*Read: scan, 2026-11-29.*
 
 > > … བཞི་པར་བཞིའི་ཚེས་དྲུག་དང་། །འབྲིང་བཞིའི་བཅུ་དྲུག་ཐ་ཆུང་བཞིའི། །ཉེར་དྲུག་དུར་ཉི་ཡིན་པས་ན། །དུར་གྱི་འགྲམ་དུ་མཁས་པས་བཤད། …
 
-Read by RD96 (2026-11-01) in the etext only (LT etext p. 67, scan I1KG21886 img. 67; the printed page is 59); the verse is WB's own wording, set in LT's list of the eight great strikes as its third, "the grave strike".
+Read by RD96 (2026-11-01) in the etext only (LT etext p. 67, scan I1KG21886 img. 67; the printed page is 59). Read on the scan, 2026-11-29: img. 67, the last five lines, crops at 2× and 3×; the four lines of the verse, «བཞི་པར་བཞིའི་ཚེས་དྲུག་དང་། །འབྲིང་བཞིའི་བཅུ་དྲུག་ཐ་ཆུང་བཞིའི། །ཉེར་དྲུག་དུར་ཉི་ཡིན་པས་ན། །དུར་གྱི་འགྲམ་དུ་མཁས་པས་བཤད།», stand on the page syllable for syllable as quoted, under the printed number 59; the verse is WB's own wording, set in LT's list of the eight great strikes as its third, "the grave strike"; the verse is WB's own wording, set in LT's list of the eight great strikes as its third, "the grave strike".
 
 The grave days in LT: the 6th (of the first months of the four seasons), the 16th (of the middle months) and the 26th (of the last months) are the grave days (དུར་ཉི, dur nyi), and the learned call a death on them the grave strike (དུར་གྱི་འགྲམ, dur gyi 'gram). The verse is the first of WB's two accounts (WB vol. 2, p. 88) and does not carry the second.
 
