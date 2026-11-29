@@ -1610,7 +1610,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/bpp/bpp.md](corpus/bpp/bpp.md) | corpus | BPP | 1 passages: 1 etext |
 | [corpus/bsb/bsb.md](corpus/bsb/bsb.md) | corpus | BSB, Bod spyi bshad: the rites of building a house | 1 passages: 1 etext |
 | [corpus/bsm/bsm.md](corpus/bsm/bsm.md) | corpus | BSM | 1 passages: 1 machine |
-| [corpus/bsr/bsr.md](corpus/bsr/bsr.md) | corpus | BSR | 4 passages: 4 machine |
+| [corpus/bsr/bsr.md](corpus/bsr/bsr.md) | corpus | BSR | 4 passages: 1 scan, 3 machine |
 | [corpus/bvg/bvg.md](corpus/bvg/bvg.md) | corpus | BVG | 2 passages: 2 scan |
 | [corpus/bvp/bvp.md](corpus/bvp/bvp.md) | corpus | BVP | 2 passages: 2 scan |
 | [corpus/bya/bya.md](corpus/bya/bya.md) | corpus | BYA | 1 passages: 1 scan |
@@ -1664,14 +1664,14 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kdl/kdl.md](corpus/kdl/kdl.md) | corpus | KDL | 1 passages: 1 machine |
 | [corpus/kgo/kgo.md](corpus/kgo/kgo.md) | corpus | KGO | 1 passages: 1 etext |
 | [corpus/kgy/kgy.md](corpus/kgy/kgy.md) | corpus | KGY | 1 passages: 1 etext |
-| [corpus/kho/kho.md](corpus/kho/kho.md) | corpus | KHO | 4 passages: 4 machine |
+| [corpus/kho/kho.md](corpus/kho/kho.md) | corpus | KHO | 4 passages: 4 scan |
 | [corpus/kls/kls.md](corpus/kls/kls.md) | corpus | KLS | 1 passages: 1 etext |
 | [corpus/kp/kp.md](corpus/kp/kp.md) | corpus | KP, the *Kun phan me long*: its prose | 49 passages: 37 scan, 12 machine |
 | [corpus/kpd/kpd.md](corpus/kpd/kpd.md) | corpus | KPD | 1 passages: 1 scan |
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
 | [corpus/ksl/ksl.md](corpus/ksl/ksl.md) | corpus | KSL | 2 passages: 2 etext |
 | [corpus/ksr/ksr.md](corpus/ksr/ksr.md) | corpus | KSR, the lives of Dkon mchog 'phan dar and Kong sprul Yon tan rgya mtsho | 1 passages: 1 etext |
-| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 5 passages: 1 scan, 4 machine |
+| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 5 passages: 5 scan |
 | [corpus/ktr/ktr.md](corpus/ktr/ktr.md) | corpus | Khro ru Mkhan po Tshe rnam, Rgyud bzhi'i 'grel chen, the great commentary on the Four Tantras (modern author) | 6 passages: 6 etext |
 | [corpus/kzl/kzl.md](corpus/kzl/kzl.md) | corpus | KZL | 3 passages: 1 scan, 1 machine, 1 etext |
 | [corpus/lbm/lbm.md](corpus/lbm/lbm.md) | corpus | lbm | 1 passages: 1 etext |
@@ -1698,7 +1698,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/mgz/mgz.md](corpus/mgz/mgz.md) | corpus | MGZ, Mi pham gsung 'bum las gzhung 'grel skor | 11 passages: 11 scan |
 | [corpus/mlc/mlc.md](corpus/mlc/mlc.md) | corpus | MLC | 1 passages: 1 etext |
 | [corpus/mmb/mmb.md](corpus/mmb/mmb.md) | corpus | MMB | 2 passages: 2 etext |
-| [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 47 passages: 3 scan, 8 machine, 36 etext |
+| [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 48 passages: 9 scan, 3 machine, 36 etext |
 | [corpus/mnb/mnb.md](corpus/mnb/mnb.md) | corpus | Man ngag rgyud, the Instruction Tantra in the Bhutan print of Bum thang chos 'khor rab brtan | 2 passages: 1 scan, 1 etext |
 | [corpus/mph/mph.md](corpus/mph/mph.md) | corpus | MPH | 14 passages: 4 scan, 8 machine, 2 etext |
 | [corpus/mrs/mrs.md](corpus/mrs/mrs.md) | corpus | MRS, the short life of Mipham by Dilgo Khyentse | 2 passages: 2 etext |
