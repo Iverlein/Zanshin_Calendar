@@ -2931,7 +2931,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1348.md](questions/q1348.md) | question q1348 | WB ch. 3 p. 34 and ch. 7 p. 49: figures against their word-numerals (429/439, 3111/211, 741/746, 178, 488) | answered; cites — |
 | [questions/q1349.md](questions/q1349.md) | question q1349 | WB ch. 16 p. 185 ma nu (18 or 14) and vol. 2 p. 334's three digits | answered; cites — |
 | [questions/q1350.md](questions/q1350.md) | question q1350 | WB ch. 7 p. 49 'victor, fire-pair three' (4898?) and ch. 10 line 82 «དབང་ཉིད ༡༢༥»: figures not backed by their words | narrowed; cites — |
-| [questions/q1351.md](questions/q1351.md) | question q1351 | The date of PT 55 IX: late eighth century or 979 | open; cites — |
+| [questions/q1351.md](questions/q1351.md) | question q1351 | The date of PT 55 IX: late eighth century or 979 | narrowed; cites — |
 | [questions/q1352.md](questions/q1352.md) | question q1352 | Which emblem do painters put at the crown of each Tibetan calendar festival, if one is fixed? | open; cites — |
 | [questions/q1353.md](questions/q1353.md) | question q1353 | Is Mayadevi's dream shown with a six-tusked elephant in a painted set of the twelve deeds? | answered; cites — |
 | [questions/q1354.md](questions/q1354.md) | question q1354 | What is the Tibetan name of the deer beside the Dharma wheel on the Jokhang's roof? | narrowed; cites — |
@@ -2984,6 +2984,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
 | [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | open; cites wb.1:p156-166l, wb.1:p167-171l |
+| [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
 
 <!-- end pool index -->
 
