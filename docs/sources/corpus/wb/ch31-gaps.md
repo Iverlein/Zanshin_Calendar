@@ -543,7 +543,7 @@ What the scan shows. All the lines read agree with the 1996 print's Yigdzin-1 te
 
 ## <a id="wb-2-p233b"></a>wb.2:p233b The earth lords' turning, Spug ston's view and the gnyan's moving times, p. 233, read on the reprint scan
 
-*Read: machine, corrected on the scan 2026-11-17: every line read on the reprint, but the 27th or 28th of lines 24 and 25 («ཉེར་བརྒྱད» on the reprint, «ཉེར་བདུན» in the 1996 print) is a named doubt, so the passage is not raised to scan.*
+*Read: scan, flags only (every line read on the reprint 2026-11-17; on 2026-11-29 (RDn3) Yigdzin-1 was run again on the reprint, img. 239, and its 13 differences from the base read at 3x), with one named doubt: the 27th or 28th of lines 24 and 25.*
 
 > རའི་བཅུ་གསུམ་བཅུ་དྲུག་པར། །གནོད་སྦྱིན་དང་བཅས་སྤེལ་གླང་དུས། །བྱང་ཕྱོགས་ཁ་བལྟ་ཐེབས་པར་འགྱུར། །བརྒྱད་དགུ་བཅོ་བརྒྱད་ཉེར་དྲུག་ལ། །བྱི་བའི་དུས་སུ་བཟློག་པར་བཤད། །འབྲིང་པོའི་བཅུ་བདུན་ཉེར་གཉིས་ནས། །སྟོང་བར་གཤིན་རྗེ་དང་བཅས་ཏེ། །བྱི་རྟའི་དུས་སུ་ཤར་ལྷོར་ཐེབས། །ཉི་ཤུའི་བྱ་དུས་བཟློག་ཐ་མའི། །ཉེར་བདུན་ཁྱི་དུས་བཟློག་པ་ལས། །ཟླ་རིལ་ཉི་མ་མདུང་གང་དུས། །སྐྱེ་འགྲོ་ཁྲོམ་ལ་འདེབས་པས་ཐེབས། །ཁྱད་པར་ཉེར་དགུར་ལུས་དུམ་འཁྲིལ། །སྡེ་བརྒྱད་ཡོངས་བསྐོར་ཐེབས་པའོ། །ཐེབས་ལ་ཟོར་མདོས་གཏད་ཁྲོམ་རྦད། །དམག་ཇག་དྲག་ལས་ཕར་རྒོལ་བཟང་། །བཟློག་ལ་དེ་དག་སྤང་བར་བྱ།།
 > ༈ ས་བདག་བཟློག་པའི(༢༩)དུས་བསྟན་པ། །དཔྱིད་རའི་བཅུ་བདུན་བཅུ་དགུ་ལ། །འབྲིང་པོའི་གཅིག་བརྒྱད་ཐ་ཆུང་གི། །གནམ་སྟོང་དབྱར་རའི་གཉིས་ལྔ་ལ། །འབྲིང་པོའི་གསུམ་དང་ཐ་ཆུང་གི །བཅུ་གཅིག་སྟོན་རའི་ཉི་ཤུ་ལྔ། །འབྲིང་གསུམ་ཐ་ཆུང་ཚེས་གཉིས་ལ། །དགུན་རའི་བཅོ་བརྒྱད་འབྲིང་ཉེར་བདུན། །ཐ་ཆུང་བཅུ་བཞིར་ས་བདག་བཟློག །དམག་དྲང་རོ་གཏོང་གཏད་སེར་དབབ། །ཆར་འབེབས་ས་དབྱེ་ཀླུ་ཆོག་རྣམས། །གང་བརྩམས་ཚུར་བཟློག་བུ་མེད་ནོར། །རང་ཉིད་ཚེ་ཐུང་དབུལ་སྒབ་ངན། །ཞེས་དང་སྤུག་སྟོན་བཞེད་པའི་ལུགས། །དཔྱིད་ར་ལྔ་དང་སྟོང་ལ་གྲུབ། །བརྒྱད་ལ་ཡལ་འགྲོ་ཚེས་གཅིག་དང་། །དྲུག་ལ་ནོར་རྫས་ཕྱིར་མི་བཏང་། །ཡས་ལམ་ལྷོ་ནུབ་ཡོད་པའོ། །འབྲིང་པོའི་བརྒྱད་གྲུབ་དྲུག་ལ་ཡལ། །བཅུ་གཉིས་ལ་ནི་ནོར་མི་དབྱུང་། །ཡས་ལམ་ནུབ་བྱང་མཚམས་སུ་ཡོད། །༧ཐ་ཆུང་བཅོ་བརྒྱད་ལ་གྲུབ་ཅིང་། །དྲུག་ཡལ་བརྒྱད་ལ་ནོར་མི་དབྱུང་། །ཡས་ལམ་བྱང་ཤར་ཕྱོགས་སུ་ཡོད། །༧དབྱར་རའི་གཅིག་གྲུབ་དྲུག་ལ་ཡལ། །བརྒྱད་ལ་ནོར་ནི་ཕྱིར་མི་བཏང་། །ཡས་ལམ་ཤར་ལྷོ་འབྲིང་པོ་ལ། །བཅུ་དགུར་གྲུབ་ཅིང་ཉེར་དྲུག་ཡལ། །བཅུ་དྲུག་ནོར་དག་མི་དབྱུང་ཞིང་། །ཡས་ལམ་ནུབ་བྱང་དབྱར་ཐ་ཡི། །གསུམ་དྲུག་ཉེར་ཡལ་ཉེར་བརྒྱད་ལ། །ནོར་མི་དབྱུང་ཞིང་ཡས་ལམ་ནུབ། །༧སྟོན་རའི་བཅུ་དགུ་ཉི་ཤུ་དགུ། །ཚེས་དགུ་བྱང་ཤར་གོང་ལྟར་འགྲེ། །འབྲིང་པོའི་དགུ་དང་བཅུ་གཉིས་དང་། །བཅུ་དང་ཤར་ལྷོར་ཤེས་པར་བྱ། །༧སྟོན་ཐའི་བདུན་བཞི་ཉི་ཤུ་བདུན། །ནུབ་བྱང་ཡས་ལམ་གོང་ལྟར་སྦྱར། །༧དགུན་རའི་ཉེར་བདུན་དགུ་ཉི་ཤུ། །ལྷོ་དང་འབྲིང་པོའི་སྟོང་གཉིས་དང་། །བཅུ་གཉིས་ཡས་ལམ་ཤར་ལ་ཡོད། །ཉི་ཤུ་ལ་ཡང་ནོར་མི་བཏང་། །༧དགུན་ཐ་བཅུ་དགུ་དྲུག་གནམ་གང་། །ཡས་ལམ་བྱང་ཤར་ཡོད་པའོ། །གྲུབ་ལས་ས་བདག་བཅོས་རིམ་བཟང་། །ཡལ་ལ་མི་ཕན་རང་ལ་བཟློག །ནོར་ཕྱུགས་བཏང་ན་ར་བ་སྟོངས། །ཡས་ཐགས་ཕྱོགས་དེར་བཏང་བ་བཟང་། །
@@ -559,6 +559,8 @@ Section 29, the earth lords' turning (number 29 printed in round brackets). Spri
 Section 30, the gnyan's moving times (number 30 printed in round brackets): spring the 8th, 6th and 4th in turn; summer the 7th, 10th and the 28th [in the scan; see below]; autumn the 9th, 30th and the 28th [the same doubt]; winter the 19th, 10th and 3rd: whatever is begun in these times needs repeating and is bad; but the gnyan offering is taught as good. Then Spug ston's strikes and turnings of the gnyan begin: the first lines are on this page, to «སྟོན་རའི».
 
 What the scan shows against the machines. (1) The yas lam's last word is «ཡས་ལམ» (lam) in all the lines of the page; Yigdzin-1 on the 1996 print has «ཡས་ལན» (lan) in two of them (the last of spring and the first of summer, read at 2.5x), so the earth-lord-courses.md text's «ཡས་ལན» is the machine's, not the print's. (2) «ཉེར་ཡལ» in the last month of summer, as the Zhol print: the glyph under ཉ carries the vowel and ར; the 1996 etext's «ཉར» is wrong. (3) «ཆར་འབེབས་ས་དབྱེ་ཀླུ་ཆོག» has «ཀླུ» with ལ below, not «ཁྲུ» (Yigdzin-1 on the 1996 print). (4) The gnyan's moving times, lines 24 and 25 of the page: both the 1996 print's Yigdzin-1 and MITRA and Yigdzin-1 on this reprint scan write «དབྱར་གསུམ་བདུན་བཅུ་ཉེར་བདུན་རིམ། །སྟོན་གསུམ་དགུ་སྟོང་ཉེར་བདུན་ལ»; on the reprint scan by eye the word after «ཉེར» is the wide, three-part «བརྒྱད» (eight) in both places, not the narrow «བདུན» (seven) that «བདུན་བཅུ» beside it shows: so 28 for the last summer and last autumn turn, not 27. The 1996 print's own glyphs on the low-resolution scan look like «བདུན»; the two prints may differ, and a reading by eye of the 1996 line at a higher resolution has not been made. The reading «བརྒྱད» is written above as the reprint's; it is a doubt, not a settled variant. (5) The printed numbers: the number of section 29 and that of section 30 stand in round brackets as (༢༩) and (༣༠) (Yigdzin-1 on the 1996 print gave «༢༩» without brackets and «༢༠» for the 30). (6) The marks «༧» before the lines of Spug ston's view stand as the machine gave them.
+
+Read again on the scan 2026-11-29 (RDn3): Yigdzin-1 run on the reprint (img. 239) differs from the passage at 15 places; each was read at 3x on the reprint's own ink. The scan has the passage's words at «པར» (l. 1), «རྟའི» (l. 3), «ལྷོར» (l. 3), «པའི» (l. 7, the heading's «བཟློག་པའི»), «ཆོག» in «ཀླུ་ཆོག» (l. 10), «ཐུང» in «ཚེ་ཐུང» (l. 11), «ལམ» in «ཡས་ལམ» (ll. 14 and 15; Yigdzin-1's «ལས» is its slip), «ཉེར» in «ཉེར་ཡལ» (l. 16: the vowel is on the page) and the spaces Yigdzin-1 closes up. «ཁྲོམ་རྦད» (l. 5) is a heavy stack left as the passage has it (Yigdzin-1 «ཐད»). The named doubt of lines 24 and 25 stays: the glyph after «ཉེར» is the wide «བརྒྱད» on the reprint, and the 1996 print's low-resolution scan cannot be read for the pair. MITRA was not run on the reprint page (no slot came free in time), so the second machine witness is missing; the flags are Yigdzin-1's only.
 
 ## <a id="wb-2-p236b"></a>wb.2:p236b The black times' remedy: «སྤྲ་ཁྱིམ» at the door's right (RD63)
 
@@ -598,20 +600,20 @@ The black times' remedy (WB vol. 2, p. 236) on the other prints; the passage at 
 > ༈ དུས་ཚོད་ས་རྒྱལ་(༥ ༦ ༧ ༨ ༩ ༡༠ ༡༡ ༡༢ ༡༣ ༡༤ ༡༥)མདུན་གྱི་ནི། །བཞི་གཤེད་སྟེང་དུ་གནས་པར་
 > འདོད། །ལྟད་སྟོན་རོ་ཤིད་མཁར་ལས་འཛེམ། །ཉམས་ན་གཙོ་བོ་རྩ་བ་དང་། །ཡུལ་དཔོན་ལ་ངན་རོ་ཤིད་བྱས། །སྤང་མ་
 > སྐམ་ལོང་མེད་པར་འཆི། །འདི་ལ་བཅོས་སྒྲིབ་མ་བཤད་ཀྱང་། །དབང་བསྐུར་བསྐྱེད་རྫོགས་ཚོགས་ཆེན་བསག །
-> ༈ ཡང་ནི་འདི་ལྟར་བཤད་ཀྱང་ཡོད། །དཔྱིད་ར་སྦྲུལ་དུས་ལྷོ་སྟོད་དུ། །འབྲིང་པོ་རྟ་དུས་སྤྲེའུའི་ཐོག །རྔ་ཆུང་ལུག་
+> ༈ ཡང་ནི་འདི་ལྟར་བཤད་ཀྱང་ཡོད། །དཔྱིད་ར་སྦྲུལ་དུས་ལྷོ་སྟོད་དུ། །འབྲིང་པོ་རྟ་དུས་སྤྲེའུའི་ཐོག །ཐ་ཆུང་ལུག་
 > དུས་ཕག་གི་སྟེང་། །དབྱར་ར་སྤྲེལ་དུས་སྦྲུལ་ཐོག་ཏུ། །འབྲིང་པོ་བྱ་དུས་ཕག་གི་སྟེང་། །ཐ་ཆུང་བྱི་དུས་བྱང་གི་སྟོད། །
 > སྟོན་ར་ཕག་དུས་འབྲུག་ཐོག་ཏུ། །འབྲིང་པོ་བྱི་དུས་ལྷོ་ནུབ་ཕྱོགས། །ཐ་ཆུང་གླང་དུས་ཁྱི་ཡི་སྟེང་། །དགུན་ར་ལྟག་དུས་
 > ཤར་སྨད་དུ། །འབྲིང་པོ་ཡོས་དུས་ལྷོ་སྨད་ཕྱོགས། །ཐ་ཆུང་འབྲུག་དུས་བྱ་ཐོག་ཏུ། །རང་རང་རྒྱུ་ཆོས་ཉིན་མོ་འཆོག །རྒྱུ་
 > ཆོས་པི་ལིང་འཕར་མ་ཡིན།།
-> ༈ དུས་ཚོད་༡༡་ནག་པོའི་རྩིས་ལ་ཡང་། །གོང་དང་སྦྱར་ཏེ་ཤེས་པར་བྱ། །དེ་ཡང་བྱི་རྟའི་ཉི་མ་ལ། །བྱ་ཡོས་
+> ༈ དུས་ཚོད་(༡༦)ནག་པོའི་རྩིས་ལ་ཡང་། །གོང་དང་སྦྱར་ཏེ་ཤེས་པར་བྱ། །དེ་ཡང་བྱི་རྟའི་ཉི་མ་ལ། །བྱ་ཡོས་
 > གཉིས་ཀྱི་དུས་ཚོད་ནག །དེ་ཡི་རིག་པས་ཤེས་པར་བྱ། །ཞག་དུས་ནག་པར་གྱུར་པ་ན། །དུར་ས་མཁར་ལས་སྟོན་མོ་
 > དང་། །རབ་གནས་མངའ་གསོལ་ཆོས་སྟོན་དང་། །ཡུལ་གསར་འཛིན་དང་བག་མ་སོགས། །ཁག་ཆེན་བྱ་བ་ཐམས་ཅད་
 > ངན། །དྲག་ལས་དུས་དང་སྤྲད་ན་ཐེབས། །བཅོས་ཐབས་སྤྲ་ཁྱིམ་སྒོ་གཡས་སུ། །གཡུང་དྲུང་གཡོན་དུ་ཉི་ཟླ་བྲིས། །དེ་ཡིས་
 > ཐུབ་པར་བཤད་པ་ཡིན། །དུས་ཚོད་གནམ་ཁྱི་ལོར་བཤད་དང་། །གབ་པ་ཟླ་བའི་དུས་བཞིན་བརྟག །
 > ༈ གཟའ་ཀུན་གཙོ་བོ་རཱ་ཧུའི་རྩིས། །འདིར་ནི་མ་སྦས་གསལ་བར་བརྗོད། །དེ་ཡང་གཏེར་ཆོས་འགའ་ཞིག་དང་། །
 > འབྱུང་རྩིས་དགོངས་པའི་ཆ་མཐུན་པས། །མི་འགལ་ལེགས་ཆ་འདོམས་པར་བརྗོད། །ལོ་༡་ཟླ་༢་སྤྱི་འདོམས་༣་བྱི་
-> ༤་ནང་༥་གསང་༦༦། །ཐོད་བརྒལ་ཡང་གསང་གཏེར་༧་སྦས་རྒྱུ། །ཡབ་༨་ཡུམ་༩་སྤྲུལ་པ་༡༠༠་ཕོ་ཉ༡༡
-> དང་། །ཕྱག་བརྙན་༡༢་ལྟ་བུར་རྒྱུ་བ་དང་། །ཉིན་ཞག་༡༢། དུས་ལ་རྒྱུ་དུས་བཤད། །ལོ་ལ་ཟས་འཚོལ་བསྟན་པ་ནི། །
+> ༤་ནང་༥་གསང་༦། །ཐོད་བརྒལ་ཡང་གསང་གཏེར་༧་སྦས་རྒྱུ། །ཡབ་༨་ཡུམ་༩་སྤྲུལ་པ་༡༠་ཕོ་ཉ༡༡
+> དང་། །ཕྱག་བརྙན་༡༢་ལྟ་བུར་རྒྱུ་བ་དང་། །ཉིན་ཞག་༡༣། དུས་ལ་རྒྱུ་དུས་བཤད། །ལོ་ལ་ཟས་འཚོལ་བསྟན་པ་ནི། །
 > བྱ་གླང་སྦྲུལ་གསུམ་ལོ་ལ་འཚོལ། །ཟླ་བ་སྟེན་ཟླ་རྣམ་གསུམ་དང་། །ཁྱད་པར་ཡོས་ལུག་ཕག་གསུམ་གྱི། །གནམ་སྟོང་ལ་ནི་
 > ཟས་འཚོལ་ལོ། །སྤྱི་འདོམས་ནུ་རུའི་རྒྱུ་ལུགས་ནི། །ཚེས་གཅིག་ཉི་ཕྱེད་ལྷོ་ནུབ་ནས། །བྱང་ཤར་དུ་རྒྱུ་གཉིས་ཕྱེད་ཡོལ། །
 > ཤར་ནས་ནུབ་ཏུ་གསུམ་ཉི་དྲོས། །ལྷོ་ནུབ་ནས་ནི་བྱང་ཤར་དུ། །བཞི་ལ་དཔུང་པ་གཡོན་པ་དག །མ་མོ་དམག་དཔོན་
@@ -634,7 +636,7 @@ The black times' remedy (WB vol. 2, p. 236) on the other prints; the passage at 
 > ཏུ་འཇུག །ཤར་དུ་སྲོད་རྒྱུ་ལས་དོན་གཉེར། །བག་མ་བླང་ཞིང་ཚོང་བྱ་བ། །ཤིང་གཅོད་དཀར་ཆོས་ཆང་བཅོ་བཟང་། །
 > མི་ཤི་ཆོས་སྟོན་འཐབ་མོ་འདུམ། །སྤང་ཞིང་ཞག་གཉིས་ཤར་དུ་གནས། །ཚེས་དྲུག་ནང་པར་ནུབ་ཏུ་འཁོར། །བཟློག་དུས་
 > ཧོམ་སྤར་སེར་འབེབས་བཟང་། །ཚེས་བརྒྱད་ཤར་ནས་ཤར་ལྷོར་འཇུག །སྔ་དྲོ་ནུབ་བྱང་མཚམས་སུ་རྒྱུ། །ཞལ་ཆེ་དགྲ་
-> རྒོལ་རྐུན་མ་བྱ། །མནའ་སྐྱེལ་ལས་བཟང་སྒྲ་འཁྲུ་བ། །གོས་འཚེམ་བག་མ་ཁྲུས་ངན་ནོ། །ཞག་གསུམ་ནུབ་བྱང་ཕྱོགས་སུ་
+> རྒོལ་རྐུན་མ་བྱ། །མནའ་སྐྱེལ་ལས་བཟང་སྐྲ་འཁྲུ་བ། །གོས་འཚེམ་བག་མ་ཁྲུས་ངན་ནོ། །ཞག་གསུམ་ནུབ་བྱང་ཕྱོགས་སུ་
 > གནས། །བཅུ་གཅིག་སྲོད་ལ་འཁོར་རྣམས་བཟློག །བསད་པ་སྙིང་ཐུན་ལས་བྱའོ། །བཅུ་གཉིས་བྱང་སྒོར་སྲོད་ལ་འཇུག །
 > ནམ་བྱིང་བྱང་ནས་ལྷོ་རུ་རྒྱུ། །ཁྲུས་དང་སྟོན་མོ་བུ་ལོན་འཇལ། །སྐྲ་འཁྲུ་བཟང་ཞིང་ས་བོན་གདབ། །བྲན་ཉི་རྐང་འགྲོས་
 > འདུལ་བ་ངན། །ཞག་གཉིས་ལྷོ་ཡི་ཕྱོགས་དེར་གནས། །བཅུ་བཞི་ཉི་ཕྱེད་འཁོར་རྣམས་བཟློག །སེར་བ་དང་ནི་བྲུབ་ལས་
@@ -645,7 +647,7 @@ The black times' remedy (WB vol. 2, p. 236) on the other prints; the passage at 
 > དྲངས་བཟང་། །མནའ་སྐྱེལ་ཕྱག་འཚལ་མཁར་ལས་དང་། །སྒོ་འཛུགས་ཐོག་འབུབས་སྒོ་ཡོལ་ངན། །ཞག་གསུམ་ནུབ་
 > གནས་ཉེར་གཅིག་གི །ཉིན་གུང་འཁོར་ལྡོག་དྲག་ལས་བཟང་། །ཉེར་གཉིས་ཉི་ཕྱེད་ནུབ་བྱང་འཇུག །མྱུར་ཆུང་ལ་ནི་
 > ཤར་ལྷོར་འཇུག །བཟོ་དང་ཡིག་རྩིས་སློབ་པ་དང་། །ཆུ་འདྲུ་གཏད་བཟང་འདུན་མ་བྱ། །ཁང་དུར་ས་བཙལ་རྐང་
-> འགྲོས་འདུལ། །ངན་ཞིང་ཞག་གཉིས་ཤར་ལྷོར་གནས། །ཉེར་བཞིའི་ཉི་ཕྱེད་ཡོལ་ལ་ལྡོག །ཐོག་སེར་དབབ་བའི་ལས་
+> འགྲོས་འདུལ། །ངན་ཞིང་ཞག་གཉིས་ཤར་ལྷོར་གནས། །ཉེར་བཞིའི་ཉི་ཕྱེད་ཡོལ་ལ་ལྡོག །ཐོག་སེར་དབབ་པའི་ལས་
 > དག་བྱ། །ཉེར་ལྔའི་ནམ་ཕྱེད་ལྷོ་རུ་འཇུག །སྐྱ་རེངས་ཤར་དུས་བྱང་དུ་རྒྱུ། །ཞིང་ཉོ་མཁར་ལས་བྱེད་པ་བཟང་། །ནོར་
 
 [p. 236] ... The earth lord Khang-brtsegs (ཁང་བརྩེགས, "stacked house") (3) and the one named Mtsho-sngon (མཚོ་སྔོན, "blue lake") (4): two kinds; each dwells upon its own time. Work: with Khang-brtsegs, shun the laying of seats for a feast and the like; with Mtsho-sngon, the taking of a bride is bad, and what is taken from the corpse. The kolong (ཀོ་ལོང, the household's spirits' share) is assigned to the "do bdag" and the father's kin. If it is violated, the Dhāraṇī Banner-ear (ཏོག་གཟུངས) and the Eight Appearances are done, with the dhāraṇī-gathering and the repair-and-fulfilment, and a loud reading. Covering is joined as in general.
@@ -662,7 +664,7 @@ The 4th: at sunset he enters the west; going in the east at dusk, he is for seek
 
 ## <a id="wb-2-p237b"></a>wb.2:p237b Rāhu's course by the date, p. 237: the two machine runs compared and six places read on the reprint scan
 
-*Read: machine, 2026-11-17.*
+*Read: scan, flags only (the six places, each read again at 4x to 6x in wb.2:p237c on 2026-11-18; Yigdzin-1's seven differences on the reprint re-listed 2026-11-29, RDn3).*
 
 > (Six places of p. 237, as the scan reads them.)
 > line 1: གཉིས་སྐྱ་རེངས་ལྷོ་ནས་བྱང་། (the 12th, at dawn, from south to north)
@@ -779,7 +781,7 @@ Not settled: nothing on this page. The reading is of the reprint alone (Zhol pri
 
 ## <a id="wb-2-p240"></a>wb.2:p240 The close of chapter 31: what was kept from the tantras and what was cast out
 
-*Read: machine, 2026-10-25.*
+*Read: scan, flags only (compared with Yigdzin-1 on the reprint and with the whole-page scan reading of wb.2:p240b), 2026-11-29 (RDn3).*
 
 > [p. 240] རིགས་དང་ཐེ་ཚོམ་ཅན་རྣམས་གནམ་ས་སྣང་བརྒྱད་དང་རྡོ་རྗེ་གཙུག་ལག་སོགས་རྒྱུད་སྡེ་ཁུངས་ཅན། འབྱུང་བ་རིན་
 > ཆེན་ཀུན་འདུས་སྣང་གསལ་སོགས་འགྱུར་འགོ་གཞན་ནས་ཀྱང་ཁ་བསྐང་། སྨོན་འགྲོ་པ་ཎ་ཆེན་གྱི་ཉམས་ལེན་གཙུག་
@@ -789,6 +791,8 @@ Not settled: nothing on this page. The reading is of the reprint alone (Zhol pri
 > འདུག་པས་དོར་ཏེ་བགྱིས་པའི་ལེའུ་སྟེ་སོ་གཅིག་པའོ།། །།
 
 [p. 240] [The closing note begins with «རིགས» after the last word of p. 237, «ནོར»; whether «ནོར་རིགས» is one phrase is not settled.] Those of a doubtful kind: those that rest in the sources of the tantras, such as the Sky, Earth and Eight Appearances and the Vajra Crown-Protuberance, and so on; and the "Precious Elements, All Gathered, Appearance-Clear" and the others, filled in from other sources where the translation is missing; and the practice of the Monlam-going Paṇa (the great one), the Crown-Protuberance Precious Treasury Lamp's commentary, "Light Rays Pervading All": for these, the visualizations from the sources that stand are set down. As for the Nine Black Women's circle, the Thesé and others' patched-in ones, and the visualizations of the earth lords of the lunar date's course: they are not set down here. They are only contrivances of unsourced thought; the "repair-of-nature" and the like and all of them, as there is no virtue and great harm in them, were thrown away and not set down. This is the thirty-first chapter.
+
+2026-11-29 (RDn3): the passage's text was compared with Yigdzin-1 run again on the reprint (img. 246) and with the whole-page reading of wb.2:p240b (the page read in half-lines on the scan): the two differences are Yigdzin-1's «པཎ» for «པ་ཎ» and its separated vowel marks on the last words, both settled there on the scan. Read: scan for the text, by that reading; MITRA not run.
 
 ## Open and searched (RD65)
 
