@@ -1689,7 +1689,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/lt/ch1-elements.md](corpus/lt/ch1-elements.md) | corpus | LT, the first branch: the elements, the years and the mewa | 1 passages: 1 scan |
 | [corpus/lt/ch4-birth.md](corpus/lt/ch4-birth.md) | corpus | LT, the fourth branch: the life reckoning's practice | 4 passages: 1 scan, 3 etext |
 | [corpus/lt/ch8-small-reckonings.md](corpus/lt/ch8-small-reckonings.md) | corpus | LT, the eighth branch: the small reckonings, the thirty and the circles | 1 passages: 1 scan |
-| [corpus/lt/lt.md](corpus/lt/lt.md) | corpus | LT, the year's and the sick's reckonings: the preliminaries and the nineteen | 10 passages: 8 scan, 1 machine, 1 etext |
+| [corpus/lt/lt.md](corpus/lt/lt.md) | corpus | LT, the year's and the sick's reckonings: the preliminaries and the nineteen | 10 passages: 10 scan |
 | [corpus/lth/lth.md](corpus/lth/lth.md) | corpus | Sde srid Sangs rgyas rgya mtsho, Man ngag lhan thabs, the Supplement to the Instruction Tantra (Beijing 2005) | 1 passages: 1 etext |
 | [corpus/mbl/mbl.md](corpus/mbl/mbl.md) | corpus | Sman pa Blo bzang dbang rgyal, Mchan brgyab lhan thabs (the Supplement to the Instruction Tantra with interlinear annotations) | 1 passages: 1 etext |
 | [corpus/mcw/mcw.md](corpus/mcw/mcw.md) | corpus | MCW, Mipham's Collected Works, Chengdu | 1 passages: 1 scan |
@@ -1761,7 +1761,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ssk/ssk.md](corpus/ssk/ssk.md) | corpus | SSK | 2 passages: 2 etext |
 | [corpus/st/st.md](corpus/st/st.md) | corpus | ST, the Four Tantras, Serthang edition | 30 passages: 10 scan, 8 machine, 12 etext |
 | [corpus/svi/svi.md](corpus/svi/svi.md) | corpus | SVI | 13 passages: 6 scan, 5 machine, 2 etext |
-| [corpus/svo/svo.md](corpus/svo/svo.md) | corpus | SVO | 93 passages: 16 scan, 13 machine, 64 etext |
+| [corpus/svo/svo.md](corpus/svo/svo.md) | corpus | SVO | 93 passages: 20 scan, 9 machine, 64 etext |
 | [corpus/sy/sy.md](corpus/sy/sy.md) | corpus | SY, Nam mkha' seng ge's *Mirror*: the results of the star chart | 1 passages: 1 scan |
 | [corpus/szb/szb.md](corpus/szb/szb.md) | corpus | Sha za brtsegs pa'i rgyud, the dream-sign chapter | 2 passages: 2 machine |
 | [corpus/tbc/tbc.md](corpus/tbc/tbc.md) | corpus | TBC | 1 passages: 1 etext |
@@ -2836,7 +2836,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1251.md](questions/q1251.md) | question q1251 | KP box 55: is the clause «ཀླུ་བཟློག་པ» a remedy against the naga planet or a separate rite? | answered; cites kp:i55s, kd.3:p740-741, wb.1:p157 |
 | [questions/q1252.md](questions/q1252.md) | question q1252 | WB p. 70: the name «རྟ་ལྡང» (rta ldang / ljang) in the homage | narrowed; cites wb.1:p70 |
 | [questions/q1253.md](questions/q1253.md) | question q1253 | Mipham names Ratna gling pa's Tshes bcu bskul thabs once and joins a run of verses with «ཞེས་དང»: are all of them, the oath «བྱུང་ངོ་ཟླ་བའི་ཚེས་བཅུ་ལ༔ ང་ཉིད་འབྱོན་པའི་དབུ་བསྙུང་མཛད༔» and «འདི་ལྟར་ང་ཡི་ཚེས་བཅུ་ལ༔» among them, from that text? | answered; cites mph.127:i303-304 |
-| [questions/q1254.md](questions/q1254.md) | question q1254 | Which works are the Bla ma gsang 'dus them med and the Bla ma sgrub pa'i gnad yig that Mipham quotes on the tenth, and whose treasures are they? | narrowed; cites mph.127:i302, mph.127:i305 |
+| [questions/q1254.md](questions/q1254.md) | question q1254 | Which works are the Bla ma gsang 'dus them med and the Bla ma sgrub pa'i gnad yig that Mipham quotes on the tenth, and whose treasures are they? | answered; cites mph.127:i302, mph.127:i305 |
 | [questions/q1255.md](questions/q1255.md) | question q1255 | In «འཁོར་བར་ལྟུང་ན་ངེས་ཤེས་ཀྱིས༔ གློ་སྙིང་བྲང་གསུམ་ང་ལ་གཏོད༔», is the sense 'should he fall into saṃsāra, [blame me]: entrust yourself wholly to me with certainty'? | narrowed; cites mph.127:i303-304 |
 | [questions/q1256.md](questions/q1256.md) | question q1256 | Does «སྤྱོད་ལྡན་གཏོར་མ་རིན་ཆེན་འབར་བ» name a particular torma of the tenth-day rite, and is it asked of lay people? | answered; cites mph.127:i305 |
 | [questions/q1257.md](questions/q1257.md) | question q1257 | Is the tenth of the waning half kept for the same reason as the waxing tenth in Nyingma texts, or only as the dākinī day? The promise texts read do not name it. | answered; cites mph.127:i303-304, jgl.8:p739-742 |
@@ -2988,6 +2988,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | open; cites wb.1:p156-166l, wb.1:p167-171l |
 | [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
 | [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | open; cites ktd:i181-184, ktd:i185-187 |
+| [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | open; cites ktd:i36-37, ktd:i40 |
+| [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | open; cites ktd:i210 |
+| [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | open; cites ktd:i205-206 |
 
 <!-- end pool index -->
 
