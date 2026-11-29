@@ -1536,7 +1536,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-oval-charts-labels.md](claims/wb1-ch13-oval-charts-labels.md) | claim, note | Ch. 13: the Taikhang oval charts are not the ring charts of pp. 136-141; their nine labels | cites wb.1:p161t, wb.1:p162t, wb.1:p158t; feeds — |
 | [claims/wb1-ch13-reprint-gap.md](claims/wb1-ch13-reprint-gap.md) | claim, note | The Gser thang reprint lacks pp. 167-174 of WB vol. 1 | cites wb.1:p154; feeds — |
 | [claims/wb1-ch13-ring-chart-woodcuts.md](claims/wb1-ch13-ring-chart-woodcuts.md) | claim, note | Ch. 13 pp. 136-141: the figures of the twelve ring-chart woodcuts | cites wb.1:p136w; feeds — |
-| [claims/wb1-ch13-strip-cells-template.md](claims/wb1-ch13-strip-cells-template.md) | claim, note | Ch. 13: what the Taikhang strip charts' cells hold, and that they share a template | cites wb.1:p158r, wb.1:p158x, wb.1:p158g, wb.1:p158h, wb.1:p159w; feeds — |
+| [claims/wb1-ch13-strip-cells-template.md](claims/wb1-ch13-strip-cells-template.md) | claim, note | Ch. 13: what the Taikhang strip charts' cells hold, and that they share a template | cites wb.1:p158r, wb.1:p158x, wb.1:p158g, wb.1:p158h, wb.1:p159w, wb.1:p159s, wb.1:p159h, wb.1:p159y, wb.1:p160m, wb.1:p160n, wb.1:p160o, wb.1:p160q; feeds — |
 | [claims/wb1-ch13-strip-charts-are-the-twelve-months.md](claims/wb1-ch13-strip-charts-are-the-twelve-months.md) | claim, table | Ch. 13, pp. 142-147: the strip charts are the twelve months, their captions the nāga planet's turning dates | cites wb.1:p142-147r; feeds — |
 | [claims/wb1-ch13-strip-charts-eye-p142.md](claims/wb1-ch13-strip-charts-eye-p142.md) | claim, note | Ch. 13 strip charts: p. 142 legible by place on the reprint, p. 147 mostly empty cells | cites wb.1:p142e, wb.1:p147e; feeds — |
 | [claims/wb1-ch13-strip-charts-eye-p143-144.md](claims/wb1-ch13-strip-charts-eye-p143-144.md) | claim, note | Ch. 13 strip charts: pp. 143-144 read by place, the same few names in the cells | cites wb.1:p143e, wb.1:p144e; feeds — |
@@ -1790,7 +1790,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 12 passages: 12 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 123 passages: 101 scan, 22 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 130 passages: 108 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -1825,7 +1825,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/notes-6.md](corpus/wb/notes-6.md) | corpus | Mipham's notes on WB, section 6: marriage | 4 passages: 3 scan, 1 machine |
 | [corpus/wb/notes-7.md](corpus/wb/notes-7.md) | corpus | Mipham's notes on WB, section 7: the thirty starting points | 5 passages: 5 scan |
 | [corpus/wb/notes-8.md](corpus/wb/notes-8.md) | corpus | Mipham's notes on WB, section 8: the scattered small reckonings, the moment and the omens | 16 passages: 8 scan, 8 machine |
-| [corpus/wbz/wbz.md](corpus/wbz/wbz.md) | corpus | WB, the Zhol print and the Taikhang reproduction: doubtful words on the blocks | 23 passages: 21 scan, 2 machine |
+| [corpus/wbz/wbz.md](corpus/wbz/wbz.md) | corpus | WB, the Zhol print and the Taikhang reproduction: doubtful words on the blocks | 23 passages: 22 scan, 1 machine |
 | [corpus/ygr/ygr.md](corpus/ygr/ygr.md) | corpus | YGR | 1 passages: 1 scan |
 | [corpus/ymk/ymk.md](corpus/ymk/ymk.md) | corpus | 夢合延寿袋大成 | 7 passages: 7 machine |
 | [corpus/ys/earth-lords-results.md](corpus/ys/earth-lords-results.md) | corpus | Removing the Tarnish: the questions and replies on the earth lords and the results | 5 passages: 1 scan, 4 machine |
@@ -2053,7 +2053,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0470.md](questions/q0470.md) | question q470 | Which places do the nine numbers 17–25 after the hal khyi's mothers and sons count on p. 185 | narrowed; cites wb.2:p185e |
 | [questions/q0471.md](questions/q0471.md) | question q471 | Does work 17's stack on p. 378 carry a subjoined ra, and what are «ཕྱར» and «ཕྱ་ཐེར» when KP's contents list has «སྦྲ་དང་ཕྱ་ཐེར་འཚེམ་པ» | narrowed; cites wb.2:p378 |
 | [questions/q0472.md](questions/q0472.md) | question q472 | What is «ཨ་འཐས» in ch. 34's closing verse (p. 428) | answered; cites wb.2:p428c |
-| [questions/q0473.md](questions/q0473.md) | question q473 | Which works of ch. 34 carry the «དམར་ནག» kinds set down «གུད་སྦས་ལས་སོ་སོའི་ཐད་དུ», and is «ས་རོད་ཡའི་རྒྱུད» the Svarodaya | open; cites wb.2:p428c |
+| [questions/q0473.md](questions/q0473.md) | question q473 | Which works of ch. 34 carry the «དམར་ནག» kinds set down «གུད་སྦས་ལས་སོ་སོའི་ཐད་དུ», and is «ས་རོད་ཡའི་རྒྱུད» the Svarodaya | narrowed; cites wb.2:p428c |
 | [questions/q0474.md](questions/q0474.md) | question q474 | Which syllable has dropped from the black pebble's power verse «ནག་ནང་བརྗེ་གྲོང་སྤྲང་བྱེད» on p. 23, and does «བརྗེ» name a kind of religious person | narrowed; cites wb.2:p23-25 |
 | [questions/q0475.md](questions/q0475.md) | question q475 | Is «གོས་ལེགས་ཚོང་ལེགས» on p. 24 a slip for «གྲོས་ལེགས» | narrowed; cites wb.2:p23-25 |
 | [questions/q0476.md](questions/q0476.md) | question q476 | Do the Four Tantras' chapter counts on p. 442 join the next page's first line | answered; cites wb.2:p442, wb.2:p443 |
@@ -2113,7 +2113,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0530.md](questions/q0530.md) | question q530 | Does today's 高島暦 shade the 歳刑's quarter or its one branch; the Edo wheel's sectors | narrowed; cites — |
 | [questions/q0531.md](questions/q0531.md) | question q531 | The 拾芥抄's 天一太白 sentence: «more strictly than» by the tradition itself | answered; cites — |
 | [questions/q0532.md](questions/q0532.md) | question q532 | The dates of the 簠簋内伝's 八将神 table and the 拾芥抄's 金神七殺方 | narrowed; cites — |
-| [questions/q0533.md](questions/q0533.md) | question q533 | Livestock at the 歳破 in the 暦林問答集 against the 簠簋内伝 and the kana almanacs | open; cites — |
+| [questions/q0533.md](questions/q0533.md) | question q533 | Livestock at the 歳破 in the 暦林問答集 against the 簠簋内伝 and the kana almanacs | narrowed; cites — |
 | [questions/q0534.md](questions/q0534.md) | question q534 | The five-day 天一 from 庚戌 in the Meiji 大雑書 | answered; cites — |
 | [questions/q0535.md](questions/q0535.md) | question q535 | Does the Mentsikhang's book 6 hold the Lamp of the Magic of Deciding as its third part | open; cites — |
 | [questions/q0536.md](questions/q0536.md) | question q536 | Does the Little Red Tiger-Head's chapter 10 or 17 lay the deciding pebble | open; cites — |
@@ -2970,16 +2970,16 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1387.md](questions/q1387.md) | question q1387 | Which calendar keeps 夏越の祓 and 年越の祓 today | answered; cites — |
 | [questions/q1388.md](questions/q1388.md) | question q1388 | Sensō-ji's 四万六千日 today: 9–10 or 8–9 July | answered; cites — |
 | [questions/q1389.md](questions/q1389.md) | question q1389 | A yearly day of the 大般若会 | answered; cites — |
-| [questions/q1390.md](questions/q1390.md) | question q1390 | 東都歳事記 frame 35: 一町に三五社 | open; cites — |
+| [questions/q1390.md](questions/q1390.md) | question q1390 | 東都歳事記 frame 35: 一町に三五社 | answered; cites — |
 | [questions/q1391.md](questions/q1391.md) | question q1391 | 東都歳事記 frame 38: the drum-sellers before 初午 | open; cites — |
-| [questions/q1392.md](questions/q1392.md) | question q1392 | 東都歳事記 frame 56: the 節分 beans on the first thunder | open; cites — |
+| [questions/q1392.md](questions/q1392.md) | question q1392 | 東都歳事記 frame 56: the 節分 beans on the first thunder | answered; cites — |
 | [questions/q1393.md](questions/q1393.md) | question q1393 | The old date of Daigo-ji's 五大力尊仁王会 | open; cites — |
 | [questions/q1394.md](questions/q1394.md) | question q1394 | Is the 仁王会 a Prajñāpāramita day | answered; cites — |
-| [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | open; cites — |
+| [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | narrowed; cites — |
 | [questions/q1396.md](questions/q1396.md) | question q1396 | HN frame 33's «仕丁武則以下» | narrowed; cites — |
 | [questions/q1397.md](questions/q1397.md) | question q1397 | Daikoku's 子祭 today and in a year without 甲子 | narrowed; cites — |
 | [questions/q1398.md](questions/q1398.md) | question q1398 | The 6th head's 'gang srus 'ong' | open; cites wb.1:p165d |
-| [questions/q1399.md](questions/q1399.md) | question q1399 | The 7th head's 'rI shi' / 'ri ti' | open; cites wb.1:p167c |
+| [questions/q1399.md](questions/q1399.md) | question q1399 | The 7th head's 'rI shi' / 'ri ti' | answered; cites wb.1:p167c |
 | [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | open; cites wb.2:p271 |
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |

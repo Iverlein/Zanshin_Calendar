@@ -71,12 +71,12 @@ after the 1st's entries), read on the scan:
 
 and on, frame 38, right leaf, first columns, read on the scan:
 
-> 行燈をともし五彩の幟を建つらね神前には供物燈火をさゝけ修験を請て法〔楽〕… 男児輩群集りて終日鼓吹す○千社参りと号して稲荷の社へ詣るもの小さき紙に〔…〕名を記したる札をはりてかへる此族殊に多し何れも中人以下の態なり○神田紺屋町の辺には…を造りて商ふ…　○初午の…太鼓…
+> 行燈をともし五彩の幟を建つらね神前には供物燈火をさゝけ修験を請て法〔楽〕… 男児輩群集りて終日鼓吹す○千社参りと号して稲荷の社へ詣るもの小さき紙に〔…〕名を記したる札をはりてかへる此族殊に多し何れも中人以下の態なり○神田紺屋町の辺には小宮を造りて商ふ…　○初午の…太鼓…
 
 ("First horse day: the Inari festival throughout Edo, busy from the day
 before. [Note:] In Edo the shrines of Inari invited in are without number;
 the warrior houses have a guardian shrine in every mansion, and in the town
-there is no ward without three or five [三五 read with doubt]. Where it stands
+there is no ward without three or five [三五: the glyph after 三 is the cursive 五, read again on the full-size frame, 2026-11-29, q1390]. Where it stands
 in a temple's or shrine's precinct, kagura is played and offerings of cloth
 are made; in the town, paper lanterns and standing lanterns are lit, banners
 of five colours are set up in rows, offerings and lights are put before the
@@ -86,7 +86,10 @@ visit paste small slips with their names [read with doubt] and go home; most
 of them are of the middling sort.") The words marked … are cursive not read
 on the crop; the OCR has «○初牛のお給する大鼓商人街ふ…» in the Meiji copy and
 «東都稲荷の社は前に人街に多し» here, which point to drum-sellers in the
-streets before the day, not read on the scan.
+streets before the day, not read on the scan. Read again on the full-size
+frame (2026-11-29, q1391): the sentence reads «神田紺屋町の辺ハ小宮を造りて商ふ»,
+so the town's makers sell small shrines (小宮), not drums; the rest of that
+sentence (「其俗定町と…」) and the drum clause were not read.
 
 Frame 36 is a double picture: «王子稲荷社 初午詣» (Ōji Inari, the visit on the
 first horse day), a wooded hill with a great torii, stone steps crowded with
@@ -318,13 +321,13 @@ everywhere.
 
 TS, pid 8369318, frame 56, left leaf, read on the scan (twelfth month):
 
-> 節分〔立春の前日也〕○今夜尊卑の家にて熬豆（イリマメ）を散（ウチ）大戟（ヒヽラギ）鰯（イワシ）の頭を戸外に挿（サ）す　豆をまく男を年おとこといふ　今夜の豆を貯へて初雷の日家内是を服してまじなひとす（?）又今夜豆を己か年の員に一ツ多く数へて是を服す　世俗今夜を年越（コシ）と云
+> 節分〔立春の前日也〕○今夜尊卑の家にて熬豆（イリマメ）を散（ウチ）大戟（ヒヽラギ）鰯（イワシ）の頭を戸外に挿（サ）す　豆をまく男を年おとこといふ　今夜の豆を貯へて初雷の日合家是を服してまじなひとす又今夜豆を己か年の員に一ツ多く数へて是を服す　世俗今夜を年越（コシ）と云
 
 ("節分, the day before the beginning of spring. Tonight in every house, high
 and low, roasted beans are scattered and the head of a sardine on holly is
 stuck outside the door; the man who throws the beans is called the year-man.
 The night's beans are kept and eaten by the household on the day of the
-first thunder [read with doubt]; and one eats as many beans as one's years
+first thunder [合家, "the whole household", read on the full-size frame 2026-11-29: not 家内; a modern typeset quotation, norenkai.net, has the same words]; and one eats as many beans as one's years
 and one more. People call this night the year's crossing.") Frame 57
 (*OCR only*): Sensō-ji's 節分会, the Heart Sūtra read as many times as the
 coming year has days, beans thrown, charms scattered from high stands on
