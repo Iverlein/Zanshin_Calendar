@@ -27,7 +27,7 @@ LT's fourth branch, the special pebble (སྒོས་རྡེལ, sgos rdel) 
 
 ## <a id="lt-p27-29"></a>lt:p27-29 The hundred, as the reckoning is laid
 
-*Read: etext, 2026-10-22.*
+*Read: scan, 2026-11-29 (flags only): the quoted lines on p. 28 (img. 036, lines 11–16), read by eye at 1.5x and set against Yigdzin-1's page text, which agrees with the quotation syllable for syllable, the «ཁ་དམར» of the last line included; pp. 27 and 29 (img. 035, 037) were not opened, so «It says nothing of how the hundred lie on the board» rests on the etext for those pages.*
 
 LT restates WB's 136 (WB vol. 1, pp. 260–261) and lays the hundred as each
 aspect of the one reckoned fought against the five unchanging lucks, «དེ་ལྟར་སྲོག་ལུས་དབང་རླུང་བཞིའི། །རང་རྡེལ་ཉི་ཤུ་ཐམ་པའོ། …། །ཁྱོན་བསྡོམས་རྡེའུ་བརྒྱ་ཕྲག་གཅིག །སྲོག་ལུས་དབང་ཐང་རླུང་རྟ་བཞིའི། །ཁ་དམར་རྡེའུ་ཉི་ཤུའོ།»
@@ -38,7 +38,7 @@ hundred lie on the board.
 
 ## <a id="lt-p158"></a>lt:p158 The three groups of children
 
-*Read: etext, 2026-10-22.*
+*Read: scan, 2026-11-29 (flags only): p. 158 (img. 166), lines 3–5 with the sentence quoted, at 1.5x, against Yigdzin-1: no difference; the rest of the page (the middling and bad seven's results, which the summary names) was not read by eye.*
 
 > གཉིས་པ་ནི། རང་བཞིན་ཆགས་པའི་བུ་སོགས་བཟང་པོ་བདུན་ལ་སྐྱེས་པ་དེ་ལྷ་ཀླུའི་ནོར་བུ་འདྲ་བར་དགོས་འདོད་ཐམས་ཅད་འབྱུང་ཞིང་…
 
@@ -49,7 +49,7 @@ as WB p. 340 gives them. Born "among the seven": no count of conditions.
 
 ## <a id="lt-p167"></a>lt:p167 The close of the life reckoning's results
 
-*Read: etext, 2026-10-22.*
+*Read: scan, 2026-11-29 (flags only): p. 167 (img. 175), the last six lines at 1.5x against Yigdzin-1, no difference up to the page's last word «ལྟར». The quotation's end «བྱས་ཏེ། … བྱའོ།» is not on p. 167: the page breaks after «འབྱུང་བ་ལྟར», so that sentence is on p. 168 (img. 176, not opened); the etext's pages 175–176 are printed pp. 167–168.*
 
 > རང་བཞིན་ཆགས་པའི་བུ་སོགས་བཟང་པོ་བདུན་དང༌། རང་ཚེ་རང་གིས་རྙེད་པ་སོགས་འབྲིང་བོ་བདུན་དང་བཤན་པ་བདུད་འབེབ་སོགས་ངན་པ་བདུན་གྱི་འབྲས་བུ་དང་ … ཕྲན་ཚེགས་གཞན་ནས་འབྱུང་བ་ལྟར་བྱས་ཏེ། ཚེ་གཅིག་གི་སྐྱིད་སྡུག་ལེགས་ཉེས་ཁ་འཛིན་མ་ནོར་བ་ལ་འབད་པར་བྱའོ།
 
