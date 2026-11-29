@@ -272,12 +272,14 @@ What it shows: when a work cannot be put off in a black year, the earth lord is 
 
 ## <a id="wb-2-p210b"></a>wb.2:p210b Wangkhyi at the day-time of the four last months (RD63)
 
-*Read: machine, 2026-10-28.*
+*Read: scan, flags only (2026-11-29, RDo1): the other witnesses (Yigdzin-1 and MITRA on the 1996 print, the 1996 etext) laid against the reprint reading; the flags are named at the end of the passage.*
 
-> «ས་བདག་སྤྱི་རྒྱུད་ལས། །དབྱར་ཐར་གླང་ནག་བཞོན་པ་ཅན། །ལུག་ནག་གཡང་གཞི་འབྱར་བར་བྱེད། །ཁེན་གིན་མཆེ་བྱས་ཁམ་ནི་ལྕེ། །སྤེན་པ་མིག་དམར་མིག་བྱས་ཤིང་། །གླང་གི་ཉི་མ་དུས་ཚོད་ལ། །ལྷོར་བལྟ་དེ་རུ་ཁ་མི་བསྟན། །དགུན་ཐ་ལུག་ནག་བཞོན་པ་ཅན། །གླང་ནག་གཡང་གཞི་འཕྱར་བ་དང་། །ཁོན་ཐོན་མཆེ་བྱས་ལི་ཡིས་ཁ། །ཉི་མ་སྤེན་པས་མིག་བྱས་ཤིང་། །ལུག་གི་ཉི་དུས་བྱང་ཕྱོགས་ངན། །སྟོན་ཐ་འབྲུག་གི་བཞོན་པ་ཅན། །ཁྱི་ཡི་གཡང་གཞིའི་རྒྱལ་མཚན་འཕྱར། །ཐོན་གིན་མཆེ་བྱས་ཟིན་གྱིས་ཁ། །མིག་དམར་ལྷག་པའི་མིག་དང་ལྡན། །འབྲུག་གི་ཉི་དུས་ནུབ་ཕྱོགས་ངན། །དཔྱིད་ཐ་ཁྱི་ནག་རྟ་རུ་ཞོན། །འབྲུག་གི་གཡང་གཞི་འཕྱར་བར་བྱེད། །ཁེན་ཁོན་མཆེ་བ་དྭ་ཡིས་ལྕེ། །མིག་དམར་ལག་པས་མིག་བྱས་ཤིང་། །ཁྱི་ཡི་ཉི་དུས་ཤར་ཕྱོགས་ངན། །དེ་ལྟར་དབྱར་ཐ་ལྷོ་ཡི་ཕྱོགས། །དགུན་ཐ་བྱང་ལ་སྟོན་ཐ་ནུབ། །དཔྱིད་ཐ་ཤར་དུ་ཁ་བལྟས་ནས། །སྤྱི་དང་ཁྱད་པར་མནའ་མི་བསྐྱལ། །འདི་ནི་མནའ་ཡི་གཤེད་མ་ཡིན། །སྤྱིར་ན་ཐ་ཆུང་བཞིའི་ཉི་མར། །ངན་པའི་ཕྱོགས་དེར་ཁ་མི་བསྟན། །སྒོས་སུ་དུར་ཉིར་ཁ་མི་སྟོན། །ཡང་སྒོས་གནས་པའི་ཉི་དུས་འཛིན། །ཉམས་ན་བཅོས་སྒྲིབ་སྤྱི་ལྟར་བྱ།།»
+> «ས་བདག་སྤྱི་རྒྱུད་ལས། །དབྱར་ཐར་གླང་ནག་བཞོན་པ་ཅན། །ལུག་ནག་གཡང་གཞི་འཕྱར་བར་བྱེད། །ཁེན་གིན་མཆེ་བྱས་ཁམ་ནི་ལྕེ། །སྤེན་པ་མིག་དམར་མིག་བྱས་ཤིང་། །གླང་གི་ཉི་མ་དུས་ཚོད་ལ། །ལྷོར་བལྟ་དེ་རུ་ཁ་མི་བསྟན། །དགུན་ཐ་ལུག་ནག་བཞོན་པ་ཅན། །གླང་ནག་གཡང་གཞི་འཕྱར་བ་དང་། །ཁོན་ཐོན་མཆེ་བྱས་ལི་ཡིས་ཁ། །ཉི་མ་སྤེན་པས་མིག་བྱས་ཤིང་། །ལུག་གི་ཉི་དུས་བྱང་ཕྱོགས་ངན། །སྟོན་ཐ་འབྲུག་གི་བཞོན་པ་ཅན། །ཁྱི་ཡི་གཡང་གཞིའི་རྒྱལ་མཚན་འཕྱར། །ཐོན་གིན་མཆེ་བྱས་ཟིན་གྱིས་ཁ། །མིག་དམར་ལྷག་པའི་མིག་དང་ལྡན། །འབྲུག་གི་ཉི་དུས་ནུབ་ཕྱོགས་ངན། །དཔྱིད་ཐ་ཁྱི་ནག་རྟ་རུ་ཞོན། །འབྲུག་གི་གཡང་གཞི་འཕྱར་བར་བྱེད། །ཁེན་ཁོན་མཆེ་བ་དྭ་ཡིས་ལྕེ། །མིག་དམར་ལག་པས་མིག་བྱས་ཤིང་། །ཁྱི་ཡི་ཉི་དུས་ཤར་ཕྱོགས་ངན། །དེ་ལྟར་དབྱར་ཐ་ལྷོ་ཡི་ཕྱོགས། །དགུན་ཐ་བྱང་ལ་སྟོན་ཐ་ནུབ། །དཔྱིད་ཐ་ཤར་དུ་ཁ་བལྟས་ནས། །སྤྱི་དང་ཁྱད་པར་མནའ་མི་བསྐྱལ། །འདི་ནི་མནའ་ཡི་གཤེད་མ་ཡིན། །སྤྱིར་ན་ཐ་ཆུང་བཞིའི་ཉི་མར། །ངན་པའི་ཕྱོགས་དེར་ཁ་མི་བསྟན། །སྒོས་སུ་དུར་ཉིར་ཁ་མི་སྟོན། །ཡང་སྒོས་གནས་པའི་ཉི་དུས་འཛིན། །ཉམས་ན་བཅོས་སྒྲིབ་སྤྱི་ལྟར་བྱ།།»
 
 From the general account of the earth lords (ས་བདག་སྤྱི་རྒྱུད): in the last month of summer [Wangkhyi] rides a black ox; a black sheep is joined to the luck-base; fangs of Khen-gin, tongue of Kham, eyes of Saturn and Mars. «On the ox's day, at its time (གླང་གི་ཉི་མ་དུས་ཚོད་ལ), one does not turn the face toward the south.» In the last month of winter he rides a black sheep; a black ox raises the luck-base; «the sheep's day-time (ལུག་གི་ཉི་དུས) the north is bad». In the last month of autumn he rides the dragon; the dog raises the luck-base; «the dragon's day-time the west is bad». In the last month of spring, a black dog on a horse; the dragon raises the luck-base; «the dog's day-time the east is bad». So summer south, winter north, autumn west, spring east: one does not face it, and in general and in particular does not send the oath-bringers (མནའ་མི). This is the oath-killer. In general, on the days of the four last months one does not face the bad direction; in particular one does not face it on the grave days (དུར་ཉི); and most of all one holds the day-time of where he stays (གནས་པའི་ཉི་དུས). If it is harmed, remedy and screening as in general. Machine reading (Yigdzin-1, I3CN5029 img. 216), not read by eye: the four seasons repeat the same words, so a slip is unlikely in the words that matter; the short «ཉི་དུས» in the other three seasons is the same «ཉི་མ་དུས་ཚོད» as the ox's.
 
+
+Flags read against the other witnesses, 2026-11-29 (RDo1; reprint I3CN5029 img. 216, 2.4x to 3x). One correction: the summer line's «འབྱར་བར་བྱེད» of the machine reading is «འཕྱར་བར་བྱེད» (the luck-base raises a banner), as MITRA on the 1996 print has it and as the winter and spring lines have it («གཡང་གཞི་འཕྱར་བ་དང་», «གཡང་གཞི་འཕྱར་བར་བྱེད»); the head of the glyph is round like the ཕ of «རྒྱལ་མཚན་འཕྱར» above it, but the stack is heavy and the doubt (བ against ཕ) is named. Decided by the count of readers and the sense, base kept: «གླང་ནག» (the 1996 etext «གླིང»), «ལྕེ» (MITRA «ཁྱེ»), «ལྷོར» (MITRA «སྐོར»), «རྟ་རུ» (MITRA «ལྟ»), «ལྷོ་ཡི་ཕྱོགས» (MITRA «སྟེ»), «མཆེ» (etext «མཚེ»), «འཕྱར» (etext «འགྱུར» twice). Not told apart: the fangs' names «ཁེན་གིན», «ཁོན་ཐོན», «ཐོན་གིན», «ཁེན་ཁོན» (the 1996 Yigdzin-1, MITRA and etext read the third «ཟོན་གིན», MITRA the first «ཁོན་གིན», the reprint's machine reading «ཐོན»: blotted stacks, no word on the page decides), «དྭ» in «མཆེ་བ་དྭ་ཡིས་ལྕེ» (Yigdzin-1 on the 1996 print «དཱ», MITRA «དུ») and «བསྐྱལ» (etext «བསྐུལ»), not re-read singly. The heading's number «(༤༩)» is in wb.2:p210a.
 ## <a id="wb-2-p210c"></a>wb.2:p210c Wangkhyi: the close of the paragraph on the scan, and where else the animal's day is named
 
 *Read: scan, 2026-10-28.*
@@ -290,12 +292,14 @@ In general, on the days of the four last months one does not turn the face towar
 
 *Read: scan, 2026-10-28.*
 
-> ས་བདག་ཝང་ཁྱི་བྱ་བ་ནི། །ཐ་ཆུང་བཞི་ཡི་ཟླ་བ་ཞོན། །བཞོན་པའི་གཡང་གཞིའི་རྒྱལ་མཚན་འཕྱར། །ཁ་མིག་སྤར་གཟས་འཇིགས་པར་བྱས། །ཉི་དུས་ནག་པོ་ཁ་ཡི་ཕྱོགས། །ཞེས་དང་ས་བདག་སྤྱི་རྒྱུད་ལས། །
+> ས་བདག་ཝང་ཁྱི(༤༩)བྱ་བ་ནི། །ཐ་ཆུང་བཞི་ཡི་ཟླ་བ་ཞོན། །བཞོན་པའི་གཡང་གཞིའི་རྒྱལ་མཚན་འཕྱར། །ཁ་མིག་སྤར་གཟས་འཇིགས་པར་བྱས། །ཉི་དུས་ནག་པོ་ཁ་ཡི་ཕྱོགས། །ཞེས་དང་ས་བདག་སྤྱི་རྒྱུད་ལས། །
 
 The earth lord called Wangkhyi (ཝང་ཁྱི, wang khyi) rides the moon [month] of the four last [months]; the luck-base of his mount raises a banner; mouth and eyes are made fearful («སྤར་གཟས» as printed, not rendered); "the black day-time (ཉི་དུས, nyi dus) is the direction of the mouth"; and so [the text] says, and in the general account of the earth lords (ས་བདག་སྤྱི་རྒྱུད, sa bdag spyi rgyud) [the lines of p210b follow].
 
 The opening lines of the Wangkhyi paragraph (WB vol. 2, p. 210), the lines before the quotation of p210b, which earlier readings did not quote. Read on the Gser thang reprint (I3CN5029 img. 216, the paragraph beside the woodcut, its third line at 1.5x: «ཉི་དུས་ནག་པོ་ཁ་ཡི་ཕྱོགས། །ཞེས་དང་ས་»); the lines before it are Yigdzin-1's reading, which agrees with the 1996 etext (p. 218) except its «ལ༷ང་ཁྱི» for «ཝང་ཁྱི» and a number «༤» where the etext has the bracketed «(༤༩)». So WB's own verse already speaks of «the black ཉི་དུས» as a thing with a direction its mouth faces; the lines that follow (p210b) are the other source's account of the same.
 
+
+Correction, 2026-11-29 (RDo1): the heading carries the print's number «(༤༩)» after «ཝང་ཁྱི» (read at 3x on img. 216: two glyphs in round brackets, ༤ and ༩; the 1996 etext has it, Yigdzin-1 «༤»); the hearth god's «༤༨» stands on the same page, so the earth lords are numbered on in the print. The name's first syllable is «ཝང» as in the etext and the lists of the earth lords; Yigdzin-1's «ལང» is the same glyph read as a ལ.
 ## <a id="wb-2-p216-217"></a>wb.2:p216-217 Ch. 31, pp. 216-217: the fierce date of nine corpses by month and the grave-taker's head by month, as the 1996 etext types them
 
 *Read: etext, 2026-11-24.*
@@ -430,7 +434,7 @@ What the scan shows against the machine. RD56's passage wb.2:p224-225 stands for
 
 ## <a id="wb-2-p224-225"></a>wb.2:p224-225 The earth lord of the day's animal in the house, the day's la-knower, the hearth god, the five days and the twelve earth lords' courses
 
-*Read: machine, 2026-10-25.*
+*Read: scan, flags only (2026-11-29, RDo1): the Tibetan below is the machine text of RD56 with every correction of the scan readings wb.2:p224e, p225b and p225c carried in; the flags the machines leave were read again on the reprint (I3CN5029 img. 230, 3x) and are named at the end of the passage.*
 
 *Superseded, 2026-11-17, for p. 225 in full: the page's opening lines, the rat and ox lines and the last line by wb.2:p225c, the five day-times' verse and the twelve lords from the tiger to the dog by wb.2:p225b (both read on the reprint scan). Page 224 of this passage is superseded by wb.2:p224e (read line by line on the reprint, 2026-11-18).*
 
@@ -439,7 +443,7 @@ What the scan shows against the machine. RD56's passage wb.2:p224-225 stands for
 > ཐོད་དང་ངར་ཟན་སྔོན། །རྐོ་ཟོར་བཙུགས་པ་ཉི་སྟེང་བཞག །
 > ༈ འདི་ཉིད་ནང་དཔྱད་ལ་གནས་ཚུལ། །ས་བདག་ཁར་བུ་ཞེས་བྱའམ། །ཉི་མའི་གདུག་པ་བཅུ་གཉིས་སམ། །
 > གནམ་གྱི་འཁོར་བུ་ཞེས་པ་སོགས། །ངོ་བོ་གཅིག་ཡིན་འདི་ལྟར་རོ། །༧བྱི་བའི་ཉི་མར་ཆང་རྫར་གནས། །དེ་ལ་གཤིན་གྱི་
-> ཆང་བཙགས་ན། །ཆང་མ་བྱིས་པ་དག་ལ་ངན། །སྤང་མ་ཕུད་གཏོར་ཡོལ་བས་སྒྲིབ། །ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན། །
+> ཆང་བཙགས་ན། །ཆང་མ་བྱིས་པ་དག་ལ་ངན། །སྦྲང་མ་ཕུད་གཏོར་ཡོལ་བས་སྒྲིབ། །ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན། །
 > ༧གླང་ཉིར་བང་མཛོད་དག་ལ་གནས། །གཤིན་གྱི་ནས་བཏོན་འདོན་མཁན་དང་། །བྲེ་ཁ་བ་ལ་ངན་པ་ཡིན། །བང་བའི་
 > ཁ་ནས་འབྲུ་ཡི་ཕུད། །ཕྱོགས་བཞིར་གཏོར་ཞིང་བང་བ་ལ། །བུག་པ་ཕུག་ནས་བཏོན་ན་བཟང་། །༧སྟག་ཉིར་སྒོར་
 > གནས་རོ་མི་འདོན། །སྒོ་ལ་རོ་ཐུག་ཁྱིམ་བདག་ངན། །ཁང་པའི་ཐོག་གམ་བུག་པར་འདོན། །ཡང་ན་སྒོ་ཕྱུགས་གཡས་སུ་
@@ -458,9 +462,9 @@ What the scan shows against the machine. RD56's passage wb.2:p224-225 stands for
 > དབྱེ་བར་བྱ། །མཁར་ལས་ས་ཡང་དེ་ལྟར་ཞེས། །དུས་ཚོད་ལ་ཡང་དེ་ལྟར་དུ། །འཛེམ་པར་གཏོང་ཤེས་ལས་བཤད་དོ། །
 > ཉམས་ན་སྣང་བརྒྱད་འདོན་པ་དང་། །སྒྲིབ་ན་བ་ཐོད་འཕྱར་ལ་སྒྲིབ། །ཡང་ན་གསེར་མཛོད་ཇི་བཞིན་ནོ། །ཡང་ན་མི་
 > ཧྲེང་མདུང་ཐོགས་སྒྲིབ།།
-> ༧ཞག་གི་བླ་མཁྱེན་འ་གནས་པའི་ཚུལ། །ཞག་དེའི་བདུན་དམར་ཕྱོགས་སུ་གནས། །དཔེར་ན་ཤིང་བྱི་ཐོག་མ་
+> ༧ཞག་གི་བླ་མཁྱེན(༢)གནས་པའི་ཚུལ། །ཞག་དེའི་བདུན་དམར་ཕྱོགས་སུ་གནས། །དཔེར་ན་ཤིང་བྱི་ཐོག་མ་
 > ལ། །ལྷོ་ནུབ་ཕྱོགས་ན་བླ་མཁྱེན་གནས། །འཛེམ་བཅོས་ལོ་ཡི་སྐབས་ལྟར་སྦྱར། །
-> ཐབ་ལྷ་༤་སེ་ཤར་དག་གནས་ཚུལ། །མི་དཀར་ལག་ན་དར་དཀར་འཕྱར། །གཡོན་འཁོར་བྱི་བའི་ཉི་མར་
+> ཐབ་ལྷ(༤)སེ་ཤར་དག་གནས་ཚུལ། །མི་དཀར་ལག་ན་དར་དཀར་འཕྱར། །གཡོན་འཁོར་བྱི་བའི་ཉི་མར་
 > སྲང་། །གླང་ལ་ཐབ་འོག་སྟག་ཉིར་ལྷོ། །ཡོས་ཤར་འབྲུག་ནུབ་སྦྲུལ་ཉིར་བྱང་། །རྟ་ཤར་ལུག་ནུབ་སྤྲེལ་ལ་བྱང་། །བྱ་ནུབ་
 > [p. 225] ཁྱི་བྱང་ཕག་ལ་ལྷོ། །བྱ་བ་ཀུན་དང་ཁྱད་པར་དུ། །རོ་ལ་ཀོ་ལོང་
 > གསོལ་བར་བྱེད། །ཉམས་ན་དོ་བདག་ཕ་ཚན་ངན། །གནམ་ས་སྣང་
@@ -469,7 +473,7 @@ What the scan shows against the machine. RD56's passage wb.2:p224-225 stands for
 > ༈ གཞན་ཡང་པི་ལིང་འཁོར་ཆུང་དང་། །བྱི་ལམ་ལ་སོགས་
 > རང་རང་གི། །ཞག་གི་ལོ་སྟེང་གནས་ཞེས་ཀྱང་། །རྣམ་པར་དག་པའི་
 > ཁུངས་ཀྱིས་དབེན།།
-> ༈ ཡང་ནི་ཞག་གམ་ཉི་མ་༥་ནི། །རུས་ཆེན་སོ་སོར་དགེ་ཞན་
+> ༈ ཡང་ནི་ཞག་གམ་ཉི་མ(༥)ནི། །རུས་ཆེན་སོ་སོར་དགེ་ཞན་
 > རྩིས། །ཞར་ཕྱུང་བསྟན་པ་འདི་ལྟ་སྟེ། །བྱ་བྱེད་ལས་དག་གང་ལ་
 > ཡང་། །རང་ཁམས་ཕོ་ཉི་རྒྱའི་ཉི་མ། །མོ་ཉི་འབྱུང་བའི་ཉི་མའི་ཉིན། །
 > མ་ཁམས་ཕོ་ཉི་ཡང་དག་ཉི། །མོ་ཉི་བདུད་རྩིའི་ཉི་མ་ཡིན། །དགྲ་ཁམས་ཕོ་ཉི་འཇིག་ཉི་དང་། །མོ་ཉི་བདུད་ཉི་ཞེས་བྱར་
@@ -479,17 +483,16 @@ What the scan shows against the machine. RD56's passage wb.2:p224-225 stands for
 > འགའ་མཆིས་ཏེ། །དམག་རྩིས་ལྐོག་ཡིག་ནང་དུ་ལྟོས། །བོད་མཁས་མི་ཕམ་དགེ་ལེགས་སོགས། །འདི་ཉིད་གཤིན་རྩིས་ཁོ་
 > ན་ལ། །སྦྱོར་ཞིང་ཁུངས་མེད་རྟོག་པ་ཡིས། །བཟོས་བསླད་རྣམས་དང་བསྲེ་མ་བྱེད། །གནམ་ཁྱི་སིལ་མའི་ནང་ཚན་ནས། །
 > ཚེས་གཉན་གཤིན་གྱི་ཕོ་རོག་དང་། །མཆེ་ཅན་འགོག་ཀུ་གོང་བཞིན་བརྟག །
-> ༈ ཡང་ནི་ཉི་མར་འདི་གབ་པའི་ས་བདག་བཅུ་གཉིས་ཀྱི་ཞག་རྒྱུ་ཡིན་དཔང་བྱེད་པའི། །ས་བདག་བཅུ་གཉིས་བཤད་
+> ༈ ཡང་ནི་ཉི་མར(འདི་གབ་པའི་ས་བདག་བཅུ་གཉིས་ཀྱི་ཞག་རྒྱུ་ཡིན)དཔང་བྱེད་པའི། །ས་བདག་བཅུ་གཉིས་བཤད་
 > པར་བྱ། །༧བྱི་བའི་ཉི་མར་གཉན་ཁྲ་རྒྱུ། །དེ་ལ་མི་ཤི་གསུམ་ལ་ཟློས། །བྱང་སྨད་རོ་བཏང་ཉེས་པ་འབྱུང་། །༧གླང་གི་ཉི་
-> མར་གཉན་ལྗང་རྒྱུ། །ཤི་ན་ཟློས་ཤིང་དུར་མི་གདབ། །འདུར་ཤིད་ཀྱང་ནི་སྤང་བར་བྱ། །༧ལྟག་ཉིར་བྱ་ཁྱུང་དཀར་པོ་
+> མར་གཉན་ལྗང་རྒྱུ། །ཤི་ན་ཟློས་ཤིང་དུར་མི་གདབ། །འདུར་ཤིད་ཀྱང་ནི་སྤང་བར་བྱ། །༧སྟག་ཉིར་བྱ་ཁྱུང་དཀར་པོ་
 > རྒྱུ༑ ༑རོ་བསྲེག་མི་རུང་རོ་ལམ་ནི། །ཤར་སྟོད་གཏོང་བར་མི་བྱའོ། །༧ཡོས་ཉིར་ས་ཡི་རུས་སྦལ་རྒྱུ། །ཤིད་ལམ་ཤར་སྨད་
 > མི་བསྟན་ནོ། །༧འབྲུག་ཉིར་གཉན་ཁྲ་བ་དན་བ་དན་སེར་པོ་ཡང་ཟེར། ཏེ། །མྱ་ངན་དུ་སྐད་ཀུ་ཅོ་སྤང་། །རོ་ལམ་ལྷོ་ཤར་
-> བཏང་མི་བྱ། །༧སྦྲུལ་ཉིར་ས་བདག་ཙང་ཀུན་རྒྱུ། །བཤས་སྤང་ཤེད་སྒོ་ལྟོ་སྟོད་འཛེམ། །རོ་ཐོག་ལམ་པོ་ཆེ་ལ་བཟང་།།
-> ༧ནྟ་ཉིར་ས་བདག་བྱི་ལམ་བབ། །མི་ཤི་ཟློས་འབྱུང་བང་ཕྱིན་ནི། །ནས་སྤང་ཤིད་སྒོ་རྟ་ཐོག་འཛེམ།། ༧ལུག་ཉིར་ས་
-> བདག་བེ་སྣ་བེ་སྣ་ལག་ཆེན་ཀྱང་ཟེར། དབང་། །མི་ཤི་ཟློས་འབྱུང་ས་ཁ་ཕྱེ། །བདུན་འཆི་ཤི་དུར་ངན་པ་ཡིན། །རོ་དང་
+> བཏང་མི་བྱ། །༧སྦྲུལ་ཉིར་ས་བདག་ཙང་ཀུན་རྒྱུ། །བཤས་སྤང་ཤེད་སྒོ་ལྷོ་སྟོད་འཛེམ། །རོ་ཐོག་ལམ་པོ་ཆེ་ལ་བཟང་།།
+> ༧རྟ་ཉིར་ས་བདག་བྱི་ལམ་བབ། །མི་ཤི་ཟློས་འབྱུང་བང་ཕྱིན་ནི། །ནས་སྤང་ཤིད་སྒོ་རྟ་ཐོག་འཛེམ།། ༧ལུག་ཉིར་ས་
+> བདག་བེ་སྣ(བེ་སྣ་ལག་ཆེན་ཀྱང་ཟེར)དབང་། །མི་ཤི་ཟློས་འབྱུང་ས་ཁ་ཕྱེ། །བདུན་འཆི་ཤི་དུར་ངན་པ་ཡིན། །རོ་དང་
 > བཤད་སྒོ་ལྷོ་ནུབ་སྤང་། ༧སྤྲེལ་ཉིར་ས་བདག་གཟིག་མཇུག་རྒྱུ། །ཤིད་ཀྱི་འདུ་ལོང་མི་བྱ་ཞིང་། །ཤིད་ལམ་ནུབ་སྟོད་མི་
-> བསྟན་ནོ། །༧བྱ་ཉིར་ཧེ་ཐོན་རྒྱལ་པོར་བབ། །ཤིད་སྟོན་བྱས་ན་ནོར་ལ་ངན། །རོ་ཤིད་ནུབ་སྨད་བཏང་མི་བྱ། ༧ཁྱི་ཉིར་
-> བྱི་དུར་ཡང་ཟེར། ༨ཐེ་ཁྱིམ་རྒྱུ་བ་སྟེ། །མི་ཤི་བྱེས་ཟློས་རོ་ཤིད་ཀྱི། །ལམ་ནི་ནུབ་བྱང་མི་བསྟན་ནོ། །༧ཕག་ཉིར་གཉན་བེ་
+> བསྟན་ནོ། །༧བྱ་ཉིར་ཧེ་ཐོན་རྒྱལ་པོར་བབ། །ཤིད་སྟོན་བྱས་ན་ནོར་ལ་ངན། །རོ་ཤིད་ནུབ་སྨད་བཏང་མི་བྱ། ༧ཁྱི་ཉིར(བྱི་དུར་ཡང་ཟེར)ཐེ་ཁྱིམ་རྒྱུ་བ་སྟེ། །མི་ཤི་བྱེས་ཟློས་རོ་ཤིད་ཀྱི། །ལམ་ནི་ནུབ་བྱང་མི་བསྟན་ནོ། །༧ཕག་ཉིར་གཉན་བེ་
 
 [p. 224] ... the work to be shunned; the kolong (the household's spirits) is assigned to the whole household, and above all to the housewife. If it is violated, the Eight Appearances (སྣང་བརྒྱད, snang brgyad) and the Crown Protuberance (གཙུག་ཏོར, gtsug tor) are recited, and the Tree Adorned (སྡོང་པོ་རྒྱན་པ) is read; the Eight Nāgas, Dongtse (དོང་ཙེ) and Spomta (སྤོམ་གཏའ) are done, and the Pressing Down (ཨུར་གནོན). If it must be covered: first an ancient skull and the cake of ... ; a hoe-peg is planted and set on top [«རྐོ་ཟོར»; the MITRA reading «ཟོ་ཟེར» is the witness's].
 
@@ -507,6 +510,8 @@ Also, the five days: each of the great bones has its own good and bad, reckoned.
 
 Further, on the days where the twelve earth lords' day-courses are made known, the twelve earth lords are to be told. On the rat day the Gnyan-tra (གཉན་ཁྲ) goes about; there the dead die a third time over; sending out the corpse by the lower north brings fault. On the ox day the Green Gnyan (གཉན་ལྗང) goes about; if one dies, it repeats; no cemetery is dug; the wake is also shunned. On the tiger day the white garuda goes about; a corpse is not burned; the corpse path is not sent out by the upper east. On the hare day the earth tortoise goes about; the wake's path is not shown to the lower east. On the dragon day the Gnyan-tra Banner (བ་དན) (also called the Yellow Banner) goes; shun the grief-cry; the corpse path is not sent to the south-east. On the snake day the earth lord Tsangkun goes about; shun the cleansing and the wake's door, the upper stomach; the corpse-top is good on the great road. On the horse day the earth lord descends on the rat path [the north]; the dead repeat; the cemetery is shunned when the barley is carried; barley, wake door and horse-top are shunned. On the sheep day the earth lord Besna (བེ་སྣ) (also "Great Weapon") holds power; the dead repeat and the earth's mouth opens; seven die; the grave is bad; shun the corpse and wake door in the south-west. On the monkey day the earth lord Tiger's Tail goes about; do not make the wake's meeting; the wake's path is not shown to the upper west. On the bird day Hethon (ཧེ་ཐོན) descends as king; if a wake is held, it is bad for wealth; the corpse and wake are not sent to the lower west. On the dog day the one also called "Byi-dur" (བྱི་དུར) goes about, Thekhyim; the dead repeat, and the path of the corpse and wake is not shown to the north-west. On the pig day the Gnyan-be ... [the text goes on, p. 226].
 
+
+Corrections carried in from the scan readings, 2026-11-29 (RDo1): page 224 «སྦྲང་མ» for «སྤང་མ» (line 6), «བླ་མཁྱེན(༢)» for «བླ་མཁྱེན་འ» (line 25), «ཐབ་ལྷ(༤)སེ་ཤར» for «ཐབ་ལྷ་༤་སེ་ཤར» (line 27); page 225 «ཉི་མ(༥)», the round brackets round the glosses (the day-travelling of the hidden gods, the sheep's second name «བེ་སྣ་ལག་ཆེན», the dog's «བྱི་དུར»), «སྟག» for «ལྟག», «ལྷོ» for «ལྟོ», «རྟ» for «ནྟ». Flags left on page 224 and read again at 3x on the reprint (img. 230, lines 14-15): the horse day's «བང་ཕྱིན» (twice; the 1996 etext, MITRA and the base «ཕྱིན», Yigdzin-1 on the reprint «བྱིན») has the closed head of the ཕ both times and stands; the word for sound is printed «སྒ» with no subjoined ra visible in «སྒ་གོང་» and «སྒ་མེད» (twice), where the 1996 etext types «སྒོ» and «སྒྲ»: kept as printed, the sense (sound) is the same. The horse lord's line of page 225 stands here as the 1996 print's readers have it («བང་ཕྱིན་ནི། །ནས་སྤང»); wb.2:p225b read «བྱིན(?)» and «རྟས(?)» on the reprint's machine text and kept both as doubts, and neither the 3x crops nor any word of the sense decides: the doubt stays. Not read singly: MITRA's own slips on the 1996 print («ཟོ་ཟེར», «ཀླུང», «བཟིས», «ཅེས», «བཟོད»), and the 1996 etext's typings «འཕྱུར» for «འཕྱར» (lines 23, 27), «ཕྱིར» for «ཕྱར», «ཕྱི» for «ཕྱ», «གྲོལ» for «གྲེལ», «སྟེ» for «ལྟེ»: each stands against the two machine readings and the line verdicts of wb.2:p224e.
 ## <a id="wb-2-p225b"></a>wb.2:p225b The five day-times' verse and the twelve earth lords from the tiger to the dog, p. 225, read on the reprint scan
 
 *Read: scan, 2026-11-17.*
@@ -679,7 +684,7 @@ The six places: (1) line 1, the 12th at dawn: the scan has «ལྷོ་ནས�
 
 ## <a id="wb-2-p236d"></a>wb.2:p236d The earth lords' times and the beginning of Rāhu's reckoning, p. 236: read by eye on the reprint, five corrections and four figures in doubt
 
-*Read: machine, 2026-11-17.*
+*Read: scan, flags only (2026-11-17 by eye on the reprint; 2026-11-29, RDo1: Yigdzin-1 run on the reprint, img. 242, and laid with the 1996 print's Yigdzin-1, MITRA and etext against the base, the differing places read at 3x where the glyph allowed).*
 
 > [p. 236, lines 2-28 of the page; line 1 of the machine text in wb.2:p236-237, «བྱ། །», is the tail of p. 235]
 > ༈ ས་བདག་ཁང་བརྩེགས་(༣)བྱ་བ་དང་། །མཚོ་སྔོན་ཞེས་བྱ་རྣམ་པ་གཉིས། །དུས་ཚོད་རང་རང་ཐོག་ན་གནས། །
@@ -690,7 +695,7 @@ The six places: (1) line 1, the 12th at dawn: the scan has «ལྷོ་ནས�
 > སྐམ་ལོང་མེད་པར་འཆི། །འདི་ལ་བཅོས་སྒྲིབ་མ་བཤད་ཀྱང་། །དབང་བསྐུར་བསྐྱེད་རྫོགས་ཚོགས་ཆེན་བསག །
 > ༈ ཡང་ནི་འདི་ལྟར་བཤད་ཀྱང་ཡོད། །དཔྱིད་ར་སྦྲུལ་དུས་ལྷོ་སྟོད་དུ། །འབྲིང་པོ་རྟ་དུས་སྤྲེའུའི་ཐོག །ཐ་ཆུང་ལུག་
 > དུས་ཕག་གི་སྟེང་། །དབྱར་ར་སྤྲེལ་དུས་སྦྲུལ་ཐོག་ཏུ། །འབྲིང་པོ་བྱ་དུས་ཕག་གི་སྟེང་། །ཐ་ཆུང་བྱི་དུས་བྱང་གི་སྟོད། །
-> སྟོན་ར་ཕག་དུས་འབྲུག་ཐོག་ཏུ། །འབྲིང་པོ་བྱི་དུས་ལྷོ་ནུབ་ཕྱོགས། །ཐ་ཆུང་གླང་དུས་ཁྱི་ཡི་སྟེང་། །དགུན་ར་ལྟག་དུས་
+> སྟོན་ར་ཕག་དུས་འབྲུག་ཐོག་ཏུ། །འབྲིང་པོ་བྱི་དུས་ལྷོ་ནུབ་ཕྱོགས། །ཐ་ཆུང་གླང་དུས་ཁྱི་ཡི་སྟེང་། །དགུན་ར་སྟག་དུས་
 > ཤར་སྨད་དུ། །འབྲིང་པོ་ཡོས་དུས་ལྷོ་སྨད་ཕྱོགས། །ཐ་ཆུང་འབྲུག་དུས་བྱ་ཐོག་ཏུ། །རང་རང་རྒྱུ་ཆོས་ཉིན་མོ་འཆོག །རྒྱུ་
 > ཆོས་པི་ལིང་འཕར་མ་ཡིན།།
 > ༈ དུས་ཚོད་(༡༦)ནག་པོའི་རྩིས་ལ་ཡང་། །གོང་དང་སྦྱར་ཏེ་ཤེས་པར་བྱ། །དེ་ཡང་བྱི་རྟའི་ཉི་མ་ལ། །བྱ་ཡོས་
@@ -728,6 +733,8 @@ Doubts, named:
 3. Line 19, «ཟླ» after «ལོ(༡)»: smudged, read from the sense (year, month).
 4. Line 21, «ཉིན་ཞག(༡༣)»: the second digit differs from that of «(༡༢)» a line earlier (a vertical stem against a swinging tail); read «༣», which the order asks (the climb 1 to 12 leaves no other); at 3.5x only; settled 13 by the run (q1311, 2026-11-24; the machine had «༡༢», was).
 
+
+Flags read again, 2026-11-29 (RDo1). One correction by sense and the etext: «དགུན་ར་སྟག་དུས་ཤར་སྨད་དུ» (the tiger's time, the lower east), not «ལྟག»: the 1996 etext has «སྟག», the tiger is the only animal there, and the head of the stack on the reprint (line 10, 3x) is a ས/ལ blot (the same slip as on p. 225). Settled as the machines read: «སྤང་མ་སྐམ་ལོང» (line 6; the etext «སྦྲང»; the stack has no ra's hook at 3x; the grass that does not dry, as on p. 225), «ཇོ་རེངས» (line 26, a ཇ's bowl; the etext «ཐོ»), «སྦྲུལ» (the snake; Yigdzin-1's «སྤྲུལ» is its slip), «སྤྲ་ཁྱིམ» (the tent, claim wb-spra-khyim-is-a-tent; etext «སྦྲ»). The numerals stand as the checks above settled them (5 to 15, 16, 1 to 13); the machines' stray digits for them are their failure on the small figures. The four figures' doubts and the stack ending line 19 stay as named; elsewhere the page is as the machines read it where three or four readings agree.
 ## <a id="wb-2-p237c"></a>wb.2:p237c Rāhu's course by the date, p. 237: all twenty-eight lines read by eye on the reprint, two corrections, read again 2026-11-18
 
 *Read: scan, 2026-11-18.*
