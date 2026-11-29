@@ -23,33 +23,110 @@ The Sanskrit word «rāśi» (heap, class) here names the twelve signs of the zo
 
 Machine, 2026-11-10: the Roman letters are my reading of the Internet Archive text layer's Devanagari OCR (in.ernet.dli.2015.345315, Gaṇapati Śāstrī's edition, part 1, 1920), not a reading of a page image; where the OCR is garbled the word is bracketed with a query.
 
-## <a id="mmk-2-p146"></a>mmk.2:p146 The Sanskrit of the opening and the verse of the four watches
+## <a id="mmk-2-p146"></a>mmk.2:p146 The Sanskrit of the verse of the four watches on the page image of Śāstrī's print: the page begins in the middle of the rite, the prose before it is on p. 145
 
-*Read: machine, 2026-11-10.*
+*Read: scan, 2026-11-29 (flags only).*
 
-> [p. 146] atha pañcadaśaḥ paṭalavisaraḥ ... śukla-pakṣe prātihārya-pakṣe vā anyasmin śubhe 'hani rātrau prathame yāme ... candana-karpūra-kuṅkumaṃ ... khadirāgniṃ prajvālya paṭasyāgrataś catur-hasta-pramāṇam ... āhutiṃ sahasra-aṣṭaṃ juhuyān ... tato bhadrāgrāṃ kuśāṃ saṃstīrya kuśa-piṇḍaka-śiro-padhāna-pūrva-śiraḥ paṭasyāgrato nātidūre nātyāsanne svapet prathamaṃ yāmaṃ jāgarikā-yogam anuyuktaḥ, sarva-buddha-bodhisattvānāṃ praṇamya pāpaṃ ca pratideśya ātmānaṃ niryātayet sarva-buddhānām, tato nidrāṃ vaśam āgacchet yathā sukham iti.
-> prathame yāme tu ye svapnās tān viduḥ śleṣma-sambhavān
-> dvitīye pittam utthānād garhitā loka-sambhavā
-> tṛtīye vātikaṃ vindyāc caturthe satya-sambhavām
+> [p. 146, the first lines]
+> anena mantreṇa kṛtarakṣo homakarmaṇi sarvānyasmiṃ karma kuryāt /
+> tato bhayāgrāṃ kuśāṃ saṃstīrya kuśaviṇḍakaśiropadhānapūrvaśiraḥ paṭasyāgrato nātidūre nātyāsanne svapet prathamaṃ yāmaṃ jāgarikāyogam anuyuktaḥ sarvabuddhabodhisattvānāṃ praṇamya pāpaṃ ca pratideśya ātmānaṃ niryātayet sarvabuddhānām / tato nidrāṃ vaśam āgacchet yathā sukham iti //
+> prathame yāme tu ye svapnā tāṃ viduḥ śleṣmasambhavām /
+> dvitīye pittam utthānād garhitā lokasambhavā //
+> tṛtīye vātikaṃ vindhyāc caturthe satyasambhavām /
+> śleṣmike svapnamukhye tu īdṛśāṃ paśya ve sadā //
 
-Gaṇapati Śāstrī's edition, the 15th paṭalavisara (chapter), printed p. 146 (the page's running head in the 2008 reprint's text layer, "146 mañjuśrīmūlakalpa"), the same place as the Derge's mmk.1:p397. The Sanskrit prose and the four lines, written here in Roman letters as read from the Internet Archive's two OCR text layers of the Devanagari (the 1920 part 1, in.ernet.dli.2015.345315, and the 2008 reprint); the OCR is garbled in the words of the verse in each copy, and the form given is the reading both agree on in sense: "the bright half or the Miracle half, or on another auspicious day, in the first watch of the night ... [the fire offering] ... then having spread kusha with the tips ..., with a pillow of kusha stems, the head east before the cloth, not too far, not too near, let him lie, in the first watch given to wakefulness, bow to all Buddhas and bodhisattvas, confess sin and give himself to all Buddhas, then let him come under sleep as is easy." The four lines: "In the first watch, the dreams: they know them as born of phlegm (śleṣma); in the second, bile (pitta) from the rising, blamed, born of the world; in the third know the windy (vātika); in the fourth, born of truth (satya)."
-Machine, 2026-11-10 (OCR of the edition; the Roman letters are my reading of the OCR, not a scan reading). Doubts: the first line's «tān viduḥ ... sambhavān» (the OCR has «tāṃ viduḥ» and a garbled «svapnā»), the second line's «garhitā» (OCR «garita» / «afar»), and the fourth line's "satya-sambhavām" (both copies show the word as «satyasambhavām», the feminine form against the masculine plural of the first line, so the grammar is irregular as printed). The Tibetan: «བད་ཀན་ལས་བྱུང» "from phlegm", «མཁྲིས་པ» "bile", «འཇིག་རྟེན་ལ་ཡོད་སྨད་པ་ཡིན» is the Tibetan of «garhitā loka-sambhavā» (blamed, of the world), «བདེན་པར་འབྱུང་བ» "arising as true" the Tibetan of «satya-sambhavā». Differences from the Derge: the Sanskrit says "bright half or Miracle half or another auspicious day", the Derge «ལས་ཐམས་ཅད་ལ་ཡར་ངོའི་ཟླ་ཕྱེད་དམ། ཆོ་འཕྲུལ་ཆེན་པོའི་ཟླ་ཕྱེད་ལ་ངེས་པར་ཉིན་ཞག་བཟང་པོའི...» "for all rites, in the bright half or the half of the Great Miracle, certainly on a good day, in the first watch ...". The 84000 Sanskrit appendix of Toh 543 was not copied (non-commercial licence).
+Printed p. 146 of Gaṇapati Śāstrī's edition (Trivandrum Sanskrit Series 70, part 1; Internet Archive TSS070AryamanjusrimulakalpaPart1TGSastri1920_201809, leaf n151, page number «१४६», running head «मञ्जुश्रीमूलकल्पे»), read on the page image on 2026-11-29 (the leaf's full page; the first seven lines in a crop at about 1×, from a 2480 px leaf). The page opens in the middle of the rite: "with this mantra, having made the guard, in the fire offering and in any other rite he should act. Then, having spread kusha grass with the tips [of the bhayāgrā kind as printed], his head to the east on a pillow of a bundle of kusha, before the cloth, not too far, not too near, let him lie in the first watch, given to wakefulness; having bowed to all Buddhas and bodhisattvas, confessed sin and given himself to all Buddhas, then let him come under sleep as is easy." Then the four lines: "In the first watch, the dreams: they know them as born of phlegm (śleṣma); in the second, bile (pitta), from the rising, blamed, born of the world; in the third know the windy (vātika); in the fourth, born of truth (satya)", and a line that begins the phlegm dreams: «śleṣmike svapnamukhye tu īdṛśāṃ paśya ve sadā» (the third and fourth words of its second half as printed; «svapnamukhye» "chief dream" is my reading).
 
-## <a id="mmk-2-p147-149"></a>mmk.2:p147-149 The Sanskrit of the dream sections of the three humours, with the watch of each, and the closing lines of the section
+Corrections to the machine reading of 2026-11-10 (OCR): the opening «atha pañcadaśaḥ paṭalavisaraḥ ... śukla-pakṣe prātihārya-pakṣe ... khadirāgniṃ ... āhutiṃ sahasra-aṣṭaṃ» is not on this page (the page begins at «anena mantreṇa»; those words belong to p. 145, not looked at); «bhadrāgrāṃ» is «bhayāgrāṃ» on the print and «kuśa-piṇḍaka» is «kuśaviṇḍaka»; the printed first line is «tāṃ viduḥ śleṣmasambhavām» with no OCR doubt, the second «garhitā» (not «garita»), the third «vindhyāc» (the print's spelling; «vindyāc» is the expected form) and «satyasambhavām» as the OCR had it. The line printed after the four (the phlegm dreams) is new. The page goes on, after these lines, with the images of phlegm dreams (jewel-peaks, pearl necklaces, water, lakes, snow, crystal, white parasols, elephants, white cloth, salt, cotton): not quoted here, not read syllable by syllable.
+Unseen: the words «svapnamukhye» and «paśya ve» (my reading), and everything below the verse on the page.
 
-*Read: machine, 2026-11-10.*
+## <a id="mmk-2-p147-149"></a>mmk.2:p147-149 The Sanskrit of the dream sections of the three humours, with the watch of each, and the closing lines of the section, on the page images of Śāstrī's print
 
-> [p. 147] ... prathame yāme tu darśanam (the first watch, of phlegm: ... svapnā yadi dṛśyeran kaphine sampravartate)
-> [p. 148] pittikasya tu svapnānāṃ dvitīye yāmi hi dehināṃ / jvalantam agnirūpaṃ vā nānā-rasa-samudbhavām ... pīta-ākāraṃ ca ātmānaṃ svapne yo 'bhipaśyati / pitta-samutthānād dvitīye yāme tu darśanāt ... madhyame yāma-nirdiṣṭā pitta-kāntānāṃ dehinām ... kathitā lokāgraiḥ svapnāḥ pitta-samudbhavāḥ / vātikāyas tu svapnānāṃ tṛtīye yāmi tu kathyate / bhāsvarā samantād darśanaṃ ... ākāśa-gamanaṃ ca tiryak ca nabhasvanam ...
-> [p. 149] ... kaṭv-amlaṃ sarva-khādyānāṃ bhakṣaṇaṃ ca vātike ... evamādīni svapnāni kathitā loka-puṅgavaiḥ / tridhā prayogād ye yuktāni rāga-dveṣa-mohinām / rāgiṇāṃ [ ... ] śleṣmajaṃ pittajaṃ [dveṣi] / mohajaṃ vātikaṃ ca vyatimiśraṃ vimiśritam / svapnopaghātaṃ rāgākhyaṃ grāmya-dharmaṃ tu darśanam / strīṣu saṅkathā bhavet tatra svapne śleṣma-samudbhave / dveṣiṇāṃ kalaha(?)-ākhyaṃ svapne pitta-samudbhave / mohanaṃ stimitākāraṃ smṛti-naṣṭopadarśane / vyatimiśreṇa saṃyuktāḥ svapnā dṛśyanti vai sadā / tasmāt sarva-prakāreṇa svapnākhyaṃ sa[ṃvarjitam?] / kriyā-kāla-[kramaś?] caiva nirdiṣṭas tattva-darśibhiḥ
+*Read: scan, 2026-11-29 (flags only).*
 
-The Sanskrit places each humour's dreams in a watch: the phlegm dreams are seen "in the first watch" (prathame yāme), the bile dreams "in the second watch" («dvitīye yāme», and once «madhyame yāma» "in the middle watch"), the wind dreams "in the third" (tṛtīye yāme); the first verse (mmk.2:p146) puts the true dream in the fourth.
+> [p. 147] vividhā māṣabhakṣās tu kaphine svapnam iṣyate /
+> svastikāpūpikā cānye kṛsarā pāyasā pare //
+> teṣāṃ bhakṣaṇā svapne śleṣmikasya vidhīyate /
+> śaṅkulyā parpaṭā khādyā vividhā sūpajātayaḥ //
+> sparśanād bhakṣaṇāś caiva svapne śleṣmāvabṛṃhaṇam /
+> anekaprakārapūrvās tu khādyabhojyānusammatā //
+> bhakṣaṇāsparśanāt teṣāṃ kaphine svapnaceṣṭitam /
+> āśanaṃ śayanaṃ yānaṃ vāhanaṃ sattvasambhavam //
+> sparśanārohaṇāc caiva prathame yāme tu darśanam /
+> svapnā yadi dṛśyeran kaphine sarvam ucyate //
+> evamprakārā ye svapnā jalasambhavaceṣṭitā /
+> vividhā vā khādyabhojyānāṃ śleṣmikānāṃ ca darśanam //
+> teṣāṃ svapne dṛṣṭvā vai śleṣmikānāṃ tu ceṣṭitam /
+> acintyo hy anyekā kathitā svapnā lokanāyakaiḥ //
+> paittikasya tu svapnāni dvitīyayāme hi dehinām /
+> jvalantam agnirūpaṃ vā nānāratnasamudbhavām //
+> agnidāhaṃ maholkaṃ vā jvalantaṃ sarvato diśaḥ /
+> svapne paśyate jantuḥ pittasammūrchito hy asau //
+> padmarāgaṃ tathā ratnam anyaṃ vā ratnasambhavam /
+> svapne darśanaṃ vindyāt paittikasya tu dehinaḥ //
+> agnisaṃsevanād dāghā sparśanād bhakṣaṇād api /
+> vividhāṃ pītavarṇānāṃ svapne pittamūrchitaiḥ //
+> tapantaṃ nityam ādityam ātapaṃ kaṭukaṃ sadā /
+> svapne yāni paśyeta pittāntadehamūrchitaḥ //
+> hemavarṇaṃ tadākāśaṃ pītavarṇaṃ mahītalam /
+> svapne yo 'bhipaśyeta pittaglānyasambhavā //
+> [p. 148] samantāj jvalitaṃ vahniṃ dyotamānaṃ nabhastalam /
+> paśyate svapnakāle 'smin pittākrānto hi dehinaḥ //
+> hemavarṇaṃ tadā bhūmiṃ parvataṃ vā śilocayam /
+> mahānāgaṃ tathā yānaṃ sarvaṃ hemamayaṃ sadā //
+> paśyate nityasvapnastho pittaceṣṭābhimūrchitaḥ /
+> sarvaṃ hemamayaṃ bhāṇḍaṃ yānaṃ bhūṣaṇavāhanam //
+> āsanaṃ śayanaṃ cāpi jātarūpasamudbhavam /
+> sparśanārohaṇāc caiva paittikaṃ svapnadarśanam //
+> pītamālyāmbarasaṃvītaḥ pītavastropaśobhitaḥ /
+> pītanirbhāsagandhāḍhyo pītayajñopavītinaḥ //
+> pītākāraṃ ca ātmānaṃ svapne yo 'bhipaśyati /
+> pittamūrchāsamutthānād dvitīye yāme tu darśanāt //
+> evamprakārā vividhā vā yebhyaḥ svapnānuvarṇitāḥ /
+> vividhā pītanirbhāsā svapnā pittasamudbhavā //
+> madhyame yāmanirdiṣṭā pittakāntānu dehinām /
+> anekākārarūpās tu pītābhāsasamudbhavāḥ //
+> kathitā lokam agraiḥ tu svapnāḥ pittasamudbhavāḥ /
+> vātikā ye tu svapnā vai tṛtīye yāme nu kathyate /
+> prabhāsvarā samantād vai diśaḥ sarvā nu dṛśyate /
+> ākāśagamanaṃ cāpi tiryag cāpi nabhastale //
+> samantā bhramate nityam ākāśe ca nabhastalam /
+> vātikaṃ svapnam ity uktam īdṛśaṃ tu vidhīyate //
+> plavanaṃ laṅghanaṃ caiva taruṇāṃ cābhirohaṇam /
+> paṭhanaṃ sarvaśāstrāṇāṃ mantrāṇāṃ ca viśeṣataḥ //
+> bhāṣaṇaṃ jalpanaṃ cāpi prabhūtaṃ cāpi vātike /
+> rohaṇaṃ kaṇṭakadrūṇāṃ bhakṣaṇaṃ vātitiktakam //
+> [p. 149] kaṭvamlaṃ sarvakhādyānāṃ bhakṣaṇaṃ cāpi vātike /
+> vātasaṅkhadamukhyānāṃ phalānāṃ vātikopitām //
+> teṣāṃ tu bhakṣaṇe svapne nirdiṣṭā vātasambhavā /
+> bhakṣāhāraviśeṣāṇāṃ dravyāṇāṃ ca vātalam //
+> kṣiptacittā tathā jantu sparśanād bhakṣaṇād api /
+> bhṛtyatā sarvabhūtānāṃ darśanāc cāpi ātmanām //
+> svapne yo hi paśyet tādṛśaṃ vātikaṃ viduḥ /
+> vividhākāraceṣṭāṃ tu vividhaliṅgabhāṣitā //
+> vividhāghorabhāṣās tu vātike svapnadarśane /
+> evamādīni svapnāni kathitā lokapuṅgavaiḥ //
+> tridhā prayogāt tu yuktāni rāgadveṣamohinām /
+> rāgiṇāṃ vindyāc chleṣmajaṃ paittikaṃ dveṣasambhavam //
+> mohajaṃ vātikaṃ cāpi vyatimiśraṃ vimiśritaḥ /
+> svapnopaghātaṃ rāgākhyaṃ grāmyadharmaṃ tu darśanam //
+> strīṣu saṅkathā bhavet tatra svapne śleṣmasamudbhave /
+> dveṣiṇāṃ kalahaśīlākhyaṃ svapne pittasamudbhave //
+> mohajaṃ stimitākāraṃ smṛtinaṣṭopadarśane /
+> vyatimiśreṇa saṃyuktos tu svapnā dṛśyanti vai sadā //
+> tasmāt sarvaprakāreṇa svapnākhyaṃ sattvavarjitam /
+> kriyākālasamaś caiva nirdiṣṭas tattvadarśibhiḥ //
+> śleṣmikāṇāṃ kathitā sattvā varṇavantaḥ priyaṃvadā /
+> dīrghāyupo 'tha durmedhā snigdhavarṇā viśāradā //
+> gaurāḥ pāṃśuvṛttāś ca strīṣu saṅge sadā ratāḥ /
+> dharmiṣṭhā nityaśūrāś ca bahumānābhiratāḥ sadā //
 
-The closing lines: "(These dreams) are joined by threefold application to the passionate, the hateful and the deluded: for the passionate the phlegm (dream) ..., for the hateful the bile ..., for the deluded the wind-born, and the mixed ones are mixed. The dream that is a harm (svapnopaghāta) named of passion is the seeing of village-ways (sexual union); with women a talk-together happens in a dream born of phlegm; for the hateful a quarrel in a dream born of bile; the deluded a dull, stupefied form, the showing of lost memory; and dreams are always seen joined with the mixed. Therefore, in every way, 'the dream-named' [is (given up)?], and «kriyā-kāla-[krama?]» (the act, the time [and the order?]) was pointed out by the seers of what is so (tattva-darśin)."
+Printed pp. 147-149 of Gaṇapati Śāstrī's edition (the same Internet Archive item, leaves n152-n154; page numbers «१४७», «१४८», «१४९», running heads «पञ्चदशः पटलविसरः» on 147 and 149, «मञ्जुश्रीमूलकल्पे» on 148), read on the page images on 2026-11-29 (the whole pages, line by line, at about 0.57× of the 2480 px leaf; no word at 3× or more). Roman letters are my reading of the Devanagari; the spelling is the print's, including the places where it departs from the classical form (the verses are in a loose Buddhist Sanskrit), and a word that is doubtful on the page is not corrected.
 
-This is the Sanskrit of the Tibetan lines «རྨི་ལམ་ཞེས་བྱ་ཡོད་པ་སྤངས། བྱ་བ་དུས་ཀྱི་རིམ་པ་ཉིད། དེ་ཉིད་གཟིགས་པས་བསྟན་པ་ཡིན།» (mmk.1:p400-401): «svapnākhyaṃ» is "dream-named", the Tibetan «རྨི་ལམ་ཞེས་བྱ་ཡོད་པ» ; the Tibetan «སྤངས» "given up" stands where the OCR gives «sa[…]vitapū» (probably saṃvarjitam, "set aside", a doubt); «kriyā-kāla-» is the Tibetan «བྱ་བ་དུས» "the act's time", and the OCR's «समश्रैव/समशरैव» may be «kramaś caiva» (the Tibetan «རིམ་པ» "order") or «samaś caiva» ("equal") — a doubt; and «tattva-darśibhiḥ» is the Tibetan «དེ་ཉིད་གཟིགས་པས», "by the seers of reality (suchness)", not "he sees that very thing".
+In our words: p. 147 holds the rest of the phlegm dreams (foods, touching, eating, riding, seats and beds, water) and then, from «paittikasya tu svapnāni dvitīyayāme hi dehinām», the bile dreams of the second watch (fire, burning, great meteors, ruby and jewels, the sun and heat, a golden sky and a yellow earth), p. 148 the rest of the bile dreams (gold in everything, yellow garlands and cloth; «dvitīye yāme tu darśanāt», «madhyame yāmanirdiṣṭā» "told for the middle watch") and, from «vātikā ye tu svapnā vai tṛtīye yāme nu kathyate», the wind dreams of the third watch (shining on every side, going through the sky, flying and leaping, climbing young trees, reading all treatises, much talk, climbing thorn trees, eating bitter things); p. 149 the sour and pungent foods of the wind dreams, the three humours matched to passion, hate and delusion (phlegm and passion, bile and hate, wind and delusion, the mixed), the dream of passion «grāmyadharma» (the village's way, sexual union), talk with women, quarrel, stupor and loss of memory, then the closing pair of lines «tasmāt sarvaprakāreṇa svapnākhyaṃ sattvavarjitam / kriyākālasamaś caiva nirdiṣṭas tattvadarśibhiḥ» and then the characters of the phlegm-natured (handsome, sweet-spoken, long-lived, dull-witted, smooth-coloured, fair, devoted to women, righteous, brave, honour-loving).
 
-Machine, 2026-11-10: the Roman letters are my reading of the Internet Archive text layer's Devanagari OCR (in.ernet.dli.2015.345315, Gaṇapati Śāstrī's edition, part 1, 1920), not a reading of a page image; where the OCR is garbled the word is bracketed with a query. The watch words of the first two humours' lines were read where the OCR is clearest; the page's other lines were not.
+Corrections to the machine reading of 2026-11-10 (OCR, which went from p. 147 line 9 straight to p. 148 and merged lines): the passage's «pittikasya tu svapnānāṃ dvitīye yāmi» is «paittikasya tu svapnāni dvitīyayāme» and stands on p. 147 (not p. 148); «bhāsvarā samantād darśanaṃ» is «prabhāsvarā samantād vai diśaḥ sarvā nu dṛśyate»; «kaṭv-amlaṃ sarva-khādyānāṃ ... vātike» is on p. 149's first line, as the OCR had; the closing «strīṣu saṅkathā ... svapne śleṣma-samudbhave» as the OCR had; «kalaha(?)-ākhyaṃ» is «kalahaśīlākhyaṃ»; the OCR's «sa[ṃvarjitam?]» is «sattvavarjitam» (agreeing with mmk.2:p149c) and «kramaś» was «samaś»: the print has «kriyākālasamaś caiva» as in mmk.2:p149c, so the Tibetan «བྱ་བ་དུས་ཀྱི་རིམ་པ» "the order of the act's time" is the translator's reading, not a different Sanskrit word.
+Unseen or doubtful: «acintyo hy anyekā» (p. 147), «vātasaṅkhadamukhyānāṃ» and «bhṛtyatā» (p. 149), «lokam agraiḥ» and «samantā bhramate» (p. 148) are as I read them at the small size and may differ by a syllable; the lines of p. 147 about phlegm foods (lines 1-6) and the line 9-11 stretches were read once only. The last four lines of p. 149 are quoted with the characters of the phlegm-natured but not read again.
 
 ## <a id="mmk-2-p149b"></a>mmk.2:p149b The Sanskrit of the verse 15.46 as keyed in GRETIL: svapnākhyaṃ sattvavarjitam, kriyākālasamaś ca (RD-o, q1136)
 
@@ -73,47 +150,138 @@ The compound is «kriyā-kāla-samaś ca»: the edition reads «sama», not «kr
 
 Printed p. 149 of Gaṇapati Śāstrī's edition (Trivandrum Sanskrit Series 70, part 1, 1920; Internet Archive TSS070AryamanjusrimulakalpaPart1TGSastri1920_201809, leaf n154; the page's running head is «pañcadaśaḥ paṭalavisaraḥ», the leaf's number written «१४९»), the last lines of the dream section: «tasmāt sarvaprakāreṇa svapnākhyaṃ sattvavarjitam / kriyākālasamaścaiva nirdiṣṭastattvadarśibhiḥ //» ("Therefore, in every way, the dream-named [kind], devoid of beings, and the sameness of the time of the act were pointed out by those who see what is so"). Roman letters are my reading of the Devanagari on the page image: the print has «kriyākālasamaś» with «sama»; the page has no footnote, no variant and no bracketed doubt at this word (the print marks its doubtful syllables elsewhere with «+ + +», as on p. 150 and p. 175).
 
-## <a id="mmk-2-p150"></a>mmk.2:p150 The Sanskrit: the phlegm-natured should not take phlegm foods, and the wise do not sleep at that time
+## <a id="mmk-2-p150"></a>mmk.2:p150 The Sanskrit on the page image: the phlegm-natured should not take phlegm foods, and the wise do not sleep at that time; the dreams said to be «śuddhārthasambhavā»
 
-*Read: machine, 2026-11-10.*
+*Read: scan, 2026-11-29 (flags only).*
 
-> [p. 150] ... āhārāṃ śleṣmakāṃ sarvāṃ nātisevī bhaved japī / atyarthaṃ sevitā(ḥ) [dhṛtā?] svapnā [aśuddha(?)-artha-sambhavāḥ] / tān na seveta tadā mantrī [ ... ] / nāpi svapet tadā kāle yuktimanto vicakṣaṇāḥ / paittikasya tu sattvasya kathyate caritaṃ sadā ...
+> [p. 150] jāyate bhogavatyāś ca yathākarmopajīvinaḥ /
+> svakarmaphalanirdiṣṭaṃ na mantraṃ karmavarjitam //
+> na karma mantramukhyaṃ tu kathitaṃ lokanāyakaiḥ /
+> tasmāt śleṣmike sattve siddhir uktā mahītale //
+> bhūmyādhipatyaṃ mahābhoge siddhim āyātu tasya tu /
+> āhārāṃ śleṣmikāṃ sarvāṃ nātisevī bhaved japī //
+> atyarthaṃ sevitā hy ete svapnā śuddhārthasambhavā /
+> tā na seve tadā mantrī bhidyarthā tu varṇitaḥ //
+> nāpi svapet tadā kāle yuktimanto vicakṣaṇaḥ /
+> paittikasyā tu sattvasya kathyate caritaṃ sadā //
+> dveṣākārakruddhaṃ tu kṛṣṇavarṇo 'tha durbalaḥ /
+> krūraḥ krūrakarmā tu sadā vakro vidhīyate //
+> śūraḥ sāhasiko nityaṃ balabuddhisamanvitaḥ /
+> bahubhāṣye bahumitrā bahuśāstrasamādhigaḥ //
+> dhārmikaḥ sthirakarmāntaḥ dveṣamutthānavarṇitaḥ /
+> manasvī bahuśatruś ca jāyate dveṣalakṣitaḥ //
+> śūra dveṣī ca bahvārtho lokajño priyadarśanaḥ /
+> nirmuktoḥ niḥspṛhaś cāpi dhīro duḥsahaḥ sadā //
+> mānī matsaraḥ kruddhaḥ strīṣu kānto sadā bhavet /
+> mahotsāhī dṛḍhamantrī ca mahābhogo 'tha jāyate //
+> ākramya carate sattvāṃ yathākarmānulabdhinām /
+> nityaṃ tasya siddhyante mantrāḥ prāṇoparodhinaḥ //
+> kṣipraṃ sādhayate hy arthāṃ dāruṇāṃ gunirūrjitām /
+> sattvopaghātāḥ yaḥ karmāḥ siddhyante tasya dehinaḥ //
+> vividhaprayogās tu ye karmāḥ prayuktā sarvamantriṇām /
+> ādarā te siddhyante nānyasattveṣu karmasu //
 
-[Of the phlegm-natured:] the one who recites should not take much of any phlegm food; "dreams, when such foods are taken to excess, ... (are born of what is without aim?)": those the mantra-holder should not use then; "nor should the wise, who reason, sleep at that time." Then the character of the bile-natured is told.
+Printed p. 150 of Gaṇapati Śāstrī's edition (leaf n155, page number «१५०», running head «मञ्जुश्रीमूलकल्पे»), read on the page image on 2026-11-29 at about 0.57× of the leaf (the whole page, line by line). In our words: the first lines end the phlegm-natured one's character (born as a possessor of enjoyments, living by his acts; the mantra is not without the act, and success in the phlegm-natured kind is said to be on earth, lordship of the land); the mantra-reciter of that kind should not take too much of the phlegm foods; "these dreams, taken in excess, are born of pure sense" (the print's «śuddhārthasambhavā»), and then the mantrin should not use them ("those the mantrin does not follow then; of broken sense [?] it is said", «bhidyarthā tu varṇitaḥ»), "nor should the wise, who reason, sleep at that time"; then the character of the bile-natured (angry, dark, weak or cruel, brave, daring, learned, hot-tempered, rich in enemies, proud, fond of women) and the success of his mantras and cruel rites.
 
-The Tibetan of the same lines is at mmk.1:p401 «རྨི་ལམ་དོན་གྱིས་སྟོང་འགྱུར་བས། ... མཁས་པ་རིགས་པ་ལྡན་པ་ཡིས། དེ་ཡི་དུས་སུ་གཉིད་ལོག་མིན།» ("the dream becomes empty of sense ... the wise one with reason does not sleep at that time"). "That time" is the time at which the humour's own dream falls (the Sanskrit says «tadā kāle», "at that time"); the lines do not say that the first watch is not slept in, only that the person of that humour does not sleep when his humour's dream is due, and it is a doubt whether they mean the whole watch or the hour after the food.
+Corrections to the machine reading of 2026-11-10 (OCR): «sevitā(ḥ) [dhṛtā?] svapnā [aśuddha(?)-artha-sambhavāḥ]» is «sevitā hy ete svapnā śuddhārthasambhavā» (the print: «śuddha», pure, not «aśuddha»); «tān na seveta tadā mantrī [ ... ]» is «tā na seve tadā mantrī bhidyarthā tu varṇitaḥ»; «yuktimanto vicakṣaṇāḥ» (plural) is «yuktimanto vicakṣaṇaḥ» (as printed, singular ending). This bears on the Tibetan: mmk.1:p401 «རྨི་ལམ་དོན་གྱིས་སྟོང་འགྱུར་བས» "the dream becomes empty of sense" does not match «śuddhārthasambhavā» ("born of pure sense"); either the Tibetan translated a different Sanskrit (a reading of the manuscripts, with «aśuddha» or a negative) or the print's «śuddha» is a misprint for «aśuddha» "impure": a doubt, to be asked with the passage (the edition's own footnotes mark none at this place).
+Unseen: the bile-natured lines below the verse quoted in sense are not copied syllable by syllable here (read once, small); the doubts «bhidyarthā», «gunirūrjitām» and «nirmuktoḥ» are the print's own spelling as I read it.
 
-Machine, 2026-11-10: the Roman letters are my reading of the Internet Archive text layer's Devanagari OCR (in.ernet.dli.2015.345315, Gaṇapati Śāstrī's edition, part 1, 1920), not a reading of a page image; where the OCR is garbled the word is bracketed with a query.
+## <a id="mmk-2-p152-153"></a>mmk.2:p152-153 The Sanskrit of the true-dream marks, the classes of beings and the use of the dream, on the page images: the eighth sign is «vṛścī»
 
-## <a id="mmk-2-p152-153"></a>mmk.2:p152-153 The Sanskrit of the true-dream marks, the classes of beings and the use of the dream
+*Read: scan, 2026-11-29 (flags only).*
 
-*Read: machine, 2026-11-10.*
+> [p. 152] nācaret śubhakarmāṇi vātike sattvamūrchite /
+> vaśyākarṣaṇabhūtānāṃ mohanaṃ jambhanaṃ tathā //
+> vātikeṣv api sattveṣu mohajaiḥ pāpasambhavaiḥ /
+> kathitā lakṣaṇā hy ete svapnānāṃ satyadarśanā //
+> munibhir varṇitā hy ete purā sarvārthasādhakā /
+> meṣo vṛṣo mithunaś ca karkaṭaḥ siṃha eva tu //
+> tulā kanyā tathā vṛścīś ca dhanur makara eva tu /
+> kumbhamīnā gajaḥ divyaṃ vānaram asura eva tu //
+> siddhagandharvayakṣādyā manujānāṃ ye prakīrtitā /
+> rāśayo bahusattvānāṃ kathitā hy agrapuṅgavaiḥ //
+> bahuprakārā vicitrārthā vividhā karmavarṇitā /
+> teṣu sarveṣu karme ca phalanti guṇavistarāḥ //
+> na karmaguṇanirmuktaṃ pathyate khalu dehinām /
+> guṇe ca karmasaṃyuktaḥ karoti punarudbhavam //
+> guṇaṃ dharmārthasaṃyuktaṃ siddhir mantreṣu jāyate /
+> jāpī guṇatattvajñaḥ karmabandhaguṇāguṇam //
+> na hitāṃ kurute karma yad guṇeṣv api satkriyām /
+> kriyā hi kurute karma na kriyā guṇavarjitā //
+> kriyākarmaguṇāṃ caiva saṃyuktaḥ sādhayiṣyati /
+> vidhipūrvaṃ kriyā karma uktaṃ daśabalaiḥ purā //
+> kriyā karmaguṇā hy ete draṣṭā sattvopacoditā /
+> vividhā svapnarūpās tu dṛśyante karmasamudbhavāḥ //
+> tasmāt svapnanimittena prayojyāḥ karmavistarāḥ /
+> vidhākāracitrāś ca manojñāḥ priyadarśanāḥ //
+> vividharūpāḥ arūpāś ca dṛśyante svapnahetavaḥ /
+> mahotsāhā mahāvīryā siddhim ākāṅkṣiṇo narāḥ //
+> [p. 153] uttamādhamamadhyeṣu siddhis teṣu prakalpyate /
+> raudrāḥ krūrakarmāstu svapnā sadyaphalā sadā //
+> uttamā dhruvakarmāsu cirakāleṣu siddhaye /
+> laukikā lokamukhyānāṃ guṇotpādanasambhavāḥ //
+> dṛśyante vividhāḥ svapnā jāpināṃ mantrasiddhaye /
+> asiddhyarthaṃ tu mantrāṇāṃ nidrā tandrī prakalpyate //
+> vighnaghātanamantraṃ tu tasmiṃ kāle prakalpyate /
+> yuktirūpā tadā mantrā jāpināṃ taṃ prayojayet //
 
-> [p. 152] kathitā lakṣaṇā hy ete svapnānāṃ satya-darśanā
-> munibhir varṇitā hy ete purā sarvārtha-sādhakaiḥ
-> meṣo vṛṣo mithunaś ca karkaṭaḥ siṃha eva tu
-> tulā kanyā tathā (?) dhanur makara eva tu
-> kumbha-mīnā gajaḥ divyaṃ vānaram asura eva tu
-> siddha-gandharva-yakṣādyā manujānāṃ ye prakīrtitāḥ
-> rāśayo bahusattvānāṃ kathitā hy agra-puṅgavaiḥ
-> ...
-> tasmāt svapna-nimittena prayojyāḥ karma-vistarāḥ
-> [p. 153] ... vighna-ghātana-mantraṃ tu tāraṃ kāle prakalpyate
+Printed pp. 152-153 of Gaṇapati Śāstrī's edition (leaves n157-n158; «१५२», «१५३»; running heads «मञ्जुश्रीमूलकल्पे» and «पञ्चदशः पटलविसरः»), read on the page images on 2026-11-29 (whole pages at about 0.57× of the leaf, the line with the signs again in a crop at 1.3×). In our words: for the wind-natured in a being gone dull no good rites are to be done, only subduing, drawing, bewildering and stupefying; "these are the marks of the dreams that show the true, described by the sages formerly" and then the list of the «rāśi»: ram, bull, twins, crab, lion, balance, maiden, scorpion (the print's «vṛścīś ca»), bow, sea-monster, jar-and-fish, elephant, god, monkey, asura, the siddhas, gandharvas, yakshas and the rest said of men: "the classes of the many beings, told by the foremost bulls"; then the acts, qualities and the use of the dream: dreams are of many kinds and by the dream-sign the broad rites are to be applied; dreams of the best, the lowest and the middle are fitted to success; the fierce ones of cruel acts bear fruit at once, the best ones in the lasting acts; the many dreams are seen for the mantra-reciter's success, while for the failure of the mantras sleep and drowsiness are laid down; at that time the mantra that strikes down obstacles is used.
 
-Gaṇapati Śāstrī's edition, the end of the 15th chapter's dream section, pp. 152-153 (the page head «पञ्चदशः पटलविसरः | १५३» stands in the text layer after the lines of p. 152), the same place as the Derge's mmk.1:p403 ([p403]-[p404]). Read from the 2008 reprint's text layer, Roman letters as I read the OCR. "These are the marks told of dreams that show the true, described by the sages formerly, who accomplished every aim. Ram, bull, the pair, crab, lion, balance, maiden, and (the eighth, not read: the Tibetan has «སྡིག་པ»), bow, sea-monster, jar and fish, elephant, god, monkey and asura, the siddhas, gandharvas and yakshas and the rest that are proclaimed for men: the classes (rāśi) of the many beings, told by the foremost bulls (best of men). ... Therefore by the sign of the dream the wide rites are to be applied. ... [p. 153] the mantra that destroys obstructors is fitted to the time of ..." (the last line's «tāraṃ kāle» is not read).
-Machine, 2026-11-10; OCR, not read on a page image. The Sanskrit "rāśi" of the list is the word for "heap, class, zodiac sign"; the list holds the twelve zodiac names and then more, so whether the verse speaks of the zodiac or of the classes of beings is a doubt the Tibetan «ཁྱིམ» ("house") does not settle. The eighth sign's word is unread in both copies.
+Corrections to the machine reading of 2026-11-10 (OCR): the eighth word of the list, left unread, is «vṛścīś ca» on the print (the crop shows «वृश्चीश्च»), so the list has the scorpion at the eighth place (and mmk.2:p179-180c prints «vṛścika» in the same list) (that the Derge «སྡིག་པ» is the scorpion sign is the claim mmk-derge-sign-names-sdig-pa-scorpio-sbal-pa-cancer); «kumbha-mīnā gajaḥ divyaṃ vānaram asura» as printed (the OCR's order of «vānara/gaja» is right), the line «tasmāt svapna-nimittena prayojyāḥ karma-vistarāḥ» is on p. 152, as the OCR had, and the lines that follow it («vidhākāracitrāś ca manojñāḥ priyadarśanāḥ ...») are new; the OCR's «vighna-ghātana-mantraṃ tu tāraṃ kāle prakalpyate» (p. 153) is «vighnaghātanamantraṃ tu tasmiṃ kāle prakalpyate». The page 153 goes on after these lines with the six-armed and six-faced Great Wrathful king's mantra, not copied.
+Unseen: all words not in a crop were read at the small size and may differ by a syllable; the lines on p. 152 between «bahuprakārā» and «vidhipūrvaṃ» (the act, the quality and the guṇa passage) were read once.
 
-## <a id="mmk-2-p158-160"></a>mmk.2:p158-160 The Sanskrit's four chief planets and the first words of a measure of time (kṣaṇa, unmeṣa, nimeṣa, acchaṭa), at the end of its dream-and-births chapter
+## <a id="mmk-2-p158-160"></a>mmk.2:p158-160 The Sanskrit's planets by the hour of the day (dawn, noon, sunset), the swift course of the planets «dṛśyādṛśyaṃ kṣaṇānmeṣam acchaṭāṃ tvaritā gatiḥ», and the twelve «muhūrta» (pp. 158 and 160 on the page images of Śāstrī's print)
 
-*Read: machine, 2026-11-13.*
+*Read: scan, 2026-11-29 (flags only).*
 
-> > [p. 158-160, OCR] ... catvāro graha-mukhyās tu śukra-candra-guru-budhāḥ / teṣāṃ dina-siddhy-arthaṃ ... sarva-karma ... sarva-sampat-siddhi-iṣṭāḥ kathitā loka-puṅgavaiḥ // kṣaṇamātraṃ tathonmeṣa-nimeṣaṃ cāpi acchaṭam / eṣāṃ saṃkṣepato jātiḥ kathitā loka-puṅgavaiḥ / etan-mātra-pramāṇaṃ tu grahāṇāṃ loka-vindinām // udayaṃ te tathā nityaṃ patat-kālaṃ tu ... / ... dṛśyādṛśya-kṣaṇān-meṣa-pacchayaṃ(?) tvaritā gatiḥ / tataḥ kālaṃ prakalpyete ... / patat-kāla-pramāṇaṃ tu darśita-graha-buddhibhiḥ(?) // ataḥ paraṃ pravakṣyāmi niyataṃ jātakaṃ sadā /
+> [p. 158] prabhātakāle yo jātaḥ siddhis teṣu pradṛśyate /
+> madhyāhne mātariśvāpi astānte ca śucigrahāḥ //
+> śukrā somaś ca pītako budhaḥ bṛhaspatiḥ /
+> sāmarthyakāryasiddhyarthaṃ nirīkṣyante sarvajantūnām //
+> atrāntare ca ye jātā manujaḥ śubhakarmiṇaḥ /
+> teṣāṃ siddhyanty ayatnena mantrāḥ sarvārthasādhane //
+> madhyāhnāparatenaiva ravāv astamane sadā /
+> atrāntare sadā krūrā grahāḥ paśyanti dehinām //
+> ādityāṅgārakaḥ krūraḥ keturāhuśanaiścaraḥ /
+> ye ca grahamukhyās tu kampanirghātaulkinaḥ //
+> tārā ghoratamaś caiva kṛṣṇāriṣṭasamas tathā /
+> kālamārakaruḥ raudro dṛśyate tasmin kālataḥ //
+> ādityodayakāle ca budhaḥ paśyati medinīm /
+> yugamātre rathotsuke paśyate 'sau bṛhaspatiḥ //
+> śukraḥ pareṇa dhanādhyakṣaḥ paśyate 'sau yuge ravau /
+> madhyāhnād āpūryate candraḥ darśanaṃ candradehinām //
+> budhakāle bhaved rājyaṃ bṛhaspato arthabhogakṛt /
+> śukre dhananiṣpattiḥ mahārājyaṃ bhogasampadam //
+> dīrghāyuṣyaṃ tathā candre aiśvaryaṃ cāpi sāphalam /
+> madhyandine tathā bhāno madhyadṛṣṭisamoditā //
+> madhyāhne vigate nityam ādityo diśam īkṣate /
+> yugamātre hy asitā nīce keturevam udāhṛtā //
+> rāhuḥ śanaiścaraś caiva tamakālayugāntakaḥ /
+> tataḥ pareṇa dṛśyāyāṃ niṣṭhuriṣṭolkakampakaḥ //
+> ātāmre 'staṃ gate bhānau sindūrapuñjavarṇite /
+> yo 'sau grahamukhyas tu bāladārakavarṇinaḥ rūpiṇaḥ //
+> [p. 160, lines 1-14]
+> śubhāśubhakarā te 'tra mantraṃ ekavat sadā /
+> te devalokasamāśritā nu + + + + + + //
+> eteṣāṃ kvacit kiñcit pāpabuddis tu jāyate /
+> śubhāśubhaphalāsattvāj jāyante bahudhā punaḥ //
+> sa eṣāṃ darśanam ity āhur grahāṇāṃ karmabhojinām /
+> sattvānāṃ satvaram āyānti śīghragām ity asatvarāḥ //
+> dṛśyādṛśyaṃ kṣaṇānmeṣam acchaṭāṃ tvaritā gatiḥ /
+> tataḥ kālaṃ prakalpyete + + + + + + + + //
+> etatkālapramāṇaṃ tu darśitam agrabuddhibhiḥ /
+> ataḥ paraṃ pravakṣyāmi niyate jātake sadā //
+> muhūrtā dvādaśaiva kālaṃ kālaṃ yānuhetavaḥ /
+> apātraṃ caiva vakṣyante siddhihetur na vā punaḥ //
+> śakunaṃ caiva lokānāṃ dṛṣṭvādṛṣṭvā ca punaḥ punaḥ /
+> rāṣṭrabhaṅgaṃ ca durbhikṣaṃ + + + nṛpateḥ śubham //
+> kālākālaṃ tadā māryaḥ śivaṃ cakre sadā jana /
+> ketukampo 'tha nirghātam ulkaṃ caiva sadhūminam //
 
-[The four chief planets and the first words of a measure of time, in the Sanskrit's chapter that holds the dream and the births.] "The four chief planets are Venus, the Moon, Jupiter and Mercury; for the success of their day ... every act ... accomplishment of all fortunes is held, told by the best of the world. A moment (kṣaṇa), the opening (unmeṣa) and the closing of the eye (nimeṣa) and the finger-snap (acchaṭa)(?): of these, in brief, the kind has been told by the best of the world; this much is the measure of the planets for the world's knowers. Their rising ... always ... the time of setting ...; the swift course of the planets is seen and unseen in a moment, a wink; then time is reckoned ... the measure of the time of setting is shown by those whose minds are on the planets. After this I shall tell the fixed (rule) of birth."
+Printed pp. 158 and 160 of Gaṇapati Śāstrī's edition (the same Internet Archive item, leaves n163 and n165; «१५८», «१६०», running heads «मञ्जुश्रीमूलकल्पे»), read on the page images on 2026-11-29 (whole pages at about 0.57× of the leaf, line by line); p. 159 is mmk.2:p159. In our words: p. 158 says in which part of the day each planet looks on the born: the one born at dawn, at noon and at sunset («astānte») the bright planets (Venus, the Moon, the yellow one Mercury, Jupiter) are watched for success in every being's aims; those born "in between" have their mantras succeed without effort; between noon and the afternoon and at the sun's setting the cruel planets (Sun, Mars, Ketu, Rāhu, Saturn, and the shakers, thunderbolts and meteors) look on the embodied; at sunrise Mercury looks on the earth, for a «yuga» (a measure not defined on the page) Jupiter, then Venus, lord of wealth, for a «yuga» the Sun; from noon the Moon fills; Mercury's time brings kingship, Jupiter's wealth and enjoyment, Venus's riches and great rule, the Moon's long life and lordship, the Sun at midday middle sight; after midday the Sun looks on a direction; for a «yuga» the dark Ketu in the low; Rāhu and Saturn at the dark time, the end of the «yuga»; at red sunset the sun in a heap of vermilion. p. 160 ends the planets («te devalokasamāśritāḥ», two places of the print marked «+ + +», the editor's lacunae), says the planets go swiftly, that their course is «dṛśyādṛśyaṃ kṣaṇānmeṣam acchaṭāṃ tvaritā gatiḥ» ("seen and unseen in a moment, a wink, a snap, the swift course"), that "the measure of this time was shown by the best minds", then «ataḥ paraṃ pravakṣyāmi niyate jātake sadā» ("after this I shall tell, for the fixed birth, always"), and «muhūrtā dvādaśaiva» "twelve muhūrtas" (the print's words, without the muhūrta's length), the omens of the folk, ruin of the realm, famine, the comet's shaking.
 
-The Derge's counterpart is mmk.1:p438a-p438-439: the four best planets (Jupiter, Venus, the Moon and the best of the rest: ཕུར་བུ་པ་སངས་ཟླ་བ་དང་། གཟའ་ལྷག་མཆོག), then «མིག་ནི་འབྱེད་དང་འཛུམས་པ་དང་། སེ་གོལ་མྱུར་བའི་འགྲོས་འདི་ནི། འདི་དག་དུས་ཀྱི་ཚད་དག་ནི། རྒྱ་ཆེར་ཡང་ནི་བསྟན་པར་བྱ» («the opening and closing of the eye, and the swift pace of the se gol: these measures of time will also be shown at length»). The Sanskrit has the same planets and the same units, the eye's opening and closing and a word for a snap (acchaṭa, which would be the Tibetan se gol; the OCR's word is «अच्छटम्», a doubt), but then goes to the setting of the planets and to births: the chain of se gol, rtsa rgyun, chu tshod, watch, skad cig and yud tsam, the thirty yud tsam, the half-month and the years are not here. The page's own end is the colophon of the 15th «paṭalavisara» (OCR: «pañcadaśaḥ paṭalavisaraḥ»), so the Sanskrit puts this together with the dream and the births of one chapter, where the Derge divides them between its ch. 15 (the dream, mmk.1:p396-405) and ch. 18 (the births p430-432 and these lines p438).
-
-Machine, 2026-11-13: the Roman letters are my reading of the Devanagari OCR of another scan of the same edition, the Trivandrum Sanskrit Series 70 (Gaṇapati Śāstrī, part 1, 1920; Internet Archive TSS070AryamanjusrimulakalpaPart1TGSastri1920_201809, its text layer); the OCR is much garbled and the printed page numbers are inferred from the page marks «157», «158» before the lines, so the page is a doubt; not read on a page image.
+Corrections to the machine reading of 2026-11-13 (OCR): the Sanskrit here does not hold only "the four chief planets and a measure of time" on one page: the lines on the planets by the hour (p. 158, which the OCR passage had as «catvāro graha-mukhyās» etc.) are about the hours of the day, and the four named «śukra-candra-guru-budhāḥ» lines are on p. 159 (mmk.2:p159); the OCR's «dṛśyādṛśya-kṣaṇān-meṣa-pacchayaṃ(?)» is «dṛśyādṛśyaṃ kṣaṇānmeṣam acchaṭāṃ», the OCR's «patat-kāla-pramāṇaṃ tu darśita-graha-buddhibhiḥ(?)» is «etatkālapramāṇaṃ tu darśitam agrabuddhibhiḥ» and «tataḥ kālaṃ prakalpyete ...» ends in the editor's «+ + +»; and the line «muhūrtā dvādaśaiva ...» of p. 160, with a unit of the day, was not in the passage: the earlier note (PLAN.md dead ends of 2026-11-10 that pp. 174-225 hold no muhūrta) concerned later pages; this one is on p. 160, in the same chapter.
+Unseen: the words «mātariśvā» (p. 158 line 2), «rathotsuke», «sāphalam», «asitā nīce», «aiśvaryaṃ cāpi», «ātāmre», «kālamārakaruḥ» and «yānuhetavaḥ» as I read them at the small size; p. 160's lines 15-24 (the characters of beings and the end of the page) are not copied or read in detail.
 
 ## <a id="mmk-2-p159"></a>mmk.2:p159 The Sanskrit's kṣaṇa, unmeṣa, nimeṣa, acchaṭa on the page image of Śāstrī's print (q1170)
 
@@ -698,3 +866,63 @@ Read by RD378 (2026-11-10): Derge etext VE4CZ5369_I1KG9214 pp. 435-439 whole (pa
 - The Sanskrit pp. 179-181 (Gaṇapati Śāstrī, part 1, OCR of in.ernet.dli.2015.345315): no unit of time; the edition's pp. 174-225 searched for «ghaṭi», «nāḍi», «muhūrta», «nimeṣa», «truṭi», «lava», «kalā», «kāṣṭhā», «triṃśat», «yāma», «ardharātra»: only the watch words on pp. 175-176 and 199, none for the measure; the scan leaves were not opened.
 - Web searches, 2026-11-10 (search engine, English Wikipedia pages on Hindu units of time and Muhurta): the Indian units found only second-hand; no primary text of the Atharvaṇa jyotiṣa's muhūrta names, so no match of the twelve Tibetan names could be made.
 - The scan of p. 438 could not be read: red print too faint at the served size and Yigdzin-1 returned nothing; p. 438's etext is therefore not checked against the page.
+
+## <a id="mmk-2-p179-180c"></a>mmk.2:p179-180c The Sanskrit of the end of the 18th chapter on the page images of Śāstrī's print: the planets and rāśis, the work above the time, the printed list of the twelve signs, and the chapter's colophon
+
+*Read: scan, 2026-11-29 (flags only).*
+
+> [p. 179] etat śanaiścarakṣetraṃ dvitīyaṃ kathitaṃ purā /
+> rājyam akaranirdiṣṭā sarvānarthanivārakaḥ //
+> tatrastho yadi karmāṇi ārabheta vicakṣaṇa /
+> siddhyaty alpayatnān mantrajñas tasmiṃ kāle prayojitā //
+> rājyaḥ kumbhanirdiṣṭā proktā munibhiḥ purā /
+> ubhau bhadrapadau prakhyau revatī ca yaśasvinī //
+> aṅgahīnā tathā pūrvā śubhendragrahacihnitāḥ /
+> praśastāḥ śobhanāḥ sarve tat kṣetraṃ gurave + dā //
+> mīnarāśisamāsena kathitaṃ lokacihnitaiḥ /
+> grahaḥ pradhāna sarvatra tiryaṅ muktā sarvakarmasu //
+> saptaite kathitā hy agramānuṣāṇāṃ gaṇāgame /
+> anantā grahamukhyās tu anantā grahakutsitāḥ //
+> madhyasthā kathitā hy ete mānuṣāṇāṃ hitāhitā / iti /
+> teṣāṃ sattvaprayogeṣu nirdiṣṭā mantrajāpinām //
+> sattvāsattvaṃ tathā kālaṃ niyamaṃ caiva kīrtitam /
+> nāgraho dharmasaṃyuktaṃ na karmo grahacihnitam //
+> saṃyogagrahanakṣatro mantrasiddhim udāhṛtā /
+> na siddhiḥ kālam iti jñeyā nāsiddhiḥ kālam ucyate //
+> siddhyasiddhāv ubhāv etau saṅgākālataḥ kramā /
+> viparītaratā dharmā na dharmā dharmacāriṇaḥ //
+> dharmakarmasamāyogā saṃyuktaḥ sādhayiṣyati /
+> na daivāt karmamuktas tu siddhir na siddhir daivasambhavā //
+> tatkarmaś ca siddhiś ca daivam eva niyojayet /
+> na daivāt karmamuktas tu daivaṃ karmam itaḥ param //
+> karmakaṃ tu mataḥ proktaṃ vidhinirdiṣṭahetunā /
+> grahā karmamuktās tu nakṣatrāś ca supūjitāḥ //
+> [p. 180] tasmāt karma samaṃ teṣāṃ karmārthaṃ siddhir iṣyate /
+> kathitā gaṇanā hy ete karma eva sadaivatam //
+> na grahā rāśayo yoniḥ nakṣatāś ca supūjitāḥ /
+> karma eṣa sadā vindyād vidhimuktā samoditā //
+> phalodbhavaṃ ca sadā karma yuktir mantreṣu bhāṣitā /
+> tasmād yuktitaḥ karma na graho nāpi rāśyajā //
+> nakṣatrāṇāṃ tithīnāṃ ca gatiyoni samāsataḥ /
+> kālapramāṇaniyamaś ca na paraṃ karmayoḥ sadā //
+> tasmāt tantravit saiva dharma eva niyojayet /
+> anantagrahāṇāṃ loke rāśayo vividhā pare //
+> tithayo gaṇitā saṅkhye kṣetraiś caiva niyoktṛbhiḥ /
+> tasmāt saṃkṣepato vakṣye kathyamānaṃ nibodhatām //
+> meṣo vṛṣo mithunaś ca karkaṭaś ca suyojitaḥ /
+> siṃhakanyatulaṃ caiva vṛścikadhanvinau parau //
+> makaraḥ kumbha iti jñeyau mīnavānarayo 'pare /
+> mānuṣo devarāśiś ca aparo garuḍāparau //
+> yakṣarākṣasarāśyo tiryakpretaśubhau pare /
+> narakā rāśinirdiṣṭā anantā gatiyonijā //
+> nirdiṣṭā rāśayaḥ sarve nānādhātusamudbhavāḥ /
+> asaṅkhyeyā munibhiḥ proktā rāśayo bahudhā pare //
+> teṣāṃ gaticihnāni sattvayonisamāśrayam /
+> kathitaṃ kathayiṣye 'ha anantāṃ nakṣatrāṃ grahām //
+> kṣetrā ca bahudhā proktā nānāgrahaniṣevitā / iti /
+> bodhisattvapiṭakāvataṃsakān mahāyānavaipulyasūtrād āryamañjuśriyamūlakalpāt ṣoḍaśapaṭalavisarād dvitīyo grahanakṣatralakṣaṇakṣetrajyotiṣajñānaparivarta-paṭalavisaraḥ /
+
+Printed pp. 179-180 of Gaṇapati Śāstrī's edition (Internet Archive TSS070AryamanjusrimulakalpaPart1TGSastri1920_201809, leaves n184 and n185; «१७९» with the running head «अष्टादशः पटलविसरः», «१८०» with «मञ्जुश्रीमूलकल्पे»), read on the page images on 2026-11-29 (whole pages, line by line, at about 0.57× of the 2480 px leaf; no word at 3×). Roman letters are my reading of the Devanagari, in the print's spelling. In our words: p. 179 ends the planet-field passage (the second field, Saturn's, the realm of the Capricorn and Aquarius signs, in which a rite begun by a wise mantra-knower succeeds with little effort; the two Bhadrapada and Revatī asterisms; the Pisces sign; seven great planets and endless lesser ones), then the doctrine that success lies in the act and not in the planet or the time: «na siddhiḥ kālam iti jñeyā nāsiddhiḥ kālam ucyate» ("success is not to be known as the time, nor is failure called the time"), "not from fate, without the act, is success; success is not born of fate", planets and asterisms honoured only as the act's aids; p. 180 repeats that the planets, the signs and the lunar mansions («nakṣatra»), the paths of the days («tithi») and the measure of time are not above the act, then lists the signs: ram, bull, twins, crab, lion, maiden, balance, scorpion (printed «vṛścika») and bow, sea-monster, jar, fish, monkey, human, god-sign, Garuḍa, yaksha-and-rakshasa, animal, hungry ghost, hells; the chapter's colophon names it the second chapter of the planets, asterisms and fields, "the knowledge of the stars", of the 16th «paṭalavisara», "from the Great-Vehicle Vaipulya sūtra, the Āryamañjuśrīmūlakalpa".
+
+Corrections to the machine reading of 2026-11-10 (OCR) in mmk.2:p179-181 and mmk.2:p180: the OCR's «tasmāt karma samaṃ teṣāṃ» line and «nakṣatrāṇāṃ tithīnāṃ ca gatir yāni samāsataḥ / kāla-parimāṇa-niyamaś ca na paraṃ karmayoḥ sadā» are on p. 180 as printed above («gatiyoni», «kālapramāṇaniyamaś»); the print has «kālapramāṇa», "measure of time", in a line that says the measure of time is no more than the act's own, i.e. no unit of the day is given; the list of the twelve signs on p. 180 has «vṛścikadhanvinau» printed at the eighth and ninth places, which also settles the eighth sign of mmk.2:p152-153 (there «vṛścīś ca»); the chapter's colophon reads «grahanakṣatralakṣaṇakṣetrajyotiṣajñānaparivartapaṭalavisaraḥ», not the OCR's «mahānakṣatra-lakṣaṇa-nakṣatra-jyotiṣa-jñāna»; the OCR's «svāsaṃ tathā kālaṃ» is «sattvāsattvaṃ tathā kālaṃ». Not looked at: p. 181 (the opening of the 19th chapter) stays at the machine reading in mmk.2:p179-181; p. 179's line «tat kṣetraṃ gurave + dā» has the editor's «+».
+Unseen: the words «rājyam akaranirdiṣṭā», «aṅgahīnā tathā pūrvā», «saṅgākālataḥ kramā», «tatkarmaś ca», «karmakaṃ» and «anantāṃ nakṣatrāṃ grahām» were read once at the small size and may differ by a syllable.
