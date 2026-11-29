@@ -3,7 +3,7 @@ kind: claim
 type: note
 terms: []
 cites: ['kho:p73-74', 'kho:p59-62', 'kho:p49', 'kho:p141-144', 'adb:p307-309', 'adb:p513-515',
-  'neg:p17-19', 'neg:p35', 'yyt:p28-29']
+  'neg:p17-19', 'neg:p24-25', 'yyt:p28-29']
 feeds: [block-73]
 open: []
 ---
@@ -19,6 +19,6 @@ The dream texts of RD263 and RD265 never tie the fruit of a dream, or the dream 
 
 For dreams the same compilation, the *Adbhutasāgara*, which collects all omens and gives the lunar day and the nakṣatra of a *nirghāta*, has only the watch of the night and the hour of dawn or of the cows' release (adb:p513-515).
 
-The one place where the lunar day, the nakṣatra and the weekday meet a dream is the *Yogayātrā*, 2.23–24 (yyt:p28-29): the king, on the morning of the march, hears the *tithi*, the *nakṣatra* and the weekday of the day read, and the hearing destroys his bad dreams, among its other fruits. The verse does not date a dream; Negelein's gloss (neg:p35) reads it as the astrologer fixing the date, star and weekday of the dream, which the verse does not say.
+The one place where the lunar day, the nakṣatra and the weekday meet a dream is the *Yogayātrā*, 2.23–24 (yyt:p28-29): the king, on the morning of the march, hears the *tithi*, the *nakṣatra* and the weekday of the day read, and the hearing destroys his bad dreams, among its other fruits. The verse does not date a dream; Negelein's gloss (neg:p24-25) reads it as the astrologer fixing the date, star and weekday of the dream, which the verse does not say.
 
 Not found in any text read: a dream whose fruit depends on the lunar day, the weekday, the nakṣatra or the month on which it was seen. Wayman's report that the *Aṅgavijjā* asks "the part of the phase" (RD263) is answered at [angavijja-dream-time-fortnight-season](angavijja-dream-time-fortnight-season.md): the *Aṅgavijjā* asks the fortnight and the season of the dream as facts to find out.

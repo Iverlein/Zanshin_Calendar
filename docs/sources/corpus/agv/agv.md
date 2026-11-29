@@ -11,23 +11,22 @@ Read by RD269 (2026-11-09): the time lists of ch. 41 (p. 185) and ch. 42 (pp. 19
 
 ## <a id="agv-p120-121"></a>agv:p120-121 Chapter 42, the end: the time at which the dream was seen, by night and day, the fortnights and the seasons
 
-*Read: machine, 2026-11-09.*
+*Read: scan, 2026-11-29 (the same page as agv:p190-191, read on the images by RD269 and RD312; this passage's text replaced by the page's own, the OCR's dots filled, the page-number misreading corrected).*
 
-> तत्थ काले पुव्वाधारिते कंसि काले दिट्ठो सुविणो ? त्ति ।
-> तत्थ कण्हेसु रत्तिं सुविणो दिट्ठो त्ति [बूया] ।
-> सुक्केसु सव्वपभागतेसु य दिवा दिट्ठो सुविणो त्ति बूया ।
-> कण्हेसु आदिमूलेसु पदोसे सुविणो दिट्ठो त्ति [बूया] ।
-> … गाढेसु अद्धरत्तकालं दिट्ठो त्ति …
-> … सुक्के अंतेसु अवरण्हकाले दिट्ठो सुविणो त्ति बूया ।
-> … एवं पक्खोपलद्धीहिं सुक्कपक्ख-कण्हपक्खा उवलद्धव्वा भवंति जधा पुव्वमुद्दिट्ठं ।
-> उलुउपलद्धीहिं उदू उवलद्धव्वा छप्पि भवंति जधा पुव्वमुद्दिट्ठं ।
+> तत्थ काले पुव्वाधारिते कंसि काले दिट्ठो सुविणो ? त्ति । तत्थ कण्हेसु रत्तिं सुविणो दिट्ठो त्ति ।
+> सुक्केसु सव्वप्पभागते य दिवा दिट्ठो सुविणो त्ति बूया । कण्हेसु आदिमूलेसु पदोसे सुविणो दिट्ठो त्ति ।
+> क[ण्हेसु] मज्झिमविगाढेसु अद्धरत्तकालं दिट्ठो त्ति । कण्हेसु अंतेसु पच्चूसे सुविणो दिट्ठो ।
+> सुक्केसु आदिमूलेसु पुव्वण्हे सुविणो दिट्ठो त्ति बूया । मज्झविगाढेसु सुक्के मज्झण्हे दिट्ठो सुविणो त्ति ।
+> सुक्केसु अंतेसु अवरण्हकाले दिट्ठो सुविणो त्ति बूया ।
+> एवं पक्खोपलद्धीहिं सुक्कपक्ख-कण्हपक्खा उवलद्धव्वा भवंति जधा पुव्वमुद्दिट्ठं ।
+> उतुउपलद्धीहिं उदू उपलद्धव्वा छप्पि भवंति जधा पुव्वमुवदिट्ठं ।
 
-Aṅgavijjā ch. 42, Suviṇajjhāya, the end (Puṇyavijaya's edition, 1957, about pp. 120–121). The Prakrit is normalised from the two OCR text layers of the Internet Archive (ids xuqq_angavijja… and dli.ernet.424497), which agree on the sentences marked complete and differ in the lines before them; the dots mark lines too garbled in both to give; brackets a supplied word.
+Aṅgavijjā ch. 42, Suviṇajjhāya, the end (Puṇyavijaya's edition, 1957, about pp. 120–121). The Prakrit above is the page's own (xpwp item, images n305–n306), as agv:p190-191 has it; the earlier version was normalised from two OCR layers and had the lines for the early morning, midday and midnight garbled (marked by dots); brackets a supplied word.
 
 The chapter's method: the diviner reads a dream from the contacts (āmāsa) the enquirer makes with his body or with things at hand, each kind of contact giving one kind of fact (the place of the dream, its direction, whether past, future or present, the person seen, the thing seen). The last item is the time: "In what time was the dream seen?"
 
 - Dark things (kaṇha) touched: it was seen at night; bright (sukka) things and those of every kind of brightness: by day.
-- Dark things at the beginning and the root: in the evening (padosa); the deep or thick (gāḍha) ones: at midnight (addharatta-kāla); bright things at the ends: in the afternoon (avaraṇha-kāla); the lines between, for the early morning and midday, are garbled in both layers but are of the same pattern (dark or bright by beginning, middle, end).
+- Dark things at the beginning and the root: in the evening (padosa); the deep or thick (gāḍha) ones: at midnight (addharatta-kāla); bright things at the ends: in the afternoon (avaraṇha-kāla); the lines between give the same pattern (dark or bright by beginning, middle, end): the break of day (paccūsa) for dark ends, the forenoon (puvvaṇha) and midday (majjhaṇha) for the bright beginning and middle (agv:p190-191).
 - Last: the bright and dark fortnights (sukka-pakkha, kaṇha-pakkha) are to be found by the indications of the fortnight, "as said before"; the six seasons (udu, "as said before") by the indications of the seasons. So, with all the senses, the dream is to be followed out in each of its facts.
 
 What the chapter asks is when the dream was seen, not when its fruit comes; no span of time to the fruit is given in it.
@@ -109,19 +108,23 @@ The notes of this page on the list are three: 10 on "savva-ppabhāga" (Haṃ, Ta
 
 ## <a id="agv-p191-193"></a>agv:p191-193 Aṅgavijjā chs. 43–44, travel and its length: counts by fortnights, days, months, years; no dream
 
-*Read: machine, 2026-11-09 (RD265).*
+*Read: scan, 2026-11-29, pp. 191–193 (xpwp item, images n306–n308, the whole leaves at about 1600 px wide; the lines quoted below word by word against the print; the apparatus under the page not read; flags only for the rest of the three pages, which the summary below does not use).*
 
-> तत्थ पुरत्थिमायं दिसायं अव्वत्तसद्द-रूवे वा अद्धमासे वा पवासं गमिस्ससि त्ति बूया ।
-> दक्खिणायं दिसायं ... पक्खगणणायं पवासं गमिस्ससि त्ति बूया ... दिवसगणणाय ...
-> पच्छिमायं दिसायं ... वस्सगणणाय ... मासगणणाय ... एएसु चेव एकवीसाय मासाणं पवासं गमिस्ससि त्ति बूया ।
+> p. 191 l. 1–6, the end of ch. 42, and the colophon: ... सुविणे सव्वत्ताणुगंतव्वं भवति ॥ ॥ इति खलु भो ! महापुरिसदिण्णाय अंगविज्जाय सुविणो णामज्झायो बायालीसतिमो सम्मत्तो ॥ ४२ ॥ छ ॥
+>
+> p. 192 l. 12–16, the end of ch. 43: एवं सव्वदिसाओ आधारयितुं उवलद्धव्वाओ भवंति । जधाकालकालोपलद्धीहिं आधारयितुं कालो पवासे विण्णेयो भवति । जधा लाभा-ऽलाभे जीवित-मरणे सुह-दुक्खे सुकाल-दुक्काल-भया-ऽभयादी य भावा आमास-सद्द-रूव-रस-गंध-फासउवलद्धीहिं आधारयितुं जहुत्ताहि उवलद्धीहिं पवासे सव्वे उवलद्धव्वा भवंति ॥ ॥ इति खलु भो ! महापुरिसदिण्णाय अंगविज्जाय पवासो णामज्झायो तेयालीसइमो सम्मत्तो ॥ ४३ ॥ छ ॥
+>
+> p. 192 l. 18–26, ch. 44: [चउयालीसइमो पवासद्धकालज्झाओ] ... तत्थ पुरत्थिमायं दिसायं अव्वत्तसद्द-रूवे वा अद्धमासे वा पवासं गमिस्ससि त्ति बूया । दक्खिणायं दिसायं अव्वत्ते वा सद्दे वा रूवे वा पक्खगणणायं पवासं गमिस्ससि त्ति बूया । अव्वत्तेसु सद्द-रूवेसु दिवसगणणाय पवासं गमिस्ससि त्ति बूया । पच्छिमायं दिसायं अव्वत्तेसु सद्द-रूवपाउब्भावेसु वस्सगणणाय पवासं गमिस्ससि त्ति [बूया] । अव्वत्तेसु सद्द-रूवपादुब्भावेसुं मासगणणाय पवासं गमिस्ससि त्ति बूया । वायं (उत्तरायं) दिसायं अव्वत्तसद्द-रूवपादुब्भावे वस्सगणणाय पवासं गमिस्ससि त्ति बूया । अव्वत्तेसु सद्द-रूवपादुब्भावेसुं मासगणणाय पवासं गमिस्ससि त्ति बूया । एएसु चेव एक्कवीसाय मासाणं पवासं गमिस्ससि त्ति बूया ।
+>
+> p. 193 l. 6–8, the colophon of ch. 44: ॥ इति खलु भो ! महापुरिसदिण्णाय अंगविज्जाय पवासज्झायस्स वि अद्धाकालं णामज्झायो चउयालीसतिमो सम्मत्तो ॥ ४४ ॥ छ ॥
 
-*Aṅgavijjā* ch. 43 (*Pavāsajjhāya*, travel abroad, pp. 191–192) and ch. 44 (*Pavāsaddhākāla*, the length of the journey, pp. 192–193), read in the same layers. Neither is on dreams.
+*Aṅgavijjā* ch. 43 (*Pavāsajjhāya*, travel abroad, pp. 191–192) and ch. 44 (*Pavāsaddhākāla*, the length of the journey, pp. 192–193), read in the same layers. Neither is on dreams (the only word for a dream in pp. 191–193 is ch. 42's colophon on p. 191).
 
 Ch. 43 asks whether the enquirer will go abroad; the signs (the touches of the feet, shoes, umbrella, vehicle) say yes or no, and near the end it says that the time of the journey is to be found "by the indications of time as said before" (*jadhā kālakālopaladdhīhiṃ*, the rules of ch. 59). Ch. 44 turns the direction of the contact into a unit of counting, in our words: in the east the journey is of half a month; in the south it is counted by fortnights, then by days; in the west and in the north by years, then by months ("these same, twenty-one months"); then the distance (a *gāuya*, half a *yojana*), the place (the king's realm, a country, a town, a camp, a village) and the purpose (his own affairs, another's, a friend's).
 
 The units are the day, the fortnight, the month and the year, never a *tithi* or a weekday; the season and the fortnight are used as counts. The time to the fruit of a dream is not given anywhere in chs. 43–44.
 
-Doubt: OCR of three layers; the Prakrit is quoted in part, the dots mark what is left out.
+Corrections by the scan to the machine reading: ch. 43's end gives the time of the journey "by the indications of time as said before" together with the facts of gain and loss, life and death, happiness and pain, good and bad times, fear and safety, all found by the same six kinds of contact (touch, sound, sight, taste, smell, feel); in ch. 44 the north is printed "vāyaṃ (uttarāyaṃ)", the editor's gloss in brackets; the twenty-one months close the west and north lines ("in these same, twenty-one months"). Ch. 45 (*Pavesajjhāya*, entering) begins on p. 193 line 8 and is not read. Doubt: the foot-notes of pp. 191–193 (17 + 16 + 12 variants) were not read, so a variant of a quoted word is not excluded; the Prakrit is quoted in part.
 
 ## <a id="agv-p210"></a>agv:p210 Aṅgavijjā ch. 53, p. 210: the time list of a portent, the bright beginning in the forenoon
 

@@ -20,7 +20,7 @@ text's order, each under its id, with its `*Read:*` line.
 
 In our words: on the morning of the march, after the cleaning of the teeth, the king bows to the gods and his teachers, gives a cow with her calf to a brahman, looks at his face in clarified butter or in a mirror, and first hears the *nakṣatra* and the *tithi* read; having heard the *tithi*, the *nakṣatra* and the weekday of the planet (*graha-vāsara*, so the three parts of the almanac with the day-lord) he gains right, wealth and fame, happiness, health, long life, victory, sons, the destruction of bad dreams (*duḥsvapna-ghāta*) and the love of the world. Dvivedi's commentator says the five limbs of the almanac are meant and that the hearing is the king's.
 
-So the verse makes the reading of the *tithi*, nakṣatra and weekday itself a cause of the end of bad dreams; it does not name the day of a dream or let the *tithi* of a dream decide its fruit. Negelein's gloss (neg:p35), that the astrologer fixes the date, star and weekday "of the dreams", is not what the verse says. The other mentions of dreams in the work are those recorded at yyt:p188.
+So the verse makes the reading of the *tithi*, nakṣatra and weekday itself a cause of the end of bad dreams; it does not name the day of a dream or let the *tithi* of a dream decide its fruit. Negelein's gloss (neg:p24-25), that the astrologer fixes the date, star and weekday "of the dreams", is not what the verse says. The other mentions of dreams in the work are those recorded at yyt:p188.
 
 ## <a id="yyt-p188"></a>yyt:p188 Ch. 13, the closing verse: the omens of departure hold in dreams
 

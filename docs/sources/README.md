@@ -616,7 +616,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/indian-dream-series-earliest-witness-and-dates.md](claims/indian-dream-series-earliest-witness-and-dates.md) | claim, note | The earliest text with the Svapnohana's series: the dates as far as published (RD272) | cites skd:p470-471, neg:p14-16, adb:p513-515, bya:p41-46, svo:p268, svo:p271; feeds block-73 |
 | [claims/indian-dream-spans-by-watch-nine-texts.md](claims/indian-dream-spans-by-watch-nine-texts.md) | claim, table | The time of a dream's fruit by the watch of the night in the Indian texts: the Svapnohana's series is the Brahmavaivartapurāṇa's (RD265) | cites apv:p445, kps:p232-236, kpd:p184-189, bya:p41-46, mtp:p453-455, agp:p280-281, bvp:p662-665, neg:p14-16, adb:p513-515, svo:p268; feeds block-73 |
 | [claims/indian-dream-time-atharva-kalaprakasika.md](claims/indian-dream-time-atharva-kalaprakasika.md) | claim, conflict | The time of a dream's fruit by the watches of the night: the Atharva-Veda appendix 68 (eight months), the Kālaprakāśikā (six months) and the Svapnohana (RD263) | cites apv:p445, kps:p232-236, kpd:p184-189, bvp:p662-665, svo:p268; feeds block-73 |
-| [claims/indian-omens-tied-to-lunar-day-nakshatra-season.md](claims/indian-omens-tied-to-lunar-day-nakshatra-season.md) | claim, note | Other Indian omens are tied to the lunar day, the nakṣatra and the season; dreams are not (RD265) | cites kho:p73-74, kho:p59-62, kho:p49, kho:p141-144, adb:p307-309, adb:p513-515, neg:p17-19, neg:p35, yyt:p28-29; feeds block-73 |
+| [claims/indian-omens-tied-to-lunar-day-nakshatra-season.md](claims/indian-omens-tied-to-lunar-day-nakshatra-season.md) | claim, note | Other Indian omens are tied to the lunar day, the nakṣatra and the season; dreams are not (RD265) | cites kho:p73-74, kho:p59-62, kho:p49, kho:p141-144, adb:p307-309, adb:p513-515, neg:p17-19, neg:p24-25, yyt:p28-29; feeds block-73 |
 | [claims/jigme-lingpa-passing-offering-on-the-3rd-of-month-9.md](claims/jigme-lingpa-passing-offering-on-the-3rd-of-month-9.md) | claim, note | 'Jigs med gling pa's passing offering is kept on the 3rd of the ninth month | cites tbn:p1, tbc:p1, har:p1; feeds SPEC, §5.7, T6.4, block-90 |
 | [claims/kalacakra-vimalaprabha-eight-watches-four-midnight-to-noon-four-noon-to-midnight.md](claims/kalacakra-vimalaprabha-eight-watches-four-midnight-to-noon-four-noon-to-midnight.md) | claim, note | The Kalacakra Vimalaprabha divides its eight watches at midnight and noon, the shape of the Cakrasamvara commentary's clause; no text names the start of the water-hours (q1149) | cites svo:i538, svo:i525; feeds S2 |
 | [claims/kalaprakasika-xlii-67-fourth-span-is-a-month.md](claims/kalaprakasika-xlii-67-fourth-span-is-a-month.md) | claim, note | The Kālaprakāśikā's Sanskrit has a month for the fourth watch and twelve days at dawn: no half-month (RD291) | cites kpd:p184-189; feeds block-73 |
@@ -1596,9 +1596,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/zg-nyer-tham-is-twenty.md](claims/zg-nyer-tham-is-twenty.md) | claim, note | ZG's «ཉེར་ཐམ» is twenty: each of the meadow's three years is 120 | cites zg:p300-301, dz:i050, wb.2:p22, lt:p27-29; feeds block-31 |
 | [claims/zhe-chen-rgyal-tshab-monthly-round.md](claims/zhe-chen-rgyal-tshab-monthly-round.md) | claim, list | Zhe chen rgyal tshab's monthly round: the 29th's fulfilment, the guru on the 10th, yidam or dākinī on the 25th, offerings on the 15th, 30th and 8th | cites zgt.13:p441; feeds SPEC §5.8 |
 | [claims/zlos-shig-is-tell-back.md](claims/zlos-shig-is-tell-back.md) | claim, definition | «རྨི་ལམ་ཟློས་ཤིག» is «tell the dream back»: ཟློས is the imperative of ཟློ་བ, to repeat, recite, make known (RD395, q1103) | cites svo:p446b, svo:p446-447; feeds S1 |
-| [corpus/adb/adb.md](corpus/adb/adb.md) | corpus | ADB | 2 passages: 1 scan, 1 machine |
+| [corpus/adb/adb.md](corpus/adb/adb.md) | corpus | ADB | 2 passages: 2 scan |
 | [corpus/agp/agp.md](corpus/agp/agp.md) | corpus | AGP | 2 passages: 2 scan |
-| [corpus/agv/agv.md](corpus/agv/agv.md) | corpus | AGV | 8 passages: 6 scan, 2 machine |
+| [corpus/agv/agv.md](corpus/agv/agv.md) | corpus | AGV | 8 passages: 8 scan |
 | [corpus/ahd/ahd.md](corpus/ahd/ahd.md) | corpus | AHD | 1 passages: 1 etext |
 | [corpus/ahr/ahr.md](corpus/ahr/ahr.md) | corpus | AHR | 1 passages: 1 scan |
 | [corpus/ahs/ahs.md](corpus/ahs/ahs.md) | corpus | AHS | 1 passages: 1 scan |
@@ -1712,7 +1712,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/mtl/mtl.md](corpus/mtl/mtl.md) | corpus | MTL | 2 passages: 2 etext |
 | [corpus/mtp/mtp.md](corpus/mtp/mtp.md) | corpus | MTP | 1 passages: 1 scan |
 | [corpus/nbv/nbv.md](corpus/nbv/nbv.md) | corpus | NBV | 2 passages: 2 etext |
-| [corpus/neg/neg.md](corpus/neg/neg.md) | corpus | NEG | 6 passages: 3 scan, 3 machine |
+| [corpus/neg/neg.md](corpus/neg/neg.md) | corpus | NEG | 6 passages: 6 scan |
 | [corpus/ngm/ngm.md](corpus/ngm/ngm.md) | corpus | NGM | 2 passages: 2 etext |
 | [corpus/nip/nip.md](corpus/nip/nip.md) | corpus | NIP | 2 passages: 2 etext |
 | [corpus/nkc/nkc.md](corpus/nkc/nkc.md) | corpus | NKC | 1 passages: 1 etext |
