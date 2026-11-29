@@ -2498,3 +2498,6 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - Zhol print (WBZ I1KG1710) imgs. 649 and 651 fetched with `bdrc.py scans` (the zhol-map.tsv `locate.py zhol` needs is not in a fresh worktree: it is gitignored; fetch by image number from the notes). Yigdzin-1 and MITRA ran on both pages through `schedule.py slot` (about 3 min). The la verse is on img. 649 in line 4 (after the ༈ at the end of the ཕོ་སྐོར་མོ་སྐོར verse), not line 5; p. 17 l. 26 is in line 1 of img. 651 at about 0.49 of its width (Yigdzin-1's character offset over the line length found it at once).
 - Result: the Zhol's first line is «ཕོ་མོ་ནི་ཁ་ཅིག་འཁྱམས་མ་འཁྱམས» (q1402 answered); p. 17, l. 26 «འུར» not settled by eye at 8x (box too small), MITRA reads ལེའུ་བཞོགས there.
 - Dead end: 12x bicubic crops of one syllable turn to blur; 6x of the whole clause reads better.
+
+- **WB p. 267's «རྒྱ་རྨོག» against «རྒྱ་ཟློག», 2026-11-29 (count over the 1996 etexts):**
+  - Over the typed 1996 etexts (vol. 1 I1KG12906, vol. 2 I1KG12907), with an optional tsheg and line break between syllables: «རྒྱ་རྨོག» 1 hit (vol. 2), «རྨོག་ཞོལ» 2 (vol. 2), and no hit for «རྒྱ་ཟློག», «རྒྱ་རློག» or «ཟློག་ཞོལ» in either volume. The count supports «རྨོག», the reading RD170 took for p. 267 line 3 and RD170a found on p. 268 line 17; the blotted stack of p. 267 itself is still not read.
