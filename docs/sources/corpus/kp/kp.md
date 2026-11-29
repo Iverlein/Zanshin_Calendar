@@ -552,6 +552,36 @@ Layout, as seen on every page: each panel is one block of ruled cells round a sq
 
 What the tiles settle: the tiger frame names «ཐེ་སེ་གྲུམ་བུ» (Te-se Grum-bu); the snake panel's right-hand wide column has «རྩང་རྩང་མགོ་ནུབ། ཁ་བྱང་།» and «ཆུ་ཚགས། སྦྲ་ལྷ།» as the machine gave them; the sheep panel's right column has «བསྟན་མ། ཚེ་དབང་། ཧལ་ཁྱི།» and the bottom left cell «རྔ་ཟོར། པི་ལིང་། ཆུ་ཚགས།». No «ཀ་པ» (Ga-pa) was seen in the snake cells read, and no «གྲུམ་བུ» in the snake or the sheep cells read (the cells that stay unread are named above).
 
+## <a id="kp-i94c"></a>kp:i94c the month panels, scan label 96: ring and frame words by cell (scan, flags only)
+
+*Read: scan, 2026-11-29.*
+
+> Label 96 (pool img. 94), left panel, the monkey month. The ring of twelve cells round the figure, as drawn: top row, left to right: ནམ། སྦོ(?)། མཇེ། རྐུབ། · right column, top to bottom: མཇུག(?)། འཕོངས། · bottom row, left to right: སྣེ(?) [first cell]; སྒྲུབ(?) [second cell, the shape of «བྲུག»]; a corner cell of two lines, the first line «…མཆེ», the second not resolved · left column, bottom to top: a corner cell of two lines «…མཆེ / …», then མགོ་ལྟོ(?) / འཕྱེ་མགོ(?) (two lines), then ཁ.
+> Outer frame, the right column, second cell (three lines, first line read at 2.2x): འབྲུག་ལྷ། ཐེ་སེ་གྲུམ་བུས། (then two lines not resolved; the machine has «རྒྱལ་བཅིུག། ཐབ་སེར། རྒྱལ་མོ»).
+> Label 96 (pool img. 94), right panel, the bird month. The same ring turned: top row: ཁ། ནམ། སྦོ(?)། མཇེ། · right column: རྐུབ། མཇུག། · bottom row, right to left: a corner cell «འཕོངས་མཆེ / གཡས»(?), བེ་སྣེ(?), སྒྲུབ(?), a corner cell «…མཆེ / བཤུལ»(?) · left column, bottom to top: གཟིག། མགོ… / འཕྱེ་མགོ (two lines).
+
+The ring of twelve cells round the central figure is the same cycle in every panel, turned by the place of the figure: the words (head, mouth, tail, rump and the like, with the corner cells that end «mche» "tusk/fang" and «g.yas» right, «g.yon» left or «bshul») are single words per cell. The monkey panel's right-hand frame cell names Ga-pa (འབྲུག་ལྷ) and Thé-se Grum-bu together in its first line. No compass word was found in the ring cells themselves; where the machine list (kp:i91-96b) has «མགོ་ཤར», «ཁ་ལྷོ» they stand in the outer frame cells, which were not all re-read. Cells marked (?) are in doubt on the scan: the scan is a small 678-pixel-high print and the hand is loose.
+
+## <a id="kp-i95c"></a>kp:i95c the month panels, scan label 97: ring and frame words by cell (scan, flags only)
+
+*Read: scan, 2026-11-29.*
+
+> Label 97 (pool img. 95), left panel, the dog month. Ring: top-left corner cell «…མཆེ / བཤུལ»(?), then top row ཁ། ནམ། སྦོ(?) · right column: མཇེ། རྐུབ། · bottom row, right to left: a corner cell «…མཆེ / གཡས», then a cell with three words that reads «སྨད། ཁ། འཕོངས»(?), then a corner cell «…མཆེ / བཤུལ» · left column, bottom to top: སྣེ(?)། and a cell of one word of the shape «གཟུག».
+> Outer frame, the right column, second cell (three lines, read at 4.5x): line 1 begins འབྲུག་(?) and is not resolved further; line 2 reads …ཝང་ཁྱི། འབྲུག་གི་ཉི་དུས་ནུབ། ; line 3 བལྟ། (the machine's reading of this cell agrees).
+> Label 97 (pool img. 95), right panel, the pig month. Ring: top-left corner cell «…མཆེ / གཡས», top row: «མགོ་ཁྱི / …» (a two-line cell, not resolved), ཁ། ནམ། · right column: ཁྱི(?)/སྣེ(?)། མཇེ། · bottom row, right to left: རྐུབ། མཇུག། then «འཕོངས» and a corner cell «…མཆེ / བཤུལ» · left column, bottom to top: སྒྲུབ(?)། སྣེ། ཁ(?).
+
+Dog panel: the cell «…ཝང་ཁྱི། འབྲུག་གི་ཉི་དུས་ནུབ། བལྟ།» (Wang-khyi, the dragon's day-time, west) sits in the frame's right-hand column, second cell, read at 4.5x with its first line in doubt. Pig panel: the ring is the same cycle, begun at the top-left corner.
+
+## <a id="kp-i96c"></a>kp:i96c the month panels, scan label 98: ring and frame words by cell (scan, flags only)
+
+*Read: scan, 2026-11-29.*
+
+> Label 98 (pool img. 96), left panel, the rat month. Ring, clockwise from the top-left corner: «སོག་མཆེ / བཤུལ»(?); གཟིག། ; «མགོ་ལྷོ(?) / འཕྱེ་མགོ»; ཁ། (top-right); right column: ནམ། ཁྱི(?)/སྣེ(?); bottom row, right to left: མཇེ། རྐུབ། མཇུག། then the corner «འཕོངས་མཆེ / གཡས»; left column, bottom to top: སྣེ(?)། «སྒྲུབ(?) ཁ» (two words in one cell).
+> Label 98 (pool img. 96), right panel, the ox month. Ring, clockwise from the top-left corner: «འཕོངས(?)་མཆེ / གཡས»; སྣེ། གཟིག། «མགོ… / འཕྱེ་མགོ»; right column: ཁ། ནམ། ; bottom row, right to left: ཁྱི(?)/སྣེ(?)། མཇེ། རྐུབ། then the corner «མཇུག་མཆེ / གཡས»; left column, bottom to top: «འཕྱེ(?)བ…» and «སྨད(?) ཁ».
+> Outer frame, bottom row, first cell (two lines, read at 6x): line 2 reads …ཝང་ཁྱེ། ལུག་ཉི་དུས་བྱང་ (the shapes of «ལུག» and «བྱང» are plain, «ཝང་ཁྱེ» less so), line 1 not resolved; the cell ends «བབ». Top-right frame cell of the right column, first cell: ཀེ་ཚིགས། ++.
+
+Rat panel and ox panel: the ring as in the others. The ox panel's first bottom frame cell names Wang-khyi with the sheep's day-time, north (ལུག་ཉི་དུས་བྱང་), the pair of the dog panel's «dragon, west». Its top frame cell on the right reads ཀེ་ཚིགས། (Ke-tshigs, one of WB's six black ones of the shadow).
+
 ## <a id="kp-i97-100"></a>kp:i97-100 §15 the month chart: twelve lotus cartouches with the animal of the month
 
 *Read: scan, 2026-11-14.*
