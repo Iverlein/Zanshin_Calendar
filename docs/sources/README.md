@@ -2211,7 +2211,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0630.md](questions/q0630.md) | question q630 | «རྗོན» on pp. 317 and 323: a spelling of «རྔོན» or another word | answered; cites wb.2:p317 |
 | [questions/q0631.md](questions/q0631.md) | question q631 | Bharaṇī's minor star on p. 314: «ཕུང་རྒྱབ་ཅན» or «ཕུང་རྒྱང་ཅན» | answered; cites wb.2:p314 |
 | [questions/q0632.md](questions/q0632.md) | question q632 | «རྒྱུག» in the notes' «སྤུད་པ་དགུ་རྒྱུག་དྲུག» | narrowed; cites wb.2:p517 |
-| [questions/q0633.md](questions/q0633.md) | question q633 | The goat's bladder on p. 106: lost by the Zhol or added by the 1996 print | narrowed; cites — |
+| [questions/q0633.md](questions/q0633.md) | question q633 | The goat's bladder on p. 106: lost by the Zhol or added by the 1996 print | answered; cites wb.2:p106 |
 | [questions/q0634.md](questions/q0634.md) | question q634 | The snake's «སྦོ་སྨད» on p. 122 | narrowed; cites wb.2:p122 |
 | [questions/q0635.md](questions/q0635.md) | question q635 | The seventh of the old: «ཕན་ངོན» or «བན་བོན» | narrowed; cites — |
 | [questions/q0636.md](questions/q0636.md) | question q636 | Khon's block of the provisions without a seal | answered; cites wb.2:p129-132 |
