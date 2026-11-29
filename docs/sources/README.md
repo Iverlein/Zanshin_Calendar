@@ -507,6 +507,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/dream-woman-in-white-embraced.md](claims/dream-woman-in-white-embraced.md) | claim, list | A woman in white clothes with a white garland, embraced | cites svo:p270; feeds S2, RD216 |
 | [claims/dream-woman-in-yellow-embraced.md](claims/dream-woman-in-yellow-embraced.md) | claim, list | A woman in yellow clothes with a yellow garland, embraced | cites svo:p270; feeds S2, RD216 |
 | [claims/dtd-induced-dream-fourth-watch.md](claims/dtd-induced-dream-fourth-watch.md) | claim, rule | DTD: the rite of Avalokiteśvara, and the last of four watches | cites dtd:p155-158, dtd:p219-220; feeds block-73 |
+| [claims/dudjom-born-sunday-tenth-monkey-month-at-sunrise.md](claims/dudjom-born-sunday-tenth-monkey-month-at-sunrise.md) | claim, note | Dudjom Rinpoche's birth: a Sunday, the tenth of the monkey month, at sunrise (KTD) | cites ktd:i36-37, ktd:i40; feeds RD363, T6.4 |
+| [claims/dudjom-last-teachings-fifteenth-first-month-1985.md](claims/dudjom-last-teachings-fifteenth-first-month-1985.md) | claim, note | Dudjom Rinpoche in 1985: the fifteenth of the first month named as the time, the night's supplication, and a night of the second month (KTD) | cites ktd:i205-206, ktd:i210, ktd:i215; feeds RD363, T6.4 |
 | [claims/dudjom-rinpoche-passed-on-the-18th-of-month-11.md](claims/dudjom-rinpoche-passed-on-the-18th-of-month-11.md) | claim, note | Dudjom Rinpoche passed on the 18th of the eleventh month of the fire-hare year (17 January 1987) | cites ktd:i215, tbc:p1, gtb:p2; feeds SPEC, §5.7, T6.4, block-90 |
 | [claims/dus-drug-avalokitesvara-looks-six-times.md](claims/dus-drug-avalokitesvara-looks-six-times.md) | claim, definition | «དུས་དྲུག» in the Showing of dreams is the six times of day and night at which the god looks, not a rule for the dream (RD395, q1091) | cites svo:i329-330, svo:p395c, svo:i660-661; feeds S1 |
 | [claims/dz-dead-board-rows.md](claims/dz-dead-board-rows.md) | claim, rule | The Moonbeams' board of the living out of the dead: four rows by kin, five columns by age and sex | cites dz:i061-063, wb.2:p52-54; feeds block-31 |
@@ -1671,7 +1673,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
 | [corpus/ksl/ksl.md](corpus/ksl/ksl.md) | corpus | KSL | 2 passages: 2 etext |
 | [corpus/ksr/ksr.md](corpus/ksr/ksr.md) | corpus | KSR, the lives of Dkon mchog 'phan dar and Kong sprul Yon tan rgya mtsho | 1 passages: 1 etext |
-| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 5 passages: 5 scan |
+| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 8 passages: 8 scan |
 | [corpus/ktr/ktr.md](corpus/ktr/ktr.md) | corpus | Khro ru Mkhan po Tshe rnam, Rgyud bzhi'i 'grel chen, the great commentary on the Four Tantras (modern author) | 6 passages: 6 etext |
 | [corpus/kzl/kzl.md](corpus/kzl/kzl.md) | corpus | KZL | 3 passages: 1 scan, 1 machine, 1 etext |
 | [corpus/lbm/lbm.md](corpus/lbm/lbm.md) | corpus | lbm | 1 passages: 1 etext |
