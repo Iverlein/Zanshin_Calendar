@@ -1543,6 +1543,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-strip-charts-ring-by-two-lords.md](claims/wb1-ch13-strip-charts-ring-by-two-lords.md) | claim, table | Ch. 13, pp. 142-147: the ring of sixteen cells, twelve animal places fixed by the ba dan and the bya khyung | cites wb.1:p142-147r; feeds — |
 | [claims/wb1-ch13-strip-charts-ro-dgu-by-month.md](claims/wb1-ch13-strip-charts-ro-dgu-by-month.md) | claim, table | Ch. 13 strip charts: each chart's nine-corpses cell gives the month's date and time of vol. 2 p. 216, 12 of 12 | cites wb.2:p216-217, wb.1:p142, wb.1:p143, wb.1:p144, wb.1:p145, wb.1:p146, wb.1:p147; feeds — |
 | [claims/wb1-ch13-strip-charts-zhol-order.md](claims/wb1-ch13-strip-charts-zhol-order.md) | claim, note | The twelve strip charts of WB vol. 1 ch. 13: order on the Zhol print and the 1996 print | cites wb.1:p142, wb.1:p147; feeds — |
+| [claims/wb1-ch13-taikhang-leaves-and-legibility.md](claims/wb1-ch13-taikhang-leaves-and-legibility.md) | claim, note | Ch. 13: the Taikhang leaves of the strip and oval charts, and how far they can be read | cites wb.1:p147t; feeds — |
 | [claims/wb1-ch13-yogini-dates.md](claims/wb1-ch13-yogini-dates.md) | claim, list | The eight yoginīs by tithi and direction (WB vol. 1, p. 134) | cites wb.1:p134-135; feeds — |
 | [claims/wb1-ch13-zhol-ox-chart-layout.md](claims/wb1-ch13-zhol-ox-chart-layout.md) | claim, note | Ch. 13 Zhol ox chart: same layout and set word as the rat chart | cites wb.1:p147y, wb.1:p147z; feeds — |
 | [claims/wb1-ch13-zhol-strip-charts-legible.md](claims/wb1-ch13-zhol-strip-charts-legible.md) | claim, note | Ch. 13 strip charts: the Zhol print's hand is the legible one, syllables still unsettled | cites wb.1:p147z, wb.1:p136-147; feeds — |
@@ -1787,7 +1788,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 12 passages: 12 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 114 passages: 92 scan, 22 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 115 passages: 93 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
