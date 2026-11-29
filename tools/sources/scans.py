@@ -91,19 +91,24 @@ def text_lines(im, min_ink=0.01, min_height=15):
     return lines
 
 
-def line(args):
-    im = grey(args.img)
+def line_crop(im, n, at=None, half=350, scale=1):
+    """The n-th text line of a grey page image, around the fraction `at` of its width: (crop, number of lines)."""
     lines = text_lines(im)
-    top, bottom = lines[args.n - 1]
+    top, bottom = lines[n - 1]
     px = im.load()
     cols = [x for x in range(im.width) if any(px[x, y] < 128 for y in range(top, bottom, 3))]
     x0, x1 = cols[0], cols[-1]
-    if args.at is not None:
-        mid = int(x0 + args.at * (x1 - x0))
-        x0, x1 = max(0, mid - args.half), min(im.width, mid + args.half)
+    if at is not None:
+        mid = int(x0 + at * (x1 - x0))
+        x0, x1 = max(0, mid - half), min(im.width, mid + half)
+    return enlarge(im.crop((x0, max(0, top - 25), x1, min(im.height, bottom + 25))), scale), len(lines)
+
+
+def line(args):
+    crop_, n_lines = line_crop(grey(args.img), args.n, args.at, args.half, args.scale)
     out = args.o or f"{Path(args.img).stem}_line{args.n}.png"
-    enlarge(im.crop((x0, max(0, top - 25), x1, min(im.height, bottom + 25))), args.scale).save(out)
-    print(out, len(lines), "lines")
+    crop_.save(out)
+    print(out, n_lines, "lines")
 
 
 def main():

@@ -73,6 +73,19 @@ After writing: `kb.py check` clean (an error is fixed, never silenced); the
 new files are committed with the work they belong to, in the repository's
 style, no signature.
 
+## Checking a passage against a page
+
+When a passage of the pool is re-read on another print's page (a reprint of
+the same typesetting), `tools/sources/align_flags.py` finds the places to
+check: `flags PASSAGE_ID READER.txt` aligns the passage's quoted Tibetan with
+a reader's page text (hf_read.py, run in a slot of `schedule.py slot --`) and
+lists each difference with its reader line and fraction along the line;
+`sheet PASSAGE_ID READER.txt IMG OUTPREFIX` cuts each place from the page
+image into contact sheets of 10 (`--shift D` when the scan's lines are offset
+from the reader's). The tool only finds and cuts; reading each tile and
+deciding between the passage and the reader is the session's. Edits to the
+passage are then recorded as above.
+
 ## 3. Migrate when touching an old topic file
 
 A topic file of the old shape (no frontmatter) is not rewritten on sight. When
