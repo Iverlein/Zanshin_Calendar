@@ -2985,6 +2985,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
 | [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | open; cites wb.1:p156-166l, wb.1:p167-171l |
 | [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
+| [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | open; cites ktd:i181-184, ktd:i185-187 |
 
 <!-- end pool index -->
 
