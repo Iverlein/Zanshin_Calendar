@@ -7,6 +7,8 @@ Sigla, numbering and quoting rules are in [README.md](../../README.md);
 the shape of this file, [STRUCTURE.md](../../STRUCTURE.md). Passages in the
 text's order, each under its id, with its `*Read:*` line.
 
+Read by a machine-passages pass (2026-11-29): Yigdzin-1 and MITRA (through `schedule.py slot`) over img. 40-54 of I1NLM933_001; the passages p40-50 and p50-55 are Yigdzin-1's text, so aligning them with Yigdzin-1 gives no flag, and aligning with MITRA gives about 80 places on pp. 42-50 and 53-54 (MITRA breaks off or loops on pp. 44, 46, 52-54). The scan is a cursive dbu med hand, and `align_flags.py sheet` cuts the wrong lines of it (the reader has 6 lines where the scan has 4-5; a --shift of 1 still leaves tiles on the margin). Only the tiles of p. 41 were looked at: «བསམ་པའི་དོན་རྣམས་འགྲུབ་པར་གྱུར» reads as the passage, not as MITRA's «པ་ནི»; the other flags were not settled, so both passages stay machine.
+
 Read by RD315 (2026-11-10): p. 50 (I1NLM933_001 img. 50) again at 2x and 3x, lines 3 and 4 of the second text's opening and the whole page in two halves: the colophon of the first text is not resolved by eye (see below); BDRC's work record MW1NLM933_A02C49 and its content location (CL23B32BF26BEA7736, pp. 40–55, W1NLM933) and BDRC's full-text search for the colophon's formula, for «ལེགས་པར་བཤད་པ་པདྨ་དཀར» and for the title; the parallel text on MDP p. 138 (mdp:p138).
 
 Read by RD286 (2026-11-10): p. 50 (I1NLM933_001 img. 50) lines 3-5 looked at in crops at 2x, p. 55 (img. 55) last lines read by eye at 2.2x; BDRC's work record of MW1NLM933_A02C49 and its abstract work, BDRC's title index and full-text search for the names and the closing words.
