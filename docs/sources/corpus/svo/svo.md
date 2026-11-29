@@ -142,7 +142,7 @@ The volume's etext (pp. 3–1528) opens with a title page and the contents (pp. 
 
 ## <a id="svo-i39"></a>svo:i39 The Narthang catalogue (vol. 225, img. 39): a run of Kālacakra entries in the title / made-by / translation-of form, read by Yigdzin-1 (RD401)
 
-*Read: machine, 2026-11-11.*
+*Read: scan, 2026-11-29 (flags only).*
 
 > ༄༅། །གུཔྟ་དང་། ལོ་ཙཱ་བ་རྭ་ཆོས་རབ་ཀྱི་འགྱུར། དུས་འཁོར་གྱི་དཀྱིལ་ཆོག་ཡིད་འོང་ཕྲེང་བ་ཞེས་བྱ་བ་དུས་ཞབས་པ་ཆུང་བས་མཛད་པ། པཎྜི་ཏ་བི་ན་ཤྲཱི་དང་། ལོ་ཙཱ་བ་མཆིམས་ཡོན་ཏན་འབར་གྱི་འགྱུར། དུས་འཁོར་ལྷན་སྐྱེས་ཀྱི་སྒྲུབ་ཐབས་དུས་ཞབས་པས་མཛད་པ།
 > པཎྜི་ཏ་བུདྡྷ་ཤྲཱི་ཛྙཱ་ན་དང་། ལོ་ཙཱ་བ་བྱམས་པའི་དཔལ་གྱི་འགྱུར། དུས་འཁོར་གྱི་སྒྲུབ་ཐབས་ལྷན་ཅིག་སྐྱེས་པ་ཞེས་བྱ་བ་སློབ་དཔོན་རོལ་པའི་རྡོ་རྗེས་མཛད་པ། པཎྜི་ཏ་ཝཱ་གཱི་ཤྭ་ར་དང་། རྭ་ཆོས་རབ་ཀྱི་འགྱུར། རྫོགས་པའི་རིམ་པ་སྟོན་པའི་སྐོར་ལ། བྱང་ཆུབ་སེམས་དཔའ་ཕྱག་ན་
@@ -153,7 +153,7 @@ The volume's etext (pp. 3–1528) opens with a title page and the contents (pp. 
 > གི་མན་ངག་དུས་ཞབས་སྙན་རྒྱུད་ཅེས་བྱ་བ། པཎྜི་ཏ་སོ་མ་ནཱ་ཐཱ་ཤྲཱི་དང་། འབྲོ་ཤེས་རབ་གྲགས་ཀྱི་འབྱུར། སྦྱོར་བ་ཡན་ལག་དྲུག་གི་འགྲེལ་པ་སྦས་པ་མིག་འབྱེད་ཅེས་བྱ་བ། སློབ་དཔོན་ཨ་ཝ་དྷུ་ཏཱི་པས་མཛད་པ། ཟླ་བ་གྲགས་པའི་འགྱུར། སྦྱོར་བ་ཡན་ལག་དྲུག་ག་མན་ངག་
 
 Narthang Tengyur manuscript catalogue (Tibet House, New Delhi; W2KG5015 vol. 225, image group I2KG212509), img. 39, the whole image read by Yigdzin-1 (machine, not read on the scan syllable by syllable): a run of Kālacakra entries. Each entry is a title, then «made by» (མཛད་པ) the Indian teacher, then «the paṇḍita X and the lotsāba Y's translation» (འགྱུར): the Kālacakra mandala rite «Delightful Garland» made by Dus zhabs pa chung ba (translated by Vinaśrī and Mchims Yon tan 'bar); the co-arisen practice made by Dus zhabs pa (Buddhaśrījñāna, Byams pa'i dpal); the six-fold yoga of the bodhisattva Phyag na rdo rje (Rab 'byor zhi ba, Cog ro Ting 'dzin bzang po), with a note that it seems to have been split from the commentary on the Phyag rdor stod 'grel; the Heart Ornament; the oral instructions; the commentaries on the six-limbed yoga («Hidden, Eye-Opener»; Avadhūtipa, Zla ba grags pa) and others, with Vibhūticandra's own translations in several.
-The entries are in the same wording as the one at img. 197 line 4 (svo:i197). No dream title stands on this image (the machine text has no «རྨི་ལམ»).
+Checked 2026-11-29 (`align_flags.py flags svo:i39 … --nth 2` against MITRA: seven places, the rest of the seven lines agree in both readers). Settled: «ལོ་ཙཱ་བ་རྭ་ཆོས་རབ» (MITRA «རྫས་རབ» is wrong; Phur lcog's catalogue, which this one follows, has «lo tsA ba rwa chos rab kyi 'gyur» before the same title, BDRC exact search, 3 hits), «གྱི་ཇོ་ཟླ་བའི་འོད་ཟེར» twice (MITRA «ཛོ»; the exact string with ཇོ has 225 hits in BDRC's etexts, with ཛོ none), «སོ་མ་ནཱ་ཐ» (MITRA «བ»: not a syllable of the name). Not settled, the cursive hand at 3.3× not allowing a syllable to be told: line 4 «འོ་ཟེར» against «འོད་ཟེར» (the second occurrence), line 6 end «དུག» against «དྲུག» ("six" in the six-limbed yoga) and line 7 «འབྱུར» against «འགྱུར»; the passage keeps the first reading's spelling at these three, which may be the scribe's or the machine's. Everything not flagged agrees in the two readers and was not read syllable by syllable. The entries are in the same wording as the one at img. 197 line 4 (svo:i197). No dream title stands on this image (the machine text has no «རྨི་ལམ»).
 
 ## <a id="svo-i64"></a>svo:i64 The Jo nang Tengyur catalogue (etext p. 64): the Deceiving Death's author written Ngag dbang grags pa, the Examination of Dreams Vibhūticandra's own translation (RD359)
 
@@ -167,7 +167,7 @@ The one difference from the Derge catalogue that matters: the Deceiving Death's 
 
 ## <a id="svo-i75"></a>svo:i75 The Narthang catalogue (vol. 225, img. 75): the Dream Tārā's practice by Candragomin's pupil, translated by Sugataśrī and Byams pa'i dpal (RD406)
 
-*Read: machine, 2026-11-11.*
+*Read: scan, 2026-11-29 (RD406, Yigdzin-1 on the whole image; MITRA identical; by eye).*
 
 > རྨི་ལམ་སྒྲོལ་མའི་སྒྲུབ་ཐབས་སློབ་དཔོན་ཟླ་བའི་བཤེས་གཉེན་གྱིས་མཛད་པ། པཎྜི་ཏ་སུ་ག་ཏ་ཤྲཱི་དང་། ལོ་ཙཱ་བ་བྱམས་པའི་དཔལ་གྱི་འགྱུར།
 
@@ -175,11 +175,11 @@ Narthang Tengyur manuscript, catalogue vol. 225 (I2KG212509), img. 75, in the mi
 
 "The Dream Tārā's practice (རྨི་ལམ་སྒྲོལ་མའི་སྒྲུབ་ཐབས, rmi lam sgrol ma'i sgrub thabs), made by the teacher Candragomin's pupil (ཟླ་བའི་བཤེས་གཉེན, zla ba'i bshes gnyen): translation of the paṇḍita Sugataśrī and the lotsāba Byams pa'i dpal."
 
-A Tārā practice with a maker's name «Candragomin's pupil»; it is the catalogue's entry for a dream-Tārā sādhana, not the Examination of Dreams. Whether it is the work the Svapnohana text of svo's first passage is (the Dream Tārā practice) is not told by the line. State: machine reading (Yigdzin-1, whole image, 2026-11-11); the scan not read syllable by syllable.
+A Tārā practice with a maker's name «Candragomin's pupil»; it is the catalogue's entry for a dream-Tārā sādhana, not the Examination of Dreams. Whether it is the work the Svapnohana text of svo's first passage is (the Dream Tārā practice) is not told by the line. State: Yigdzin-1 on the whole image (2026-11-11), checked 2026-11-29: MITRA reads the entry word for word the same (no differing place by `align_flags.py`), and the line (line 5 of the image's seven, cut at 3×–3.5× in three crops) shows the stacks of «སྒྲོལ», «སྒྲུབ», «སློབ», «ཤྲཱི» and «བྱམས» as read; the Derge colophon of the same work (svo:p177-179) has the same names and the same title.
 
 ## <a id="svo-i77"></a>svo:i77 The Narthang catalogue (vol. 225, img. 77): the Deceiving Death in 360 verses, and directly after it the Examination of Dreams, Vibhūticandra's own translation (RD406)
 
-*Read: machine, 2026-11-11.*
+*Read: scan, 2026-11-29 (flags only).*
 
 > སློབ་དཔོན་ངག་དབང་གྲགས་པས་མཛད་པའི་འཆི་བ་བླུ་བའི་མན་ངག་ཤླཽ་ཀ་སུམ་བརྒྱ་དྲུག་ཅུ་པ། ཇོ་བོ་རྗེ་དང་། ལོ་ཙཱ་བ་རིན་ཆེན་བཟང་པོའི་འགྱུར། འདི་ཕྱི་ནང་གི་རྒྱུད་དུ་མ་དང་འབྲེལ་ཡང་ཁྱད་པར་མ་རྒྱུད་རྡོ་རྗེ་མཁའ་འགྲོ་དང་། གདན་བཞི་དང་འགྲེལ་པར་སྣང་བས་འདིར་བཀོད་དོ། །རྨི་ལམ་བརྟག་པ་བི་ཌཱུ་ཏི་ཙནྡྲའི་རང་འགྱུར། པདམ་དྲ་བ་དཔལ་འབྱུང་གི་སྒྲུབ་ཐབས་རྒྱལ་བ་དཔལ་ཡེ་ཤེས་ཀྱི་མཛད་པ། ཁ་ཆེའི་པཎྜི་ཏ་སུ་མན་ཤྲཱི་དང་། བོད་ཀྱི་ལོ་ཙཱ་བ་དགེ་སློང་རིན་ཆེན་གྲུབ་ཀྱི་འགྱུར།
 
@@ -187,7 +187,7 @@ Narthang Tengyur manuscript (Tibet House, New Delhi; BDRC W2KG5015, vol. 225, th
 
 "The Deceiving Death instruction in three hundred and sixty verses (ཤླཽ་ཀ, śloka), made by the teacher Ngag dbang grags pa: translation of the Lord (Atiśa) and the lotsāba Rin chen bzang po. Though this is joined with many outer and inner tantras, it is set down here because it appears chiefly in the mother tantra Vajraḍākinī, the Four Seats (གདན་བཞི, gdan bzhi) and the commentary. The Examination of Dreams (རྨི་ལམ་བརྟག་པ, rmi lam brtag pa): the own translation (རང་འགྱུར, rang 'gyur) of Vibhūticandra. The practice of Padmadra (པདམ་དྲ), made by the Victor Dpal ye shes: translation of the Kashmiri paṇḍita Sumanaśrī and the Tibetan lotsāba, the monk Rin chen grub."
 
-The entry of the Examination of Dreams has no maker's name: only «Vibhūticandra's own translation», that is, Vibhūticandra translated it himself. It stands directly after the Deceiving Death, as in Phur lcog's catalogue (svo:i472-473). The words after it (the practice of Padmadra, made by Dpal ye shes, translated by Sumanaśrī and Rin chen grub) are most likely the next entry, with its own maker and translators; the line gives no mark that tells whether they belong to the Examination of Dreams. State: machine reading (Yigdzin-1 on the whole image, 2026-11-11); the page was looked at on the scan in two enlarged crops, but the syllables were not read one by one, and the line was not numbered by ink rows (it falls in the third to fifth line of the page's seven). The model's spelling is kept; «པདམ་དྲ» is as printed in the model's text.
+The entry of the Examination of Dreams has no maker's name: only «Vibhūticandra's own translation», that is, Vibhūticandra translated it himself. It stands directly after the Deceiving Death, as in Phur lcog's catalogue (svo:i472-473). The words after it (the practice of Padmadra, made by Dpal ye shes, translated by Sumanaśrī and Rin chen grub) are most likely the next entry, with its own maker and translators; the line gives no mark that tells whether they belong to the Examination of Dreams. State: machine reading (Yigdzin-1 on the whole image, 2026-11-11); the page was looked at on the scan in two enlarged crops, but the syllables were not read one by one, and the line was not numbered by ink rows (it falls in the third to fifth line of the page's seven). The model's spelling is kept; «པདམ་དྲ» is as printed in the model's text. Checked 2026-11-29: MITRA reads the three lines the same way but for three places (`align_flags.py flags svo:i77`): «ཤླཽ་ཀ» (MITRA «ཤློ་ཀ»), «འདི་ཕྱི་ནང་གི» (MITRA «བྱི»: not a word here; the string «འདི་ཕྱི་ནང་གི་རྒྱུད་དུ་མ་དང་འབྲེལ» is in six etexts of BDRC, among them the Derge Tengyur) and «བི་ཌཱུ་ཏི» (MITRA «པི»: the name Vibhūticandra; the scan's «བི» at 3.3× agrees with the passage). The first place is not settled: Phur lcog's own catalogue (BDRC MW1PD159411, etext) writes «sh+lo ka sum brgya drug cu pa / jo bo rje» (ཤློ་ཀ), the Derge Tengyur «ཤླཽ་ཀ», and the Narthang manuscript's cursive stack could not be told apart at 3.3×; the passage keeps «ཤླཽ་ཀ» as a flag. The entry about the Examination of Dreams («རྨི་ལམ་བརྟག་པ་བི་ཌཱུ་ཏི་ཙནྡྲའི་རང་འགྱུར») is the part quoted by the questions; its syllables agree in both readers.
 
 ## <a id="svo-i81"></a>svo:i81 Vajrapāṇi's dhāraṇī «Seeing a dream» (Derge Kanjur Toh 460A, etext p. 81): water recited over, drunk, and sleep (RD381)
 
@@ -295,11 +295,11 @@ What it says of time and remedy: nothing. It is about the status of dream in the
 
 ## <a id="svo-i239"></a>svo:i239 The Narthang catalogue (vol. 225, img. 239 line 3): Nāgārjuna's Wish-fulfilling Jewel Talk of Dream, the only dream title in images 208–240 (RD404)
 
-*Read: machine, 2026-11-11.*
+*Read: scan, 2026-11-29 (RD404, Yigdzin-1 on the whole image; checked against MITRA and by eye).*
 
-> རྨི་ལམ་ཡིད་བཞིན་ནོར་བུའི་གཏམ་འཕགས་པ་ཀླུ་སྒྲུབ་ཀྱིས་མཛོད་པ།
+> རྨི་ལམ་ཡིད་བཞིན་ནོར་བུའི་གཏམ་འཕགས་པ་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པ།
 
-"The Wish-fulfilling Jewel Talk of Dream" (རྨི་ལམ་ཡིད་བཞིན་ནོར་བུའི་གཏམ, rmi lam yid bzhin nor bu'i gtam), made by the noble Nāgārjuna (the verb is spelt མཛོད་པ in the model's text, for མཛད་པ, "made"), the last title of img. 239's line 3, after Nāgārjuna's «Heart of Dependent Arising» (རྟེན་ཅིང་འབྲེལ་པར་འབྱུང་བའི་སྙིང་པོ) and its explanation. It is the only title with the word dream (རྨི་ལམ) in the 33 images read, and it is a work of the sūtra-commentary part with a named maker, not Phur lcog's Examination of Dreams (རྨི་ལམ་བརྟག་པ). Machine reading (Yigdzin-1), not read on the scan syllable by syllable.
+"The Wish-fulfilling Jewel Talk of Dream" (རྨི་ལམ་ཡིད་བཞིན་ནོར་བུའི་གཏམ, rmi lam yid bzhin nor bu'i gtam), made by the noble Nāgārjuna (the verb is མཛད་པ, "made"), the last title of img. 239's line 3, after Nāgārjuna's «Heart of Dependent Arising» (རྟེན་ཅིང་འབྲེལ་པར་འབྱུང་བའི་སྙིང་པོ) and its explanation. It is the only title with the word dream (རྨི་ལམ) in the 33 images read, and it is a work of the sūtra-commentary part with a named maker, not Phur lcog's Examination of Dreams (རྨི་ལམ་བརྟག་པ). Checked 2026-11-29: MITRA reads the line the same way, with «མཛད་པ» at the end; the first reading's «མཛོད་པ» was a machine slip: the last word of line 3, cut at 3×, has no vowel sign over the ཛ and is the same word-shape as the «ཀྱིས་མཛད་པ» printed a few syllables earlier on the same line (after the Heart of Dependent Arising's explanation). The other syllables agree in both readers and were looked at on the 3× crop (the stacks of «རྨི», «བཞིན», «ཀླུ་སྒྲུབ» seen); the passage is raised to scan on that basis, with the manuscript's cursive hand read at moderate confidence.
 
 ## <a id="svo-i243"></a>svo:i243 The Derge Kanjur catalogue (etext p. 243): the Showing of Dreams chapter of the Ratnakūṭa, nine hundred ślokas, translated by Prajñāvarma and Ye shes sde (RD381)
 
@@ -324,6 +324,8 @@ The text is the Svapnohana as passage svo:p268-271 and svo:p269 give it: homage 
 
 Where the machine differs from the Derge etext it is in spelling only: the title's Sanskrit is read «སྭ་བྷཱ་ཨུ་ཧ་ན» (the etext «སྭབྣཱ་ཨུ་ཧཱ་ན»); the traveller «འགྲོ་ན་བུ» (etext «འགྲོན་བུ»); «བརྒྱའམ», «གྲུལ», «སྤྲེའུའམ», «འོ་མའམ» run together where the etext has a tsheg before the particle.
 
+Checked 2026-11-29: MITRA run again on I1344 img. 268-271 (a slot of `schedule.py slot`) and aligned with `align_flags.py`; its differences are the ones already listed from RD218 and are its slips (checked against the etext of the same print). The frame is a one-bit image whose letters are about 12 px high even at 4× (a crop of img. 269 line 1 at 4×: strokes broken and fused, the vowel signs and the prefixes of the stacks not separable), so no syllable could be settled by eye; the passage stays at *machine*.
+
 ## <a id="svo-p268-271"></a>svo:p268-271 The examination of dreams, whole: the watches of the night, the images, the remedy
 
 *Read: machine, 2026-11-09.*
@@ -338,6 +340,8 @@ Title: in Sanskrit *Svapnohana* (the etext's «སྭབྣཱ་ཨུ་ཧཱ
 
 Notes. (1) The etext of this page carries the sequence from the title to "at the end of sleep" twice (the first copy followed by the preceding work's colophon); the page's four lines hold it once: the scan shows the title at the start of line 4 and "…ཀྱི་མཐའ་མར" at the end of line 7, and the single copy runs 842 syllable-signs for four lines, the same density as pages 269 and 270 (about 205 a line); the duplicate is dropped from the Tibetan above. (2) Read on the scan: the layout, the title in line 4, the ends of lines 3 and 7; the syllables of the verses are as the etext prints them, not read one by one on the 1990-pixel scan. (3) «འགྲོན་བུ» is "traveller, guest" in ordinary Tibetan; the earlier summary's "cowries" is  not supported, a doubt.
 (4) RD218: Yigdzin-1 and MITRA read the title's Sanskrit as «སྭ་བྷཱ་ཨུ་ཧ་ན» (Yigdzin-1) and «སྭ་བྷཱ་ཨུཏྤ…» (MITRA); the etext's «སྭབྣཱ་ཨུ་ཧཱ་ན» is not confirmed, a doubt. For the traveller both machines read «འགྲོ་ན་བུ» (the etext «འགྲོན་བུ»): the same word, a tsheg in a different place, not settled on the scan; the sense "traveller" stands as the etext's. Both machines read the verses' «བགྲོད་མིན» as the etext; "in the second watch" and "in the fourth" «བར»/«པར» differ only in MITRA. The scan's 7th line was cropped: the three verse lines at its end are there, their letters too coarse to settle the two spellings.
+
+Checked 2026-11-29: MITRA run again on I1344 img. 268-271 (a slot of `schedule.py slot`) and aligned with `align_flags.py`; its differences are the ones already listed from RD218 and are its slips (checked against the etext of the same print). The frame is a one-bit image whose letters are about 12 px high even at 4× (a crop of img. 269 line 1 at 4×: strokes broken and fused, the vowel signs and the prefixes of the stacks not separable), so no syllable could be settled by eye; the passage stays at *machine*.
 
 ## <a id="svo-p269"></a>svo:p269 Images: end of sleep, flesh eaten, the road; the bad dreams begin
 
@@ -355,6 +359,8 @@ Notes. Read on the scan: the layout only (seven lines, the page opening on «མ
 
 RD218: Yigdzin-1 reads the page as the etext but for «འོ་མའམ» (in the verses «འོ་མའམ་ཡང་ན་མར་གྱིས་བསྐུས» and «སྤྲེའུའམ»), the etext's «འོ་མ་འམ» being only a different spacing of the same letters, and «གྲུལ» for «གྲུ་ལ» (the boat), where the etext is right in sense. MITRA differs at «མཚོ་བརྒལ»/«མཚོར་རྒལ», «བཙོས»/«བཅོས», «དཀྲིས»/«དེ་ཀྲིས», «རྣོན»/«ནོན», «སྒྲོལ»/«སྦྲོལ», which are its slips against Yigdzin-1 and the etext; not judged on the scan.
 
+Checked 2026-11-29: MITRA run again on I1344 img. 268-271 (a slot of `schedule.py slot`) and aligned with `align_flags.py`; its differences are the ones already listed from RD218 and are its slips (checked against the etext of the same print). The frame is a one-bit image whose letters are about 12 px high even at 4× (a crop of img. 269 line 1 at 4×: strokes broken and fused, the vowel signs and the prefixes of the stacks not separable), so no syllable could be settled by eye; the passage stays at *machine*.
+
 ## <a id="svo-p270"></a>svo:p270 Images: women by colour, sun and moon, the snake, the white and black things, drinks
 
 *Read: machine, 2026-11-09.*
@@ -368,6 +374,8 @@ A woman holding red clothes and wearing a red garland and unguent: embraced in a
 Notes. The differences between etext and Yigdzin-1 (not settled on the small scan): «གང་ལ་འཁྱུད» (etext) against «གང་བ་འཁྱུད» (machine); «དེ་ཡིས་དཔལ» against «དེ་ཡི་དཔལ»; «འོ་མ་འམ» against «འོ་མའམ»; and the machine's doubled marks (་་). All are spelling variants or machine noise; none changes a fact. Read on the scan: the layout of seven lines only.
 
 RD218: Yigdzin-1 against MITRA: «གང་བ་འཁྱུད» against «གང་ལ་འཁྱུད» (yellow woman), «དེ་ཡི་དཔལ» against «དེ་ཡིས་དཔལ» (black woman) and «ཨུཉྩི» against «ཨུཙྪི» (the bird krauñca's name in Sanskrit spelling); the eye on the crops of line 2 cannot tell la from ba at this size: left as the etext's «གང་ལ», a doubt. «བླ་མོ» (line 4) is read the same by both machines and by the etext; the word stays unclear in sense. «འོ་མའམ» is the machine's spelling again.
+
+Checked 2026-11-29: MITRA run again on I1344 img. 268-271 (a slot of `schedule.py slot`) and aligned with `align_flags.py`; its differences are the ones already listed from RD218 and are its slips (checked against the etext of the same print). The frame is a one-bit image whose letters are about 12 px high even at 4× (a crop of img. 269 line 1 at 4×: strokes broken and fused, the vowel signs and the prefixes of the stacks not separable), so no syllable could be settled by eye; the passage stays at *machine*.
 
 ## <a id="svo-p271"></a>svo:p271 Fire, signs worshipped, the remedy and the colophon (page 271 lines 1–4)
 
@@ -384,6 +392,8 @@ Remedy: "Red sandalwood sticks smeared with butter: make a fire offering (སྦ
 Notes. The Gāyatrī's name is «ག་ཡ་ཏྲི» in the etext and «ག་ཡ་ཏཱི» in Yigdzin-1, a spelling doubt not settled on the scan. The work's last line, «རྨི་ལམ་བརྟག་པ་རྫོགས་སོ།།», stands in line 4 on the scan, with the translator's colophon (read on Yigdzin-1 and in the etext's second chunk of the page; the etext's first chunk stops at «རྫོགས་སོ»).
 
 RD218: the Gāyatrī's name: Yigdzin-1 «ག་ཡ་ཏཱི», MITRA «གཡ་ཏི», the etext «ག་ཡ་ཏྲི»; on the scan the stacked letter is too coarse to choose, a doubt (the Sanskrit is gāyatrī, which none of the three spells with certainty).
+
+Checked 2026-11-29: MITRA run again on I1344 img. 268-271 (a slot of `schedule.py slot`) and aligned with `align_flags.py`; its differences are the ones already listed from RD218 and are its slips (checked against the etext of the same print). The frame is a one-bit image whose letters are about 12 px high even at 4× (a crop of img. 269 line 1 at 4×: strokes broken and fused, the vowel signs and the prefixes of the stacks not separable), so no syllable could be settled by eye; the passage stays at *machine*.
 
 ## <a id="svo-p271b"></a>svo:p271b Other prints of the Svapnohana: Peking, Narthang, the Dpe bsdur ma etext
 
@@ -618,6 +628,7 @@ Title: Sanskrit given as a garbled «སམྦྷ་ཨུ་སྨན», Tibeta
 - The Surat manuscript svapnadhyaya-CGV-PSS-0182-1515 (Internet Archive; Bṛhaspati's, V. S. 1842 by RD272) is a photograph of small leaves: its first leaf shows the span verse's opening ("svapnasya prathame …saṃvatsara phala… dvitīye cāṣṭabhi… triyāmake" and "…daśā… sadyaḥ svapna…") but the page edge cuts the fourth span, so it is not registered; the second Surat item (0183-1516) was not read. The Telugu palm leaf Telugu_TEL_B_0582_D_2396 (svapnādhyāyamu) has a text layer without the words for year and watch, the Hindi Svapnaprakāśikā likewise.
 - The Source Library page (sourcelibrary.org/book/svapanadhyaya, "Treatise on Dreams", the eGangotri scan No. 1083-Gha of the Dharmartha Trust, 3 folios) answers a Cloudflare challenge to a fetch; its text is not on the page summary the fetch tool returned. Not read; its Internet Archive original was not identified.
 
+Checked 2026-11-29: MITRA run again on I1GS66059 img. 270-271 (whole frames): it returns garbage on this print (`align_flags.py flags svo:p271g` lists 26 places on img. 270 alone, among them «ཧྲི་ལ་མ» for «རྨི་ལམ» and «པར་འཕ» for «བར་ལ»), so it is no witness here; the worn dotted ink did not give a syllable by eye. State unchanged: *machine*.
 
 ## The Svapnohana's watch lines in the Narthang and Co ne prints: is the fourth-watch line «ཐུན་བཞི་ཟླ་བ་ཕྱེད་བར་དུ» present, and how does the third watch's line read — q833, q870, q864, q865, q836 (RD280)
 
@@ -900,6 +911,8 @@ Tallies of the runs that gave the place (RD276's and RD273's runs, in svo:p271g,
 - Narrow windows (330–350 px) of the line and the right half of a line as a strip: nothing usable; whole-line strips at 1.5× give the stretches above.
 
 Nothing read yet: RD311's passages, with the English beside them, go here.
+
+Checked 2026-11-29: MITRA run again on I1GS66059 img. 270-271 (whole frames): it returns garbage on this print (`align_flags.py flags svo:p271g` lists 26 places on img. 270 alone, among them «ཧྲི་ལ་མ» for «རྨི་ལམ» and «པར་འཕ» for «བར་ལ»), so it is no witness here; the worn dotted ink did not give a syllable by eye. State unchanged: *machine*.
 
 ## <a id="svo-p271n"></a>svo:p271n Mipham's notes and WB on the night's halves: sunset, midnight, dawn (RD314)
 
