@@ -2972,6 +2972,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | open; cites — |
 | [questions/q1396.md](questions/q1396.md) | question q1396 | HN frame 33's «仕丁武則以下» | open; cites — |
 | [questions/q1397.md](questions/q1397.md) | question q1397 | Daikoku's 子祭 today and in a year without 甲子 | open; cites — |
+| [questions/q1398.md](questions/q1398.md) | question q1398 | The 6th head's 'gang srus 'ong' | open; cites wb.1:p165d |
+| [questions/q1399.md](questions/q1399.md) | question q1399 | The 7th head's 'rI shi' / 'ri ti' | open; cites wb.1:p167c |
 
 <!-- end pool index -->
 

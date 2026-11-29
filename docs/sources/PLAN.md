@@ -2473,3 +2473,6 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
   - 高尾山薬王院's site (takaosan.or.jp) did not open in the headed browser (certificate error); not read.
   - 金剛峯寺's list of yearly rites today (KY) names no Prajñāpāramita rite.
   - 高野山通念集 and 諸国年中行事大成 not found in NDL Lab by title.
+
+- **RD201/RD202, 2026-11-29, the month heads against the 1996 etext** (rd201):
+  - The 1996 etext's typed stacked figures are no check on the scan (the 2nd head's 13, 5, 23 against the reprint's about 15/17, 10/17, 11/2x); the 1996 scans (about 698 px wide) cannot give the digits of pp. 167–171. The etext's page label is the printed page plus 10, and its OCR (u for the vowel in brgyud/byung, gyod for skyod, tshims for mchims, smon for snron) makes a diff full of false differences.
