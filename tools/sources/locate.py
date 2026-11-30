@@ -3,10 +3,15 @@
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 """Finding a passage: in the etexts, in another print's images, in the dictionaries.
 
-  locate.py find PHRASE ETEXT... [--ctx N]
+  locate.py find PHRASE ETEXT... [--ctx N] [--fuzzy K] [--pages A-B]
       every place PHRASE occurs in bdrc.py etexts, ignoring tsheg, shad,
       spaces and line breaks (the OCR's own breaks), with the [pN] page
-      marker before it and N characters of context (default 150)
+      marker before it and N characters of context (default 150); with
+      --fuzzy, the K places nearest to it (difflib ratio), for an OCR too
+      noisy to hold the phrase exactly, each with its page, its line within
+      the page and its place along the line (fraction from the left), which
+      on the Zhol etext are the Zhol image, the folio line and the crop's x;
+      --pages limits either search to the page markers A to B
   locate.py map ETEXT OCR...
       which etext pages each OCR file (one image of another print, read by
       hf_read.py) holds: its 4-syllable shingles looked up in the etext,
@@ -48,21 +53,89 @@ def syllables(text):
     return [s for s in re.split(r"[་།\s༌]+", text) if s]
 
 
+def page_at(pages, at):
+    """The page marker before a character offset: (number, the marker's end), or ("?", 0)."""
+    found = ("?", 0)
+    for start, end, number in pages:
+        if start > at:
+            break
+        found = (number, end)
+    return found
+
+
+def in_range(number, rng):
+    return rng is None or (number != "?" and rng[0] <= int(number) <= rng[1])
+
+
+def fuzzy_hits(needle, flat, k):
+    """The k windows of flat most like needle, not overlapping: (ratio, start, end)."""
+    import difflib
+    n = len(needle)
+    step = max(1, n // 4)
+    sm = difflib.SequenceMatcher(autojunk=False)
+    sm.set_seq2(needle)
+    rough = []
+    for s in range(0, max(1, len(flat) - n + 1), step):
+        sm.set_seq1(flat[s:s + n])
+        if sm.real_quick_ratio() >= 0.5 and sm.quick_ratio() >= 0.5:
+            rough.append((sm.quick_ratio(), s))
+    rough.sort(reverse=True)
+    scored = []
+    for _, s in rough[:k * 40]:                 # refine the best rough windows, shifted to the best start
+        best = (0.0, s)
+        for t in range(max(0, s - step), min(len(flat) - 1, s + step) + 1):
+            sm.set_seq1(flat[t:t + n])
+            r = sm.ratio()
+            if r > best[0]:
+                best = (r, t)
+        scored.append(best)
+    scored.sort(reverse=True)
+    out = []
+    for r, s in scored:
+        if all(abs(s - o) >= n for _, o, _ in out):
+            out.append((r, s, s + n))
+        if len(out) == k:
+            break
+    return out
+
+
 def find(args):
     needle, _ = squeeze(args.phrase)
+    rng = tuple(int(x) for x in args.pages.split("-")) if args.pages else None
     for path in args.etexts:
         text = open(path, encoding="utf-8").read()
         flat, index = squeeze(text)
-        pages = [(m.start(), m.group(1)) for m in PAGE.finditer(text)]
+        pages = [(m.start(), m.end(), m.group(1)) for m in PAGE.finditer(text)]
+        if args.fuzzy:
+            if rng:                             # search only the stretch of the pages asked for
+                starts = [i for i, (s, _, n) in enumerate(pages) if in_range(n, rng)]
+                if not starts:
+                    continue
+                lo = pages[starts[0]][0]
+                hi = pages[starts[-1] + 1][0] if starts[-1] + 1 < len(pages) else len(text)
+                keep = [j for j, i in enumerate(index) if lo <= i < hi]
+                sub_flat = "".join(flat[j] for j in keep)
+                sub_index = [index[j] for j in keep]
+            else:
+                sub_flat, sub_index = flat, index
+            for r, s, e in fuzzy_hits(needle, sub_flat, args.fuzzy):
+                at = sub_index[s]
+                number, body = page_at(pages, at)
+                head = text.rfind("\n", 0, at) + 1
+                tail = text.find("\n", at)
+                tail = len(text) if tail < 0 else tail
+                line_no = text.count("\n", body, head) if number != "?" else "?"
+                frac = (at - head) / max(1, tail - head)
+                print(f"{os.path.basename(path)} p{number} line {line_no} at {frac:.2f}, ratio {r:.2f}: "
+                      f"{text[at:sub_index[e - 1] + 1].replace(chr(10), ' / ')}")
+            continue
         for m in re.finditer(re.escape(needle), flat):
             at = index[m.start()]
-            page = "?"
-            for pos, number in pages:
-                if pos > at:
-                    break
-                page = number
+            number, _ = page_at(pages, at)
+            if not in_range(number, rng):
+                continue
             context = text[max(0, at - args.ctx): at + args.ctx + len(args.phrase)]
-            print(f"{os.path.basename(path)} p{page}: {context.replace(chr(10), ' / ')}\n")
+            print(f"{os.path.basename(path)} p{number}: {context.replace(chr(10), ' / ')}\n")
 
 
 def map_pages(args):
@@ -131,6 +204,8 @@ def main():
     f.add_argument("phrase")
     f.add_argument("etexts", nargs="+")
     f.add_argument("--ctx", type=int, default=150)
+    f.add_argument("--fuzzy", type=int, metavar="K", help="the K nearest places instead of exact ones")
+    f.add_argument("--pages", metavar="A-B", help="only the page markers A to B")
     f.set_defaults(run=find)
     m = sub.add_parser("map")
     m.add_argument("etext")

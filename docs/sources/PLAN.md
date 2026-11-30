@@ -208,6 +208,12 @@ scratch directory, not in the repository:
   4.5 GB, in scratch). An OCR file keeps the folio's lines, so a word's
   character offset over its line's length places the crop to read by eye
   (2026-10-18).
+  `find --fuzzy K [--pages A-B]` (2026-11-30) gives the K places nearest a
+  phrase the OCR garbles, each as page, line within the page and fraction
+  along it: on the Zhol etext (`~/ai/tibetan-ocr/bench/wbz/`) the Zhol
+  image, the folio line and the crop's x, and with Taikhang image = Zhol
+  image − 618 (vol. 2) or + 17 (vol. 1) the Taikhang leaf too, the
+  sharpest print of the blocks (RD178, RD415, RD416).
 
 ### Which reader, 2026-10-03
 
