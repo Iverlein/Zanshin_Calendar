@@ -3001,6 +3001,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
 | [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | open; cites ktd:i195 |
 | [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
+| [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | open; cites wb.2:p407-411 |
 
 <!-- end pool index -->
 
