@@ -615,6 +615,8 @@ unstable and changing.
   no household tasks; if obstructed, a skull of the impure (?) placed on
   oneself calms the harm.
 
+*Taikhang 2026-11-30 (RD417): the stack the 1996 setting prints «བརྗེའི» here reads «བནྡེའི», the monk's, on the Taikhang reproduction of the Zhol blocks (I5878 img. 457, 458, 464 for pp. 321, 322, 327); claim [wb-taikhang-brje-persons-are-bande](claims/wb-taikhang-brje-persons-are-bande.md).*
+
 ## 16. sa ga (Viśākhā)
 
 p. 322 (img. 330; the first line, beside the woodcut at the top of the
@@ -681,6 +683,8 @@ mansion, the *bla* of *brje* (?).
   with peas; a death repeats five times; portents a peaceful realm, good
   harvests, no strife; rain soon. Minor star *bum ldan*: avoid everything;
   if obstructed, a skull placed on oneself calms all harm.
+
+*Taikhang 2026-11-30 (RD417): the stack the 1996 setting prints «བརྗེའི» here reads «བནྡེའི», the monk's, on the Taikhang reproduction of the Zhol blocks (I5878 img. 457, 458, 464 for pp. 321, 322, 327); claim [wb-taikhang-brje-persons-are-bande](claims/wb-taikhang-brje-persons-are-bande.md).*
 
 ## 18. snron (Jyeṣṭhā)
 
@@ -973,6 +977,8 @@ dead; fire; the *bla* of *brje* (?); stable and accomplishing.
   butchers, much phlegm disease; light rain. Minor star *lu khu gnyis
   ldan*: walls, journeys and forts all bad; if obstructed, show above
   oneself the skull of one whose line died out.
+
+*Taikhang 2026-11-30 (RD417): the stack the 1996 setting prints «བརྗེའི» here reads «བནྡེའི», the monk's, on the Taikhang reproduction of the Zhol blocks (I5878 img. 457, 458, 464 for pp. 321, 322, 327); claim [wb-taikhang-brje-persons-are-bande](claims/wb-taikhang-brje-persons-are-bande.md).*
 
 ## 27. khrums smad (Uttarabhādrapadā)
 

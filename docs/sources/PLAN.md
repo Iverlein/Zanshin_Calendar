@@ -2538,3 +2538,8 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD416, second run** (2026-11-30): the subjoined letter of WB vol. 2 p. 269's «ལྷུངས[ལྟུངས?]» on the Taikhang (img. 386 l. 3, 5×): joined to the u sign, ha and ta are not told apart; the nearest sure ha («ལྷ», l. 6) is blotted under its la head. The Taikhang img. 384 was served on a second try the same day.
 - **RD158, twenty-fourth pass** (2026-11-30): the interlinear numbers over works 20 and 42–43 of WB vol. 2 p. 378 on the Taikhang (I5878 img. 517, 8280 × 1740 px, the folio with the opening verses and the boy of the birth wheel): the folio found, its list lines not read.
 - **RD416, third run** (2026-11-30): a sure subjoined ha, ཛ or ra over nga on the Taikhang img. 394 (Zhol img. 1012): none in the folio's lines by the Zhol etext; the nearest sure «ལྷོ» is img. 385 l. 1, «འཛུམ» img. 384 l. 6. `scans.py line` on the Taikhang images finds one line on img. 385 (frame and lines run together in its row profile); on img. 384–385 the six lines lie at y about 310–440, 440–590, 590–740, 740–890, 890–1040, 1040–1180.
+- **RD417, the «བརྗེ» persons on the Taikhang** (RD417, 2026-11-30):
+  - A ra head over a three-barred ཇ at pp. 17, 23 (the head), 75, 77, 99, 111, 112, 127, 165, 168, 170, 298, 321, 322 and 327 on the Taikhang at 3.5–5×: none; each a ན with a closed bowl over a subjoined ད; at p. 92 ན and ད unstacked.
+  - p. 78's verse «…འདུ་སུ་འོས་འདུར་བར་བྱ། །བརྗེས་འདུར་བ་མི་རུང» on Taikhang img. 120, lines 2–5 at 0.45× and 0.8×: not found (the fuzzy locator's best match ratio 0.62).
+  - The green mewa's caption in the diagram of Taikhang img. 249 at 0.75×: not placed.
+  - Img. 97 of the Taikhang as the «བནྡེ» reference: it has six lines, no l. 7; img. 242's «བནྡེ» serves instead.
