@@ -3020,7 +3020,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1422.md](questions/q1422.md) | question q1422 | The 2nd month head's unseparated stacks on the Taikhang (img. 196) | open; cites wb.1:p158-165k |
 | [questions/q1423.md](questions/q1423.md) | question q1423 | The 3rd and 6th month heads' unseparated stacks on the Taikhang (img. 198, 204) | open; cites wb.1:p158-165k |
 | [questions/q1424.md](questions/q1424.md) | question q1424 | The rest of WB vol. 2's «བརྗེ» persons (pp. 17, 23, 63, 99, 107, 111, 121, 131, 155, ch. 30's green mewa): «བནྡེ» on the Taikhang? | narrowed; cites wb.2:p54-55 |
-| [questions/q1425.md](questions/q1425.md) | question q1425 | Ch. 32's bracketed stacks placed on the Taikhang and the Zhol but not settled | open; cites wb.2:p268, wb.2:p269, wb.2:p274, wb.2:p275 |
+| [questions/q1425.md](questions/q1425.md) | question q1425 | Ch. 32's bracketed stacks placed on the Taikhang and the Zhol but not settled | narrowed; cites wb.2:p268, wb.2:p269, wb.2:p274, wb.2:p275 |
 | [questions/q1426.md](questions/q1426.md) | question q1426 | p. 378: the numbers 42 and 43 of the secret three, the support and the examination of the sick | open; cites wb.2:p378-384 |
 | [questions/q1427.md](questions/q1427.md) | question q1427 | p. 378, work 20: the hunter «རྔོན་པ» (Zhol) or «རྫོན་པ» (1996 setting)? | open; cites wb.2:p378-384 |
 | [questions/q1428.md](questions/q1428.md) | question q1428 | p. 15 l. 17: the heavy-inked stack of «བོང་དྲེལ་བ…འི་དཀྱིལ་འཁོར», «བནྡེ» or «བརྗེ»? | open; cites wb.2:p15 |
