@@ -2511,3 +2511,9 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD203, WB vol. 1 ch. 1 against the Zhol blocks** (RD203, 2026-11-30):
   - WB vol. 1 pp. 12–13, the bracketed numerals of the houses' first points and the planets: not in the Zhol blocks (WBZ I1KG1710 img. 22), neither in the line nor interlinear; the 1996 edition's own; p. 13's Saturn ༠ cannot be checked against the blocks.
   - WB vol. 1 p. 3 line 4 «རྒྱ་མཆོའི» (ཆ/ཚ): the Zhol blocks (WBZ img. 5) and the Taikhang reproduction (I5877 img. 22, 4×) do not separate ཆ from ཚ there either.
+- **RD178, ch. 27 on the Taikhang** (RD178, 2026-11-30):
+  - A seventh syllable in the begging verse (p. 23, l. 25): none on any print; with «བནྡེ» read ban de none is missing (Taikhang img. 41).
+  - A ra head and ཇ in the begging verse's stack on the Taikhang at 5×: not there; a ན over ད.
+  - A gloss naming the owner of the four executioners' door on the Taikhang (img. 82, lines 2–3): none, as on the Zhol print.
+  - A print with the earth bird for the wood pig's «ཤིང་བྱ» (p. 16): none of the Zhol, the Taikhang, the 1996 print and its reprint.
+  - Zhechen Gyaltsab's volume's etext (VEIE0OPIDB78C0F0_I4PD2444) by `bdrc.py etext`: did not finish in ten minutes, stopped; his verse for the minister's set and the nine-eye rows not searched.
