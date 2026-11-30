@@ -2543,3 +2543,4 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
   - p. 78's verse «…འདུ་སུ་འོས་འདུར་བར་བྱ། །བརྗེས་འདུར་བ་མི་རུང» on Taikhang img. 120, lines 2–5 at 0.45× and 0.8×: not found (the fuzzy locator's best match ratio 0.62).
   - The green mewa's caption in the diagram of Taikhang img. 249 at 0.75×: not placed.
   - Img. 97 of the Taikhang as the «བནྡེ» reference: it has six lines, no l. 7; img. 242's «བནྡེ» serves instead.
+- **RD201/RD202** (2026-11-30): Taikhang I5877 img. 200 at 7–10×: the 4th month head's weekday braces dar, gud and zhud, figures about 10 px wide and ink-filled, only skyod's 1 and 3 separate. Img. 190 at 8×: the 11th head's four braces ink-filled.
