@@ -1830,7 +1830,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 59 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 64 passages: 37 scan, 27 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 28 passages: 23 scan, 4 machine, 1 etext |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 29 passages: 24 scan, 4 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3020,6 +3020,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1423.md](questions/q1423.md) | question q1423 | The 3rd and 6th month heads' unseparated stacks on the Taikhang (img. 198, 204) | open; cites wb.1:p158-165k |
 | [questions/q1424.md](questions/q1424.md) | question q1424 | The rest of WB vol. 2's «བརྗེ» persons (pp. 17, 23, 63, 99, 107, 111, 121, 131, 155, ch. 30's green mewa): «བནྡེ» on the Taikhang? | open; cites wb.2:p54-55 |
 | [questions/q1425.md](questions/q1425.md) | question q1425 | Ch. 32's bracketed stacks placed on the Taikhang and the Zhol but not settled | open; cites wb.2:p268, wb.2:p269, wb.2:p274, wb.2:p275 |
+| [questions/q1426.md](questions/q1426.md) | question q1426 | p. 378: the numbers 42 and 43 of the secret three, the support and the examination of the sick | open; cites wb.2:p378-384 |
+| [questions/q1427.md](questions/q1427.md) | question q1427 | p. 378, work 20: the hunter «རྔོན་པ» (Zhol) or «རྫོན་པ» (1996 setting)? | open; cites wb.2:p378-384 |
 
 <!-- end pool index -->
 
