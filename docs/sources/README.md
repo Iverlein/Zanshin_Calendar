@@ -2993,7 +2993,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | open; cites wb.2:p271 |
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
-| [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | open; cites wb.1:p156-166l, wb.1:p167-171l |
+| [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | narrowed; cites wb.1:p156-166l, wb.1:p167-171l |
 | [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
 | [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | open; cites ktd:i181-184, ktd:i185-187 |
 | [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | open; cites ktd:i36-37, ktd:i40 |
@@ -3008,6 +3008,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
 | [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | open; cites wb.2:p407-411 |
 | [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | open; cites wb.2:p23d |
+| [questions/q1418.md](questions/q1418.md) | question q1418 | The model almanac's cycle of twelve second words (phrug … snang): what they name, why byi twice | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
+| [questions/q1419.md](questions/q1419.md) | question q1419 | The model almanac's last words: what sets zhing phung's place, and what gnas, klu bzlog, ki gang, btsan, gdod, dbyul name | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
 
 <!-- end pool index -->
 
