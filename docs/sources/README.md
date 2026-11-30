@@ -1797,12 +1797,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
 | [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 23 passages: 18 scan, 5 machine |
-| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 15 passages: 13 scan, 2 machine |
+| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 16 passages: 14 scan, 2 machine |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
 | [corpus/wb/ch07.md](corpus/wb/ch07.md) | corpus | WB ch. 7 | 7 passages: 7 scan |
 | [corpus/wb/ch08.md](corpus/wb/ch08.md) | corpus | WB ch. 8 | 5 passages: 5 scan |
-| [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 13 passages: 13 scan |
+| [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
 | [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 135 passages: 113 scan, 22 machine |
@@ -3029,6 +3029,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1431.md](questions/q1431.md) | question q1431 | The 10th month head's two unsettled stacks on the Taikhang (img. 212) | open; cites wb.1:p166-171k |
 | [questions/q1432.md](questions/q1432.md) | question q1432 | What the month heads' two-tier stacks other than day and night count | open; cites wb.1:p166-171k |
 | [questions/q1433.md](questions/q1433.md) | question q1433 | p. 382: two mansions numbered 21, Bya zer and Bya sbo: is Bya sbo Abhijit? | open; cites wb.2:p378-384 |
+| [questions/q1434.md](questions/q1434.md) | question q1434 | p. 18 l. 23: Rāhu's epithet «སྤྲུལ་ཅན» or «སྦྲུལ་ཅན»? | open; cites wb.1:p18 |
 
 <!-- end pool index -->
 
