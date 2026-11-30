@@ -2549,3 +2549,4 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
   - The green mewa's caption in the diagram of Taikhang img. 249 at 0.75×: not placed.
   - Img. 97 of the Taikhang as the «བནྡེ» reference: it has six lines, no l. 7; img. 242's «བནྡེ» serves instead.
 - **RD201/RD202** (2026-11-30): Taikhang I5877 img. 200 at 7–10×: the 4th month head's weekday braces dar, gud and zhud, figures about 10 px wide and ink-filled, only skyod's 1 and 3 separate. Img. 190 at 8×: the 11th head's four braces ink-filled.
+- **RD158, twenty-fifth pass** (2026-11-30): the interlinear digits over «གསང» and «ན་བ» of WB vol. 2 p. 378 on the Taikhang (I5878 img. 517): both arches broken; read on the Zhol print (img. 1135) instead.
