@@ -2517,3 +2517,4 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
   - A gloss naming the owner of the four executioners' door on the Taikhang (img. 82, lines 2–3): none, as on the Zhol print.
   - A print with the earth bird for the wood pig's «ཤིང་བྱ» (p. 16): none of the Zhol, the Taikhang, the 1996 print and its reprint.
   - Zhechen Gyaltsab's volume's etext (VEIE0OPIDB78C0F0_I4PD2444) by `bdrc.py etext`: did not finish in ten minutes, stopped; his verse for the minister's set and the nine-eye rows not searched.
+- **RD158, twenty-second pass** (2026-11-30): «ལྟོ» at WB vol. 2 p. 387 l. 15 («མཆན་འོག་གཡོན་མདུན་ལྟོ་བའི་ཐད») in the Zhol etext (IE0OPI7850CC9C): its OCR reads «གཡོནམདུན་བའི་ཐང», dropping the syllable.
