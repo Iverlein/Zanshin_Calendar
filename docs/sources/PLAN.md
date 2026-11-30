@@ -197,6 +197,11 @@ scratch directory, not in the repository:
   crops line N of the page around the fraction F of its width, from the
   OCR file's line number and the word's offset over the line; it is how
   the doubtful words of 2026-10-19 were read on the Gser thang reprint.
+  On the 8280 px Taikhang scans, whose line gaps are never free of ink,
+  it parts the lines at the row profile's valleys and leaves the frame's
+  rules out (2026-11-30; img. 385 and 394 give their six lines); a skewed
+  leaf or one with a figure (img. 242) still gives one band, and the
+  command then names the lines it found: cut those by hand.
 - **An outline part's place in a volume:** `curl
   https://ldspdi.bdrc.io/resource/MW…_XXXX.json` gives the part's
   `contentLocation` (a CL… id) and its location statement; the CL…'s

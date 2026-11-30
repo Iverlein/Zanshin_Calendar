@@ -91,9 +91,40 @@ def text_lines(im, min_ink=0.01, min_height=15):
     return lines
 
 
+def valley_lines(im, frac=0.35, min_height=15):
+    """Text lines where the gaps between them are never clean (tall stacks, vowels and frame rules keep
+    some ink in every row, as on the 8280 px Taikhang scans): the row profile smoothed over about 1% of
+    the height, cut where it falls below frac of its 90th percentile; bands much thinner than the median
+    line (the frame's rules) are left out."""
+    w, h = im.size
+    px = im.load()
+    cols = [x for x in range(0, w, 2) if sum(1 for y in range(0, h, 4) if px[x, y] < 128) * 4 < h / 2]
+    prof = [sum(1 for x in cols if px[x, y] < 128) / max(1, len(cols)) for y in range(h)]
+    k = max(1, h // 100)
+    smooth = [sum(prof[max(0, y - k): y + k + 1]) / len(prof[max(0, y - k): y + k + 1]) for y in range(h)]
+    level = sorted(smooth)[int(0.9 * (h - 1))] * frac
+    bands, top = [], None
+    for y, v in enumerate(smooth + [0.0]):
+        if v > level and top is None:
+            top = y
+        elif v <= level and top is not None:
+            if y - top > min_height:
+                bands.append((top, y))
+            top = None
+    if not bands:
+        return bands
+    median = sorted(b - a for a, b in bands)[len(bands) // 2]
+    return [(a, b) for a, b in bands if b - a >= 0.75 * median]
+
+
 def line_crop(im, n, at=None, half=350, scale=1):
-    """The n-th text line of a grey page image, around the fraction `at` of its width: (crop, number of lines)."""
+    """The n-th text line of a grey page image, around the fraction `at` of its width: (crop, number of lines).
+    Where the clean-gap count finds fewer than three lines, the valleys of the row profile part them."""
     lines = text_lines(im)
+    if len(lines) < 3:
+        lines = valley_lines(im) or lines
+    if not 1 <= n <= len(lines):
+        raise SystemExit(f"line {n} asked, {len(lines)} found: {lines}")
     top, bottom = lines[n - 1]
     px = im.load()
     cols = [x for x in range(im.width) if any(px[x, y] < 128 for y in range(top, bottom, 3))]
