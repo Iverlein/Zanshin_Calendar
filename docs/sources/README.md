@@ -1487,7 +1487,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb-sun-klung-is-the-days-klung-rta.md](claims/wb-sun-klung-is-the-days-klung-rta.md) | claim, note | The sun's klung of p. 186 is a klung-horse counted by the sun, probably the day's | cites wb.2:p186b, wb.2:p186c; feeds — |
 | [claims/wb-table-hearth-god-sides-are-p224s.md](claims/wb-table-hearth-god-sides-are-p224s.md) | claim, note | The hearth god's side in p. 133's cells is p. 224's side for the day | cites wb.1:p133b, wb.2:p224-225; feeds — |
 | [claims/wb-table-last-names-are-the-day-lords.md](claims/wb-table-last-names-are-the-day-lords.md) | claim, note | The last name in each cell of p. 133's table of the twelve days is the day's earth lord | cites wb.1:p133b, wb.1:p133c; feeds — |
-| [claims/wb-taikhang-brje-persons-are-bande.md](claims/wb-taikhang-brje-persons-are-bande.md) | claim, note | On the Taikhang the «བརྗེ» persons read in WB vol. 2, pp. 15–327, are the monk, «བནྡེ»; p. 15 is not settled | cites wb.2:p54-55, wb.2:p58-60, wb.2:p86-90, wb.2:p97-100, wb.2:p157-161, wb.2:p195-196, wb.2:p23d, wb.2:p63-65, wb.2:p107-108, wb.2:p109-111, wb.2:p119-122, wb.2:p129-132, wb.2:p152-156, wb.2:p15-16, wb.2:p16-17, wb.2:p23-25, wb.2:p74-75, wb.2:p77-80, wb.2:p90-93, wb.2:p112-114, wb.2:p126-128, wb.2:p165, wb.2:p170, wb.2:p321, wb.2:p322-323, wb.2:p327; feeds block-31 |
+| [claims/wb-taikhang-brje-persons-are-bande.md](claims/wb-taikhang-brje-persons-are-bande.md) | claim, note | On the Lhasa blocks every «བརྗེ» person of the 1996 setting of WB vol. 2, pp. 15–327, is the monk, «བནྡེ»; p. 15 shows it on the Zhol print, the Taikhang there filled with ink | cites wb.2:p54-55, wb.2:p58-60, wb.2:p86-90, wb.2:p97-100, wb.2:p157-161, wb.2:p195-196, wb.2:p23d, wb.2:p63-65, wb.2:p107-108, wb.2:p109-111, wb.2:p119-122, wb.2:p129-132, wb.2:p152-156, wb.2:p15-16, wb.2:p16-17, wb.2:p23-25, wb.2:p74-75, wb.2:p77-80, wb.2:p90-93, wb.2:p112-114, wb.2:p126-128, wb.2:p165, wb.2:p170, wb.2:p321, wb.2:p322-323, wb.2:p327, wb.2:p161-162; feeds block-31 |
 | [claims/wb-tenth-results-close-identifying-open.md](claims/wb-tenth-results-close-identifying-open.md) | claim, note | The tenth examination: the 304 results close; the 1,952 identifying are 126 short on the etext's figures | cites wb.2:p48, wb.2:p50; feeds block-31 |
 | [claims/wb-thirteen-ways-of-funeral-are-ten-and-three.md](claims/wb-thirteen-ways-of-funeral-are-ten-and-three.md) | claim, note | p. 69: the thirteen ways of funeral are five pairs and three bars; the thirteen who may not be offered food stay unnamed | cites wb.2:p68-70; feeds block-31 |
 | [claims/wb-three-kinds-of-day.md](claims/wb-three-kinds-of-day.md) | claim, definition | The three kinds of day: tithi-day, solar day, house-day | cites wb.1:p190; feeds — |
@@ -1819,7 +1819,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch24.md](corpus/wb/ch24.md) | corpus | WB ch. 24, obstacles and the Chinese pebbles | 10 passages: 5 scan, 5 machine |
 | [corpus/wb/ch25.md](corpus/wb/ch25.md) | corpus | WB ch. 25, illness | 42 passages: 31 scan, 11 machine |
 | [corpus/wb/ch26.md](corpus/wb/ch26.md) | corpus | WB ch. 26, the thirty starting points | 33 passages: 33 scan |
-| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 55 passages: 51 scan, 3 machine, 1 etext |
+| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 56 passages: 52 scan, 3 machine, 1 etext |
 | [corpus/wb/ch28.md](corpus/wb/ch28.md) | corpus | WB ch. 28, the small signs | 22 passages: 22 scan |
 | [corpus/wb/ch29-demons.md](corpus/wb/ch29-demons.md) | corpus | WB ch. 29, the third examination: which demon carried it off | 12 passages: 11 scan, 1 machine |
 | [corpus/wb/ch29-funeral.md](corpus/wb/ch29-funeral.md) | corpus | WB ch. 29, examinations 4–8: the funeral share, rebirth, virtue, the corpse, the graves | 6 passages: 6 scan |
@@ -3024,15 +3024,15 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1425.md](questions/q1425.md) | question q1425 | Ch. 32's bracketed stacks placed on the Taikhang and the Zhol but not settled | narrowed; cites wb.2:p268, wb.2:p269, wb.2:p274, wb.2:p275 |
 | [questions/q1426.md](questions/q1426.md) | question q1426 | p. 378: the numbers 42 and 43 of the secret three, the support and the examination of the sick | answered; cites wb.2:p378-384 |
 | [questions/q1427.md](questions/q1427.md) | question q1427 | p. 378, work 20: the hunter «རྔོན་པ» (Zhol) or «རྫོན་པ» (1996 setting)? | answered; cites wb.2:p378-384 |
-| [questions/q1428.md](questions/q1428.md) | question q1428 | p. 15 l. 17: the heavy-inked stack of «བོང་དྲེལ་བ…འི་དཀྱིལ་འཁོར», «བནྡེ» or «བརྗེ»? | open; cites wb.2:p15 |
+| [questions/q1428.md](questions/q1428.md) | question q1428 | p. 15 l. 17: the heavy-inked stack of «བོང་དྲེལ་བ…འི་དཀྱིལ་འཁོར», «བནྡེ» or «བརྗེ»? | answered; cites wb.2:p15 |
 | [questions/q1429.md](questions/q1429.md) | question q1429 | The 7th month head's stack after the cuckoo goes to Mon: 9 or 1 over 36? | narrowed; cites wb.1:p166-171k |
 | [questions/q1430.md](questions/q1430.md) | question q1430 | The 9th month head's three unsettled stacks on the Taikhang (img. 210) | narrowed; cites wb.1:p166-171k |
 | [questions/q1431.md](questions/q1431.md) | question q1431 | The 10th month head's two unsettled stacks on the Taikhang (img. 212) | narrowed; cites wb.1:p166-171k |
 | [questions/q1432.md](questions/q1432.md) | question q1432 | What the month heads' two-tier stacks other than day and night count | narrowed; cites wb.1:p166-171k |
 | [questions/q1433.md](questions/q1433.md) | question q1433 | p. 382: two mansions numbered 21, Bya zer and Bya sbo: is Bya sbo Abhijit? | open; cites wb.2:p378-384 |
 | [questions/q1434.md](questions/q1434.md) | question q1434 | p. 18 l. 23: Rāhu's epithet «སྤྲུལ་ཅན» or «སྦྲུལ་ཅན»? | narrowed; cites wb.1:p18 |
-| [questions/q1435.md](questions/q1435.md) | question q1435 | p. 78: «བརྗེས་འདུར་བ་མི་རུང» on the Taikhang, and its line | open; cites wb.2:p54-55 |
-| [questions/q1436.md](questions/q1436.md) | question q1436 | p. 162: the green mewa's caption in the nine-square diagram, «བཞི་ལྗང་བནྡེ་ཀླུ་ནད་ཅན»? | open; cites wb.2:p157-161 |
+| [questions/q1435.md](questions/q1435.md) | question q1435 | p. 78: «བརྗེས་འདུར་བ་མི་རུང» on the Taikhang, and its line | answered; cites wb.2:p54-55, wb.2:p77-80 |
+| [questions/q1436.md](questions/q1436.md) | question q1436 | p. 162: the green mewa's caption in the nine-square diagram, «བཞི་ལྗང་བནྡེ་ཀླུ་ནད་ཅན»? | answered; cites wb.2:p157-161, wb.2:p161-162 |
 | [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | open; cites wb.1:p158-165k |
 | [questions/q1438.md](questions/q1438.md) | question q1438 | The 11th month head's closing clause: «དབང་ཕྱུག་བཞེངས་བཞུགས་འགོད» or «འབྲས་བཅས» on the reprint? | open; cites wb.1:p166-171k, wb.1:p154e |
 | [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | open; cites wb.1:p166-171k |
