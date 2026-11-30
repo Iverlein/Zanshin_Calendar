@@ -2508,3 +2508,6 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD176, the Zhol print's marks over the notes (img. 782–806, 1077) at 1x** (RD176, 2026-11-30):
   - Zhol img. 782–799 and 805–806 at 1x: no wavy mark above a verse head (one doubtful tick on img. 805).
   - Zhol img. 1077 at 1x: Jyeṣṭhā's line «ཟམ་འཛུགས་ཆུ་ཀ་ལེན» not identified.
+- **RD203, WB vol. 1 ch. 1 against the Zhol blocks** (RD203, 2026-11-30):
+  - WB vol. 1 pp. 12–13, the bracketed numerals of the houses' first points and the planets: not in the Zhol blocks (WBZ I1KG1710 img. 22), neither in the line nor interlinear; the 1996 edition's own; p. 13's Saturn ༠ cannot be checked against the blocks.
+  - WB vol. 1 p. 3 line 4 «རྒྱ་མཆོའི» (ཆ/ཚ): the Zhol blocks (WBZ img. 5) and the Taikhang reproduction (I5877 img. 22, 4×) do not separate ཆ from ཚ there either.
