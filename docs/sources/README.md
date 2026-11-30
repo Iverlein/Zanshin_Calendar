@@ -1800,7 +1800,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
 | [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 23 passages: 18 scan, 5 machine |
-| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 18 passages: 15 scan, 2 machine, 1 etext |
+| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 19 passages: 15 scan, 2 machine, 2 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
 | [corpus/wb/ch07.md](corpus/wb/ch07.md) | corpus | WB ch. 7 | 7 passages: 7 scan |
@@ -3044,6 +3044,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
 | [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | open; cites wb.1:p156f, wb.1:p157f |
 | [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | open; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e |
+| [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | open; cites wb.1:p158-165k |
+| [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
 
 <!-- end pool index -->
 
