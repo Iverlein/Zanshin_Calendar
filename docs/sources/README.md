@@ -1800,7 +1800,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
 | [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 23 passages: 18 scan, 5 machine |
-| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 19 passages: 15 scan, 2 machine, 2 etext |
+| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 20 passages: 15 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
 | [corpus/wb/ch07.md](corpus/wb/ch07.md) | corpus | WB ch. 7 | 7 passages: 7 scan |
@@ -3049,6 +3049,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
 | [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | open; cites wb.2:p358-359 |
 | [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | open; cites wb.2:p358-359 |
+| [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | open; cites wb.1:p16 |
+| [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | open; cites wb.1:p16 |
 
 <!-- end pool index -->
 
