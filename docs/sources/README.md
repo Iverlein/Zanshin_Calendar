@@ -680,7 +680,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/kp-boxes-11-16-22-25-26-earth-lord-runs-against-wb-ch34.md](claims/kp-boxes-11-16-22-25-26-earth-lord-runs-against-wb-ch34.md) | claim, conflict | KP boxes 11, 16–22, 25 and 26 end with earth-lord runs that follow WB ch. 34 with omissions and some changes | cites kp:i26b, kp:i31, kp:i32, kp:i33, kp:i34, kp:i36b, kp:i37, kp:i38b; feeds — |
 | [claims/kp-boxes-34-35-bad-halves-against-wb.md](claims/kp-boxes-34-35-bad-halves-against-wb.md) | claim, note | KP boxes 34 and 35: the bad halves keep WB works 32 and 33 earth lords, shortened | cites kp:i41, kp:i41s; feeds RD5 |
 | [claims/kp-boxes-37-55-earth-lords-by-box.md](claims/kp-boxes-37-55-earth-lords-by-box.md) | claim, note | KP boxes 37 to 55: which boxes name earth lords, and box 42 against WB work 39 | cites kp:i46-57; feeds RD5 |
-| [claims/kp-boxes-52-55-earth-lord-runs-against-wb-ch34.md](claims/kp-boxes-52-55-earth-lord-runs-against-wb-ch34.md) | claim, conflict | KP boxes 52 to 55 end with earth-lord runs that WB's works 49 to 55 do not have | cites kp:i55s; feeds — |
+| [claims/kp-boxes-52-55-earth-lord-runs-against-wb-ch34.md](claims/kp-boxes-52-55-earth-lord-runs-against-wb-ch34.md) | claim, conflict | KP boxes 52 to 55 end with earth-lord runs that are WB's own foot lines of works 50, 51, 52 and 55, abridged | cites kp:i55s; feeds — |
 | [claims/kp-boxes-57-60-earth-lords-no-work-no-direction.md](claims/kp-boxes-57-60-earth-lords-no-work-no-direction.md) | claim, note | KP boxes 57 to 60 name the earth lords as in WB, with no work, day or direction; boxes 61 to 64 are in another order | cites kp:box57, kp:box61; feeds RD5 |
 | [claims/kp-charts-13-16-hold-names-not-verdicts.md](claims/kp-charts-13-16-hold-names-not-verdicts.md) | claim, note | KP §13-§16: the charts of the year's, month's, day's and hour's earth lords are names by cell, with no work and no verdict | cites kp:i87, kp:i101, kp:i102; feeds T2.28 |
 | [claims/kp-dur-zhugs-stage-name-in-wb-work-9.md](claims/kp-dur-zhugs-stage-name-in-wb-work-9.md) | claim, note | «དུར་ཞུགས» and «ལུས» in WB work 9 and KP box 21 are stages of the twelve of rise and decline; the later manuals' variant | cites kp:i34, lt:p12; feeds — |
@@ -1676,7 +1676,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
 | [corpus/ksl/ksl.md](corpus/ksl/ksl.md) | corpus | KSL | 2 passages: 2 etext |
 | [corpus/ksr/ksr.md](corpus/ksr/ksr.md) | corpus | KSR, the lives of Dkon mchog 'phan dar and Kong sprul Yon tan rgya mtsho | 1 passages: 1 etext |
-| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 15 passages: 15 scan |
+| [corpus/ktd/ktd.md](corpus/ktd/ktd.md) | corpus | KTD | 18 passages: 18 scan |
 | [corpus/ktr/ktr.md](corpus/ktr/ktr.md) | corpus | Khro ru Mkhan po Tshe rnam, Rgyud bzhi'i 'grel chen, the great commentary on the Four Tantras (modern author) | 6 passages: 6 etext |
 | [corpus/kzl/kzl.md](corpus/kzl/kzl.md) | corpus | KZL | 3 passages: 1 scan, 1 machine, 1 etext |
 | [corpus/lbm/lbm.md](corpus/lbm/lbm.md) | corpus | lbm | 1 passages: 1 etext |
@@ -2837,7 +2837,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1249.md](questions/q1249.md) | question q1249 | KP box 34: what are the two syllables before «མི་འཕྲོད་ཉི་མ» in the bad half's last line, and what follows ཉི་མ་? | narrowed; cites kp:i41s |
 | [questions/q1250.md](questions/q1250.md) | question q1250 | KP boxes 52–55: where in WB or Mipham do the earth-lord runs at the foot of their bad halves come from? | narrowed; cites kp:i55s |
 | [questions/q1251.md](questions/q1251.md) | question q1251 | KP box 55: is the clause «ཀླུ་བཟློག་པ» a remedy against the naga planet or a separate rite? | answered; cites kp:i55s, kd.3:p740-741, wb.1:p157 |
-| [questions/q1252.md](questions/q1252.md) | question q1252 | WB p. 70: the name «རྟ་ལྡང» (rta ldang / ljang) in the homage | narrowed; cites wb.1:p70 |
+| [questions/q1252.md](questions/q1252.md) | question q1252 | WB p. 70: the name «རྟ་ལྡང» (rta ldang / ljang) in the homage | answered; cites wb.1:p70 |
 | [questions/q1253.md](questions/q1253.md) | question q1253 | Mipham names Ratna gling pa's Tshes bcu bskul thabs once and joins a run of verses with «ཞེས་དང»: are all of them, the oath «བྱུང་ངོ་ཟླ་བའི་ཚེས་བཅུ་ལ༔ ང་ཉིད་འབྱོན་པའི་དབུ་བསྙུང་མཛད༔» and «འདི་ལྟར་ང་ཡི་ཚེས་བཅུ་ལ༔» among them, from that text? | answered; cites mph.127:i303-304 |
 | [questions/q1254.md](questions/q1254.md) | question q1254 | Which works are the Bla ma gsang 'dus them med and the Bla ma sgrub pa'i gnad yig that Mipham quotes on the tenth, and whose treasures are they? | answered; cites mph.127:i302, mph.127:i305 |
 | [questions/q1255.md](questions/q1255.md) | question q1255 | In «འཁོར་བར་ལྟུང་ན་ངེས་ཤེས་ཀྱིས༔ གློ་སྙིང་བྲང་གསུམ་ང་ལ་གཏོད༔», is the sense 'should he fall into saṃsāra, [blame me]: entrust yourself wholly to me with certainty'? | narrowed; cites mph.127:i303-304 |
@@ -2893,7 +2893,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1305.md](questions/q1305.md) | question q1305 | WB vol. 1 p. 77 line 8: the figure after «མཚམས་མིག», 26 or 24? | answered; cites wb.1:p77 |
 | [questions/q1306.md](questions/q1306.md) | question q1306 | WB vol. 1 p. 77 line 4: «རང» or «དང» before «དཀྱིལ་ཆར»? | answered; cites wb.1:p77 |
 | [questions/q1307.md](questions/q1307.md) | question q1307 | WB vol. 1 pp. 76–77: the stacked tiny figures at the line ends | narrowed; cites wb.1:p76, wb.1:p77 |
-| [questions/q1308.md](questions/q1308.md) | question q1308 | WB vol. 2 p. 233 lines 24–25: the gnyan's moving times, 28th or 27th? | narrowed; cites wb.2:p233b |
+| [questions/q1308.md](questions/q1308.md) | question q1308 | WB vol. 2 p. 233 lines 24–25: the gnyan's moving times, 28th or 27th? | answered; cites wb.2:p233b |
 | [questions/q1309.md](questions/q1309.md) | question q1309 | WB vol. 2 p. 237 line 13: «བཅོ» or «བཙོ»? | answered; cites wb.2:p237b, wb.2:p237c |
 | [questions/q1310.md](questions/q1310.md) | question q1310 | WB vol. 2 p. 236 line 19: the fourth item of Rāhu's reckoning, «བྱི» or «ཕྱི»? | answered; cites wb.2:p236d, dds.9:p173, sk.13:p258, tsl.28:i212-213 |
 | [questions/q1311.md](questions/q1311.md) | question q1311 | WB vol. 2 p. 236 line 21: the day's number, (༡༣) or (༡༢)? | answered; cites wb.2:p236d |
@@ -3000,6 +3000,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | open; cites ktd:i199 |
 | [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
 | [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | open; cites ktd:i195 |
+| [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
 
 <!-- end pool index -->
 
