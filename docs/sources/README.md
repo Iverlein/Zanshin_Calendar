@@ -1833,7 +1833,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 59 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 64 passages: 37 scan, 27 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 65 passages: 37 scan, 28 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 31 passages: 28 scan, 2 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3046,6 +3046,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | open; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e |
 | [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | open; cites wb.1:p158-165k |
 | [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
+| [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
+| [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | open; cites wb.2:p358-359 |
+| [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | open; cites wb.2:p358-359 |
 
 <!-- end pool index -->
 
