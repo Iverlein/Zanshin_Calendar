@@ -1817,7 +1817,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch24.md](corpus/wb/ch24.md) | corpus | WB ch. 24, obstacles and the Chinese pebbles | 10 passages: 5 scan, 5 machine |
 | [corpus/wb/ch25.md](corpus/wb/ch25.md) | corpus | WB ch. 25, illness | 42 passages: 31 scan, 11 machine |
 | [corpus/wb/ch26.md](corpus/wb/ch26.md) | corpus | WB ch. 26, the thirty starting points | 33 passages: 33 scan |
-| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 54 passages: 50 scan, 3 machine, 1 etext |
+| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 55 passages: 51 scan, 3 machine, 1 etext |
 | [corpus/wb/ch28.md](corpus/wb/ch28.md) | corpus | WB ch. 28, the small signs | 22 passages: 22 scan |
 | [corpus/wb/ch29-demons.md](corpus/wb/ch29-demons.md) | corpus | WB ch. 29, the third examination: which demon carried it off | 12 passages: 11 scan, 1 machine |
 | [corpus/wb/ch29-funeral.md](corpus/wb/ch29-funeral.md) | corpus | WB ch. 29, examinations 4–8: the funeral share, rebirth, virtue, the corpse, the graves | 6 passages: 6 scan |
@@ -2992,7 +2992,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | narrowed; cites — |
 | [questions/q1396.md](questions/q1396.md) | question q1396 | HN frame 33's «仕丁武則以下» | narrowed; cites — |
 | [questions/q1397.md](questions/q1397.md) | question q1397 | Daikoku's 子祭 today and in a year without 甲子 | narrowed; cites — |
-| [questions/q1398.md](questions/q1398.md) | question q1398 | The 6th head's 'gang srus 'ong' | open; cites wb.1:p165d |
+| [questions/q1398.md](questions/q1398.md) | question q1398 | The 6th head's 'gang srus 'ong' | narrowed; cites wb.1:p165d |
 | [questions/q1399.md](questions/q1399.md) | question q1399 | The 7th head's 'rI shi' / 'ri ti' | answered; cites wb.1:p167c |
 | [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | open; cites wb.2:p271 |
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
@@ -3011,13 +3011,14 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | open; cites ktd:i195 |
 | [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
 | [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | open; cites wb.2:p407-411 |
-| [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | open; cites wb.2:p23d |
+| [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | answered; cites wb.2:p23d |
 | [questions/q1418.md](questions/q1418.md) | question q1418 | The model almanac's cycle of twelve second words (phrug … snang): what they name, why byi twice | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
 | [questions/q1419.md](questions/q1419.md) | question q1419 | The model almanac's last words: what sets zhing phung's place, and what gnas, klu bzlog, ki gang, btsan, gdod, dbyul name | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
 | [questions/q1420.md](questions/q1420.md) | question q1420 | p. 387: the castes' soil colours, the royal caste without a colour and red without a caste | open; cites wb.2:p387 |
 | [questions/q1421.md](questions/q1421.md) | question q1421 | q1399's first witness: the Taikhang leaf 190 is the 4th head's; the 7th head is img. 206, read «རི་ཥི» | open; cites wb.1:p158-165k |
 | [questions/q1422.md](questions/q1422.md) | question q1422 | The 2nd month head's unseparated stacks on the Taikhang (img. 196) | open; cites wb.1:p158-165k |
 | [questions/q1423.md](questions/q1423.md) | question q1423 | The 3rd and 6th month heads' unseparated stacks on the Taikhang (img. 198, 204) | open; cites wb.1:p158-165k |
+| [questions/q1424.md](questions/q1424.md) | question q1424 | The rest of WB vol. 2's «བརྗེ» persons (pp. 17, 23, 63, 99, 107, 111, 121, 131, 155, ch. 30's green mewa): «བནྡེ» on the Taikhang? | open; cites wb.2:p54-55 |
 
 <!-- end pool index -->
 

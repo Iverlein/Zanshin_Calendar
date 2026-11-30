@@ -2520,3 +2520,7 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD158, twenty-second pass** (2026-11-30): «ལྟོ» at WB vol. 2 p. 387 l. 15 («མཆན་འོག་གཡོན་མདུན་ལྟོ་བའི་ཐད») in the Zhol etext (IE0OPI7850CC9C): its OCR reads «གཡོནམདུན་བའི་ཐང», dropping the syllable.
 - **RD414** (2026-11-30): the Zhol etext (IE0OPI7850CC9C) fetched with `bdrc.py etext` to place WB vol. 1 ch. 9 on the WBZ images: the fetch had written nothing after more than ten minutes (as RD178's fetch of Zhechen Gyaltsab's volume the same day); place leaves by their look instead.
 - **RD201** (2026-11-30): Taikhang I5877 img. 196, 198, 204 at 4× to 8×: the stacks after the animal's great and small do not separate into tiers; the figures overlap (a 1-hook crossing a 2), and the print's table numerals give no stacked form to compare.
+- **RD415, the «བརྗེ» persons on the Taikhang** (RD415, 2026-11-30):
+  - A ra head over a three-barred ཇ at any of the eight places of pp. 54, 60, 87, 97, 157, 158 and 195 on the Taikhang at 4× and 5×: none; each is a ན over ད, or at p. 195 ན and ད unstacked.
+  - Further «བརྗེ» persons on pp. 103 and 201: none; in the 1996 etext p. 103 (img. 111) and p. 201 (img. 209) have none; the two numbers are image numbers of p. 97 and p. 195.
+  - The tsheg between «བན» and «དེའི» at p. 195 on the Taikhang (4×) and the Zhol print (2.2×): not seen either way.
