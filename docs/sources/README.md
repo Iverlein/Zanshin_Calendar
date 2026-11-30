@@ -3024,6 +3024,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1426.md](questions/q1426.md) | question q1426 | p. 378: the numbers 42 and 43 of the secret three, the support and the examination of the sick | open; cites wb.2:p378-384 |
 | [questions/q1427.md](questions/q1427.md) | question q1427 | p. 378, work 20: the hunter «རྔོན་པ» (Zhol) or «རྫོན་པ» (1996 setting)? | open; cites wb.2:p378-384 |
 | [questions/q1428.md](questions/q1428.md) | question q1428 | p. 15 l. 17: the heavy-inked stack of «བོང་དྲེལ་བ…འི་དཀྱིལ་འཁོར», «བནྡེ» or «བརྗེ»? | open; cites wb.2:p15 |
+| [questions/q1429.md](questions/q1429.md) | question q1429 | The 7th month head's stack after the cuckoo goes to Mon: 9 or 1 over 36? | open; cites wb.1:p166-171k |
+| [questions/q1430.md](questions/q1430.md) | question q1430 | The 9th month head's three unsettled stacks on the Taikhang (img. 210) | open; cites wb.1:p166-171k |
+| [questions/q1431.md](questions/q1431.md) | question q1431 | The 10th month head's two unsettled stacks on the Taikhang (img. 212) | open; cites wb.1:p166-171k |
+| [questions/q1432.md](questions/q1432.md) | question q1432 | What the month heads' two-tier stacks other than day and night count | open; cites wb.1:p166-171k |
 
 <!-- end pool index -->
 
