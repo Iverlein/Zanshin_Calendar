@@ -3025,7 +3025,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1426.md](questions/q1426.md) | question q1426 | p. 378: the numbers 42 and 43 of the secret three, the support and the examination of the sick | answered; cites wb.2:p378-384 |
 | [questions/q1427.md](questions/q1427.md) | question q1427 | p. 378, work 20: the hunter «རྔོན་པ» (Zhol) or «རྫོན་པ» (1996 setting)? | answered; cites wb.2:p378-384 |
 | [questions/q1428.md](questions/q1428.md) | question q1428 | p. 15 l. 17: the heavy-inked stack of «བོང་དྲེལ་བ…འི་དཀྱིལ་འཁོར», «བནྡེ» or «བརྗེ»? | answered; cites wb.2:p15 |
-| [questions/q1429.md](questions/q1429.md) | question q1429 | The 7th month head's stack after the cuckoo goes to Mon: 9 or 1 over 36? | narrowed; cites wb.1:p166-171k |
+| [questions/q1429.md](questions/q1429.md) | question q1429 | The 7th month head's stack after the cuckoo goes to Mon: 9 or 1 over 36? | answered; cites wb.1:p166-171k |
 | [questions/q1430.md](questions/q1430.md) | question q1430 | The 9th month head's three unsettled stacks on the Taikhang (img. 210) | narrowed; cites wb.1:p166-171k |
 | [questions/q1431.md](questions/q1431.md) | question q1431 | The 10th month head's two unsettled stacks on the Taikhang (img. 212) | narrowed; cites wb.1:p166-171k |
 | [questions/q1432.md](questions/q1432.md) | question q1432 | What the month heads' two-tier stacks other than day and night count | narrowed; cites wb.1:p166-171k |
@@ -3033,12 +3033,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1434.md](questions/q1434.md) | question q1434 | p. 18 l. 23: Rāhu's epithet «སྤྲུལ་ཅན» or «སྦྲུལ་ཅན»? | narrowed; cites wb.1:p18 |
 | [questions/q1435.md](questions/q1435.md) | question q1435 | p. 78: «བརྗེས་འདུར་བ་མི་རུང» on the Taikhang, and its line | answered; cites wb.2:p54-55, wb.2:p77-80 |
 | [questions/q1436.md](questions/q1436.md) | question q1436 | p. 162: the green mewa's caption in the nine-square diagram, «བཞི་ལྗང་བནྡེ་ཀླུ་ནད་ཅན»? | answered; cites wb.2:p157-161, wb.2:p161-162 |
-| [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | open; cites wb.1:p158-165k |
+| [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | narrowed; cites wb.1:p158-165k |
 | [questions/q1438.md](questions/q1438.md) | question q1438 | The 11th month head's closing clause: «དབང་ཕྱུག་བཞེངས་བཞུགས་འགོད» or «འབྲས་བཅས» on the reprint? | open; cites wb.1:p166-171k, wb.1:p154e |
-| [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | open; cites wb.1:p166-171k |
+| [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | narrowed; cites wb.1:p166-171k |
 | [questions/q1440.md](questions/q1440.md) | question q1440 | p. 16 l. 21: «ལཱ» or «ཝཱ» after «བཟུང»? | open; cites wb.1:p16 |
 | [questions/q1441.md](questions/q1441.md) | question q1441 | p. 18 l. 23: «སྐྲ་གཉིས་པ» or «སྒྲ་གཉིས་པ»? | open; cites wb.1:p18 |
 | [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | open; cites wb.1:p17 |
+| [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
 
 <!-- end pool index -->
 
