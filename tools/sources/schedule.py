@@ -159,6 +159,8 @@ def plan(args):
     for r in all_:
         if r.done or r.unplanned:
             continue
+        if r.id in args.skip:
+            continue
         missing = [n for n in r.needs if n not in done]
         (waiting if missing else ready).append((r, missing))
     # priority: what gates most first, then the lowest number; fillers last
@@ -195,6 +197,7 @@ def plan(args):
         if later:
             role.append("best after " + ", ".join(later))
         launch.append((r, role))
+    held += [(by_id[s], "skipped by the launcher") for s in args.skip if s in by_id and not by_id[s].done]
     return m, launch, held, waiting, done
 
 
@@ -365,6 +368,8 @@ def main(argv):
         sp.add_argument("--agents", type=int, help="subagents at once (default: what the machine bears)")
         sp.add_argument("--gpu", nargs="*", default=[], help="readings that need the card, overruling the guess")
         sp.add_argument("--no-gpu", nargs="*", default=[], help="readings that do not")
+        sp.add_argument("--skip", nargs="*", default=[],
+                        help="ready readings the launcher holds back (blocked on access, a print or the owner): held, with that reason")
         sp.add_argument("--json", action="store_true")
     plan_options(sub.add_parser("plan"))
     sp = sub.add_parser("prompts")

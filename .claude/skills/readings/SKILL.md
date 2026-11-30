@@ -21,7 +21,8 @@ once before the first plan.
    launches fewer, make rows for what `kb.py next` names until three are
    ready, unless `schedule.py machine` says the machine bears fewer; never one reading alone while another could run. Check what it
    assumed (card, loan) against the rows; rerun with `--gpu`,
-   `--no-gpu`, `--agents` if needed. It writes the slot count for
+   `--no-gpu`, `--agents` if needed, and `--skip` for rows whose last run
+   ended blocked. It writes the slot count for
    `schedule.py slot`.
 3. **Stubs.** `python3 tools/sources/schedule.py stubs`; fix a poor
    title; `./gradlew :core:test --tests 'zanshin.core.SourcesTest'`

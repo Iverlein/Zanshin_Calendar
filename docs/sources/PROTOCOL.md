@@ -69,7 +69,10 @@ next report launches them. So the process is a pool, not fixed waves.
 2. **The plan.** In its worktree, rebased on `main`: `python3
    tools/sources/schedule.py plan`, and look at what it assumed for the
    card and the loan; rerun with `--gpu`/`--no-gpu`/`--agents` if the
-   table's words misled it. The plan writes the slot count to
+   table's words misled it, and with `--skip RDa RDb …` for ready rows
+   whose last run ended blocked (access, a print, the owner's PDF), so
+   that their place goes to a row that can read; `prompts` takes DIR
+   before `--skip`. The plan writes the slot count to
    `$XDG_RUNTIME_DIR/zanshin-gpu-slots`, which `schedule.py slot` reads.
    **Three at once is the floor.** The plan launches at least three
    whenever three rows are ready and the machine bears three
