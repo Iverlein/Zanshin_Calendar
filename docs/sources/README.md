@@ -146,6 +146,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/ch27-gone-abroad.md](claims/ch27-gone-abroad.md) | claim, rule | Ch. 27: the month reckoning for one gone abroad | cites wb.2:p13-14; feeds block-31 |
 | [claims/ch27-gos-legs-is-gros-legs.md](claims/ch27-gos-legs-is-gros-legs.md) | claim, note | Ch. 27: «གོས་ལེགས» of the minister's set is paired with «གྲོས་ཉེས», a ra dropped | cites wb.2:p23-25; feeds block-25 |
 | [claims/ch27-gros-legs-counts.md](claims/ch27-gros-legs-counts.md) | claim, note | Counts in WB's etexts for «གྲོས་ལེགས» and «གོས་ལེགས» | cites wb.2:p23-25; feeds — |
+| [claims/ch27-gros-legs-on-taikhang.md](claims/ch27-gros-legs-on-taikhang.md) | claim, note | Ch. 27, p. 24: the Taikhang prints «གྲོས་ལེགས»; «གོས» is the 1996 setting's slip | cites wb.2:p24b, wb.2:p23-25; feeds block-25 |
 | [claims/ch27-la-rat-south-on-1996-scan.md](claims/ch27-la-rat-south-on-1996-scan.md) | claim, note | Ch. 27: the rat's la goes south («ལྷོར») on the 1996 print's scan | cites wb.2:p16-17; feeds block-31 |
 | [claims/ch27-la-wandering-by-compass-half.md](claims/ch27-la-wandering-by-compass-half.md) | claim, note | Ch. 27, p. 16: the la's wandering goes to the opposite half of the compass from the animal's own place | cites wb.2:p16-17; feeds block-31 |
 | [claims/ch27-la-wandering-directions.md](claims/ch27-la-wandering-directions.md) | claim, conflict | Ch. 27: the la's wandering by the year, three prints agree | cites wb.2:p16-17; feeds block-31 |
@@ -154,6 +155,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/ch27-meadow-verdicts-are-the-aspects.md](claims/ch27-meadow-verdicts-are-the-aspects.md) | claim, note | Ch. 27: the meadow's five verdicts are the five aspects', by WB's results and Sprugtön's wording | cites wb.2:p22, wb.2:p22-23, wb.2:p533-534; feeds block-31 |
 | [claims/ch27-mewa-triads-zg.md](claims/ch27-mewa-triads-zg.md) | claim, note | The circles' mewa: Zhechen Gyaltsab's verse puts the years in triads, each with its own mewa sequence | cites wb.2:p533b, zg:p303-304, wb.2:p10-11; feeds block-31 |
 | [claims/ch27-na-zla-ston-mo-letters.md](claims/ch27-na-zla-ston-mo-letters.md) | claim, note | Ch. 27, p. 9, l. 16: «ན་ཟླ་སྟོན་མོ་གཏང», the letters clear on both scans | cites wb.2:p9, wb.2:p9b; feeds block-31 |
+| [claims/ch27-nine-eye-on-taikhang.md](claims/ch27-nine-eye-on-taikhang.md) | claim, note | Ch. 27, p. 16: the Taikhang reads «མེ་སྟག», «ས་ཡོས» and «ཤིང་བྱ» as the other prints | cites wb.2:p16d, wb.2:p16, wb.2:p16c; feeds block-31 |
 | [claims/ch27-nine-eye-sky-years-by-element.md](claims/ch27-nine-eye-sky-years-by-element.md) | claim, note | Ch. 27: the black nine-eye's sky years follow an element rule, so «ས་ཡོས» stands as printed | cites wb.2:p16, wb.2:p16c; feeds block-61 |
 | [claims/ch27-nine-eye-table-three-prints.md](claims/ch27-nine-eye-table-three-prints.md) | claim, note | The nine-eye table of p. 16 reads alike on three prints; ten rows of eleven obey the rule | cites wb.2:p16; feeds — |
 | [claims/ch27-other-prints-and-etexts.md](claims/ch27-other-prints-and-etexts.md) | claim, note | Ch. 27's unread words on the Sakya, Zhol, rare-texts etexts: none changes a reading | cites wb.2:p16b, wb.2:p20b, wb.2:p9b, wb.2:p17c, wb.2:p23-25; feeds block-31 |
@@ -166,6 +168,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/ch27-sprugton-general-verdict-one-pebble.md](claims/ch27-sprugton-general-verdict-one-pebble.md) | claim, note | The notes' general verdict is one pebble laid over a counted run; Sprugton's 75 has none for the limbs | cites wb.2:p502-503, wb.2:p22-23; feeds — |
 | [claims/ch27-sprugton-limbs-beside-the-five.md](claims/ch27-sprugton-limbs-beside-the-five.md) | claim, note | Ch. 27: Sprugtön's sixteen limbs are sixteen pebbles beside the five verdict pebbles (75 = 50 + 16 + 5 + 4) | cites wb.2:p22-23, wb.2:p23-25, wb.2:p25; feeds block-31 |
 | [claims/ch27-start-element-wording.md](claims/ch27-start-element-wording.md) | claim, note | Ch. 27: how pp. 3, 9 and 17 name the element a start is counted from | cites wb.2:p3-4, wb.2:p9, wb.2:p17, wb.2:p10-11, wb.2:p533b; feeds block-31 |
+| [claims/ch27-taikhang-begging-verse-bande.md](claims/ch27-taikhang-begging-verse-bande.md) | claim, note | Ch. 27, p. 23: on the Taikhang the begging verse reads «ནག་ན་བནྡེ», seven syllables, the monk's set | cites wb.2:p23d, wb.2:p23-25, wb.2:p23c, zg:p348-349; feeds block-31 |
 | [claims/ch27-taikhang-doubtful-letters.md](claims/ch27-taikhang-doubtful-letters.md) | claim, note | Ch. 27: the doubtful letters of pp. 9 and 17 on the Taikhang | cites wb.2:p9b, wb.2:p17b, wb.2:p17c, wb.2:p9, wb.2:p17; feeds block-31 |
 | [claims/ch27-taikhang-la-wandering.md](claims/ch27-taikhang-la-wandering.md) | claim, note | Ch. 27: the la's wandering carved on the Taikhang as on the other prints | cites wb.2:p16b, wb.2:p16-17; feeds block-31 |
 | [claims/ch27-taikhang-turtle-ten.md](claims/ch27-taikhang-turtle-ten.md) | claim, note | Ch. 27: the turtle's wood verse carves ten srin po on the Taikhang and the Zhol print | cites wb.2:p20b, wb.2:p20-22; feeds block-31 |
@@ -1808,7 +1811,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch24.md](corpus/wb/ch24.md) | corpus | WB ch. 24, obstacles and the Chinese pebbles | 10 passages: 5 scan, 5 machine |
 | [corpus/wb/ch25.md](corpus/wb/ch25.md) | corpus | WB ch. 25, illness | 42 passages: 31 scan, 11 machine |
 | [corpus/wb/ch26.md](corpus/wb/ch26.md) | corpus | WB ch. 26, the thirty starting points | 33 passages: 33 scan |
-| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 50 passages: 46 scan, 3 machine, 1 etext |
+| [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 54 passages: 50 scan, 3 machine, 1 etext |
 | [corpus/wb/ch28.md](corpus/wb/ch28.md) | corpus | WB ch. 28, the small signs | 22 passages: 22 scan |
 | [corpus/wb/ch29-demons.md](corpus/wb/ch29-demons.md) | corpus | WB ch. 29, the third examination: which demon carried it off | 12 passages: 11 scan, 1 machine |
 | [corpus/wb/ch29-funeral.md](corpus/wb/ch29-funeral.md) | corpus | WB ch. 29, examinations 4–8: the funeral share, rebirth, virtue, the corpse, the graves | 6 passages: 6 scan |
