@@ -1529,6 +1529,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-model-almanac-second-word-cycle.md](claims/wb1-ch13-model-almanac-second-word-cycle.md) | claim, rule | The model almanac's second word of the third line runs in a cycle of twelve, a date at a time through the months | cites wb.1:p156f, wb.1:p167e, wb.1:p170e, wb.1:p154l; feeds — |
 | [claims/wb1-ch13-model-almanac-sky-doors-by-date.md](claims/wb1-ch13-model-almanac-sky-doors-by-date.md) | claim, rule | The model almanac's word at the foot of a day box is the date's sky door, by the date's last digit | cites wb.1:p156f, wb.1:p157f, wb.1:p158f, wb.1:p160f, wb.1:p162f, wb.1:p167e, wb.1:p170e, wb.2:p365-368; feeds — |
 | [claims/wb1-ch13-model-almanac-trigram-cycle.md](claims/wb1-ch13-model-almanac-trigram-cycle.md) | claim, rule | The model almanac's trigram letters run li, khon, dwa, khen, kham, gin, zin, zon a date at a time through the months | cites wb.1:p156f, wb.1:p167e, wb.1:p170e, wb.1:p154; feeds — |
+| [claims/wb1-ch13-model-almanac-zhing-phung-3rd-month.md](claims/wb1-ch13-model-almanac-zhing-phung-3rd-month.md) | claim, note | The model almanac's 3rd month has zhing phung on the dates 6, 12, 18, 24, 30, and btsan on 16 and 26 | cites wb.1:p161f, wb.1:p160f, wb.1:p162f, wb.1:p156f; feeds — |
 | [claims/wb1-ch13-month-head-1st-beyond-rd2.md](claims/wb1-ch13-month-head-1st-beyond-rd2.md) | claim, note | The 1st month's head: the festival of wonders and an unsettled weekday line beyond RD2's table | cites wb.1:p157; feeds — |
 | [claims/wb1-ch13-month-head-3rd-stacked-figures.md](claims/wb1-ch13-month-head-3rd-stacked-figures.md) | claim, note | The 3rd head's stacked figures, read in part | cites wb.1:p160; feeds — |
 | [claims/wb1-ch13-month-heads-11th-lines-4-7-and-stacks.md](claims/wb1-ch13-month-heads-11th-lines-4-7-and-stacks.md) | claim, note | The 11th head's lines 4-7 and stacked figures, and the 7th head's end, read again by eye | cites wb.1:p154f, wb.1:p167d; feeds — |
@@ -1809,7 +1810,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 140 passages: 118 scan, 22 machine; RD195 tenth pass (2026-12-01, wb.1:p168i): the Taikhang img. 178 (folio 168), two strip-form charts with figures in ovals, layout and woodcuts, no cell settled by eye |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 141 passages: 119 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
