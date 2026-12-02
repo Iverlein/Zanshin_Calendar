@@ -140,7 +140,7 @@ moves up as soon as it is unblocked.
 | <a id="block-83"></a>83 | [L5](#l5) The dead — built 2026-11-25 | — | [74](#block-74) | Built: L5, the Russian of block 83 of `tools/ru_plan.toml` rewritten as L5 says, with the owner's single choices (translation-style.md S3), approved 2026-11-25. 565 units, 10,200 words. |
 | <a id="block-84"></a>84 | [L5](#l5) The bride's going — built 2026-11-25 | — | [74](#block-74) | Built: L5, the Russian of block 84 of `tools/ru_plan.toml` rewritten as L5 says, with the owner's single choices (translation-style.md S3), approved 2026-11-25. 475 units, 9,600 words. |
 | <a id="block-85"></a>85 | [L5](#l5) The present moment and the dreams — built 2026-11-25 | — | [74](#block-74) | Built: L5, the Russian of block 85 of `tools/ru_plan.toml` rewritten as L5 says, with the owner's single choices (translation-style.md S3), approved 2026-11-25. 1,320 units, 17,800 words. |
-| <a id="block-86"></a>86 | [L5](#l5) What is left, and L3 closed | — | [74](#block-74)–[85](#block-85) | Build block 86: L5, the Russian of block 86 of `tools/ru_plan.toml` rewritten as L5 says. The families no other block takes (11 units today), then the owner's read of the app in Russian on the phone, which closes [L3](#l3). |
+| <a id="block-86"></a>86 | [L5](#l5) What is left, and L3 closed — rewritten 2026-12-02, waits for the owner's word and his read on the phone | — | [74](#block-74)–[85](#block-85) | Build block 86: L5, the Russian of block 86 of `tools/ru_plan.toml` rewritten as L5 says. The families no other block takes (11 units today), then the owner's read of the app in Russian on the phone, which closes [L3](#l3). |
 | <a id="block-87"></a>87 | [T6.1](#t6-1) The practice-day frames painted, and release 3.5 — built 2026-11-22 | — | — | Built: T6.1 and release 3.5 (versionCode 20); the six large frames accepted by the owner on 2026-11-22, store shots 12–14 for a practice day and a common day of each calendar. Was: Build block 87: T6.1, the frames of the practice days painted by Gemini 4 Neon in the Tibetan manner, shown to the owner, then built into the page as T6.1 says; then release 3.5 (versionCode 20): the practice days and the L5 Russian of block 74 since 3.4, with the changelog drafted in the work state of 2026-11-21. |
 | <a id="block-88"></a>88 | [T6.2](#t6-2) The festival frames painted — built 2026-11-24 | [RD408](#rd408) | [87](#block-87) | Build block 88: T6.2, the eleven festival frames painted by Gemini (machine rule 15, the `paint` skill) by the motifs RD408 confirmed, shown to the owner, then built into the Tibetan page's festival headline as T6.2 says. |
 | <a id="block-89"></a>89 | [T6.3](#t6-3) The 旧暦 festival frames painted — built 2026-11-27 | [RD409](#rd409) | [87](#block-87) | Built: the nine frames, accepted by the owner on 2026-11-26, released in 3.6 (versionCode 21). Was: Build block 89: T6.3, the nine 旧暦 festival frames painted by Gemini in the manner of ukiyo-e (machine rule 15, the `paint` skill) by the motifs RD409 confirmed, shown to the owner, then built into the 旧暦 page's festival headline as T6.3 says; `FestivalGlyph` removed once block 88 is in. |
@@ -6527,7 +6527,7 @@ the language switch in the menu (SPEC §8.2, §10.5).
   languages "setting up a sel" named Wylie alone: now "a clearing rite
   (སེལ, sel)". What is left is the owner's own read on the phone.
 
-### <a id="l5"></a>L5. The Russian rewritten by the translation rules — planned 2026-11-21, blocks 74–85 built by 2026-11-25 (86 waits for the owner's read on the phone)
+### <a id="l5"></a>L5. The Russian rewritten by the translation rules — planned 2026-11-21, blocks 74–85 built by 2026-11-25, 86 rewritten 2026-12-02 (waits for the owner's word and his read on the phone)
 
 The owner asked on 2026-11-21 to bring the translation engine of the Riding
 the Boar site here, adapt it, and plan the Russian of the whole app with it.
@@ -6628,6 +6628,12 @@ for review. Blocks done by then are imported as approved; the rest keep
 going in the repository, and a Weblate suggestion on a family still open is
 taken into its block.
 
+- **Block 86 (2026-12-02).** Its 11 units: the hidden wheel's nine names
+  stay as the trigram match's, approved with block 81 (one form per name;
+  «разрез тела» waits on the S3 letter's lus chad question); License.OWN
+  loses its genitive chain (rule 9); License.CC_BY_SA keeps «Адаптировано»,
+  the licence's own term. The letter «Zanshin L5 block 86: the last 11
+  units, and the phone read» sent the same day.
 - Done when every block of `tools/ru_plan.toml` has its `done` date, and the
   owner has read the app in Russian on the phone (block 86).
 
