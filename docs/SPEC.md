@@ -3152,8 +3152,12 @@ house), 土用 (§25: no earthworks), 社日 (§27), the 恵方 (§7) and the �
 (§22, the owner, 2026-12-02: each station what the old text says it is,
 and the works its citations name good; it names none to avoid, so the
 modern digest's avoid lists go with its good ones, and the stations'
-tones stay the page's). The 二十八宿's lists stay the later almanac's
-until the owner decides (D8's open point); the 三箇の悪日 are the
+tones stay the page's), and the 二十八宿 (§59, the owner, 2026-12-02:
+each lodge's class among the 宿曜経's seven, 安重, 和善, 悪害, 急速, 猛悪,
+輕躁 and 剛柔, with the class's works, and 牛 the auspicious lodge whose
+horse hour is good every day; no avoid lists, so each lodge shows as
+good, and §64 holds its good days to those where stem and branch are
+good); the 三箇の悪日 are the
 簠簋内伝's, not the 暦林問答集's monthly days of the 宿曜経 (D8 point 2).
 
 **Ranking** (the 暦林問答集 §64, ROADMAP D8 point 3). One kind stands
@@ -3640,7 +3644,8 @@ name both. Sewing tents is a third, beside pitching them.
 
 | Set | Source |
 | --- | --- |
-| 六曜, 二十八宿 | こよみ博物館, 株式会社トーダン (an almanac publisher) |
+| 六曜 | こよみ博物館, 株式会社トーダン (an almanac publisher) |
+| 二十八宿 | The 暦林問答集 §59, the 宿曜経's seven classes (NDL pid 14488380, GR img. 53–54) |
 | 十二直 | The 暦林問答集 §22 (NDL pid 14488380, GR img. 32–34) |
 | 金神 | The 簠簋内伝, 巻一 §5, §7–§9 (NDL pid 1911335, img. 11–12) |
 | 選日 and 暦注下段, 九星, 恵方, 八将神, 天一神, 庚申 | The 暦林問答集 (NDL pid 14488380) where it speaks (§8.1); Japanese Wikipedia, its 八将神 for the directions the old text gives no rule for; Kotobank (精選版 日本国語大辞典, 日本大百科全書) for 寅の日, 巳の日, 甲子; 『独占易学全書』 (1901, NDL) for 歳下食, a second witness to Wikipedia's table |

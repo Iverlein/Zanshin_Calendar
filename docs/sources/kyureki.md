@@ -925,7 +925,9 @@ so the old text gives no reading of the 二十八宿 to put first; the
 app's lists are the later almanac's. Its 28 count 牛, which the 27 of the
 宿曜経 lack, as a class of its own (on K4's 27/28 question: the 1414 text
 speaks of twenty-eight, with 牛 apart). Of the 七曜 (§60) the app shows
-nothing on this page.
+nothing on this page. **Built 2026-12-02** (the owner: "the 暦林問答集's
+classes"): each lodge's reading names its class and its good list is the
+class's works; the later almanac's lists are gone.
 
 ### The three bad days, and ranking (§61–§64, GR img. 54–56; MS img. 46)
 

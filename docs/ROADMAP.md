@@ -791,7 +791,7 @@ direction gods (K5) and a check against a paper almanac (D12).
   the 暦林問答集 and the 簠簋内伝. `KyurekiElectionTest`'s vector redone
   (8/24 and 8/30 now good, 婁宿 and 胃宿 held). Left: D8's open points,
   the 十二直's lists and the solar terms' voice (both built 2026-12-02), and the
-  二十八宿's lists, the later almanac's.
+  二十八宿's lists, by the 宿曜経's classes from the 暦林問答集 (built 2026-12-02).
 
 #### <a id="k4"></a>K4 Claims to settle on the sources — S each
 
