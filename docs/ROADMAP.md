@@ -143,9 +143,9 @@ moves up as soon as it is unblocked.
 | <a id="block-86"></a>86 | [L5](#l5) What is left, and L3 closed | — | [74](#block-74)–[85](#block-85) | Build block 86: L5, the Russian of block 86 of `tools/ru_plan.toml` rewritten as L5 says. The families no other block takes (11 units today), then the owner's read of the app in Russian on the phone, which closes [L3](#l3). |
 | <a id="block-87"></a>87 | [T6.1](#t6-1) The practice-day frames painted, and release 3.5 — built 2026-11-22 | — | — | Built: T6.1 and release 3.5 (versionCode 20); the six large frames accepted by the owner on 2026-11-22, store shots 12–14 for a practice day and a common day of each calendar. Was: Build block 87: T6.1, the frames of the practice days painted by Gemini 4 Neon in the Tibetan manner, shown to the owner, then built into the page as T6.1 says; then release 3.5 (versionCode 20): the practice days and the L5 Russian of block 74 since 3.4, with the changelog drafted in the work state of 2026-11-21. |
 | <a id="block-88"></a>88 | [T6.2](#t6-2) The festival frames painted — built 2026-11-24 | [RD408](#rd408) | [87](#block-87) | Build block 88: T6.2, the eleven festival frames painted by Gemini (machine rule 15, the `paint` skill) by the motifs RD408 confirmed, shown to the owner, then built into the Tibetan page's festival headline as T6.2 says. |
-| <a id="block-89"></a>89 | [T6.3](#t6-3) The 旧暦 festival frames painted | [RD409](#rd409) | [87](#block-87) | Build block 89: T6.3, the nine 旧暦 festival frames painted by Gemini in the manner of ukiyo-e (machine rule 15, the `paint` skill) by the motifs RD409 confirmed, shown to the owner, then built into the 旧暦 page's festival headline as T6.3 says; `FestivalGlyph` removed once block 88 is in. |
-| <a id="block-90"></a>90 | [T6.4](#t6-4) The days of the Nyingma and Kagyu schools and of the owner's lineages — days built 2026-11-24, frames to come | [RD410](#rd410), [RD411](#rd411) | [88](#block-88) | Build block 90: T6.4, the festival list of SPEC §5.7 extended by the days RD410 and RD411 confirm and the owner chooses, each with its reading from the pool, and a frame painted for each as T6.2's (machine rule 15, the `paint` skill), shown to the owner. |
-| <a id="block-91"></a>91 | [T6.5](#t6-5) Frames for the 旧暦 page's other great days | [RD412](#rd412), [RD413](#rd413) | [89](#block-89) | Build block 91: T6.5, frames for 節分 and the two 彼岸 and for the days RD412 and RD413 found and the owner chose (Inari, Daikoku, Fudō, Jizō, Kannon, Amida, the Prajñāpāramita, 夏越の祓), each new day with its reading from the pool, painted in T6.3's ukiyo-e hand (machine rule 15, the `paint` skill), shown to the owner. |
+| <a id="block-89"></a>89 | [T6.3](#t6-3) The 旧暦 festival frames painted — built 2026-11-27 | [RD409](#rd409) | [87](#block-87) | Built: the nine frames, accepted by the owner on 2026-11-26, released in 3.6 (versionCode 21). Was: Build block 89: T6.3, the nine 旧暦 festival frames painted by Gemini in the manner of ukiyo-e (machine rule 15, the `paint` skill) by the motifs RD409 confirmed, shown to the owner, then built into the 旧暦 page's festival headline as T6.3 says; `FestivalGlyph` removed once block 88 is in. |
+| <a id="block-90"></a>90 | [T6.4](#t6-4) The days of the Nyingma and Kagyu schools and of the owner's lineages — days built 2026-11-24, frames 2026-11-27 | [RD410](#rd410), [RD411](#rd411) | [88](#block-88) | Built: the five days and their frames, Saga Dawa repainted, released in 3.6 (versionCode 21). Was: Build block 90: T6.4, the festival list of SPEC §5.7 extended by the days RD410 and RD411 confirm and the owner chooses, each with its reading from the pool, and a frame painted for each as T6.2's (machine rule 15, the `paint` skill), shown to the owner. |
+| <a id="block-91"></a>91 | [T6.5](#t6-5) Frames for the 旧暦 page's other great days — built 2026-11-27 | [RD412](#rd412), [RD413](#rd413) | [89](#block-89) | Built: the deities' yearly days and their eleven frames, released in 3.6 (versionCode 21). Was: Build block 91: T6.5, frames for 節分 and the two 彼岸 and for the days RD412 and RD413 found and the owner chose (Inari, Daikoku, Fudō, Jizō, Kannon, Amida, the Prajñāpāramita, 夏越の祓), each new day with its reading from the pool, painted in T6.3's ukiyo-e hand (machine rule 15, the `paint` skill), shown to the owner. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -2714,7 +2714,7 @@ ukiyo-e, [T6.3](#t6-3).
 each festival in its frame, in every theme, with the practice day's line
 under it where the festival falls on one.
 
-### <a id="t6-3"></a>T6.3. The 旧暦 festival frames painted in the manner of ukiyo-e — planned 2026-11-22 (SPEC §10.4)
+### <a id="t6-3"></a>T6.3. The 旧暦 festival frames painted in the manner of ukiyo-e — planned 2026-11-22, built 2026-11-27 (SPEC §10.4)
 
 The owner, 2026-11-22, on [T6.2](#t6-2): "The plan sounds good, the
 Japanese ones better be painted in ukiyoe style." Today a 旧暦 festival
@@ -2778,7 +2778,13 @@ frame.
 **Done when** the owner has accepted the nine pictures and the 旧暦 page
 shows each festival in its frame, in every theme.
 
-### <a id="t6-4"></a>T6.4. The days of the Nyingma and Kagyu schools — days built 2026-11-24, frames to come (SPEC §5.7, §10.3)
+- **Built (2026-11-25 to 2026-11-27, block 89).** The nine paintings cut by
+  `tools/practice_frames.py` into `res/drawable-nodpi/kyureki_*.webp`, the
+  drawn `FestivalGlyph` gone, the 旧暦 headline as above (SPEC §10.4); the
+  owner accepted the frames on 2026-11-26 ("Tibetan are good and Japanese
+  are just gorgeous!"); store shots retaken; released in 3.6 (versionCode 21).
+
+### <a id="t6-4"></a>T6.4. The days of the Nyingma and Kagyu schools — days built 2026-11-24, frames 2026-11-27 (SPEC §5.7, §10.3)
 
 The owner, 2026-11-24, on the festival list: "why so much attention to
 Kalachakra and Tsongkapa? I asked Nyingma/Kagyu accent, and we ended up
@@ -2818,7 +2824,7 @@ in T6.
   Russian; Mipham's 29th and the Guru's 10th keep the practice day's line
   under the festival's name. No source names a day kept for Rtsa gsum gling
   pa, Machig Labdrön or Phadampa Sangye (RD411): none is added.
-- **Left: the frames.** Five paintings in T6.2's hand queued on 2026-11-24
+- **Then: the frames.** Five paintings in T6.2's hand queued on 2026-11-24
   (`zanshin-festival-{guru-birth,mipham,jigme-lingpa,dudjom,longchenpa}`,
   into `art/festivals/`): the Guru's birth with a lotus bud opening from a
   pool at the crown, after 'Jigs med gling pa's "birth in a lotus bud"; the
@@ -2831,11 +2837,16 @@ in T6.
   birth, 2026-06-24; the Saga Dawa repaint queued into
   `art/festivals/festival_saga_dawa_duchen.png` too. Left: cut the six
   paintings over the placeholders, the sheet by letter, the owner's word.
+- **Built (2026-11-26 to 2026-11-27, block 90).** The five frames cut over
+  their placeholders and checked on the emulator in Lhasa; Saga Dawa
+  repainted without the blue plinth, which moved the festivals' shared
+  disc, so all fourteen festival frames were recut; the owner accepted the
+  Tibetan frames on 2026-11-26; released in 3.6 (versionCode 21).
 
 **Done when** the chosen days stand on the Tibetan page with their readings
 and frames, in both languages.
 
-### <a id="t6-5"></a>T6.5. Frames for the 旧暦 page's other great days — planned 2026-11-24 (SPEC §7.5, §10.4)
+### <a id="t6-5"></a>T6.5. Frames for the 旧暦 page's other great days — planned 2026-11-24, built 2026-11-27 (SPEC §7.5, §10.4)
 
 The owner, 2026-11-24, on the nine 旧暦 festival frames of T6.3: "I don't
 want a frame for EVERY festival, because we easily can end up with 365
@@ -2893,8 +2904,12 @@ in T6.3.
   per deity (Daikoku's 甲子祭 and 子祭 share one), 夏越の祓, 節分 and each
   彼岸, whose frames stand on 節分 and on the 彼岸's middle day. Wired in
   `KyurekiPage.kt` on placeholder copies of practice_10 and the README and listing
-  written (2026-11-25). Left: cut the paintings over the placeholders, the sheet by
+  written (2026-11-25). Then: cut the paintings over the placeholders, the sheet by
   letter, the screenshots, the owner's word.
+- **Built (2026-11-26 to 2026-11-27, block 91).** The eleven paintings cut
+  over the placeholders, 四万六千日 repainted with a deckled edge (the first
+  filled its rectangle); checked on the emulator in Kyoto on each day in
+  2027; store shots retaken; released in 3.6 (versionCode 21).
 
 ### <a id="m1"></a>M1. Meditation timer and periodic bell — built 2026-10-09 (SPEC §10.5, §10.9)
 
