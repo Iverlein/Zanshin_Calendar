@@ -39,7 +39,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 17 | A2 Large font and landscape — built 2026-10-16 | M | The page at font scale 1.5 and 2.0, in landscape and on a tablet: labels at 12 sp least, label columns measured, two columns or a capped width, diagrams that scale | U8–U18 and X2, so the rows and the sheets' label column it measures are final |
 | 18 | W1 The widget — built 2026-10-16 | M | A widget in two sizes with the day's tone, its reason and the hours, plain RemoteViews rather than Glance; SPEC §10.6 written | A1 (the theme), U8–U18 (the header and rows), U11 (the hours' short form) |
 | 19 | X1–X10 The readings' wording — built 2026-10-11 to 2026-10-18 | L | Every reading of the Tibetan page's sheets in one shape: the ruling first in a paragraph of 20–60 words, the rest as labelled rows in a fixed order, *How it falls* today's line only, boilerplate once, one vocabulary, the verse's headword as an image; the catalog carries rows and `CatalogTest` holds the shape (X1–X2, block 42, built 2026-10-11; X10 and the year sheet, blocks 49 and 57, built 2026-10-16; X5, block 44, built 2026-10-16; X6, block 45, 2026-10-17; X7, X8 and X9, blocks 46 to 48, and X3–X4, block 43, 2026-10-18, the last); 459 readings, family by family, the Russian with each; no side, tone or list changes | — for X1–X2; X1–X2 for the rest; L3's read-through (block 15) waits on all of it, A1 and A2 on X2's sheet |
-| 20 | K1–K6 The 旧暦 page after the expert's review of 2026-10-12 (K3 and K5's year sheet built 2026-10-31) | M | The Russian terms by the scholarly literature (K1), the festivals' names she corrected (K2, built 2026-10-14), the old texts behind the readings (K3, her advice: 暦林問答集 over 簠簋内伝), the claims to settle on the sources (K4, with 天一天上 and 歳徳神 as printed today), the direction gods (K5), every row opening as on the Tibetan page (K6, planned 2026-10-14: the solar term with its reading, details and full ring, 2026-10-16, the 干支 rows, the month and year stars, the date and moon); the purpose and the frame are settled (SPEC §7: the printed almanac's set, read by the old texts; her second answer, 2026-10-14) | D8 and D9 settled 2026-10-30 but for their open points (the 十二直's lists, the terms' voice; 金神 and the daily directions, read in RD93–RD94); a paper 高島暦 (D12) |
+| 20 | K1–K6 The 旧暦 page after the expert's review of 2026-10-12 (K3 and K5's year sheet built 2026-10-31; K1 done 2026-12-02; K4 waits on D12) | M | The Russian terms by the scholarly literature (K1), the festivals' names she corrected (K2, built 2026-10-14), the old texts behind the readings (K3, her advice: 暦林問答集 over 簠簋内伝), the claims to settle on the sources (K4, with 天一天上 and 歳徳神 as printed today), the direction gods (K5), every row opening as on the Tibetan page (K6, planned 2026-10-14: the solar term with its reading, details and full ring, 2026-10-16, the 干支 rows, the month and year stars, the date and moon); the purpose and the frame are settled (SPEC §7: the printed almanac's set, read by the old texts; her second answer, 2026-10-14) | D8 and D9 settled 2026-10-30 but for their open points (the 十二直's lists, the terms' voice; 金神 and the daily directions, read in RD93–RD94); a paper 高島暦 (D12) |
 | 21 | T2.28 Corrections from the readings — built 2026-10-15, the year of age's pebble 2026-10-20, D11's lunar dates 2026-12-02 | S | Five entries the O readings found otherwise on the scan than the app has them: KP's table, ch. 34's marriage and learning, the 9th hair date, Tuesday's saddling, the horse day's witness; three lunar dates settled by the owner 2026-12-02 (D11) | — |
 | 22 | U19 Pinned works — built 2026-10-21 | S | The works one cares about first in the Works section, left by U6 as a later item | — |
 | 23 | R4 Combining the readings — the match's, the birth's and the year of age's Together built by 2026-10-25; the twenty-one children and the karma reckoning over the match wait on readings (q355, q392) | M | Each reckoning's sections joined by WB's own ladder (the verdict of each aspect, the sets, whose aspect and which part of life, the rule for the whole) into a conclusion read for action, with its remedies; planned 2026-10-20, the readings first | RD18–RD28; block 31 |
@@ -640,7 +640,7 @@ calendar is online; the app's set already matches the printed one, so
 what is left on the page is the terms (K1, K2), the claims (K4), the
 direction gods (K5) and a check against a paper almanac (D12).
 
-#### <a id="k1"></a>K1 The Russian terms by the scholarly literature — M, open-ended
+#### <a id="k1"></a>K1 The Russian terms by the scholarly literature — built 2026-10-19, done 2026-12-02
 
 - **Gap.** The glossary's Russian renderings were made for the app. She
   marks as having established translations, or none: the month names
@@ -700,7 +700,8 @@ direction gods (K5) and a check against a paper almanac (D12).
   (L3) waits on it for the 旧暦 page.
 - **Done when.** The table in kyureki.md; `CatalogTest`; the owner's
   read-through of the Russian (L3, block 15), which waits on this for the
-  旧暦 page.
+  旧暦 page. **Done 2026-12-02**: D15 settled as the app reads, and L3
+  closed with L5's block 86.
 
 #### <a id="k2"></a>K2 The festivals' names — built 2026-10-14
 
@@ -6733,6 +6734,14 @@ Weblate and GitHub, with the owner's accounts:
 - Kyūreki: 神吉日, 凶会日, 五墓日, 時下食 (SPEC §3).
 - Tibetan: Tsurphu version (SPEC §3).
 - Notifications beyond the morning notice ([N1](#n1)).
+
+None of these can be built from the pool as it stands (checked 2026-12-02):
+the 九星気学 page's readings have no source read; 神吉日, 凶会日, 五墓日 and
+時下食 were left out of SPEC §7.5 because their full rules could not be
+recovered, and the expert's review asks for them to be searched
+(kyureki.md, item 8); the Tsurphu reckoning's arithmetic is not in the
+pool, only its festival days; no further notification is specified. Each
+needs a reading row before a block.
 
 **Dropped (the owner, 2026-10-10)**: what can neither be used nor change a
 weight or a verdict is not planned (T2.23). So 七十二候, seasonal names
