@@ -3364,7 +3364,8 @@ the same way.
    condition ("except on Thursday"). The paragraph never lists works that
    the sheet's lists repeat under it, and never explains a mechanism.
 3. **Every other fact is a row**, a label and a value, in this order and
-   with these labels and no others: *Also called* · *Practice* (a practice day's, §5.8) · *Strong when* ·
+   with these labels and no others: *Also called* · *Direction* (a solar
+   term's, §10.4) · *Practice* (a practice day's, §5.8) · *Strong when* ·
    *Avoid its start* · *Setting out* · *Rank* · *Remedy* · *Spirits that
    harm* · *Illness* · *Rites* · *La today* · *A birth today* · *A death
    today* · *Livestock* · *Planet* · *Foods* · *Through the day* · *How
@@ -4373,11 +4374,15 @@ canvas "Zanshin Calendar — basic design".
   K6, the owner's rule of 2026-10-14 that every row of this page opens a
   reading or a balloon of facts, as on the Tibetan page) with the three
   parts a Tibetan sheet has. *The reading* (`reading.SolarTerm.*`, in the
-  shape of §8.1): what the term marks, glossed after the こよみ便覧 (1787)
-  and the NAOJ, the solar month a 節 opens or the lunar month a 中 names,
+  shape of §8.1): what the term marks, glossed after the 暦林問答集 (§17;
+  ROADMAP D8, the owner, 2026-12-02) where it explains the name and after
+  the こよみ便覧 (1787) where it does not (処暑, 寒露, 霜降), with the NAOJ,
+  the solar month a 節 opens or the lunar month a 中 names,
   and what hangs on it (土用, 彼岸, 社日, the 雑節 in its span, the day
   stars' turn at the solstices, the year's turn at 立春); its *Also
-  called* row the month's name (正月節). *The details*, computed: 節 or
+  called* row the month's name (正月節), its *Direction* row the
+  暦林問答集's (立春 at 艮, the north-east corner, set with earth; 小寒 at
+  癸, which its own gloss names). *The details*, computed: 節 or
   中, the Sun's longitude, the day it began and the day it ends, today's
   day of its span, the solar month it opens or falls in, the next term
   and its date. *The ring* (`TermRingDetail`): the 24 at sheet size, 冬至

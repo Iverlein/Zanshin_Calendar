@@ -1284,6 +1284,8 @@ the sense).
 
 #### 暦林問答集 (RM), 釋二十四氣七十二候第十七, images 18–27
 
+**Built 2026-12-02** (ROADMAP D8, the owner: the 暦林問答集 first, with direction): the terms' readings take RM's gloss of the name where it gives one (all but 処暑, 寒露 and 霜降, which keep KB's) and a *Direction* row with RM's sign and element; 小寒's row reads 癸, which its own gloss names, where the print has «配于亥».
+
 The section runs term by term: the term with its month and direction,
 then its three 候, each with a gloss; the gloss of the term itself (why
 the name, why the direction) sits between them, mostly after the first
