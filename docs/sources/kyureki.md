@@ -607,6 +607,10 @@ app's modern lists for most stations: the old text gives 滿, 平, 定, 成,
 avoid. 建's "good for everything" and "avoid moving earth" are not in
 it. The 十二直 are called "especially great in good and bad fortune",
 a statement of weight, not a rule of precedence (below, *Ranking*).
+**Built 2026-12-02** (ROADMAP D8, the owner: "the 暦林問答集's lists"):
+each station's reading says what the text says it is, and its good list
+is the text's; no avoid lists, the tones kept as the page's; «收» is the
+app's 納.
 
 ### 歳徳神 and the 恵方 (§7, GR img. 12–13; MS img. 12)
 

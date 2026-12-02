@@ -113,7 +113,7 @@ moves up as soon as it is unblocked.
 | <a id="block-50"></a>50 | [T2.28](#t2-28) Corrections from the readings — built 2026-10-15, D11's lunar dates and D13 on 2026-12-02; the year of age's predictive pebble (RD18, D16) built 2026-10-22; the match's entries built with block 31 (R3n–R3q); point 10's month and day and the orphaning month built 2026-11-05; the moment's fighting mewa (RD145) waits on the owner | [O1](#o1), [O2](#o2), [O3](#o3), [O7](#o7), [O8](#o8) | — | Build block 50: T2.28, the corrections the O readings found: KP's table, ch. 34's marriage and learning, the 9th hair date, Tuesday's saddling, the horse day's witness; the lunar dates 1, 3 and 6 once D11 is settled. |
 | <a id="block-51"></a>51 | [K1](#k1) The 旧暦 terms by the literature (K2 built 2026-10-14) — built 2026-10-19 but for D15, the owner's choices | K1's reading (kyureki.md) | — (D15 for the months, the mansions and 重陽) | Build block 51: K1, the Russian terms by the literature. |
 | <a id="block-52"></a>52 | [K4](#k4)… The 旧暦 claims one by one — 二十七宿, the red writing and the 六曜 settled 2026-10-19 | K4's, each for its claim | — (D12 for 天一天上 and the 選日/下段 check) | Build block 52: the next K4 claim whose reading is in kyureki.md. |
-| <a id="block-53"></a>53 | [K3](#k3) The old texts behind the 旧暦 readings, in order — D8 settled 2026-10-30, built 2026-10-31 but for D8's open points | K3-R, the 暦林問答集 (kyureki.md) | — (D8's open points: the 十二直's lists, the solar terms' voice) | Build block 53: K3 as D8 settled it: the 暦林問答集 first in SPEC §8.1, §64's ranking in §7.5 and the election, 日遊's wording, the 三箇の悪日 kept from the 簠簋内伝. |
+| <a id="block-53"></a>53 | [K3](#k3) The old texts behind the 旧暦 readings, in order — D8 settled 2026-10-30, built 2026-10-31; the 十二直's lists 2026-12-02 | K3-R, the 暦林問答集 (kyureki.md) | — (D8's open point: the solar terms' voice) | Build block 53: K3 as D8 settled it: the 暦林問答集 first in SPEC §8.1, §64's ranking in §7.5 and the election, 日遊's wording, the 三箇の悪日 kept from the 簠簋内伝. |
 | <a id="block-54"></a>54 | [K5](#k5) The direction gods — D9 settled 2026-10-30: a year sheet, built 2026-10-31; 金神 and the daily 天一 row decided and built the same day | [RD92](#rd92); [RD93](#rd93), [RD94](#rd94) for 金神 and the daily rows | [53](#block-53) (D9's open points: 金神, the daily directions) | Build block 54: K5, the year sheet of the 八将神 from the 恵方 row, from RD92; 金神 and the daily directions as the owner decides on RD93 and RD94. |
 | <a id="block-56"></a>56 | [K6](#k6) Every 旧暦 row opens — built 2026-10-18 | K6-R, the 24 terms' readings (kyureki.md) | — | Build block 56: K6, a sheet for the solar term from K6-R with its reading, details and the full ring, balloons on the 干支 rows and on the date and moon, the month and year stars opening their own sheets. |
 | <a id="block-55"></a>55 | [U19](#u19) Pinned works — built 2026-10-21 | — | — | Build block 55: U19, pinned works in the Works section, with a chooser and a preference. |
@@ -790,8 +790,8 @@ direction gods (K5) and a check against a paper almanac (D12).
   not counted" block, the mansion row's subtitle and detail. About names
   the 暦林問答集 and the 簠簋内伝. `KyurekiElectionTest`'s vector redone
   (8/24 and 8/30 now good, 婁宿 and 胃宿 held). Left: D8's open points,
-  the 十二直's lists and the solar terms' voice, and the 二十八宿's lists,
-  the later almanac's.
+  the 十二直's lists (built 2026-12-02) and the solar terms' voice, and the
+  二十八宿's lists, the later almanac's.
 
 #### <a id="k4"></a>K4 Claims to settle on the sources — S each
 
@@ -1026,9 +1026,11 @@ as a dead end (sources/PLAN.md).
      text**: 母倉 keeps 丑辰未戌 in autumn (the 暦林問答集 has 丑未); 日遊's
      reading becomes the 暦林問答集's "do not sweep the house" in place of
      «keep it clean».
-  Open: whether the 十二直's good-lists follow the 暦林問答集's wider ones
-  (破 with good works; they feed the election) or the modern ones the
-  app has; and for the solar terms (K6) whether KB (1787) or RM (1414)
+  The 十二直's lists **settled and built 2026-12-02** (the owner: "the
+  暦林問答集's lists"): each station's reading and good works from §22, no
+  avoid lists (the old text names none), the tones kept; six acts only
+  the modern lists named (sea travel, harvesting, agreements, promises,
+  clearing out, throwing away) leave the works. Open: for the solar terms (K6) whether KB (1787) or RM (1414)
   speaks first, and whether RM's direction for each term belongs in a
   reading.
 - **D9 The direction gods** (K5) — settled 2026-10-30 but for two points
