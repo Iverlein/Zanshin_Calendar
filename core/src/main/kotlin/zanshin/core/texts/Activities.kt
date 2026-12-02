@@ -18,14 +18,11 @@ enum class Activity {
     CELEBRATION,
 
     WEDDING,
-    BETROTHAL,
     MARRIAGE_TALKS,
 
     JOURNEY,
     COMING_HOME,
     MOVING_HOUSE,
-    BRANCH_FAMILY,
-    RETIRING,
 
     BUILDING,
     EXTENDING_HOUSE,
@@ -34,11 +31,8 @@ enum class Activity {
     RIDGEPOLE,
     ROOFING,
     BUILDING_GATES,
-    OPENING_GATES,
-    STONE_WALLS,
     BUILDING_STOREHOUSES,
     OPENING_STOREHOUSES,
-    DRIVING_NAILS,
     CLIMBING_HIGH,
 
     MOVING_EARTH,
@@ -51,8 +45,6 @@ enum class Activity {
 
     SOWING,
     PLANTING,
-    GRAFTING,
-    CUTTING_GRASS,
     FELLING_TREES,
     OPENING_RICE_BALES,
 
@@ -61,13 +53,11 @@ enum class Activity {
     BUYING_LAND,
     ACQUIRING,
     RECEIVING_MONEY,
-    MONEY_TALKS,
     LENDING_MONEY,
     STORING,
     COLLECTING,
 
     CONTRACTS,
-    NEGOTIATIONS,
     CONSULTATIONS,
     DISPUTES,
     FIXING_DECISIONS,
@@ -77,25 +67,20 @@ enum class Activity {
     NEW_VENTURES,
     STARTING_SCHOOL,
     STARTING_LESSONS,
-    ENTRANCE_EXAMS,
     TAKING_UP_OFFICE,
     ANNOUNCEMENTS,
 
     TAKING_MEDICINE,
-    STARTING_MEDICINE,
     ACUPUNCTURE,
     VISITING_THE_SICK,
 
     FUNERALS,
     BURIAL,
-    MEMORIAL_SERVICES,
     MOURNING,
     BUILDING_GRAVES,
 
     SHRINE_RITES,
     PRAYER,
-    SHRINES_AND_ALTARS,
-    DEVOTION,
     MAKING_WISHES,
 
     NEW_CLOTHES,
@@ -103,7 +88,6 @@ enum class Activity {
     NAMING,
     HAIRCUTS,
 
-    PUTTING_IN_ORDER,
     MAKING_THINGS,
     SWEEPING_HOUSE,
     HELPING_OTHERS,
@@ -272,23 +256,23 @@ val Activity.family: ActivityFamily
     get() = when (this) {
         EVERYTHING -> ActivityFamily.EVERYTHING
         CELEBRATION -> ActivityFamily.CELEBRATION
-        WEDDING, BETROTHAL, MARRIAGE_TALKS, DOWRY -> ActivityFamily.WEDDING
+        WEDDING, MARRIAGE_TALKS, DOWRY -> ActivityFamily.WEDDING
         JOURNEY, COMING_HOME -> ActivityFamily.JOURNEY
-        MOVING_HOUSE, BRANCH_FAMILY, RETIRING, BUYING_HOME -> ActivityFamily.MOVING_HOUSE
-        BUILDING, EXTENDING_HOUSE, HOUSE_REPAIRS, RAISING_PILLARS, RIDGEPOLE, ROOFING, BUILDING_GATES, OPENING_GATES,
-        STONE_WALLS, BUILDING_STOREHOUSES, OPENING_STOREHOUSES, DRIVING_NAILS, CLIMBING_HIGH, MAKING_THINGS, PITCHING_TENTS, SEWING_TENTS -> ActivityFamily.BUILDING
+        MOVING_HOUSE, BUYING_HOME -> ActivityFamily.MOVING_HOUSE
+        BUILDING, EXTENDING_HOUSE, HOUSE_REPAIRS, RAISING_PILLARS, RIDGEPOLE, ROOFING, BUILDING_GATES,
+        BUILDING_STOREHOUSES, OPENING_STOREHOUSES, CLIMBING_HIGH, MAKING_THINGS, PITCHING_TENTS, SEWING_TENTS -> ActivityFamily.BUILDING
         MOVING_EARTH, DIGGING, BREAKING_GROUND, GROUND_BREAKING_RITES, LAYING_FOUNDATIONS, FILLING_HOLES -> ActivityFamily.EARTH
         WELLS -> ActivityFamily.WELL
-        SOWING, PLANTING, GRAFTING, CUTTING_GRASS, FELLING_TREES, OPENING_RICE_BALES -> ActivityFamily.FIELD
-        OPENING_SHOP, BUYING, BUYING_LAND, ACQUIRING, RECEIVING_MONEY, MONEY_TALKS, LENDING_MONEY, STORING, COLLECTING -> ActivityFamily.TRADE
-        CONTRACTS, NEGOTIATIONS, CONSULTATIONS, FIXING_DECISIONS, QUICK_DECISIONS, MAKING_A_WILL -> ActivityFamily.AGREEMENT
+        SOWING, PLANTING, FELLING_TREES, OPENING_RICE_BALES -> ActivityFamily.FIELD
+        OPENING_SHOP, BUYING, BUYING_LAND, ACQUIRING, RECEIVING_MONEY, LENDING_MONEY, STORING, COLLECTING -> ActivityFamily.TRADE
+        CONTRACTS, CONSULTATIONS, FIXING_DECISIONS, QUICK_DECISIONS, MAKING_A_WILL -> ActivityFamily.AGREEMENT
         BEGINNINGS, NEW_VENTURES, ANNOUNCEMENTS -> ActivityFamily.BEGINNING
-        STARTING_SCHOOL, STARTING_LESSONS, ENTRANCE_EXAMS, STUDYING_SCRIPTURE, STUDYING_GRAMMAR, LEARNING_ARTS, LEARNING_ASTROLOGY,
+        STARTING_SCHOOL, STARTING_LESSONS, STUDYING_SCRIPTURE, STUDYING_GRAMMAR, LEARNING_ARTS, LEARNING_ASTROLOGY,
         DIVINATION, STUDYING_MEDICINE -> ActivityFamily.LEARNING
-        TAKING_MEDICINE, STARTING_MEDICINE, ACUPUNCTURE, VISITING_THE_SICK, MEDICAL_TREATMENT, SURGERY, TAKING_ELIXIRS -> ActivityFamily.MEDICINE
-        FUNERALS, BURIAL, MEMORIAL_SERVICES, MOURNING, BUILDING_GRAVES -> ActivityFamily.FUNERAL
-        SHRINE_RITES, SHRINES_AND_ALTARS -> ActivityFamily.SHRINE
-        PRAYER, DEVOTION, MAKING_WISHES -> ActivityFamily.PRAYER
+        TAKING_MEDICINE, ACUPUNCTURE, VISITING_THE_SICK, MEDICAL_TREATMENT, SURGERY, TAKING_ELIXIRS -> ActivityFamily.MEDICINE
+        FUNERALS, BURIAL, MOURNING, BUILDING_GRAVES -> ActivityFamily.FUNERAL
+        SHRINE_RITES -> ActivityFamily.SHRINE
+        PRAYER, MAKING_WISHES -> ActivityFamily.PRAYER
         OFFERINGS, SMOKE_OFFERINGS -> ActivityFamily.OFFERING
         SACRED_SUPPORTS -> ActivityFamily.SACRED
         HEALTH_AND_WEALTH -> ActivityFamily.RITE
@@ -300,7 +284,7 @@ val Activity.family: ActivityFamily
         NEW_CLOTHES, FIRST_WEARING -> ActivityFamily.CLOTHES
         HAIRCUTS -> ActivityFamily.HAIRCUT
         NAMING -> ActivityFamily.NAME
-        PUTTING_IN_ORDER, SWEEPING_HOUSE -> ActivityFamily.HOUSEHOLD
+        SWEEPING_HOUSE -> ActivityFamily.HOUSEHOLD
         BLADES, BLOODSHED, HUNTING, MAKING_WEAPONS -> ActivityFamily.BLADE
         FIRE -> ActivityFamily.FIRE
         CALM, HASTE, CARELESS_WORDS, HEAVY_EATING, HELPING_OTHERS -> ActivityFamily.CONDUCT
@@ -349,7 +333,6 @@ object Activities {
         "marriage" to of(WEDDING),
         "taking_a_bride" to of(WEDDING),
         "bringing_in_a_bride" to of(WEDDING),
-        "betrothal_gifts" to of(BETROTHAL),
         "marriage_talks" to of(MARRIAGE_TALKS),
 
         "travel" to of(JOURNEY),
@@ -359,8 +342,6 @@ object Activities {
         "journeys_in_any_direction" to of(JOURNEY),
         "coming_home" to of(COMING_HOME),
         "moving_house" to of(MOVING_HOUSE),
-        "setting_up_a_branch_family" to of(BRANCH_FAMILY),
-        "retiring" to of(RETIRING),
 
         "building" to of(BUILDING),
         "building_a_house" to of(BUILDING),
@@ -370,16 +351,11 @@ object Activities {
         "raising_pillars" to of(RAISING_PILLARS),
         "raising_the_ridgepole" to of(RIDGEPOLE),
         "roofing" to of(ROOFING),
-        "opening_gates" to of(OPENING_GATES),
-        "building_stone_walls" to of(STONE_WALLS),
         "building_storehouses" to of(BUILDING_STOREHOUSES),
-        "opening_a_shop_gate_or_storehouse" to of(OPENING_SHOP, OPENING_GATES, OPENING_STOREHOUSES),
-        "driving_nails" to of(DRIVING_NAILS),
         "climbing_high" to of(CLIMBING_HIGH),
 
         "moving_earth" to of(MOVING_EARTH),
         "earthworks" to of(MOVING_EARTH),
-        "turning_soil" to of(MOVING_EARTH),
         "digging" to of(DIGGING),
         "breaking_ground" to of(BREAKING_GROUND),
         "ground_breaking_rites" to of(GROUND_BREAKING_RITES),
@@ -390,18 +366,12 @@ object Activities {
 
         "sowing" to of(SOWING),
         "planting" to of(PLANTING),
-        "grafting" to of(GRAFTING),
-        "cutting_grass" to of(CUTTING_GRASS),
         "felling_trees" to of(FELLING_TREES),
         "opening_rice_bales" to of(OPENING_RICE_BALES),
 
         "opening_a_shop" to of(OPENING_SHOP),
-        "buying_land" to of(BUYING_LAND),
-        "receiving_money" to of(RECEIVING_MONEY),
-        "money_talks" to of(MONEY_TALKS),
 
         "contracts" to of(CONTRACTS),
-        "negotiations" to of(NEGOTIATIONS),
         "disputes" to of(DISPUTES),
         "quick_decisions" to of(QUICK_DECISIONS),
 
@@ -410,26 +380,17 @@ object Activities {
         "new_ventures" to of(NEW_VENTURES),
         "starting_school" to of(STARTING_SCHOOL),
         "starting_lessons" to of(STARTING_LESSONS),
-        "entrance_exams" to of(ENTRANCE_EXAMS),
 
         "taking_medicine" to of(TAKING_MEDICINE),
-        "starting_medicine" to of(STARTING_MEDICINE),
         "acupuncture" to of(ACUPUNCTURE),
         "visiting_the_sick" to of(VISITING_THE_SICK),
 
         "funerals" to of(FUNERALS),
         "funerals_custom" to of(FUNERALS),
         "burial" to of(BURIAL),
-        "interments" to of(BURIAL),
-        "memorial_services" to of(MEMORIAL_SERVICES),
         "mourning" to of(MOURNING),
         "building_graves" to of(BUILDING_GRAVES),
-
-        "shrine_rites" to of(SHRINE_RITES),
         "prayer" to of(PRAYER),
-        "prayers_to_gods_and_buddhas" to of(PRAYER),
-        "shrines_and_altars" to of(SHRINES_AND_ALTARS),
-        "devotion" to of(DEVOTION),
         "making_wishes" to of(MAKING_WISHES),
 
         "sewing" to of(NEW_CLOTHES),
@@ -440,8 +401,6 @@ object Activities {
         "naming" to of(NAMING),
         "naming_a_child" to of(NAMING),
         "haircuts" to of(HAIRCUTS),
-        "putting_things_in_order" to of(PUTTING_IN_ORDER),
-        "making_things" to of(MAKING_THINGS),
         "sweeping_the_house" to of(SWEEPING_HOUSE),
         "helping_others" to of(HELPING_OTHERS),
 
@@ -721,6 +680,20 @@ object Activities {
         "offerings_to_the_planets_tsen_and_mu" to of(OFFERINGS),
         "smoke_purification" to of(OFFERINGS),
         "fulfilment_and_confession" to of(),
+        // The 二十八宿 by the 宿曜経's classes in the 暦林問答集 (the owner, 2026-12-02).
+        "building_palaces_temples_and_houses" to of(BUILDING),
+        "making_household_goods" to of(MAKING_THINGS),
+        "entering_the_practice_hall" to of(),
+        "receiving_consecration" to of(EMPOWERMENT),
+        "learning_arts_and_crafts" to of(LEARNING_ARTS),
+        "learning_mantras" to of(),
+        "lending_money" to of(LENDING_MONEY),
+        "besieging_towns" to of(WAR),
+        "sacrifice_to_heaven" to of(SHRINE_RITES),
+        "seeking_military_might" to of(WAR),
+        "learning_to_ride" to of(),
+        "kindling_fire" to of(),
+        "covenants" to of(CONTRACTS),
         // The 十二直 by the 暦林問答集 §22 (ROADMAP D8, the owner, 2026-12-02).
         "rites_of_land_and_grain" to of(SHRINE_RITES),
         "capping" to of(),
