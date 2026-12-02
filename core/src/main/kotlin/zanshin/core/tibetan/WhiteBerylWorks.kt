@@ -73,11 +73,12 @@ object WhiteBerylWorks {
         // 8. The hearth, pp. 389–390: Anurādhā bad; «ཉི་མ་ཁྱི་ངན», the Ox day good only for a smith's hearth.
         ActivityList("setting_up_hearth_and_pillars", good = Factors(), bad = Factors(mansions = m(ANURADHA), animals = setOf(DOG))),
         // 9. Opening the soil, taming oxen, p. 390: the 19th where the box is carved with its 4 (14); the 11th good and,
-        // with the 22nd and 29th, bad for breaking in oxen only, so neither side.
+        // with the 22nd and 29th, bad for breaking in oxen only, so neither side. The five-yellow's rising avoided
+        // («ལྔ་སེར་འཆར་དང་ཕྱོགས་ལ་འཛེམ»; O15, the owner, 2026-12-02).
         ActivityList(
             "manuring_and_breaking_in_oxen",
             good = Factors(dates = setOf(1, 6, 16, 19, 25, 26), mansions = m(SHRAVANA)),
-            bad = Factors(),
+            bad = Factors(smeBa = setOf(5)),
         ),
         // 11. Feasts, p. 391: «ཉི་མ་ཁྱི་ཕག་བཟང».
         ActivityList("feasts", good = Factors(animals = setOf(PIG)), bad = Factors()),
@@ -161,8 +162,8 @@ object WhiteBerylWorks {
             bad = Factors(dates = setOf(3, 6, 7, 9, 10, 11, 12, 13, 14, 21, 22, 23, 25, 26, 27, 28, 29, 30), trigrams = setOf(KHON)),
         ),
         // 39. Marriage, p. 413: Svātī good (the box names it twice); «བཅོ་བརྒྱད་དགུ» the 18th and the 9th; 14 and 7, good by
-        // another system, banned here.
-        ActivityList("marriage", good = Factors(mansions = m(SVATI)), bad = Factors(dates = setOf(9, 14, 18, 22))),
+        // another system, banned here. The two-black and three-blue rising avoided («གཉིས་ནག་གསུམ་མཐིང་འཆར»; O15).
+        ActivityList("marriage", good = Factors(mansions = m(SVATI)), bad = Factors(dates = setOf(9, 14, 18, 22), smeBa = setOf(2, 3))),
         // 40. Ornaments, p. 413: the zin trigram good.
         ActivityList("putting_on_ornaments", good = Factors(trigrams = setOf(ZIN)), bad = Factors()),
         // 41. Funerals, p. 414: the 22nd among the bad dates.
@@ -190,10 +191,11 @@ object WhiteBerylWorks {
             ),
             bad = Factors(dates = setOf(1, 4, 6, 7, 8, 12, 15), mansions = m(SHRAVANA, ASHLESHA)),
         ),
-        // 48. Consecration, p. 419: the waxing dates but the 4th and 14th; the 17th and 18th neutral.
+        // 48. Consecration, p. 419: the waxing dates but the 4th and 14th; the 17th and 18th neutral; the five-yellow
+        // rising good («ལྔ་སེར་ཚེས་འཆར…རབ་ཏུ་གནས་པའི་བྱ་བ་བཟང»; O15).
         ActivityList(
             "consecration",
-            good = Factors(dates = (1..15).toSet() - setOf(4, 14), mansions = m(HASTA, SHATABHISHAJ, REVATI, VISHAKHA, SVATI, JYESHTHA)),
+            good = Factors(dates = (1..15).toSet() - setOf(4, 14), mansions = m(HASTA, SHATABHISHAJ, REVATI, VISHAKHA, SVATI, JYESHTHA), smeBa = setOf(5)),
             bad = Factors(dates = waning(17, 18), mansions = m(SHRAVANA, ASHLESHA)),
         ),
         // 49. Dikes, p. 420: the box names no dates.
@@ -242,6 +244,8 @@ object WhiteBerylWorks {
         ),
         // 57. Councils, pp. 424–425: the 22nd bad, as the box has it.
         ActivityList("council", good = Factors(), bad = Factors(trigrams = setOf(KHON))),
+        // 61. Life and wealth, p. 426: the nine-red rising on the date good («གིན་དང་དགུ་སྨུག་ཚེས་ལ་འཆར»; O15).
+        ActivityList("health_and_wealth", good = Factors(smeBa = setOf(9)), bad = Factors()),
         // 65. Increasing, p. 427: «ནམ་གྲུ(༢༦) མོན་གྲུ(༢༣) བཟང».
         ActivityList("increasing_activity", good = Factors(mansions = m(SHATABHISHAJ)), bad = Factors()),
     )
@@ -277,6 +281,8 @@ object WhiteBerylWorks {
                 mansions = m(KRITTIKA, ROHINI, PUSHYA, PURVAPHALGUNI, CITRA, PUNARVASU, SVATI, SHRAVANA, PURVABHADRAPADA),
                 animals = setOf(RABBIT, SNAKE, MONKEY),
                 trigrams = setOf(KHAM, LI),
+                // The seven-red avoided («ཧང་ཕན་པི་ལིང་བདུན་དམར་སྤང»; O15, the owner, 2026-12-02).
+                smeBa = setOf(7),
             ),
         ),
         // 28. Taming horses, p. 401: «ཁྱིམ་ཉི་རྒྱུག་དང་མཚུངས», otherwise as horse racing (the print's box 28).

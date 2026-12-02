@@ -199,7 +199,12 @@ class ElectionalTest {
                 "bloodletting_and_moxibustion" to (setOf<Int>() to setOf(2, 7)),
                 "bathing_and_washing_the_hair" to (setOf<Int>() to setOf(1, 6)),
                 "suppressing_sri" to (setOf(2) to setOf()),
-                "consecration" to (setOf<Int>() to setOf(6)),
+                "consecration" to (setOf(5) to setOf(6)),
+                // O15 (the owner, 2026-12-02): the chapter's sme ba with no box numeral beside them.
+                "manuring_and_breaking_in_oxen" to (setOf<Int>() to setOf(5)),
+                "marriage" to (setOf<Int>() to setOf(2, 3)),
+                "health_and_wealth" to (setOf(9) to setOf()),
+                "hunting_and_theft" to (setOf<Int>() to setOf(7)),
                 "composing_treatises_and_learning_poetics" to (setOf(5) to setOf()),
                 "fire_offerings" to (setOf<Int>() to setOf(5, 7, 2, 4)),
                 "bringing_rain" to (setOf(3, 2, 4) to setOf(9, 7)),
