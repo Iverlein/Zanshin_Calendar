@@ -6673,7 +6673,7 @@ Weblate and GitHub, with the owner's accounts:
 
 ## The knowledge pool
 
-#### <a id="c1"></a>C1 The knowledge pool in layers — planned 2026-10-22
+#### <a id="c1"></a>C1 The knowledge pool in layers — planned 2026-10-22, the questions and the test built 2026-12-02
 
 - **Gap.** `docs/sources/` is 42 topic files and 450 000 words that mix
   the corpus (the Tibetan with its page and image) with what is drawn from
@@ -6691,11 +6691,18 @@ Weblate and GitHub, with the owner's accounts:
   accept a topic file in a subdirectory; the same evening `pool.py`, the
   write side — `stub`, `passage`, `claim`, `question`, `answer`, `anchor`,
   `split`, `index` — and the `sources` skill as the method, the `readings`
-  skill planning with `kb.py next` and numbering questions as files). What remains: every new reading
+  skill planning with `kb.py next` and numbering questions as files).
+  Built 2026-12-02: `open-questions.md` emptied into `questions/`
+  (q1–q257 a file each, the two answers filed under the wrong number
+  on 2026-11-14 returned to q174 and q178; the file keeps a list that
+  leads to them; `kb.py` reads questions from files only), and
+  `SourcesTest` covering the layers (every corpus, claim and question
+  file in README's generated index, each with its layer's `kind:`, a
+  question's id, state and answer date). What remains: every new reading
   written in the layers; each old topic file split when next touched
   (first step allowed: anchor its passages with ids); then README's Files
-  table and *State* column generated from the frontmatter, `SourcesTest`
-  covering the layers, `open-questions.md` emptied into `questions/`.
+  table and *State* column generated from the frontmatter, which waits
+  on the splits.
 - **Check.** `kb.py check` clean with no warnings; `kb.py coverage wb`
   agrees with `wb-contents.md`; a claim's `cites:` resolve to passages
   with a state; `SourcesTest` passes.

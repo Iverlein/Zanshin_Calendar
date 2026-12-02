@@ -28,7 +28,7 @@ questions point, what rests on the etext only.
 | Corpus | one file per source chapter or section, in the text's own order; every passage in Tibetan with the English beside it, its reading state and its id | `corpus/<siglum>/<chapter>.md` | the passage id, below |
 | Claims | one note per fact, rule, list, table, definition or remedy, short, citing passage ids, tagged with terms, naming what it feeds | `claims/<slug>.md` | the file's path, or `id:` in its frontmatter |
 | Terms | one id per Tibetan term, with script, Wylie and English | the texts catalog (SPEC §8.2) and the claims' `terms:` | the Wylie, hyphenated: `bla-gnas`, `spar-kha` |
-| Questions | one file per question to the texts, with its state, what it cites and what waits on it | `questions/q<nnnn>.md` | `q<n>`, numbered on from `open-questions.md` |
+| Questions | one file per question to the texts, with its state, what it cites and what waits on it | `questions/q<nnnn>.md` | `q<n>`, numbered on from the last question file |
 | Index | the graph of all of the above with the roadmap's readings and blocks, in SQLite with full text | `build/sources/kb.sqlite`, gitignored, rebuilt by every query | — |
 
 The topic files as they stand are the first cut of the claims layer with
@@ -130,8 +130,9 @@ The question, as a reader of the rtsis tradition would need it; the answer
 below it when it comes, dated, with its passage.
 ```
 
-Numbering continues from `open-questions.md`, which keeps questions 1–257
-as they are until each is moved.
+Questions 1–257 were items of `open-questions.md` until 2026-12-02; each
+is now a file like the rest, and `open-questions.md` keeps only a list
+that leads to them, so the old links to it still land.
 
 ## The index
 
@@ -199,7 +200,8 @@ a layered file states all of it in its frontmatter and is held to it.
   the reader writes passages with `pool.py passage`, its facts with
   `pool.py claim`, and reports its questions for the launcher's
   `pool.py question`. The `readings` and `sources` skills and PROTOCOL.md say
-  the same; `open-questions.md` is not extended any more.
+  the same; `open-questions.md` holds no questions any more (moved
+  2026-12-02, ROADMAP C1).
 - **An old topic file is split when next touched** for another reason, not
   on sight (the rule of `rules/tools.md`): its passages into the corpus
   file of their chapter, each with its id and state; what it says in its own
@@ -214,5 +216,6 @@ a layered file states all of it in its frontmatter and is held to it.
   otherwise.
 - **What moves with the files**: README's Files table and *State* column
   become a generated view of the frontmatter once the topic files are
-  split; `SourcesTest`'s "every topic file is in the index" then covers the
-  layers. Both are ROADMAP C1.
+  split (ROADMAP C1). `SourcesTest` covers the layers since 2026-12-02:
+  every corpus, claim and question file in the generated index, with its
+  layer's `kind:`, and a question's id, state and answer date.

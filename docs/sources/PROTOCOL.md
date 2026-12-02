@@ -110,13 +110,10 @@ next report launches them. So the process is a pool, not fixed waves.
      reading's row marked "— done YYYY-MM-DD" after its name only if its
      topic file now holds its text (the subagent's checks of step 5 are
      read, not trusted); a reading not finished keeps its row with a
-     note of what is left, or a new O… row; its questions numbered on
-     from the last one into `open-questions.md`, each with its topic
-     file linked, and the "Question:" lines in the topic file replaced
-     by the numbers: since 2026-10-22 each question becomes a file,
-     `python3 tools/sources/pool.py question --title … --cites … --waits …`,
-     numbered on from the last question anywhere, and `open-questions.md`
-     is not extended; its dead ends appended to PLAN.md's *Dead ends*
+     note of what is left, or a new O… row; each of its questions a
+     file, `python3 tools/sources/pool.py question --title … --cites …
+     --waits …`, numbered on from the last question anywhere, and the
+     "Question:" lines in the topic file replaced by the numbers; its dead ends appended to PLAN.md's *Dead ends*
      with the date; every change for a build it reports (a list entry
      or a reading the scan reads otherwise) added to the roadmap's
      corrections item, [T2.28](../ROADMAP.md#t2-28), with its row and
@@ -168,8 +165,8 @@ quote), [PLAN.md](PLAN.md) (*Before starting*, *The knowledge pool*,
 source, facts in our own words, no non-commercial licence), the
 reading's row in the roadmap's *Readings* table and the item sections it
 is *For*, the topic file as it stands, `wb-contents.md`'s rows for the
-chapters it will open, and the questions in `open-questions.md` that
-name its pages. Write down the page and image numbers to read (WB vol. 1:
+chapters it will open, and the questions that name its pages
+(`kb.py questions --open`, `kb.py cites`). Write down the page and image numbers to read (WB vol. 1:
 image = page + 10; vol. 2: image = page + 8; check on the first scan).
 **Check:** the list of pages, which are already machine-read
 (`docs/sources/wb/README.md`, *Images done*), and the questions already
@@ -258,15 +255,15 @@ old shape:
 - under a heading *Open* at the end of the section: questions for a
   reader of the tradition, **unnumbered**, each starting "Question:"; and
   under *Searched and not found*: each search without a result, with
-  where it was made. The launcher numbers the questions into
-  `open-questions.md` and moves the dead ends into PLAN.md, so those two
-  files are not edited by the subagent.
+  where it was made. The launcher makes the questions files in
+  `questions/` and moves the dead ends into PLAN.md, so neither is
+  edited by the subagent.
 
 Besides the topic file: the chapter's row in `wb-contents.md` (what has
 now been read of it), and the topic file's row in README.md's index
 (*State*: what was read on the scan, with the date; a stub's "nothing
 read yet" replaced). Nothing else: not the roadmap, not PLAN.md, not
-`open-questions.md`, not SPEC or code. **Check**, against the list of
+`questions/`, not SPEC or code. **Check**, against the list of
 pages from step 1: every page appears with its image number;
 `grep -c '[ༀ-࿿]'` on the section is not zero; no sentence about the
 app or its code in the section; no Tibetan script or Wylie without its
@@ -340,6 +337,6 @@ runs only through `python3 tools/sources/schedule.py slot -- ...`, which
 waits for a free GPU slot. The archive.org loan is <yours | not yours>;
 agy is <your turn | not your turn: write doubts down as doubts>.
 Do not merge, push, edit the main checkout, number questions, edit
-ROADMAP.md, PLAN.md or open-questions.md, or sign anything. Stop after
+ROADMAP.md, PLAN.md or questions/, or sign anything. Stop after
 the rebase and report in the shape of step 8.
 ```

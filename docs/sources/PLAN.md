@@ -30,8 +30,8 @@ every model they start, even when killed.
   and image number.
 - A negative result is a result: write down what was searched and found
   absent (see *Dead ends* below), so that nobody searches it again.
-- New questions about the texts go into [open-questions.md](open-questions.md),
-  numbered on from the last one; new reading tasks into the roadmap's
+- New questions about the texts go into [questions/](questions/), one file
+  each, numbered on from the last one (`pool.py question`); new reading tasks into the roadmap's
   *Readings* (RD…, or O… for what is left open in built work).
 - A reading session commits its topic files without asking, as every
   session commits its verified work (AGENTS.md); pushing waits for the
