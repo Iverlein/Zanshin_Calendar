@@ -111,7 +111,7 @@ moves up as soon as it is unblocked.
 | <a id="block-48"></a>48 | [X9](#x9) The hours panel — built 2026-10-18 | — | [42](#block-42) | Build block 48: X9, the hours panel's readings in the shape, with their Russian. |
 | <a id="block-49"></a>49 | [X10](#x10) The rest — built 2026-10-16 | — | [42](#block-42) | Built ahead of 43–48 at the owner's word: the astrologer spirit, the date's mewa and the haircut in the shape, X10's allowance line deleted. (The year sheet went with Y1, block 57.) |
 | <a id="block-50"></a>50 | [T2.28](#t2-28) Corrections from the readings — built 2026-10-15, D11's lunar dates and D13 on 2026-12-02; the year of age's predictive pebble (RD18, D16) built 2026-10-22; the match's entries built with block 31 (R3n–R3q); point 10's month and day and the orphaning month built 2026-11-05; the moment's fighting mewa (RD145) built 2026-12-02 | [O1](#o1), [O2](#o2), [O3](#o3), [O7](#o7), [O8](#o8) | — | Build block 50: T2.28, the corrections the O readings found: KP's table, ch. 34's marriage and learning, the 9th hair date, Tuesday's saddling, the horse day's witness; the lunar dates 1, 3 and 6 once D11 is settled. |
-| <a id="block-51"></a>51 | [K1](#k1) The 旧暦 terms by the literature (K2 built 2026-10-14) — built 2026-10-19 but for D15, the owner's choices | K1's reading (kyureki.md) | — (D15 for the months, the mansions and 重陽) | Build block 51: K1, the Russian terms by the literature. |
+| <a id="block-51"></a>51 | [K1](#k1) The 旧暦 terms by the literature (K2 built 2026-10-14) — built 2026-10-19; D15 settled 2026-12-02 | K1's reading (kyureki.md) | — | Build block 51: K1, the Russian terms by the literature. |
 | <a id="block-52"></a>52 | [K4](#k4)… The 旧暦 claims one by one — 二十七宿, the red writing and the 六曜 settled 2026-10-19 | K4's, each for its claim | — (D12 for 天一天上 and the 選日/下段 check) | Build block 52: the next K4 claim whose reading is in kyureki.md. |
 | <a id="block-53"></a>53 | [K3](#k3) The old texts behind the 旧暦 readings, in order — D8 settled 2026-10-30, built 2026-10-31; the 十二直's lists and the solar terms 2026-12-02 | K3-R, the 暦林問答集 (kyureki.md) | — | Build block 53: K3 as D8 settled it: the 暦林問答集 first in SPEC §8.1, §64's ranking in §7.5 and the election, 日遊's wording, the 三箇の悪日 kept from the 簠簋内伝. |
 | <a id="block-54"></a>54 | [K5](#k5) The direction gods — D9 settled 2026-10-30: a year sheet, built 2026-10-31; 金神 and the daily 天一 row decided and built the same day | [RD92](#rd92); [RD93](#rd93), [RD94](#rd94) for 金神 and the daily rows | [53](#block-53) (D9's open points: 金神, the daily directions) | Build block 54: K5, the year sheet of the 八将神 from the 恵方 row, from RD92; 金神 and the daily directions as the owner decides on RD93 and RD94. |
@@ -1055,7 +1055,7 @@ as a dead end (sources/PLAN.md).
   annotation) to check the page's set and its days against — the two K4
   claims of 2026-10-14 and the 選日 and 下段 rows wait on it — open, the
   owner's purchase.
-- **D15 The Russian names K1 leaves to choose** (block 51) — open: the
+- **D15 The Russian names K1 leaves to choose** (block 51) — settled 2026-12-02 (below); was open: the
   numbered months «N-я луна» (the translators of old texts) or «N-й
   месяц» (БЯРС, Садокова; the app now); Вяткин's names for the thirteen
   mansions the app names otherwise («Дом» for 房, «Корзина» for 箕,
@@ -1063,7 +1063,9 @@ as a dead end (sources/PLAN.md).
   «Вилы», «Морда», «Заслуги», «Духи», «Натянутый лук», «Крыло»), his set
   being the only one read and naming 房 and 室 alike; 重陽の節句 «праздник
   двойной девятки» (the expert, K2) or «праздник хризантем» (three works
-  in print).
+  in print). **Settled 2026-12-02** (the owner): «N-й месяц» stays, the
+  app's mansion names stay, and 重陽の節句 stays «праздник двойной
+  девятки»; the app already reads so, nothing changes.
 
 ## Tibetan page
 
@@ -2242,7 +2244,7 @@ verdict, and the owner's decisions of 2026-10-10:
 - **Work.** The lists in `Texts` and the table's boxes; the two readings
   in the catalog with their Russian; D11's three dates once it is
   settled. No reading is needed: all of them are done.
-  - **Ch. 27's words** ([RD75](#rd75), [RD67](#rd67); `corpus/wb/ch27.md`): «ན་ཟླ་སྟོན་མོ» is the age-mates' feast and «འུར་ཞོགས» an alarm (not a raid, if the letter is འ; q366), «ཚད་ཟླ» is «ཚང་ཟླ» in ZG; the «བརྗེ» set is the spiritual friend's in ZG (q365); wherever the app renders these, the wording changes. Waits on the owner for q366's letters.
+  - **Ch. 27's words** ([RD75](#rd75), [RD67](#rd67); `corpus/wb/ch27.md`): «ན་ཟླ་སྟོན་མོ» is the age-mates' feast and «འུར་ཞོགས» an alarm (not a raid, if the letter is འ; q366), «ཚད་ཟླ» is «ཚང་ཟླ» in ZG; the «བརྗེ» set is the spiritual friend's in ZG (q365); wherever the app renders these, the wording changes. Waits on the owner for q366's letters. Checked 2026-12-02: no reading, wording or row of the app renders ch. 27's «ན་ཟླ་སྟོན་མོ», «འུར་ཞོགས», «ཚད་ཟླ» or the «བརྗེ» set, so nothing changes; q366's two letters stay open in their question.
   - **Ch. 34's mtho** ([RD73](#rd73); `corpus/wb/ch34.md`): ch. 32 and ch. 34 agree on four mtho to the navel at twelve finger-breadths each, so a build needs no plot length; work 24 reads «སྐྱས» (gifts); q438's «རང་མཐོ» stays open.
   - **Ch. 33 p. 313's planets** ([RD79](#rd79); `corpus/wb/ch33.md`, wb.2:p313): a direction rule for war and journey (the eight planets round the directions from the east) and the weekday's rising dates by animal triad (tiger, horse, dog Saturn's; mouse, dragon, monkey Mars's; bird, ox, snake «ཕུང»'s; pig, sheep, hare the Moon's), new to the app; machine state only, so a build waits on a reading by eye and on q449–q453 (the owner decides whether the app takes them).
 - **Rule from here on.** A reading that finds a change for a build adds
