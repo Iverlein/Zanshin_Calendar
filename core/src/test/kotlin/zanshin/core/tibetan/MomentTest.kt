@@ -76,10 +76,15 @@ class MomentTest {
         assertEquals(null, MomentPlaces.sign(Element.WOOD, 14 * 60))
     }
 
-    /** The notes' three mewa joined (p. 536): the day's 4 green in the centre, the year's 8 white meets it as a friend, the east's 2 black as a son, the north-east's 7 red as an enemy. */
+    /**
+     * The notes' three mewa joined (p. 536): the day's 4 green in the centre, the power 8 white, four down from the year's
+     * 5 yellow, meets it as a friend, the east's 2 black as a son, the north-east's 7 red as an enemy.
+     */
     @Test
     fun `the notes' three mewa`() {
-        val squares = MomentPlaces.squares(dayMewa = 4, yearMewa = 8).associateBy { it.square }
+        assertEquals(8, MomentPlaces.power(5))
+        assertEquals(listOf(4, 5, 6, 7, 8, 9, 1, 2, 3), (1..9).map { MomentPlaces.power(it) })
+        val squares = MomentPlaces.squares(dayMewa = 4, yearMewa = 5).associateBy { it.square }
         assertEquals(4, squares.getValue(MomentSquare.CENTRE).mewa)
         assertEquals(Kinship.FRIEND, squares.getValue(MomentSquare.CENTRE).kinship)
         assertEquals(2, squares.getValue(MomentSquare.EAST).mewa)

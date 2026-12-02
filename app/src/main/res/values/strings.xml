@@ -977,7 +977,7 @@
     <string name="moment_kin_title">Kin and enemy · %1$s</string>
     <string name="moment_own_place">%1$s · %2$s</string>
     <string name="moment_squares_section">The three mewa joined</string>
-    <string name="moment_squares_subtitle">The year\'s %1$d %2$s against the nine squares, the day\'s %3$d %4$s in the centre</string>
+    <string name="moment_squares_subtitle">The power %1$d %2$s, four down from the year\'s %5$d %6$s, against the nine squares, the day\'s %3$d %4$s in the centre</string>
     <string name="moment_square_title">%1$s · %2$d %3$s</string>
     <string name="moment_square_meet">%1$s · %2$s pebble</string>
     <string name="moment_square_fate">The square\'s kin</string>

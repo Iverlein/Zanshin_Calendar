@@ -474,7 +474,7 @@ private fun placeTone(k: Kinship): Tone = when (k) {
 
 /**
  * The three mewa joined (p. 165; the notes, p. 536): the day's mewa in the centre of the nine squares, fought by the
- * year's; a row for each square, its pebble as the notes lay it, its sheet the fate of the square's kin and the
+ * moment's power-mewa, four down from the year's; a row for each square, its pebble as the notes lay it, its sheet the fate of the square's kin and the
  * guardians its meeting shows.
  */
 @Composable
@@ -483,9 +483,10 @@ private fun ThreeMewa(day: TibetanDay, onOpen: (Annotation) -> Unit) {
     fun colour(n: Int) = Catalog.text("Colour.${SME_BA_COLOURS[n - 1]}")
     val dayMewa = remember(day.jd) { DaySmeBa.of(localDateOfJulianDayNumber(day.jd)).number }
     val yearMewa = YearOfLife.yearSmeBa(day.year)
+    val power = MomentPlaces.power(yearMewa)
     Section(stringResource(R.string.moment_squares_section))
     Text(
-        labels.string(R.string.moment_squares_subtitle, yearMewa, colour(yearMewa), dayMewa, colour(dayMewa)),
+        labels.string(R.string.moment_squares_subtitle, power, colour(power), dayMewa, colour(dayMewa), yearMewa, colour(yearMewa)),
         style = body.copy(fontSize = 14.sp, color = Palette.muted, lineHeight = 20.sp),
     )
     MomentPlaces.squares(dayMewa, yearMewa).forEach { s ->

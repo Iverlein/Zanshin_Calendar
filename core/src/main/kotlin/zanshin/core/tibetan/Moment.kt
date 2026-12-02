@@ -191,8 +191,9 @@ object MomentPlaces {
     /**
      * Where each of one's own place stands (the notes, p. 536): oneself at the direction of the moment's power, the
      * paternal kin at its life force's, the maternal uncle at its body's, the maid at its friend's, the lord at its
-     * luck's, the enemy at its enemy's; wood the east, fire the south, iron the west, water the north. Earth the notes'
-     * example does not place; it is set in the centre, where the sme ba square puts the five yellow.
+     * luck's, the enemy at its enemy's; wood the east, fire the south, iron the west, water the north. Earth no text places
+     * (pp. 167–169 name it only among the results, question 421), so a role that falls on earth is left out (RD145, the
+     * owner, 2026-12-02).
      */
     fun ownPlace(moment: Sign): List<Pair<OwnPlaceRole, Direction>> {
         val f = moment.forces
@@ -204,7 +205,7 @@ object MomentPlaces {
             OwnPlaceRole.MAID to moment.element.overcomes,
             OwnPlaceRole.LORD to f.luck,
             OwnPlaceRole.ENEMY to enemy,
-        ).map { (role, e) -> role to direction(e) }
+        ).filter { (_, e) -> e != Element.EARTH }.map { (role, e) -> role to direction(e) }
     }
 
     /** The direction of an element in the notes' own place. */
@@ -217,13 +218,20 @@ object MomentPlaces {
     }
 
     /**
+     * The moment's power-mewa (the notes, p. 536, «དུས་ཀྱི་དབང་སྨེ … མར་བཞི»): four down from the year's mewa [yearMewa],
+     * three on, round 1–9; the notes' 5 yellow gives 8 white (claims/moment-power-mewa-four-down.md).
+     */
+    fun power(yearMewa: Int): Int = (yearMewa + 2) % 9 + 1
+
+    /**
      * The three mewa joined (p. 165; the notes, p. 536): the day's mewa [dayMewa] in the centre, the others laid out from
-     * it in the square's order, each fought by the year's mewa [yearMewa], the one reckoned. The notes' example: the
-     * day's 4 green in the centre, the year's 8 white meets it as a friend, the east's 2 black as a son, the north-east's
-     * 7 red as an enemy.
+     * it in the square's order, each fought by the moment's power-mewa, four down from the year's mewa [yearMewa]
+     * (ROADMAP RD145, the owner, 2026-12-02: Mipham's notes). The notes' example: the day's 4 green in the centre, the
+     * power 8 white from the year's 5 yellow meets it as a friend, the east's 2 black as a son, the north-east's 7 red
+     * as an enemy.
      */
     fun squares(dayMewa: Int, yearMewa: Int): List<SquareMeet> =
-        MomentSquare.entries.map { SquareMeet(it, DaySmeBa.at(it.direction, dayMewa), yearMewa) }
+        MomentSquare.entries.map { SquareMeet(it, DaySmeBa.at(it.direction, dayMewa), power(yearMewa)) }
 
     /**
      * The mewa in the forefathers' place (pp. 163–164; the notes, p. 535): the moment's mewa [mewa] in the centre, the
