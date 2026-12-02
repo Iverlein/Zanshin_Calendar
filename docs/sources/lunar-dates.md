@@ -344,7 +344,9 @@ badly; …; the sixes: whoever is born, children follow afterwards too;
 …; the tens: whoever is born is poor." So date 3's «གང་བསྟུད» is the child
 born, as the app reads it, and date 6's «སྐྱེས་བསྟུད» is children following,
 not "no further children": the app's "No more children follow one born
-today" for date 6 is wrong (a build).
+today" for date 6 is wrong (a build). **Built 2026-12-02** (the owner,
+ROADMAP D11: follow the scan): date 6's birth row "children follow
+afterwards", date 1's good list with making images; date 3 as it was.
 
 Ch. 34's illnesses by date (vol. 2, p. 416, img. 424, read on the scan
 at 3×) have for the twos «ཕོ་མཆིན་མི་བདེ་[སྟོད/སྣོད]་བཞི་དགངས།» (the stack worn) and

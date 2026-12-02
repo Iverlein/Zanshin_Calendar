@@ -139,13 +139,13 @@ The same page, vol. 2, p. 212 (img. 220), goes on, read on the scan
 | Year | Months | Date, time | Bad |
 | --- | --- | --- | --- |
 | tiger | first of summer and winter | 8th, dawn | funeral rites |
-| hare | middle of summer and winter | 18th, sunrise | funeral rites |
+| hare | middle of summer and winter | 18th, late afternoon (*nyi smyur*, the Zhol print; the 1996 edition *nyi shar*) | funeral rites |
 | dragon | last of summer and winter | full moon | funeral rites |
 | snake | first of autumn and spring | 30th | funeral rites |
 | horse | middle of autumn and spring | full moon | building a fort |
 | sheep | last of autumn and spring | 22nd, *bya nyal* (dusk) | trade |
 | monkey | first of summer and winter | 8th («བརྒྱད»; the etext's «བརྒྱུད» is a misprint), dawn | burial |
-| bird | middle of summer and winter | 18th, sunrise | virtuous work |
+| bird | middle of summer and winter | 18th, late afternoon (*nyi smyur*, as the hare's) | virtuous work |
 | dog | last of summer and winter | 8th | earth, stone and mud work |
 | pig | first of autumn and spring | 30th | wood, carrying out a corpse |
 | mouse | middle of autumn and spring | full moon | funeral rites |
@@ -173,7 +173,10 @@ hour, [lunar-dates.md](lunar-dates.md), p. 304; Rāhu's course of the day,
 [rahu.md](rahu.md)). So the hare's and bird's black month falls on the
 18th in the late afternoon, not at sunrise: the table above and the
 built `KiKang(RABBIT/BIRD, …, DayTime.SUNRISE)` want «ཉི་སྨྱུར» (a build;
-the month balloon's wording waits for the owner).
+the month balloon's wording waits for the owner). **Built 2026-12-02**
+(the owner, ROADMAP D13: "the late afternoon"): `DayTime.LATE_AFTERNOON`
+(*nyi smyur*) for the hare and the bird, the month balloon and the two
+readings' *How it falls* "in the late afternoon", «под вечер».
 
 ## The seasonal signs
 
