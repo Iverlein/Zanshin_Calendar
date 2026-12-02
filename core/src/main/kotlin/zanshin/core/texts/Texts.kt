@@ -173,6 +173,7 @@ data class Source(val title: String, val publisher: String, val url: String)
  */
 enum class ReadingRow(val key: String) {
     ALSO_CALLED("also_called"),
+    DIRECTION("direction"),
     PRACTICE("practice"),
     STRONG("strong"),
     AVOID_START("avoid_start"),
@@ -1097,13 +1098,14 @@ object Texts {
     )
 
     /**
-     * The 24 solar terms (ROADMAP K6): what each marks, glossed after the こよみ便覧 and the NAOJ, the month a 節
-     * opens or a 中 names, and what hangs on it; each with its month's name as Also called. The NAOJ and koyomi8
-     * for the facts in our own words, the こよみ便覧 (public domain) for the glosses.
+     * The 24 solar terms (ROADMAP K6, D8): what each marks, glossed after the 暦林問答集 (§17) where it explains the
+     * name and after the こよみ便覧 where it does not, the month a 節 opens or a 中 names, and what hangs on it; each with
+     * its month's name as Also called and the 暦林問答集's direction and element as Direction (the owner, 2026-12-02).
+     * The NAOJ and koyomi8 for the facts in our own words.
      */
     val SOLAR_TERM: Map<SolarTerm, Reading> = keyed(
         *SolarTerm.entries.map {
-            it to Reading(source = Sources.NAOJ_SEKKI, also = listOf(Sources.KOYOMI_BINRAN, Sources.NAOJ_SEKKI_WIKI, Sources.KOYOMI8_SEKKI, Sources.NAOJ_ZASSETSU))
+            it to Reading(source = Sources.RYAKURIN, also = listOf(Sources.KOYOMI_BINRAN, Sources.NAOJ_SEKKI, Sources.NAOJ_SEKKI_WIKI, Sources.KOYOMI8_SEKKI, Sources.NAOJ_ZASSETSU))
         }.toTypedArray(),
     )
 
