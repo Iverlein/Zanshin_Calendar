@@ -2354,8 +2354,12 @@ English (§8.1), each reading citing its pages:
   loss and its thief are left in the topic file
   ([day-letters.md](sources/day-letters.md)), the illness waits for the
   health screen (ROADMAP H1), and p. 356's links on the hours for open
-  question 19. The date's sme ba is weighed by the boxes alone, sixteen
-  naming its numbers. The hundred feet are
+  question 19. The date's sme ba is weighed by the boxes, sixteen naming
+  its numbers, and by chapter 34 where it names a sme ba with no box
+  numeral beside it (ROADMAP O15, the owner, 2026-12-02): the five-yellow
+  good for consecration and bad for opening the soil, the two-black and
+  three-blue bad for marriage, the nine-red good for life and wealth, the
+  seven-red bad for hunting and theft. The hundred feet are
   read as ch. 12 reads them (pp. 97–99, on the Zhol print, WBZ img.
   133–136; `HundredFeet`): from each body's mansion the right fang ends
   on one mansion, which it strikes; the sun, Mars, Saturn and Rāhu are the
