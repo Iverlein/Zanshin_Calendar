@@ -970,19 +970,24 @@ object Texts {
         Rokuyo.SHAKKO to Reading(goodKeys = listOf("around_noon"), avoidKeys = listOf("celebrations", "fire", "blades"), source = Sources.TODAN_ROKUYO),
     ).underNote().mapValues { (_, r) -> r.copy(also = listOf(Sources.WP_ROKUYO)) }
 
+    /**
+     * The 十二直 by the 暦林問答集 §22 (GR img. 32–34; docs/sources/kyureki.md, *The 中段*): what each station is, and
+     * the works its citations name good; it names none to avoid (ROADMAP D8, the owner, 2026-12-02). The stations'
+     * tones stay the page's.
+     */
     val CHOKU: Map<Choku, Reading> = keyed(
-        Choku.TATSU to Reading(goodKeys = listOf("everything"), avoidKeys = listOf("moving_earth", "boarding_ships"), source = Sources.TODAN_CHOKU),
-        Choku.NOZOKU to Reading(goodKeys = listOf("throwing_things_away", "clearing_out"), source = Sources.TODAN_CHOKU),
-        Choku.MITSU to Reading(goodKeys = listOf("shrine_rites", "building_a_house", "moving_house", "weddings", "opening_a_shop", "sowing", "moving_earth"), source = Sources.TODAN_CHOKU),
-        Choku.TAIRA to Reading(goodKeys = listOf("consultations", "negotiations"), source = Sources.TODAN_CHOKU),
-        Choku.SADAN to Reading(goodKeys = listOf("sowing", "weddings", "digging_wells", "fixing_decisions"), source = Sources.TODAN_CHOKU),
-        Choku.TORU to Reading(goodKeys = listOf("harvesting", "buying", "acquiring_things"), source = Sources.TODAN_CHOKU),
-        Choku.YABURU to Reading(avoidKeys = listOf("promises", "consultations", "agreements"), source = Sources.TODAN_CHOKU),
-        Choku.AYAUSHI to Reading(avoidKeys = listOf("setting_out_on_journeys", "sea_travel"), source = Sources.TODAN_CHOKU),
-        Choku.NARU to Reading(goodKeys = listOf("money_talks", "opening_a_shop", "announcements", "raising_pillars"), source = Sources.TODAN_CHOKU),
-        Choku.OSAN to Reading(goodKeys = listOf("storing", "collecting"), source = Sources.TODAN_CHOKU),
-        Choku.HIRAKU to Reading(goodKeys = listOf("starting_school", "opening_a_business", "beginnings"), source = Sources.TODAN_CHOKU),
-        Choku.TOZU to Reading(avoidKeys = listOf("opening_a_shop", "beginnings"), source = Sources.TODAN_CHOKU),
+        Choku.TATSU to Reading(goodKeys = listOf("rites_of_land_and_grain", "capping", "raising_pillars", "taking_in_wealth_and_servants", "setting_out"), source = Sources.RYAKURIN),
+        Choku.NOZOKU to Reading(goodKeys = listOf("treating_illness", "offering_rites", "preparing_medicine", "acupuncture"), source = Sources.RYAKURIN),
+        Choku.MITSU to Reading(goodKeys = listOf("building_a_house", "moving_house", "weddings", "taking_in_wealth_and_servants", "cutting_new_clothes", "setting_out", "building_carts", "plastering_the_hearth"), source = Sources.RYAKURIN),
+        Choku.TAIRA to Reading(goodKeys = listOf("building_a_house", "moving_house", "weddings", "taking_in_wealth_and_servants", "cutting_new_clothes"), source = Sources.RYAKURIN),
+        Choku.SADAN to Reading(goodKeys = listOf("building_a_house", "moving_house", "weddings", "settling_a_house", "taking_in_wealth_and_servants", "cutting_new_clothes", "buying_horses_and_oxen", "moving_earth", "offering_rites"), source = Sources.RYAKURIN),
+        Choku.TORU to Reading(goodKeys = listOf("setting_nets", "hunting", "arresting_thieves"), source = Sources.RYAKURIN),
+        Choku.YABURU to Reading(goodKeys = listOf("seizing_demons", "treating_illness", "raising_troops"), source = Sources.RYAKURIN),
+        Choku.AYAUSHI to Reading(goodKeys = listOf("setting_nets", "fishing", "hunting", "felling_trees"), source = Sources.RYAKURIN),
+        Choku.NARU to Reading(goodKeys = listOf("offering_rites", "entering_the_palace", "building_a_house", "moving_house", "weddings", "setting_out", "cutting_new_clothes"), source = Sources.RYAKURIN),
+        Choku.OSAN to Reading(goodKeys = listOf("building_a_house", "taking_a_new_home", "entering_the_palace", "moving_house", "weddings", "mending_walls", "setting_nets", "making_arrests", "hunting", "sowing", "planting_trees"), source = Sources.RYAKURIN),
+        Choku.HIRAKU to Reading(goodKeys = listOf("building_a_house", "moving_earth", "moving_house", "weddings", "taking_in_wealth_and_servants", "setting_up_gates", "offering_rites", "setting_out", "starting_school", "capping", "taking_office", "treating_illness"), source = Sources.RYAKURIN),
+        Choku.TOZU to Reading(goodKeys = listOf("repairing_dykes", "filling_holes"), source = Sources.RYAKURIN),
     )
 
     val SHUKU: Map<Shuku, Reading> = keyed(

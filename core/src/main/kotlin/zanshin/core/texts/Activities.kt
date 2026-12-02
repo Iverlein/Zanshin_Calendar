@@ -23,7 +23,6 @@ enum class Activity {
 
     JOURNEY,
     COMING_HOME,
-    SEA_TRAVEL,
     MOVING_HOUSE,
     BRANCH_FAMILY,
     RETIRING,
@@ -53,7 +52,6 @@ enum class Activity {
     SOWING,
     PLANTING,
     GRAFTING,
-    HARVESTING,
     CUTTING_GRASS,
     FELLING_TREES,
     OPENING_RICE_BALES,
@@ -69,8 +67,6 @@ enum class Activity {
     COLLECTING,
 
     CONTRACTS,
-    AGREEMENTS,
-    PROMISES,
     NEGOTIATIONS,
     CONSULTATIONS,
     DISPUTES,
@@ -107,8 +103,6 @@ enum class Activity {
     NAMING,
     HAIRCUTS,
 
-    CLEARING_OUT,
-    THROWING_AWAY,
     PUTTING_IN_ORDER,
     MAKING_THINGS,
     SWEEPING_HOUSE,
@@ -236,7 +230,6 @@ enum class ActivityFamily {
     CELEBRATION,
     WEDDING,
     JOURNEY,
-    SEA,
     MOVING_HOUSE,
     BUILDING,
     EARTH,
@@ -281,15 +274,14 @@ val Activity.family: ActivityFamily
         CELEBRATION -> ActivityFamily.CELEBRATION
         WEDDING, BETROTHAL, MARRIAGE_TALKS, DOWRY -> ActivityFamily.WEDDING
         JOURNEY, COMING_HOME -> ActivityFamily.JOURNEY
-        SEA_TRAVEL -> ActivityFamily.SEA
         MOVING_HOUSE, BRANCH_FAMILY, RETIRING, BUYING_HOME -> ActivityFamily.MOVING_HOUSE
         BUILDING, EXTENDING_HOUSE, HOUSE_REPAIRS, RAISING_PILLARS, RIDGEPOLE, ROOFING, BUILDING_GATES, OPENING_GATES,
         STONE_WALLS, BUILDING_STOREHOUSES, OPENING_STOREHOUSES, DRIVING_NAILS, CLIMBING_HIGH, MAKING_THINGS, PITCHING_TENTS, SEWING_TENTS -> ActivityFamily.BUILDING
         MOVING_EARTH, DIGGING, BREAKING_GROUND, GROUND_BREAKING_RITES, LAYING_FOUNDATIONS, FILLING_HOLES -> ActivityFamily.EARTH
         WELLS -> ActivityFamily.WELL
-        SOWING, PLANTING, GRAFTING, HARVESTING, CUTTING_GRASS, FELLING_TREES, OPENING_RICE_BALES -> ActivityFamily.FIELD
+        SOWING, PLANTING, GRAFTING, CUTTING_GRASS, FELLING_TREES, OPENING_RICE_BALES -> ActivityFamily.FIELD
         OPENING_SHOP, BUYING, BUYING_LAND, ACQUIRING, RECEIVING_MONEY, MONEY_TALKS, LENDING_MONEY, STORING, COLLECTING -> ActivityFamily.TRADE
-        CONTRACTS, AGREEMENTS, PROMISES, NEGOTIATIONS, CONSULTATIONS, FIXING_DECISIONS, QUICK_DECISIONS, MAKING_A_WILL -> ActivityFamily.AGREEMENT
+        CONTRACTS, NEGOTIATIONS, CONSULTATIONS, FIXING_DECISIONS, QUICK_DECISIONS, MAKING_A_WILL -> ActivityFamily.AGREEMENT
         BEGINNINGS, NEW_VENTURES, ANNOUNCEMENTS -> ActivityFamily.BEGINNING
         STARTING_SCHOOL, STARTING_LESSONS, ENTRANCE_EXAMS, STUDYING_SCRIPTURE, STUDYING_GRAMMAR, LEARNING_ARTS, LEARNING_ASTROLOGY,
         DIVINATION, STUDYING_MEDICINE -> ActivityFamily.LEARNING
@@ -308,7 +300,7 @@ val Activity.family: ActivityFamily
         NEW_CLOTHES, FIRST_WEARING -> ActivityFamily.CLOTHES
         HAIRCUTS -> ActivityFamily.HAIRCUT
         NAMING -> ActivityFamily.NAME
-        CLEARING_OUT, THROWING_AWAY, PUTTING_IN_ORDER, SWEEPING_HOUSE -> ActivityFamily.HOUSEHOLD
+        PUTTING_IN_ORDER, SWEEPING_HOUSE -> ActivityFamily.HOUSEHOLD
         BLADES, BLOODSHED, HUNTING, MAKING_WEAPONS -> ActivityFamily.BLADE
         FIRE -> ActivityFamily.FIRE
         CALM, HASTE, CARELESS_WORDS, HEAVY_EATING, HELPING_OTHERS -> ActivityFamily.CONDUCT
@@ -366,8 +358,6 @@ object Activities {
         "long_journeys" to of(JOURNEY),
         "journeys_in_any_direction" to of(JOURNEY),
         "coming_home" to of(COMING_HOME),
-        "boarding_ships" to of(SEA_TRAVEL),
-        "sea_travel" to of(SEA_TRAVEL),
         "moving_house" to of(MOVING_HOUSE),
         "setting_up_a_branch_family" to of(BRANCH_FAMILY),
         "retiring" to of(RETIRING),
@@ -401,28 +391,18 @@ object Activities {
         "sowing" to of(SOWING),
         "planting" to of(PLANTING),
         "grafting" to of(GRAFTING),
-        "harvesting" to of(HARVESTING),
         "cutting_grass" to of(CUTTING_GRASS),
         "felling_trees" to of(FELLING_TREES),
         "opening_rice_bales" to of(OPENING_RICE_BALES),
 
         "opening_a_shop" to of(OPENING_SHOP),
-        "opening_a_business" to of(OPENING_SHOP),
-        "buying" to of(BUYING),
         "buying_land" to of(BUYING_LAND),
-        "acquiring_things" to of(ACQUIRING),
         "receiving_money" to of(RECEIVING_MONEY),
         "money_talks" to of(MONEY_TALKS),
-        "storing" to of(STORING),
-        "collecting" to of(COLLECTING),
 
         "contracts" to of(CONTRACTS),
-        "agreements" to of(AGREEMENTS),
-        "promises" to of(PROMISES),
         "negotiations" to of(NEGOTIATIONS),
-        "consultations" to of(CONSULTATIONS),
         "disputes" to of(DISPUTES),
-        "fixing_decisions" to of(FIXING_DECISIONS),
         "quick_decisions" to of(QUICK_DECISIONS),
 
         "beginnings" to of(BEGINNINGS),
@@ -431,7 +411,6 @@ object Activities {
         "starting_school" to of(STARTING_SCHOOL),
         "starting_lessons" to of(STARTING_LESSONS),
         "entrance_exams" to of(ENTRANCE_EXAMS),
-        "announcements" to of(ANNOUNCEMENTS),
 
         "taking_medicine" to of(TAKING_MEDICINE),
         "starting_medicine" to of(STARTING_MEDICINE),
@@ -461,9 +440,6 @@ object Activities {
         "naming" to of(NAMING),
         "naming_a_child" to of(NAMING),
         "haircuts" to of(HAIRCUTS),
-
-        "clearing_out" to of(CLEARING_OUT),
-        "throwing_things_away" to of(THROWING_AWAY),
         "putting_things_in_order" to of(PUTTING_IN_ORDER),
         "making_things" to of(MAKING_THINGS),
         "sweeping_the_house" to of(SWEEPING_HOUSE),
@@ -722,6 +698,27 @@ object Activities {
         "making_offerings" to of(OFFERINGS),
         "paying_back" to of(LENDING_MONEY),
         "driving_out_thieves" to of(WAR),
+        // The 十二直 by the 暦林問答集 §22 (ROADMAP D8, the owner, 2026-12-02).
+        "rites_of_land_and_grain" to of(SHRINE_RITES),
+        "capping" to of(),
+        "taking_in_wealth_and_servants" to of(RECEIVING_MONEY, SERVANTS),
+        "treating_illness" to of(MEDICAL_TREATMENT),
+        "offering_rites" to of(SHRINE_RITES),
+        "building_carts" to of(MAKING_THINGS),
+        "plastering_the_hearth" to of(HEARTH),
+        "settling_a_house" to of(),
+        "buying_horses_and_oxen" to of(BUYING_LIVESTOCK),
+        "setting_nets" to of(HUNTING),
+        "arresting_thieves" to of(),
+        "seizing_demons" to of(),
+        "raising_troops" to of(WAR),
+        "fishing" to of(HUNTING),
+        "entering_the_palace" to of(),
+        "mending_walls" to of(HOUSE_REPAIRS),
+        "making_arrests" to of(),
+        "setting_up_gates" to of(BUILDING_GATES),
+        "taking_office" to of(TAKING_UP_OFFICE),
+        "repairing_dykes" to of(WATER_WORK),
         "ending_mourning" to of(MOURNING),
         "rites_against_enemies" to of(DESTROYING),
         "stopping_rumours" to of(DISPUTES),

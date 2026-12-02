@@ -67,15 +67,15 @@ class DaySummaryTest {
     fun `the summary line shows the families of 23 October 2026`() {
         val date = LocalDate.of(2026, 10, 23)
         val s = DaySummary.of(Kyureki.of(date), Rekichu.of(date))
-        // 先負, 成, 牛宿, 一粒万倍日, 大明日, 母倉日, 三隣亡, 大犯土: 10 named good, 12 to avoid, building both ways;
-        // the disputes 牛宿 avoids are drawn apart from agreements. 三隣亡 and 大犯土 leave stem and branch not good,
-        // so 牛宿's weddings do not count (the 暦林問答集 §64).
+        // 先負, 成, 牛宿, 一粒万倍日, 大明日, 母倉日, 三隣亡, 大犯土: 9 named good, 12 to avoid, building both ways;
+        // 成 by the 暦林問答集 §22 names offering rites, building, moving house, weddings, setting out and cutting clothes
+        // (D8). 三隣亡 and 大犯土 leave stem and branch not good, so 牛宿's own lists do not count (the 暦林問答集 §64).
         assertEquals(listOf("牛宿"), s.held.map { it.kanji })
-        assertEquals(10, s.good.size)
+        assertEquals(9, s.good.size)
         assertEquals(12, s.avoid.size)
         assertEquals(
-            listOf(ActivityFamily.EVERYTHING, ActivityFamily.JOURNEY, ActivityFamily.MOVING_HOUSE,
-                ActivityFamily.BUILDING, ActivityFamily.TRADE, ActivityFamily.BEGINNING, ActivityFamily.CONDUCT),
+            listOf(ActivityFamily.EVERYTHING, ActivityFamily.WEDDING, ActivityFamily.JOURNEY, ActivityFamily.MOVING_HOUSE,
+                ActivityFamily.BUILDING, ActivityFamily.BEGINNING, ActivityFamily.SHRINE, ActivityFamily.CLOTHES, ActivityFamily.CONDUCT),
             s.goodFamilies,
         )
         assertEquals(
@@ -88,9 +88,9 @@ class DaySummaryTest {
     @Test
     fun `the 旧暦 line takes four families a side, a side's spare places to the other`() {
         val busy = LocalDate.of(2026, 10, 23).let { DaySummary.of(Kyureki.of(it), Rekichu.of(it)) }
-        // Seven good and six to avoid: four each, in family order, building on both sides as the breakdown has it.
+        // Nine good and six to avoid: four each, in family order.
         assertEquals(
-            listOf(ActivityFamily.EVERYTHING, ActivityFamily.JOURNEY, ActivityFamily.MOVING_HOUSE, ActivityFamily.BUILDING) to
+            listOf(ActivityFamily.EVERYTHING, ActivityFamily.WEDDING, ActivityFamily.JOURNEY, ActivityFamily.MOVING_HOUSE) to
                 listOf(ActivityFamily.BUILDING, ActivityFamily.EARTH, ActivityFamily.WELL, ActivityFamily.FIELD),
             busy.familyRow(),
         )

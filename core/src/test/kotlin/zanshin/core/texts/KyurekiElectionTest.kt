@@ -67,15 +67,17 @@ class KyurekiElectionTest {
     fun `weddings in the 8th month of 2026`() {
         val e = KyurekiSpan.of(LocalDate.of(2026, 10, 1), 1).election(Activity.WEDDING)
         fun days(list: List<KyurekiElectionDay>) = list.map { it.day.day }
-        assertEquals("21± 22+ 23+ 24+ 25. 26± 27- 28+ 29+ 30+", e.days.joinToString(" ") { d ->
+        assertEquals("21± 22+ 23+ 24+ 25+ 26± 27- 28+ 29+ 30+", e.days.joinToString(" ") { d ->
             "${d.day.day}${when (d.side) { Tone.GOOD -> "+"; Tone.BAD -> "-"; Tone.MIXED -> "±"; else -> "." }}"
         })
-        assertEquals(listOf(22, 23, 24, 28, 29, 30), days(e.good))
+        assertEquals(listOf(22, 23, 24, 25, 28, 29, 30), days(e.good))
         assertEquals(listOf(21, 26), days(e.disputed))
         val first = e.days.first()
         assertEquals(listOf("天赦日"), first.good.map { it.kanji })
         assertEquals(listOf("仏滅"), first.avoid.map { it.kanji })
-        assertEquals(listOf("大安", "建"), e.days[1].good.map { it.kanji })
+        // 建 by the 暦林問答集 names no weddings (D8); 平 on the 25th does.
+        assertEquals(listOf("大安"), e.days[1].good.map { it.kanji })
+        assertEquals(listOf("平"), e.days[4].good.map { it.kanji })
         assertEquals(listOf("婁宿"), e.days[1].summary.held.map { it.kanji })
         assertEquals(listOf("母倉日"), e.days[2].good.map { it.kanji })
         assertTrue("不成就日" in e.days[5].avoid.map { it.kanji })

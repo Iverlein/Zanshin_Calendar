@@ -45,7 +45,6 @@ object CueGlyphs {
         ActivityFamily.CELEBRATION to CueGlyph("M 4 13 Q 12 20 20 13 M 10 16.3 V 19 M 14 16.3 V 19 M 8 19 H 16 M 10 9 Q 12 6.5 11 4 M 14 9 Q 16 6.5 15 4"),
         ActivityFamily.WEDDING to CueGlyph("M 12 5 A 6 6 0 1 0 12 15 A 6 6 0 0 0 12 5 M 12 5 A 6 6 0 1 1 12 15 A 6 6 0 0 1 12 5 M 11 14.5 L 10 19 M 13 14.5 L 14 19"),
         ActivityFamily.JOURNEY to CueGlyph("M 4 9 L 12 4 L 20 9 Q 12 12 4 9 M 12 5 L 12 10.5 M 10.5 5.5 L 8 10.1 M 13.5 5.5 L 16 10.1 M 5 21 L 19 13"),
-        ActivityFamily.SEA to CueGlyph("M3 17q3-3 6 0t6 0t6 0M3 20q3-3 6 0t6 0t6 0M7 14l2 2h6l2-2zM12 14V4q7 4 0 9"),
         ActivityFamily.MOVING_HOUSE to CueGlyph("M3 11l6-6l6 6M5 11v9h8v-3M13 11v2M9 15h11M17 12l3 3l-3 3"),
         ActivityFamily.BUILDING to CueGlyph("M3 8l9-5l9 5M5 12h14M8 12v9M16 12v9M12 3v9"),
         ActivityFamily.EARTH to CueGlyph("M 3 19 H 21 M 7 19 A 5 4 0 0 1 17 19 M 6 6 L 10 14 M 8 15 L 12 13 L 12 18 Z M 5 6.5 L 7 5.5 M 5 6.5 Q 4.5 3 7 5.5"),
