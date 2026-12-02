@@ -1302,9 +1302,9 @@ core `tibetan/Moment.kt`):
   at the direction of the moment's power, the paternal kin at its life
   force's, the maternal uncle at its body's, the maid at its friend's, the
   lord at its luck's, the enemy at its enemy's: wood the east, fire the
-  south, iron the west, water the north. *Stated choice*: earth, which the
-  notes' example does not place, stands in the centre, where the square
-  sets the five yellow.
+  south, iron the west, water the north. A role that falls on earth is
+  not shown: no text places earth among them (pp. 167–169 name it only
+  among the results; RD145, the owner, 2026-12-02).
 - **The small examinations of the asker** (pp. 168–170, read on the scan;
   `MomentSigns`; question 423 for the combinations chosen): the wealth
   there where the asker's body and power both rise on the moment's animal
@@ -1335,9 +1335,11 @@ core `tibetan/Moment.kt`):
 - **The three mewa joined** (p. 165; the notes, p. 536): the day's mewa of
   the sixty-day count (§5.11) in the centre of the nine squares, the others
   laid out from it, WB's places 1 the centre, 2 the east, on round by the
-  south-east to 9 the north-east; the year's mewa, the one reckoned (WB's
-  «དུས་ལོའི་སྨེ་བ»), fights each square. The notes' example holds: the
-  day's 4 green in the centre, the year's 8 white meets it as a friend, the
+  south-east to 9 the north-east; the moment's power-mewa fights each
+  square: WB's «དུས་ལོའི་སྨེ་བ», which Mipham's notes call «དུས་ཀྱི་དབང་སྨེ»
+  and count four down from the year's mewa (RD145, the owner, 2026-12-02:
+  Mipham's notes). The notes' example holds: the day's 4 green in the
+  centre, the power 8 white from the year's 5 yellow meets it as a friend, the
   east's 2 black as a son, the north-east's 7 red as an enemy. A square's
   mewa cutting the year's inward, its enemy, its kin's harm happened; any
   other meeting, not; the seventh's seat of luck stands where its mewa

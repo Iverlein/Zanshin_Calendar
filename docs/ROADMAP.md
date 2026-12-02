@@ -110,7 +110,7 @@ moves up as soon as it is unblocked.
 | <a id="block-47"></a>47 | [X8](#x8) Your day — built 2026-10-18 | — | [42](#block-42) | Build block 47: X8, Your day's readings in the shape, the app's mechanics left to the notes, with their Russian. |
 | <a id="block-48"></a>48 | [X9](#x9) The hours panel — built 2026-10-18 | — | [42](#block-42) | Build block 48: X9, the hours panel's readings in the shape, with their Russian. |
 | <a id="block-49"></a>49 | [X10](#x10) The rest — built 2026-10-16 | — | [42](#block-42) | Built ahead of 43–48 at the owner's word: the astrologer spirit, the date's mewa and the haircut in the shape, X10's allowance line deleted. (The year sheet went with Y1, block 57.) |
-| <a id="block-50"></a>50 | [T2.28](#t2-28) Corrections from the readings — built 2026-10-15, D11's lunar dates and D13 on 2026-12-02; the year of age's predictive pebble (RD18, D16) built 2026-10-22; the match's entries built with block 31 (R3n–R3q); point 10's month and day and the orphaning month built 2026-11-05; the moment's fighting mewa (RD145) waits on the owner | [O1](#o1), [O2](#o2), [O3](#o3), [O7](#o7), [O8](#o8) | — | Build block 50: T2.28, the corrections the O readings found: KP's table, ch. 34's marriage and learning, the 9th hair date, Tuesday's saddling, the horse day's witness; the lunar dates 1, 3 and 6 once D11 is settled. |
+| <a id="block-50"></a>50 | [T2.28](#t2-28) Corrections from the readings — built 2026-10-15, D11's lunar dates and D13 on 2026-12-02; the year of age's predictive pebble (RD18, D16) built 2026-10-22; the match's entries built with block 31 (R3n–R3q); point 10's month and day and the orphaning month built 2026-11-05; the moment's fighting mewa (RD145) built 2026-12-02 | [O1](#o1), [O2](#o2), [O3](#o3), [O7](#o7), [O8](#o8) | — | Build block 50: T2.28, the corrections the O readings found: KP's table, ch. 34's marriage and learning, the 9th hair date, Tuesday's saddling, the horse day's witness; the lunar dates 1, 3 and 6 once D11 is settled. |
 | <a id="block-51"></a>51 | [K1](#k1) The 旧暦 terms by the literature (K2 built 2026-10-14) — built 2026-10-19 but for D15, the owner's choices | K1's reading (kyureki.md) | — (D15 for the months, the mansions and 重陽) | Build block 51: K1, the Russian terms by the literature. |
 | <a id="block-52"></a>52 | [K4](#k4)… The 旧暦 claims one by one — 二十七宿, the red writing and the 六曜 settled 2026-10-19 | K4's, each for its claim | — (D12 for 天一天上 and the 選日/下段 check) | Build block 52: the next K4 claim whose reading is in kyureki.md. |
 | <a id="block-53"></a>53 | [K3](#k3) The old texts behind the 旧暦 readings, in order — D8 settled 2026-10-30, built 2026-10-31; the 十二直's lists 2026-12-02 | K3-R, the 暦林問答集 (kyureki.md) | — (D8's open point: the solar terms' voice) | Build block 53: K3 as D8 settled it: the 暦林問答集 first in SPEC §8.1, §64's ranking in §7.5 and the election, 日遊's wording, the 三箇の悪日 kept from the 簠簋内伝. |
@@ -2096,7 +2096,10 @@ verdict, and the owner's decisions of 2026-10-10:
     notes put four down from the moment's mewa («དུས་ཀྱི་དབང་སྨེ», 5 yellow
     gives 8 white), not the year's mewa itself, where `Moment.squares` takes the
     year's; and the own-place lines name earth only among the results, so the
-    built centre has no line behind it. Undecided until the owner rules.
+    built centre has no line behind it. **Decided and built 2026-12-02** (the
+    owner: Mipham's power-mewa): `MomentPlaces.power`, the year's mewa four
+    down, fights the nine squares; a role of one's own place that falls on
+    earth is not shown (SPEC §5.9.5).
 - **D16, decided 2026-10-20 (the owner: Mipham's word above every source but WB, SPEC §8; the speckled pebble's reading after [O17](#o17)–[O19](#o19))** ([RD18](#rd18), open questions 170–172,
   [verdicts.md](sources/verdicts.md)): what a place with both colours
   counts as (a son's meeting, one white and one black; the breath-taking
