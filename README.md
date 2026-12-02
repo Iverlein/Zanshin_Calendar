@@ -26,8 +26,9 @@ readings of that day and sunrise, solar noon and sunset for your place.
   its month heading writes: long or short, the planet that rises, the
   black months, the sage's and the pig's seven days and the comet; the
   lunar and solar eclipses as its reckoning finds them, on their day, with
-  the merit they multiply; the date's mewa, with what the activity lists
-  name it for, and the twelve links counted from the month's middle term,
+  the merit they multiply; the date's mewa and trigram, with what the
+  White Beryl names each for when it rises on the date and the figure
+  that screens the day, and the twelve links counted from the month's middle term,
   each day's link with its works, directions and remedy; the fangs of the hundred feet on the birth mansion, and the spear
   and great spear on the moon's mansion; the
   bride's going for a person and their spouse, its seventeen checks on a
