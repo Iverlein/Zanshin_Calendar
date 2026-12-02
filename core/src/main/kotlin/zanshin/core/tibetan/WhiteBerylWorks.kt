@@ -323,6 +323,12 @@ object WhiteBerylWorks {
                 animals = setOf(SNAKE, RABBIT),
             ),
         ),
+        // 52's times to beware, "given apart" («སྤྱི་དགོས་དུས་གཉན་ལོགས་སུ་གསལ»), in ch. 35 on the sciences, p. 432 (ROADMAP O14,
+        // the owner, 2026-12-02): the 1st for every science of India; for grammar in general the 8th, 14th, 16th, 23rd,
+        // 29th, the full moon and the new moon, teaching and hearing avoided. The two grammars' own dates (Pāṇini's 13th
+        // and 28th, the Sārasvata's 12th and 27th) are not taken.
+        ActivityList("teaching_and_hearing_the_sciences", good = Factors(), bad = Factors(dates = setOf(1))),
+        ActivityList("teaching_and_hearing_grammar", good = Factors(), bad = Factors(dates = setOf(8, 14, 15, 16, 23, 29, 30))),
     )
 
     private fun z(vararg x: ZodiacSign) = x.toSet()

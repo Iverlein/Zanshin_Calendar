@@ -262,8 +262,9 @@ class DaySummaryTest {
         // link's lists (T2.27), 2047 before making new clothes was told apart from putting them on, and sewing tents
         // from both, 1946 before the corrections from the readings (T2.28), 1945 before the councils' bad date was read
         // ༢༢ on the scan, 1947 before trade's dates, good for buying or for selling, went to neither side, 1955 before the
-        // sme ba of funerals and of suppressing the sri were read again.
-        assertEquals(1956, against)
+        // sme ba of funerals and of suppressing the sri were read again, 1956 before ch. 35's times to beware for
+        // learning joined (O14).
+        assertEquals(1942, against)
         assertEquals(18263 to 9672, days to byCombination)
     }
 

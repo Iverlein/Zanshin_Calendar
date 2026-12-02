@@ -640,8 +640,8 @@ object Sources {
     val WHITE_BERYL_WEEKDAYS = whiteBeryl("pp. 308–312")
     val WHITE_BERYL_MANSION_VERSES = whiteBeryl("pp. 313–328")
     val WHITE_BERYL_MANSION_CLASSES = whiteBeryl("pp. 328–329")
-    /** Chapter 34, the important works one by one, whose lists the kun phan me long's boxes digest (SPEC §5.10). */
-    val WHITE_BERYL_WORKS = whiteBeryl("pp. 378–428")
+    /** Chapter 34, the important works one by one, whose lists the kun phan me long's boxes digest (SPEC §5.10), with the times to beware of ch. 35 its work 52 points to. */
+    val WHITE_BERYL_WORKS = whiteBeryl("pp. 378–428, 432")
     val WHITE_BERYL_EARTH_LORDS = whiteBeryl("pp. 223–226")
     /** The results of the twelve day animals, the *nyi ma*, and the six opposed pairs (docs/sources/day-animals.md). */
     val WHITE_BERYL_DAY_ANIMALS = whiteBeryl("pp. 356–359")

@@ -17,10 +17,10 @@ class ElectionalTest {
     private fun list(wording: String) = Electional.ACTIVITIES.single { it.wording == wording }
 
     @Test
-    fun `Henning's thirteen, the print's 50 other activities and the White Beryl's five, each without duplicates or overlap`() {
+    fun `Henning's thirteen, the print's 50 other activities and the White Beryl's seven, each without duplicates or overlap`() {
         assertEquals(63, Electional.PRINT.size)
-        assertEquals(68, Electional.ACTIVITIES.size)
-        assertEquals(68, Electional.ACTIVITIES.map { it.wording }.distinct().size)
+        assertEquals(70, Electional.ACTIVITIES.size)
+        assertEquals(70, Electional.ACTIVITIES.map { it.wording }.distinct().size)
         for (a in Electional.ACTIVITIES) {
             assertEquals(a.good.mansions.distinct(), a.good.mansions, a.wording)
             assertTrue(a.good.mansions.intersect(a.bad.mansions.toSet()).isEmpty(), a.wording)
@@ -131,8 +131,13 @@ class ElectionalTest {
     fun `the White Beryl's works decide what the print digests`() {
         fun good(w: String) = list(w).good
         fun bad(w: String) = list(w).bad
-        // Every work it adds to is a box; its five own works are new lists.
-        assertEquals(listOf("spectacles", "hunting_and_theft", "breaking_in_horses", "averting_rites", "sorcery"), WhiteBerylWorks.OWN.map { it.wording })
+        // Every work it adds to is a box; its five own works are new lists, and ch. 35's times to beware for learning (O14).
+        assertEquals(
+            listOf("spectacles", "hunting_and_theft", "breaking_in_horses", "averting_rites", "sorcery", "teaching_and_hearing_the_sciences", "teaching_and_hearing_grammar"),
+            WhiteBerylWorks.OWN.map { it.wording },
+        )
+        assertEquals(setOf(1), bad("teaching_and_hearing_the_sciences").dates)
+        assertEquals(setOf(8, 14, 15, 16, 23, 29, 30), bad("teaching_and_hearing_grammar").dates)
         // Open question 6: the print names khrums twice for offerings; the chapter, khrums stod good and khrums smad bad (p. 386).
         assertTrue(Mansion.PURVABHADRAPADA in good("offerings_to_deities").mansions && Mansion.ASHVINI in good("offerings_to_deities").mansions)
         assertTrue(Mansion.UTTARABHADRAPADA in bad("offerings_to_deities").mansions)
