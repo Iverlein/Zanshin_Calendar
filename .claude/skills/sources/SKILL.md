@@ -64,9 +64,9 @@ Every fact a session learns from a source goes into the pool in that session
   block-n] --body FILE`. It is numbered on from the last question anywhere
   (`pool.py next-question`). A subagent reading under the readings skill does
   not number: it reports its questions verbatim and the launcher runs this.
-- **An answer**: `pool.py answer qN --date … --body FILE [--cites …]`. A
-  question of the old `open-questions.md` is answered in its item by hand,
-  in the file's own style.
+- **An answer**: `pool.py answer qN --date … --body FILE [--cites …]`, for
+  every question, 1–257 included (moved out of `open-questions.md`
+  2026-12-02).
 - **A search with no result** is a result: PLAN.md, *Dead ends*, by hand.
 
 After writing: `kb.py check` clean (an error is fixed, never silenced); the

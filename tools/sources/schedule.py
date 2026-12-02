@@ -216,7 +216,7 @@ Your topic file: {r.topic}{'; ' + sections if sections else ''}.
 which waits for a free GPU slot. The archive.org loan is {'yours' if r.loan else 'not yours'};
 agy is {'your turn, for single crops the readers and the eye leave unsettled' if 'agy' in r.role else 'not your turn: write doubts down as doubts'}.
 Do not merge, push, edit the main checkout, number questions, edit ROADMAP.md, PLAN.md
-or open-questions.md, or sign anything. Stop after the rebase and report in the shape of step 8.
+or questions/, or sign anything. Stop after the rebase and report in the shape of step 8.
 """
     return text
 

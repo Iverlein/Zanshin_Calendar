@@ -272,7 +272,7 @@ def cmd_answer(args):
     n = int(args.qid.lstrip("q"))
     path = ix.sources_dir / "questions" / f"q{n:04d}.md"
     if not path.exists():
-        fail(f"q{n} is not a question file; a question of open-questions.md is answered by hand, in its item")
+        fail(f"q{n} is not a question file in questions/")
     front, body, raw = front_and_body(path.read_text())
     if front.get("state") == "answered":
         fail(f"q{n} is answered already")

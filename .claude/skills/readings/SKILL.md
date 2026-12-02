@@ -40,7 +40,7 @@ once before the first plan.
    (rebase in its worktree if refused); in `work/readings`: mark the
    row done only after reading the topic file's section, make each of
    its questions a file with `python3 tools/sources/pool.py question`
-   (the sources skill; never into open-questions.md any more; `launcher.py
+   (the sources skill; `launcher.py
    bookkeep SPEC.json` does this, the row, the topic file's naming and the
    dead ends from one JSON, its shape in the script's docstring), append
    its dead ends to PLAN.md,

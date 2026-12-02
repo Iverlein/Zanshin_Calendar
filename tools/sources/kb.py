@@ -58,8 +58,6 @@ ANCHOR = re.compile(r'<a id="([^"]+)"></a>\s*')
 FRONT = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 MDLINK = re.compile(r"\]\(([^)\s#]+\.md)(#[^)]*)?\)")
 QUESTION_REF = re.compile(r"\b(?:open )?question (\d+)\b")
-QUESTION_ITEM = re.compile(r"^(\d+)\. ", re.M)
-ANSWERED = re.compile(r"^\d+\. ~~|\b(?:Answered|Settled|Dropped)\b")
 SIGLA_IN_TEXT = r"(?P<sig>WB2|WBZ|WB|KP2|KP|NM|SY|BS|MK|KD|DZ|PL|JL|OS|CN|SN|ST|GT|MP|DM|KL|GC|RS|Rabten|Gyurme Dorje|Dorje)"
 SIGLA_ALIAS = {"gyurme dorje": "gd", "dorje": "gd"}
 # the legacy citation forms: "WB vol. 2, pp. 351–356 (img. 359–364)", "vol. 1, p. 381",
@@ -175,7 +173,6 @@ class Index:
             if any(part.startswith(".") for part in path.relative_to(self.sources_dir).parts) or rel in ignored:
                 continue
             self.read_file(path, rel)
-        self.read_questions()
         self.read_readme_sigla()
 
     def gitignored(self):
@@ -244,8 +241,7 @@ class Index:
                     self.problem(f"{rel}:{n}", f"link to a missing file: {target}")
                 self.rows["link"].append((rel, "file", dst_rel, n))
             for m in QUESTION_REF.finditer(line):
-                if rel != "docs/sources/open-questions.md":
-                    self.rows["link"].append((rel, "question", f"q{m.group(1)}", n))
+                self.rows["link"].append((rel, "question", f"q{m.group(1)}", n))
 
     def read_passages(self, rel, body, front, kind):
         """Passages: a heading carrying a passage id (the layered layout), or a legacy heading
@@ -389,29 +385,6 @@ class Index:
                     self.rows["link"].append((f"block-{bid}", "after", f"block-{other}", n))
             for m in QUESTION_REF.finditer(line):
                 self.rows["link"].append(("docs/ROADMAP.md", "question", f"q{m.group(1)}", n))
-
-    def read_questions(self):
-        path = self.sources_dir / "open-questions.md"
-        if not path.exists():
-            return
-        text = path.read_text()
-        starts = [(m.start(), int(m.group(1))) for m in QUESTION_ITEM.finditer(text)]
-        for i, (pos, num) in enumerate(starts):
-            end = starts[i + 1][0] if i + 1 < len(starts) else len(text)
-            item = text[pos:end]
-            line = text.count("\n", 0, pos) + 1
-            state = "answered" if ANSWERED.search(item[:600]) else "open"
-            head = re.sub(r"\s+", " ", item.split("\n\n")[0])[:300]
-            self.rows["question"].append((num, state, "docs/sources/open-questions.md", line, head))
-            for cm in CITE.finditer(item[:400]):
-                if cm.group("sig") or cm.group("vol"):
-                    cid = pid_from_cite(cm, "wb", None, self.sources)
-                    if cid:
-                        self.rows["link"].append((f"q{num}", "cites", norm_dash(cid), line))
-            for lm in MDLINK.finditer(item):
-                self.rows["link"].append((f"q{num}", "file", f"docs/sources/{lm.group(1)}", line))
-            for rid in re.findall(r"\b(RD\d+)\b", item):
-                self.rows["link"].append((f"q{num}", "waits", rid, line))
 
     def read_readme_sigla(self):
         readme = (self.sources_dir / "README.md").read_text()
