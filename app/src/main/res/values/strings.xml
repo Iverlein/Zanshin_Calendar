@@ -66,7 +66,7 @@
     <string name="tib_pig_title">The pig\'s seven days (ཕག་ཞག, phag zhag)</string>
     <string name="kikang_month">black month, date %1$d%2$s: %3$s</string>
     <string name="kikang_dawn">, at dawn</string>
-    <string name="kikang_sunrise">, at sunrise</string>
+    <string name="kikang_late_afternoon">, in the late afternoon</string>
     <string name="kikang_dusk">, at dusk</string>
     <string name="row_rishi_days">The sage\'s seven days</string>
     <string name="row_pig_days">The pig\'s seven days</string>

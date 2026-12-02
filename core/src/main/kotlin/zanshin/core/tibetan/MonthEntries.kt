@@ -99,7 +99,7 @@ object MonthEntries {
         day.monthNames.animal.takeIf { it in blackMonths(EarthLordCourses.chineseYear(day)) }?.let(::blackPart)
 
     /** The time of day a *ki kang* black month names, if any. */
-    enum class DayTime(val wylie: String) { DAWN("tho rengs"), SUNRISE("nyi shar"), DUSK("bya nyal") }
+    enum class DayTime(val wylie: String) { DAWN("tho rengs"), LATE_AFTERNOON("nyi smyur"), DUSK("bya nyal") }
 
     /**
      * One year's *ki kang* black month (p. 212, «ཁྱད་པར་ཞག་དུས་སྤང་བྱ་བ། …འདི་ལ་ཀི་ཀང་ཟླ་ནག་ཅེས། །ཤིན་ཏུ་གཉན་པས་གཟབ་གལ་ཆེ»): in
@@ -116,13 +116,13 @@ object MonthEntries {
      */
     val KI_KANG: Map<Animal, KiKang> = listOf(
         KiKang(TIGER, setOf(3, 9), 8, DayTime.DAWN),
-        KiKang(RABBIT, setOf(4, 10), 18, DayTime.SUNRISE),
+        KiKang(RABBIT, setOf(4, 10), 18, DayTime.LATE_AFTERNOON),
         KiKang(DRAGON, setOf(5, 11), 15, null),
         KiKang(SNAKE, setOf(6, 0), 30, null),
         KiKang(HORSE, setOf(7, 1), 15, null),
         KiKang(SHEEP, setOf(8, 2), 22, DayTime.DUSK),
         KiKang(MONKEY, setOf(3, 9), 8, DayTime.DAWN),
-        KiKang(BIRD, setOf(4, 10), 18, DayTime.SUNRISE),
+        KiKang(BIRD, setOf(4, 10), 18, DayTime.LATE_AFTERNOON),
         KiKang(DOG, setOf(5, 11), 8, null),
         KiKang(PIG, setOf(6, 0), 30, null),
         KiKang(MOUSE, setOf(7, 1), 15, null),

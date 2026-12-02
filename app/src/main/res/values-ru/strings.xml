@@ -54,7 +54,7 @@
     <string name="tib_pig_title">Семь дней свиньи (ཕག་ཞག, phag zhag)</string>
     <string name="kikang_month">чёрный месяц, дата %1$d%2$s: %3$s</string>
     <string name="kikang_dawn">, на рассвете</string>
-    <string name="kikang_sunrise">, на восходе солнца</string>
+    <string name="kikang_late_afternoon">, под вечер</string>
     <string name="kikang_dusk">, в сумерках</string>
     <string name="row_rishi_days">Семь дней мудреца</string>
     <string name="row_pig_days">Семь дней свиньи</string>

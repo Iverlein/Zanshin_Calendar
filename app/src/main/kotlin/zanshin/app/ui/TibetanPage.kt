@@ -1079,7 +1079,7 @@ private fun monthEntryRows(day: TibetanDay, labels: Labels): List<BalloonRow> = 
     MonthEntries.kiKang(day)?.let { k ->
         val time = when (k.time) {
             MonthEntries.DayTime.DAWN -> labels.string(R.string.kikang_dawn)
-            MonthEntries.DayTime.SUNRISE -> labels.string(R.string.kikang_sunrise)
+            MonthEntries.DayTime.LATE_AFTERNOON -> labels.string(R.string.kikang_late_afternoon)
             MonthEntries.DayTime.DUSK -> labels.string(R.string.kikang_dusk)
             null -> ""
         }
