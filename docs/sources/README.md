@@ -1858,6 +1858,263 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/zgp/zgp.md](corpus/zgp/zgp.md) | corpus | ZGP | 3 passages: 1 scan, 2 machine |
 | [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 6 passages: 4 scan, 2 etext |
 | [corpus/zkt/zkt.md](corpus/zkt/zkt.md) | corpus | ZKT | 1 passages: 1 etext |
+| [questions/q0001.md](questions/q0001.md) | question q1 | WB p. 349, the yoga ranking: how is it counted, and how is «རང་སྐྱེས» read? | answered; cites — |
+| [questions/q0002.md](questions/q0002.md) | question q2 | WB p. 348, the yogas to avoid: are ཡོན་ཏན and མདའ two more yoga names, and if so, which? | answered; cites — |
+| [questions/q0003.md](questions/q0003.md) | question q3 | KP: in each table, which abbreviation stands for chu smad (Uttarāṣāḍhā) and which for khrums smad (Uttarabhādrapadā)? | answered; cites — |
+| [questions/q0004.md](questions/q0004.md) | question q4 | WB p. 330: the 1996 edition prints 23 for nag pa (Tiger's skeg) and for she sa (Horse's gshed), where NM and SY have 13 and 26. Is there a reason to keep the 1996 numbers? | answered; cites wbz:i1086-1087 |
+| [questions/q0005.md](questions/q0005.md) | question q5 | The Mouse's gshed gza'. | answered; cites wb.1:p257 |
+| [questions/q0006.md](questions/q0006.md) | question q6 | KP box 6. | answered; cites kp:box6 |
+| [questions/q0007.md](questions/q0007.md) | question q7 | KP's list of contents shows no items 1–4, and boxes 1, 4, 51 and 52 were not found. | answered; cites kp2:i276-277 |
+| [questions/q0008.md](questions/q0008.md) | question q8 | KP's sha 'khon: did KP's compiler correct WB, or slip? | answered; cites wbz:i1103 |
+| [questions/q0009.md](questions/q0009.md) | question q9 | The day's animal | answered; cites wb.2:p493 |
+| [questions/q0010.md](questions/q0010.md) | question q10 | 'Od 'bar ma's *chu gri bkar*. | answered; cites wb.1:p43 |
+| [questions/q0011.md](questions/q0011.md) | question q11 | The direction of the day's sme ba. | answered; cites — |
+| [questions/q0012.md](questions/q0012.md) | question q12 | KP's tie-break: a sum by the weights, or the strongest factor? | answered; cites wb.2:p376, wbz:i1130-1131 |
+| [questions/q0013.md](questions/q0013.md) | question q13 | KP's *dmigs bsal*: the combination period, or a special day? | answered; cites wb.2:p376 |
+| [questions/q0014.md](questions/q0014.md) | question q14 | A person's own weekdays and mansions by element (WB pp. 330, 337–338, 345–346): which element, «འདྲེ», and the birth weekday and mansion. | answered; cites — |
+| [questions/q0015.md](questions/q0015.md) | question q15 | WB vol. 1, p. 182 (img. 192): in the rule that dates the sun's terms, «གང་མང་བའི། །ཆུ་ཚོད་ཡིད་བསྒྱུར་ཆུ་སྲང་རོས། །བགོས་པ་སྟེང་བྱིན», what is «ཆུ་སྲང་རོས»? | answered; cites wb.1:p182 |
+| [questions/q0016.md](questions/q0016.md) | question q16 | WB vol. 1, p. 34 (img. 44): from which epoch does Rāhu's reckoning count, and what is its constant? | answered; cites wb.1:p34 |
+| [questions/q0017.md](questions/q0017.md) | question q17 | WB vol. 1, p. 178 (img. 188): what are the «ལྔ་སྒྲ་ཉི་མ» written over each mansion with the hundred feet? | answered; cites wb.1:p178 |
+| [questions/q0018.md](questions/q0018.md) | question q18 | WB vol. 1, p. 64 (img. 74): what do the solar eclipse's two exceptions mean? | answered; cites wb.1:p64 |
+| [questions/q0019.md](questions/q0019.md) | question q19 | WB vol. 2, p. 356 (img. 364): on which hours do birth and aging and death fall, and when do the links run backward? | answered; cites wb.2:p356 |
+| [questions/q0020.md](questions/q0020.md) | question q20 | WB vol. 1, p. 154 (img. 164): which "nine" are drawn in at the winter solstice? | answered; cites wb.1:p154 |
+| [questions/q0021.md](questions/q0021.md) | question q21 | WB vol. 1, p. 249 (img. 259): why does the older system's sum come to 440? | narrowed; cites wb.1:p249 |
+| [questions/q0022.md](questions/q0022.md) | question q22 | 2, p. 26 (img. 34): slips in two sums of pebbles? | answered; cites wb.1:p351, wb.2:p26 |
+| [questions/q0023.md](questions/q0023.md) | question q23 | WB vol. 2, p. 474 (img. 482): «དུས་ཁམས» or «རུས་ཁམས»? | answered; cites wb.2:p474 |
+| [questions/q0024.md](questions/q0024.md) | question q24 | WB vol. 1, p. 351 (img. 361): what is the sixth point of the match, «ཎི་ཤ»? | answered; cites wb.1:p351 |
+| [questions/q0025.md](questions/q0025.md) | question q25 | WB vol. 2, p. 532 (img. 540): the general reckoning's fourth part. | answered; cites wb.2:p532 |
+| [questions/q0026.md](questions/q0026.md) | question q26 | WB vol. 2, pp. 200 and 213 (img. 208, 221): which direction is the month's river? | answered; cites wb.2:p200, wb.1:p105 |
+| [questions/q0027.md](questions/q0027.md) | question q27 | WB vol. 2, p. 215 (img. 223): in the month's nine black ones, does «དང» join a name to the next direction named or to the one before? | answered; cites wb.2:p215 |
+| [questions/q0028.md](questions/q0028.md) | question q28 | WB vol. 2, p. 219 (img. 227): where is the «དུར»? | narrowed; cites wb.2:p219 |
+| [questions/q0029.md](questions/q0029.md) | question q29 | WB vol. 2, p. 210 (img. 218): Wangkhyi's «གླང་གི་ཉི་མ་དུས་ཚོད་ལ». | narrowed; cites wb.2:p210 |
+| [questions/q0030.md](questions/q0030.md) | question q30 | WB vol. 2, pp. 202–222: misprints of the 1996 edition? | answered; cites wb.2:p202-222 |
+| [questions/q0031.md](questions/q0031.md) | question q31 | WB vol. 2, pp. 208–209 (img. 216–217): the guard dog's «འབྲིང་པོ་བཞི་ཡི་སྟེང». | answered; cites wb.2:p208-209 |
+| [questions/q0032.md](questions/q0032.md) | question q32 | WB vol. 2, ch. 31: which view do the almanacs follow? | narrowed; cites — |
+| [questions/q0033.md](questions/q0033.md) | question q33 | WB vol. 2, pp. 177–192: what does the turning add? | answered; cites wb.2:p177-192 |
+| [questions/q0034.md](questions/q0034.md) | question q34 | WB vol. 2, pp. 177–192: do the year's earth lords change place at the winter solstice? | answered; cites wb.2:p177-192 |
+| [questions/q0035.md](questions/q0035.md) | question q35 | WB vol. 2, p. 186 (img. 194): «ཉི་མའི་གླང་དང་ལྷན་ཅིག». | answered; cites wb.2:p186 |
+| [questions/q0036.md](questions/q0036.md) | question q36 | WB vol. 2, p. 185 (img. 193): the hal khyi's mothers and sons. | narrowed; cites wb.2:p185 |
+| [questions/q0037.md](questions/q0037.md) | question q37 | WB vol. 2, p. 196 (img. 204): the sky dog's «ཁེན། །བཅོ་བརྒྱད་ཉེར་དྲུག་ལ་སོགས». | answered; cites wb.2:p196, wb.1:p257 |
+| [questions/q0038.md](questions/q0038.md) | question q38 | WB vol. 2, p. 198 (img. 206): «སྨེ་བདུན་ལྷག་གིས». | answered; cites wb.2:p198 |
+| [questions/q0039.md](questions/q0039.md) | question q39 | WB vol. 2, pp. 195–196 (img. 203–204): «ལས་ལ་ཟློད་པ». | answered; cites wb.2:p195-196 |
+| [questions/q0040.md](questions/q0040.md) | question q40 | WB vol. 2, p. 189 (img. 197): the black year's sme ba. | answered; cites wb.2:p189, wb.1:p174-176 |
+| [questions/q0041.md](questions/q0041.md) | question q41 | WB's notes vol. 2, p. 534–535 (img. 542–543): the earth lords against the results. | answered; cites wb.2:p534-535 |
+| [questions/q0042.md](questions/q0042.md) | question q42 | WB's notes vol. 2, p. 534 (img. 542): «བྱ་བ་གང་བྱེད་དུས་ཞིབ་པར་བརྩི་བ་གལ་ཆེའོ།». | answered; cites wb.2:p534 |
+| [questions/q0043.md](questions/q0043.md) | question q43 | KP box 16 (BDRC img. 33–34): the numerals under the three «ཟླ་ཚེས». | answered; cites kp:box16 |
+| [questions/q0044.md](questions/q0044.md) | question q44 | KP box 10 (BDRC img. 28): «ཀིང་ཟོར་ནག» and «གནམ་ཞག་ནག». | answered; cites kp:box10 |
+| [questions/q0045.md](questions/q0045.md) | question q45 | KP boxes 20, 25, 59, 62: «དབུལ་ལག». | answered; cites kp:box20, wb.2:p362 |
+| [questions/q0046.md](questions/q0046.md) | question q46 | WB vol. 1, pp. 420–421: the animals and relations of the sixteen pebbles. | answered; cites wb.1:p420-421 |
+| [questions/q0047.md](questions/q0047.md) | question q47 | WB vol. 1, pp. 417–421: «སྤུབ», «སྒྲུབ», «སྦུབ». | answered; cites wb.1:p417-421 |
+| [questions/q0048.md](questions/q0048.md) | question q48 | WB vol. 1, p. 438: the five day-parts and night-parts. | answered; cites wb.1:p438 |
+| [questions/q0049.md](questions/q0049.md) | question q49 | WB vol. 1, p. 438: the mansions' days and the six deaths. | answered; cites wb.1:p438, wb.2:p313-328 |
+| [questions/q0050.md](questions/q0050.md) | question q50 | WB vol. 1, p. 438: «གཉན» and «ཆ་རྒྱས་དོན་སྣོད་མེ». | answered; cites wb.1:p438 |
+| [questions/q0051.md](questions/q0051.md) | question q51 | WB vol. 1, p. 417: the Sanskrit gloss and Kong tse 'phrul rgyal. | answered; cites wb.1:p417 |
+| [questions/q0052.md](questions/q0052.md) | question q52 | WB vol. 1, pp. 428–429: lost in vol. 1's scan. | answered; cites wb.1:p428-429 |
+| [questions/q0053.md](questions/q0053.md) | question q53 | WB vol. 1, p. 442: «བྱན་མོ་ཤིང་བྱི་ལོ་མ་ཡིན». | answered; cites wb.1:p442 |
+| [questions/q0054.md](questions/q0054.md) | question q54 | WB vol. 1, pp. 354, 365–368: «ལྡིང་ནག». | answered; cites wb.1:p354 |
+| [questions/q0055.md](questions/q0055.md) | question q55 | WB vol. 1, p. 365 (img. 375): *kham yu*'s two counts. | answered; cites wb.1:p365 |
+| [questions/q0056.md](questions/q0056.md) | question q56 | WB vol. 1, p. 372 (img. 382): the bride's months, «ཕོ་ལོ་མདུན་དང་མོ་ལོ་རྒྱབ». | answered; cites wb.1:p372 |
+| [questions/q0057.md](questions/q0057.md) | question q57 | WB vol. 1, p. 373 (img. 383): the date «བདུན་གསུམ». | answered; cites wb.1:p373, wb.2:p234-235 |
+| [questions/q0058.md](questions/q0058.md) | question q58 | KL pp. 201–203: the source of the la's courses by date and by hour. | answered; cites kl:p201-203 |
+| [questions/q0059.md](questions/q0059.md) | question q59 | KL p. 256: the la, life-force and slayer weekdays by birth animal. | answered; cites kl:p256, wb.2:p330 |
+| [questions/q0060.md](questions/q0060.md) | question q60 | KL p. 202: «ལྒང་བ» (lgang ba). | answered; cites kl:p202 |
+| [questions/q0061.md](questions/q0061.md) | question q61 | KL p. 256: Friday's first burning date. | answered; cites kl:p256, wb.1:p177, wb.2:p351 |
+| [questions/q0062.md](questions/q0062.md) | question q62 | Dr. Chenagtsang's English books. | narrowed; cites — |
+| [questions/q0063.md](questions/q0063.md) | question q63 | RS and SY. | answered; cites — |
+| [questions/q0064.md](questions/q0064.md) | question q64 | The Russian *Йога звука* (2016). | answered; cites — |
+| [questions/q0065.md](questions/q0065.md) | question q65 | WB vol. 2, pp. 44–51 (img. 52–59): the reckoning for the dead's total. | narrowed; cites wb.2:p44-51 |
+| [questions/q0066.md](questions/q0066.md) | question q66 | WB vol. 2, pp. 46–47 (img. 54–55): the fourth examination's 87. | narrowed; cites wb.2:p46-47 |
+| [questions/q0067.md](questions/q0067.md) | question q67 | WB vol. 2, p. 50 (img. 58): «ཁ་སྨྲང». | answered; cites wb.2:p50 |
+| [questions/q0068.md](questions/q0068.md) | question q68 | WB vol. 2, pp. 47–48, 55, 128 (img. 55–56, 63, 136): the *bsgrub* grave, the grave's account and «ར་བསེ». | answered; cites wb.2:p47-48 |
+| [questions/q0069.md](questions/q0069.md) | question q69 | WB vol. 1, pp. 259, 262 (img. 269, 272): the birth reckoning's count. | answered; cites wb.1:p259 |
+| [questions/q0070.md](questions/q0070.md) | question q70 | WB vol. 1, p. 262 (img. 272): «གཅེས་རྡེལ་མི་འབྱུང་ཀླུང་རྡེལ་དགུ». | answered; cites wb.1:p262 |
+| [questions/q0071.md](questions/q0071.md) | question q71 | WB vol. 1, pp. 260–261 (img. 270–271): 24 or 20 decisive pebbles? | answered; cites wb.1:p260-261 |
+| [questions/q0072.md](questions/q0072.md) | question q72 | WB vol. 1, p. 261 (img. 271): «ཚེ་སྨང». | answered; cites wb.1:p261 |
+| [questions/q0073.md](questions/q0073.md) | question q73 | The mother's trigram at the birth: one a year, or the leap at each ten? | narrowed; cites — |
+| [questions/q0074.md](questions/q0074.md) | question q74 | The father's luck pebble. | answered; cites kd.3:p501 |
+| [questions/q0075.md](questions/q0075.md) | question q75 | WB vol. 1, p. 294 (img. 304): «མོ་ལ་ཆུ་ཡི་བདུད་དུ་སོང». | answered; cites wb.1:p294 |
+| [questions/q0076.md](questions/q0076.md) | question q76 | WB vol. 1, p. 326 (img. 336): «སྐྱེད་པོ་བགྲང». | answered; cites wb.1:p326 |
+| [questions/q0077.md](questions/q0077.md) | question q77 | WB vol. 2, p. 303 (img. 311): three of the Phugpa la places. | answered; cites wb.2:p303, kl:p201-202 |
+| [questions/q0078.md](questions/q0078.md) | question q78 | KL pp. 201–202: the syllables of the la's dates. | answered; cites kl:p201-202, wb.2:p303 |
+| [questions/q0079.md](questions/q0079.md) | question q79 | KL p. 256: the six dates to avoid moxa. | narrowed; cites kl:p256, wb.2:p300 |
+| [questions/q0080.md](questions/q0080.md) | question q80 | WB vol. 1, p. 253, and vol. 2, p. 330: the two la. | answered; cites wb.1:p253, wb.2:p330 |
+| [questions/q0081.md](questions/q0081.md) | question q81 | WB vol. 1, pp. 403, 405: the seven-red's two readings. | narrowed; cites wb.1:p403 |
+| [questions/q0082.md](questions/q0082.md) | question q82 | WB vol. 1, pp. 253, 271: the turtle's skull. | answered; cites wb.1:p253 |
+| [questions/q0083.md](questions/q0083.md) | question q83 | Words not settled on the scan (RD10). | answered; cites wb.2:p298, wb.1:p403, wb.2:p357 |
+| [questions/q0084.md](questions/q0084.md) | question q84 | KL's monthly la course and Deumar's Tsuglag Rigje system. | answered; cites dm:p590-593 |
+| [questions/q0085.md](questions/q0085.md) | question q85 | Mipham's *Treatise on Passion* and the la. | answered; cites — |
+| [questions/q0086.md](questions/q0086.md) | question q86 | KL's «གསོ་རིག་རྒྱུད་བཞི་ལྕགས་པར་མ». | narrowed; cites — |
+| [questions/q0087.md](questions/q0087.md) | question q87 | KL p. 199: «ཉིན་དགོང་མཚན་དགོང». | answered; cites kl:p199 |
+| [questions/q0088.md](questions/q0088.md) | question q88 | KL p. 61: «དེ་ཡིས་ལུས་ཟུངས་བྲི་བར་འགྱུར་བས་ཕྱིར». | answered; cites kl:p61 |
+| [questions/q0089.md](questions/q0089.md) | question q89 | GC's la course. | answered; cites — |
+| [questions/q0090.md](questions/q0090.md) | question q90 | The forefathers' tomb obstacle. | answered; cites wb.1:p390, wb.2:p492 |
+| [questions/q0091.md](questions/q0091.md) | question q91 | The secret obstacle's «མ་སྤར». | narrowed; cites wb.1:p390, wb.2:p492 |
+| [questions/q0092.md](questions/q0092.md) | question q92 | The white year. | answered; cites wb.1:p388 |
+| [questions/q0093.md](questions/q0093.md) | question q93 | «རྐྱ་མདའ», «ར་འབད», «རུ་ཤན་ཁ་སྤྲོད». | answered; cites wb.1:p390 |
+| [questions/q0094.md](questions/q0094.md) | question q94 | «ལྔ་སེར་བརྗེ་དྲུག་དཀར་བོན». | answered; cites wb.1:p408 |
+| [questions/q0095.md](questions/q0095.md) | question q95 | The notes' «མ», vol. 2, p. 493. | answered; cites wb.2:p493 |
+| [questions/q0096.md](questions/q0096.md) | question q96 | Who counts as the household. | answered; cites wb.1:p385, wb.2:p490 |
+| [questions/q0097.md](questions/q0097.md) | question q97 | The thirty's 4th, 7th and 11th places. | answered; cites wb.1:p453 |
+| [questions/q0098.md](questions/q0098.md) | question q98 | The son's pebble colour. | answered; cites wb.1:p454, wb.1:p417, wb.2:p3 |
+| [questions/q0099.md](questions/q0099.md) | question q99 | «བརྒྱུ». | answered; cites wb.2:p156 |
+| [questions/q0100.md](questions/q0100.md) | question q100 | «ར་བཞི» in the moment's mewa. | answered; cites wb.2:p535 |
+| [questions/q0101.md](questions/q0101.md) | question q101 | The hand reckoning's «ལུ». | narrowed; cites wb.2:p538 |
+| [questions/q0102.md](questions/q0102.md) | question q102 | «བྱི་ཉི» and «ཟིན་ཕུང». | answered; cites wb.2:p146 |
+| [questions/q0103.md](questions/q0103.md) | question q103 | Box 5's bracket. | answered; cites kp:box5, kp2:i244 |
+| [questions/q0104.md](questions/q0104.md) | question q104 | The numerals before the rising signs. | answered; cites kp:box48 |
+| [questions/q0105.md](questions/q0105.md) | question q105 | The links fitted to a council. | answered; cites kp:box60 |
+| [questions/q0106.md](questions/q0106.md) | question q106 | The bride's mansions by element. | answered; cites wb.1:p373, wb.1:p232 |
+| [questions/q0107.md](questions/q0107.md) | question q107 | Mon dre and *bya gzhug* in one list. | answered; cites wb.2:p390 |
+| [questions/q0108.md](questions/q0108.md) | question q108 | The la's starting side. | answered; cites — |
+| [questions/q0109.md](questions/q0109.md) | question q109 | Two places in Mipham's course. | answered; cites — |
+| [questions/q0110.md](questions/q0110.md) | question q110 | The Final Tantra's la pulse. | answered; cites st:p505 |
+| [questions/q0111.md](questions/q0111.md) | question q111 | Deumar's «ཕུག་ལུགས་རིན་ཆེན་ཕྲེང་བ». | answered; cites wb.2:p303, wbz:i1052 |
+| [questions/q0112.md](questions/q0112.md) | question q112 | The eight roots of p. 301. | answered; cites wb.1:p301, wb.2:p477 |
+| [questions/q0113.md](questions/q0113.md) | question q113 | The black pebbles of p. 425. | answered; cites wb.1:p425 |
+| [questions/q0114.md](questions/q0114.md) | question q114 | «སྲི་རྟ་རྐང་གཉིས». | answered; cites wb.2:p319 |
+| [questions/q0115.md](questions/q0115.md) | question q115 | The six kinds and the 360 sri texts. | answered; cites wb.2:p83-84 |
+| [questions/q0116.md](questions/q0116.md) | question q116 | One condition or two. | narrowed; cites wb.1:p64 |
+| [questions/q0117.md](questions/q0117.md) | question q117 | Which places. | narrowed; cites — |
+| [questions/q0118.md](questions/q0118.md) | question q118 | Smaller, or none. | open; cites — |
+| [questions/q0119.md](questions/q0119.md) | question q119 | The 9th hair date, a gain or a warning. | open; cites wb.2:p404 |
+| [questions/q0120.md](questions/q0120.md) | question q120 | The tiger day's «སྒོ་ཕྱུགས». | answered; cites wb.2:p224 |
+| [questions/q0121.md](questions/q0121.md) | question q121 | The horse day's *bang phyin*, *rta thog* and *sha chings*. | answered; cites — |
+| [questions/q0122.md](questions/q0122.md) | question q122 | The chief earth lord's remedy. | answered; cites — |
+| [questions/q0123.md](questions/q0123.md) | question q123 | The seats' closing remedy. | narrowed; cites — |
+| [questions/q0124.md](questions/q0124.md) | question q124 | The hearth god's *spang skong*. | answered; cites — |
+| [questions/q0125.md](questions/q0125.md) | question q125 | The *lo* of the day. | narrowed; cites — |
+| [questions/q0126.md](questions/q0126.md) | question q126 | WB's *phyed* and the manuals' *gung*. | answered; cites — |
+| [questions/q0127.md](questions/q0127.md) | question q127 | A *zer* and a *gung*: moment or stretch. | answered; cites — |
+| [questions/q0128.md](questions/q0128.md) | question q128 | «མཱ་ར་ཡ་ཛ» and its four times of change. | answered; cites — |
+| [questions/q0129.md](questions/q0129.md) | question q129 | The six sessions' *ging*, «ཁྲམ་ལ་འདེབས» and «སོ་ནག». | answered; cites — |
+| [questions/q0130.md](questions/q0130.md) | question q130 | The seasons of the thod rgal verse. | answered; cites — |
+| [questions/q0131.md](questions/q0131.md) | question q131 | The Vajrabhairava manual's sessions. | answered; cites — |
+| [questions/q0132.md](questions/q0132.md) | question q132 | Tuesday's «སྒ་རྒྱག». | answered; cites wb.2:p309 |
+| [questions/q0133.md](questions/q0133.md) | question q133 | Wednesday's «དུར་?ོ». | answered; cites wb.2:p310 |
+| [questions/q0134.md](questions/q0134.md) | question q134 | Friday's «དུར་སྦ». | answered; cites wb.2:p311 |
+| [questions/q0135.md](questions/q0135.md) | question q135 | The war lines' «བསོ་གདབ». | answered; cites — |
+| [questions/q0136.md](questions/q0136.md) | question q136 | Monday's ransom «དྲོ་ཅན». | answered; cites wb.2:p309 |
+| [questions/q0137.md](questions/q0137.md) | question q137 | Tuesday's «[རླིད]་བུ». | answered; cites wb.2:p309 |
+| [questions/q0138.md](questions/q0138.md) | question q138 | Saturday's illness line. | answered; cites wb.2:p312 |
+| [questions/q0139.md](questions/q0139.md) | question q139 | The circuits WB rejects on p. 257. | narrowed; cites wb.1:p257 |
+| [questions/q0140.md](questions/q0140.md) | question q140 | KP's colophon and its print. | answered; cites — |
+| [questions/q0141.md](questions/q0141.md) | question q141 | Date 1's «རྟེན». | answered; cites — |
+| [questions/q0142.md](questions/q0142.md) | question q142 | Date 6's «སྐྱེས་བསྟུད». | answered; cites — |
+| [questions/q0143.md](questions/q0143.md) | question q143 | Date 3's «གང་བསྟུད». | answered; cites — |
+| [questions/q0144.md](questions/q0144.md) | question q144 | The night table's two plain ༥. | answered; cites — |
+| [questions/q0145.md](questions/q0145.md) | question q145 | Viṣṭi's «རག་འགག» and «གསེར་འགག». | answered; cites — |
+| [questions/q0146.md](questions/q0146.md) | question q146 | The Rdo rje gtsug lag's Mercury (༧). | answered; cites wb.2:p337 |
+| [questions/q0147.md](questions/q0147.md) | question q147 | Dus dbyig's «ཐོད་རྒལ་དགྲ་ལ་མེ་ཆུ་ཆེ». | answered; cites — |
+| [questions/q0148.md](questions/q0148.md) | question q148 | KP's square on img. 78. | open; cites — |
+| [questions/q0149.md](questions/q0149.md) | question q149 | The harm wheel's «ཤིང(༢)ས(༣)». | answered; cites wb.1:p358 |
+| [questions/q0150.md](questions/q0150.md) | question q150 | Kikang's «ཉི་ཤར» or «ཉི་མྱུར». | answered; cites wb.2:p212 |
+| [questions/q0151.md](questions/q0151.md) | question q151 | The mansions' «མོན་དྲེ» and «སྒྲོག». | answered; cites wb.1:p234 |
+| [questions/q0152.md](questions/q0152.md) | question q152 | The stack «[སྨྱུར]» on p. 355. | answered; cites wb.1:p355 |
+| [questions/q0153.md](questions/q0153.md) | question q153 | KP box 21's «གླང་འདུལ་བ་ལ་ངན». | answered; cites kp:box21 |
+| [questions/q0154.md](questions/q0154.md) | question q154 | KP box 10's feasts. | answered; cites kp:box10 |
+| [questions/q0155.md](questions/q0155.md) | question q155 | KP box 37's «ཡུག་མ». | answered; cites kp:box37 |
+| [questions/q0156.md](questions/q0156.md) | question q156 | Ch. 34's «ཉེར་གཅིག་ཉེར་ལྔའི་བར». | answered; cites — |
+| [questions/q0157.md](questions/q0157.md) | question q157 | KP box 21's 4 against WB's 9. | answered; cites kp:box21 |
+| [questions/q0158.md](questions/q0158.md) | question q158 | How many members make a pile. | answered; cites wb.1:p396 |
+| [questions/q0159.md](questions/q0159.md) | question q159 | Sel ba's long reading, lines 1–3. | answered; cites wb.2:p347 |
+| [questions/q0160.md](questions/q0160.md) | question q160 | The birth's key pebbles by sign (WB vol. 1, p. 260). | answered; cites wb.1:p260 |
+| [questions/q0161.md](questions/q0161.md) | question q161 | The marriage match's hidden: which mewa stands for each aspect (WB vol. 1, ch. 23, pp. 357–358). | answered; cites — |
+| [questions/q0162.md](questions/q0162.md) | question q162 | «དཱ་ཟླ» in raising the child (WB vol. 1, ch. 22, p. 348). | answered; cites — |
+| [questions/q0163.md](questions/q0163.md) | question q163 | Revatī in p. 348's mansions (WB vol. 1, ch. 22). | answered; cites — |
+| [questions/q0164.md](questions/q0164.md) | question q164 | The moment's trigram and mewa (WB vol. 2, ch. 30, pp. 156, 162). | answered; cites — |
+| [questions/q0165.md](questions/q0165.md) | question q165 | The match's point 10, the birth months against each other (WB vol. 1, ch. 23, p. 360). | answered; cites — |
+| [questions/q0166.md](questions/q0166.md) | question q166 | The match's point 7, the siblings' number (WB vol. 1, ch. 23, p. 359). | answered; cites — |
+| [questions/q0167.md](questions/q0167.md) | question q167 | The tie of a verdict (WB vol. 1, ch. 24, p. 381; vol. 2, p. 46; the notes, p. 490). | answered; cites wb.2:p46 |
+| [questions/q0168.md](questions/q0168.md) | question q168 | The household's general pebbles (WB vol. 1, ch. 24, p. 415, img. 425, l. 25). | answered; cites — |
+| [questions/q0169.md](questions/q0169.md) | question q169 | "Other verdicts as each case fits" (WB vol. 1, ch. 24, p. 385, img. 395). | answered; cites — |
+| [questions/q0170.md](questions/q0170.md) | question q170 | A son meeting under the notes' count (WB vol. 2, the notes, p. 490, img. 498). | answered; cites — |
+| [questions/q0171.md](questions/q0171.md) | question q171 | A place with both colours in the year of age's count (the notes, vol. 2, p. 490; Gyurme Dorje's chart 6.2). | narrowed; cites wb.2:p490 |
+| [questions/q0172.md](questions/q0172.md) | question q172 | A speckled predictive pebble (WB vol. 1, ch. 24, pp. 381–385). | narrowed; cites — |
+| [questions/q0173.md](questions/q0173.md) | question q173 | «ཁ་སྦྲང» and «ངོ་ཐེག» (WB vol. 1, ch. 24, p. 381, img. 391, l. 2–4). | answered; cites — |
+| [questions/q0174.md](questions/q0174.md) | question q174 | «ཁ་སྨྲང» (WB vol. 2, ch. 29, p. 50, img. 58, l. 28). | answered; cites wb.2:p114 |
+| [questions/q0175.md](questions/q0175.md) | question q175 | «སྐབ» or «སྒབ» (WB vol. 1, ch. 22, p. 331). | answered; cites — |
+| [questions/q0176.md](questions/q0176.md) | question q176 | «ཏ» in «དར་གུད་ཏ་ལ་བསྐྱོན» (p. 334). | open; cites — |
+| [questions/q0177.md](questions/q0177.md) | question q177 | «བེ་ལུག» (p. 334). | narrowed; cites — |
+| [questions/q0178.md](questions/q0178.md) | question q178 | «རག་མི་ལ» (p. 338). | answered; cites — |
+| [questions/q0179.md](questions/q0179.md) | question q179 | «ཟླ་བའི་སྒང» or «སྣང» (p. 339; the notes, vol. 2, p. 484). | answered; cites wb.2:p484 |
+| [questions/q0180.md](questions/q0180.md) | question q180 | The fierce planets' meeting (p. 340). | open; cites — |
+| [questions/q0181.md](questions/q0181.md) | question q181 | «དུས་ཚོད་ཚང་གི་རྩིས» (p. 349). | narrowed; cites — |
+| [questions/q0182.md](questions/q0182.md) | question q182 | «འཛོམས» or «འཇོམས» (the notes, vol. 2, p. 484). | answered; cites wb.2:p484 |
+| [questions/q0183.md](questions/q0183.md) | question q183 | The birth wind's 54 (p. 342). | open; cites — |
+| [questions/q0184.md](questions/q0184.md) | question q184 | The board of the hundred pebbles (WB vol. 1, ch. 22, p. 331). | answered; cites — |
+| [questions/q0185.md](questions/q0185.md) | question q185 | How many conditions make a child (pp. 338–340). | answered; cites — |
+| [questions/q0186.md](questions/q0186.md) | question q186 | A son meeting in the year of age's verdict: the notes' table against Dorje's chart (WB vol. 2, p. 489; Gyurme Dorje, chart 6.2). | narrowed; cites wb.2:p489, wb.1:p381, wb.2:p490 |
+| [questions/q0187.md](questions/q0187.md) | question q187 | «བུ་ཕྲད་དཀར་ན་གཟུང་དུ་བོར» (WB vol. 1, ch. 24, p. 380, img. 390, l. 25). | answered; cites wb.1:p380 |
+| [questions/q0188.md](questions/q0188.md) | question q188 | A half place in the *Moonbeams*' verdict (DZ f. 21b–22a, img. 046–047). | narrowed; cites — |
+| [questions/q0189.md](questions/q0189.md) | question q189 | «དཀར་གསུམ་དཀར་གཉིས་སོགས་སུ་བོར» (DZ f. 22a, img. 047, l. 1). | answered; cites wb.1:p381-384 |
+| [questions/q0190.md](questions/q0190.md) | question q190 | A reading for a half verdict of the year of age (DZ f. 22b). | narrowed; cites — |
+| [questions/q0191.md](questions/q0191.md) | question q191 | The speckled predictive pebble and WB's "white and black, two" (WB vol. 1, pp. 381–385; the *Good Vase*; the Drukpa *Mirror*). | answered; cites wb.1:p381-385, wb.1:p381-384 |
+| [questions/q0192.md](questions/q0192.md) | question q192 | The son's place in the year of age: a pair or speckled (WB vol. 1, p. 380; the notes, vol. 2, pp. 490, 495). | open; cites wb.1:p380, wb.2:p490, wb.2:p495 |
+| [questions/q0193.md](questions/q0193.md) | question q193 | The best of the six bad stages laid half (Mipham's *Deathless Elixir*, p. 798; the *Good Vase*; Zhechen Gyaltsab). | answered; cites wb.1:p258 |
+| [questions/q0194.md](questions/q0194.md) | question q194 | The faint letters in the *Deathless Elixir* (I1KG8550 img. 809). | open; cites — |
+| [questions/q0195.md](questions/q0195.md) | question q195 | «བསྔོ་རུ་མ་བཏུབ» (WB vol. 1, pp. 419, 423–425). | answered; cites wb.1:p419, wb.2:p495 |
+| [questions/q0196.md](questions/q0196.md) | question q196 | «སྔོ་བགྲང» (the notes, vol. 2, p. 495, img. 503). | answered; cites wb.2:p495 |
+| [questions/q0197.md](questions/q0197.md) | question q197 | A son meeting in the birth's hundred pebbles (WB vol. 2, the notes, p. 475, img. 483). | answered; cites wb.1:p417 |
+| [questions/q0198.md](questions/q0198.md) | question q198 | The marks of the notes' worked table (WB vol. 2, p. 475, img. 483). | open; cites wb.2:p475 |
+| [questions/q0199.md](questions/q0199.md) | question q199 | The table's first row (WB vol. 2, the notes, p. 475). | open; cites — |
+| [questions/q0200.md](questions/q0200.md) | question q200 | The planets-and-mansions round's identifying pebbles: 1,874 or 1,828 (WB vol. 2, p. 50; the notes, p. 513). | narrowed; cites wb.2:p50 |
+| [questions/q0201.md](questions/q0201.md) | question q201 | "The learned secretary Ratna" (WB vol. 2, the notes, p. 538, img. 546). | narrowed; cites — |
+| [questions/q0202.md](questions/q0202.md) | question q202 | The collection of the reckoning's deep points (WB vol. 2, the notes, p. 538). | narrowed; cites — |
+| [questions/q0203.md](questions/q0203.md) | question q203 | «ཁོན་སར» (WB vol. 1, ch. 26, p. 472, img. 482, l. 2). | answered; cites — |
+| [questions/q0204.md](questions/q0204.md) | question q204 | «མི་ཚན» (WB vol. 1, ch. 26, p. 472, l. 1). | answered; cites — |
+| [questions/q0205.md](questions/q0205.md) | question q205 | «ཀླུང་གི་དུར་ཕུགས» (WB vol. 1, p. 335, img. 345). | narrowed; cites wb.1:p335 |
+| [questions/q0206.md](questions/q0206.md) | question q206 | «ལོ་རྟ» and «སྣང་པར་བཤད» (WB vol. 1, p. 391, img. 401). | answered; cites wb.1:p391 |
+| [questions/q0207.md](questions/q0207.md) | question q207 | The birth against the year of age for one year (WB vol. 1, p. 335). | open; cites wb.1:p335 |
+| [questions/q0208.md](questions/q0208.md) | question q208 | «སྐར་འབྲས་སྤྱི་སྡོམ» (WB vol. 1, ch. 23, p. 351, img. 361). | narrowed; cites wb.2:p513 |
+| [questions/q0209.md](questions/q0209.md) | question q209 | A match of mixed kinds (WB vol. 1, p. 355; the notes, vol. 2, p. 524). | answered; cites wb.1:p355, wb.2:p524 |
+| [questions/q0210.md](questions/q0210.md) | question q210 | The karma reckoning over the match (the notes, vol. 2, pp. 524, 526). | answered; cites wb.2:p524 |
+| [questions/q0211.md](questions/q0211.md) | question q211 | «གནས་སྐྱུག» or «གནས་སྒྱུག»; «ཤིད་དུར» or «ཤིང་དུར» (the notes, vol. 2, p. 526, ll. 2, 4). | answered; cites wb.2:p526, wb.2:p152 |
+| [questions/q0212.md](questions/q0212.md) | question q212 | A white verdict, small rites? (WB vol. 2, p. 50). | open; cites wb.2:p50 |
+| [questions/q0213.md](questions/q0213.md) | question q213 | The trigram's three rites (WB vol. 2, pp. 104–105; the notes, p. 517). | answered; cites wb.2:p104-105 |
+| [questions/q0214.md](questions/q0214.md) | question q214 | Fourteen or fifteen remedies (the notes, vol. 2, p. 517, ll. 6–8). | answered; cites wb.2:p517 |
+| [questions/q0215.md](questions/q0215.md) | question q215 | «རྡེལ་ཁྲ» in the twenty-fifth starting point (WB vol. 1, p. 468). | narrowed; cites wb.1:p468 |
+| [questions/q0216.md](questions/q0216.md) | question q216 | The meadow's ornament's five verdicts (WB vol. 2, p. 22). | answered; cites wb.2:p22 |
+| [questions/q0217.md](questions/q0217.md) | question q217 | Sprugtön's sixteen limbs (WB vol. 2, p. 23). | narrowed; cites wb.2:p23 |
+| [questions/q0218.md](questions/q0218.md) | question q218 | «ཁང་གྲངས» or «རྐང་གྲངས» (WB vol. 2, p. 22, l. 24). | answered; cites wb.2:p22 |
+| [questions/q0219.md](questions/q0219.md) | question q219 | «དུས་མིག» or «རུས་མིག» (WB vol. 2, p. 22, l. 27; p. 23, l. 8). | answered; cites wb.2:p22 |
+| [questions/q0220.md](questions/q0220.md) | question q220 | «ཁྱུད་སྐོར» (WB vol. 2, p. 23, l. 2). | answered; cites wb.2:p23 |
+| [questions/q0221.md](questions/q0221.md) | question q221 | «སྐབ» or «སྒབ» on p. 104 (WB vol. 2, p. 104, ll. 27–28). | answered; cites wb.2:p104 |
+| [questions/q0222.md](questions/q0222.md) | question q222 | The *Clear Lamp*'s commentary in twenty (WB vol. 1, p. 248; DZ f. 20b, f. 21a). | narrowed; cites wb.1:p248 |
+| [questions/q0223.md](questions/q0223.md) | question q223 | The works the *Moonbeams* sends its results to (DZ ff. 19b–24a). | narrowed; cites — |
+| [questions/q0224.md](questions/q0224.md) | question q224 | The general and the particular verdict (DZ f. 26b–27a, f. 22b). | answered; cites — |
+| [questions/q0225.md](questions/q0225.md) | question q225 | The year of age's five general totals (DZ f. 24a; WB vol. 2, p. 22). | narrowed; cites wb.2:p22 |
+| [questions/q0226.md](questions/q0226.md) | question q226 | The fifth pebble's trigram (WB vol. 1, p. 435, ll. 16–17, img. 445). | answered; cites wb.1:p435 |
+| [questions/q0227.md](questions/q0227.md) | question q227 | The notes' seven elements (the notes, vol. 2, p. 497, l. 11). | answered; cites wb.2:p497 |
+| [questions/q0228.md](questions/q0228.md) | question q228 | A third and two thirds (WB vol. 1, p. 438; the notes, vol. 2, p. 497). | answered; cites wb.1:p438, wb.2:p497 |
+| [questions/q0229.md](questions/q0229.md) | question q229 | The nine classes as counts of the fifteen (WB vol. 1, p. 425; the notes, vol. 2, p. 496). | narrowed; cites wb.1:p425, wb.2:p496 |
+| [questions/q0230.md](questions/q0230.md) | question q230 | P. 425's labels (WB vol. 1, p. 425, ll. 6–10). | narrowed; cites wb.1:p425 |
+| [questions/q0231.md](questions/q0231.md) | question q231 | «རྙོངས» and «ཉ་བཞི» (WB vol. 1, p. 435, ll. 21, 26). | answered; cites wb.1:p435 |
+| [questions/q0232.md](questions/q0232.md) | question q232 | «བླངས་ལན་པའི» (the notes, vol. 2, p. 497, l. 2). | narrowed; cites wb.2:p497 |
+| [questions/q0233.md](questions/q0233.md) | question q233 | The turtle's left side and left leg on p. 358 (WB vol. 1, p. 358). | answered; cites wb.1:p358, wbz:i468 |
+| [questions/q0234.md](questions/q0234.md) | question q234 | The luck's mewa: the birth mewa or the life force's (WB vol. 1, p. 255; the *Moonbeams*). | open; cites wb.1:p255 |
+| [questions/q0235.md](questions/q0235.md) | question q235 | «དགྲ་དུར» in point 10 (WB vol. 1, p. 360). | answered; cites wb.1:p360, wb.2:p98 |
+| [questions/q0236.md](questions/q0236.md) | question q236 | «ཕ་ཡི་དྭ་ཟླས་མ་འཆི» (the notes, vol. 2, p. 488). | open; cites wb.2:p488 |
+| [questions/q0237.md](questions/q0237.md) | question q237 | A child born on Revatī (WB vol. 1, p. 348). | narrowed; cites wb.1:p348 |
+| [questions/q0238.md](questions/q0238.md) | question q238 | The moment's dawn (WB vol. 2, ch. 30; the notes, p. 535). | open; cites — |
+| [questions/q0239.md](questions/q0239.md) | question q239 | The moment's direction within the day (the notes, p. 535; the *Moonbeams*). | open; cites — |
+| [questions/q0240.md](questions/q0240.md) | question q240 | The Mentsikhang's commentary in twenty (MW4CZ354964; WB vol. 1, p. 248). | open; cites wb.1:p248 |
+| [questions/q0241.md](questions/q0241.md) | question q241 | The *Little Red Tiger-Head* (MW1GS66241). | open; cites — |
+| [questions/q0242.md](questions/q0242.md) | question q242 | «སྐབས་གསུམ་བཞིར་བགོས» (WB vol. 1, p. 249). | answered; cites wb.1:p249 |
+| [questions/q0243.md](questions/q0243.md) | question q243 | The verdict laid with a count (KD vol. 3, p. 724). | answered; cites kd.3:p724 |
+| [questions/q0244.md](questions/q0244.md) | question q244 | The *Spor thang* (KD vol. 3, pp. 718, 726). | open; cites kd.3:p718 |
+| [questions/q0245.md](questions/q0245.md) | question q245 | «སྟངས་གཅོད» and «བཏང་གཅོད» (KD vol. 3, pp. 722, 729). | answered; cites kd.3:p722, wb.1:p260, wb.2:p46 |
+| [questions/q0246.md](questions/q0246.md) | question q246 | Kun dga' rig 'dzin (KD vol. 3, pp. 713–729). | answered; cites kd.3:p713-729 |
+| [questions/q0247.md](questions/q0247.md) | question q247 | The older spelling of the deciding pebble. | open; cites — |
+| [questions/q0248.md](questions/q0248.md) | question q248 | Dharmaśrī's own spelling. | open; cites — |
+| [questions/q0249.md](questions/q0249.md) | question q249 | The *Xizang tianwen lisuan zonghui* and KD. | open; cites — |
+| [questions/q0250.md](questions/q0250.md) | question q250 | The Tibet University interview. | open; cites — |
+| [questions/q0251.md](questions/q0251.md) | question q251 | When the sheets were drawn. | open; cites — |
+| [questions/q0252.md](questions/q0252.md) | question q252 | «ལྔ་པ་འཕྲོད» in 1989. | open; cites — |
+| [questions/q0253.md](questions/q0253.md) | question q253 | A speckled deciding pebble of the dead (I1LT0800, img. 380–383). | open; cites wb.2:p55-56 |
+| [questions/q0254.md](questions/q0254.md) | question q254 | The repetition by the four deciding pebbles together (I1LT0800, img. 383). | open; cites — |
+| [questions/q0255.md](questions/q0255.md) | question q255 | The manuscript's numbered cells (I1LT0800, img. 370–376). | open; cites — |
+| [questions/q0256.md](questions/q0256.md) | question q256 | The life reckoning's blanks (I1KG12897, img. 004, 048, 147, 160, 227). | open; cites — |
+| [questions/q0257.md](questions/q0257.md) | question q257 | Prajñāmaṇi and *The Precious Key*'s date (I1KG12897, img. 383–384). | answered; cites — |
 | [questions/q0258.md](questions/q0258.md) | question q258 | The household round for a household other than five | answered; cites wb.1:p385-387, wb.2:p490-491 |
 | [questions/q0259.md](questions/q0259.md) | question q259 | Whose element starts the thirty and the thirteen circles | narrowed; cites wb.1:p453, wb.2:p3, wb.2:p532-533 |
 | [questions/q0260.md](questions/q0260.md) | question q260 | Which trigram of the dead picks the grave provisions | narrowed; cites wb.2:p129-132, wb.2:p522 |
