@@ -21,8 +21,8 @@ with the one that gives it a use. "Later" is not ranked.
 | --- | --- | --- | --- | --- |
 | 1 | T3 Element colours — built 2026-10-09 | S | The day sign moved to the Lunar day section, its element in colour | — |
 | 2 | L4 Hosted Weblate | S | The repository is ready (docs/weblate.md); the project, its three components and the review rules are set up on Weblate with the owner's account; the translating itself is outside the code and open-ended | Not before 2026-12-28 (three months of development, for the Libre plan) |
-| 3 | L3 Russian | S | Translated and passing `CatalogTest`, with the store listing and the language switch; what is left is the owner's read-through on the phone and the fixes it brings | X1–X10, which reword every reading, so the owner reads them once |
-| 3 | [L5](#l5) The Russian rewritten by the translation rules — planned 2026-11-21 | L | The Russian is right in its terms and grammar (L3) but often English in Russian words; 10,569 units, about 140,000 words, in thirteen blocks, each handed to the owner by letter | — |
+| 3 | L3 Russian — closed 2026-12-02 | S | Translated and passing `CatalogTest`, with the store listing and the language switch; what is left is the owner's read-through on the phone and the fixes it brings | X1–X10, which reword every reading, so the owner reads them once |
+| 3 | [L5](#l5) The Russian rewritten by the translation rules — planned 2026-11-21, built 2026-12-02 | L | The Russian is right in its terms and grammar (L3) but often English in Russian words; 10,569 units, about 140,000 words, in thirteen blocks, each handed to the owner by letter | — |
 | 4 | T2 The Tibetan page's gaps | L | The page's readings are built, the hour of KP's rule 2 too (T2.4, built 2026-10-10): a work plan of nine items below, T2.1–T2.9 built; then WB above all (T2.10–T2.18): WB's seasons (built), its almanac page (built; it added T2.20 the times within the day (built), T2.21 the month's own entries (built), T2.22 the *dbyangs 'char* entries and twelve links (built), T2.23 the five planets and the *byed rtsis* (built: the eclipses; the rest left out by the owner's rule)), WB's day animals (T2.24, built 2026-10-10), the burning dates (built), the eight classes' and nāgas' strikes, 11/6 (built), hair by date (built), the la's place (built), Russian terms (built) | — |
 | 5 | E Election: the best day for a work — built 2026-10-09 | L | E1–E6 built (SPEC §5.13, §5.14, §7.6, §10.8): the day's weighing read across days for one work, best first, with the hours of each month, the works' own rising signs of WB ch. 34 first; on the 旧暦 page the annotations' days for it, unranked (E5) | — |
 | 6 | T4 Element calculation, with the T5 settings — built 2026-10-09 | XL | The year of age (SPEC §5.9.1): natal and yearly mewa, trigram and progressed sign by gender, the 24 decisive pebbles with the predictive ones, the sectors, the harsh years, nine-multiples and the mewa's obstacles, all with WB's readings; the gender on each person. Left: what needs the mother's year, a spouse or the dead, and the rules WB leaves unclear (below). Mo is not planned | — |
@@ -140,7 +140,7 @@ moves up as soon as it is unblocked.
 | <a id="block-83"></a>83 | [L5](#l5) The dead — built 2026-11-25 | — | [74](#block-74) | Built: L5, the Russian of block 83 of `tools/ru_plan.toml` rewritten as L5 says, with the owner's single choices (translation-style.md S3), approved 2026-11-25. 565 units, 10,200 words. |
 | <a id="block-84"></a>84 | [L5](#l5) The bride's going — built 2026-11-25 | — | [74](#block-74) | Built: L5, the Russian of block 84 of `tools/ru_plan.toml` rewritten as L5 says, with the owner's single choices (translation-style.md S3), approved 2026-11-25. 475 units, 9,600 words. |
 | <a id="block-85"></a>85 | [L5](#l5) The present moment and the dreams — built 2026-11-25 | — | [74](#block-74) | Built: L5, the Russian of block 85 of `tools/ru_plan.toml` rewritten as L5 says, with the owner's single choices (translation-style.md S3), approved 2026-11-25. 1,320 units, 17,800 words. |
-| <a id="block-86"></a>86 | [L5](#l5) What is left, and L3 closed — rewritten 2026-12-02, waits for the owner's word and his read on the phone | — | [74](#block-74)–[85](#block-85) | Build block 86: L5, the Russian of block 86 of `tools/ru_plan.toml` rewritten as L5 says. The families no other block takes (11 units today), then the owner's read of the app in Russian on the phone, which closes [L3](#l3). |
+| <a id="block-86"></a>86 | [L5](#l5) What is left, and L3 closed — built 2026-12-02 | — | [74](#block-74)–[85](#block-85) | Build block 86: L5, the Russian of block 86 of `tools/ru_plan.toml` rewritten as L5 says. The families no other block takes (11 units today), then the owner's read of the app in Russian on the phone, which closes [L3](#l3). |
 | <a id="block-87"></a>87 | [T6.1](#t6-1) The practice-day frames painted, and release 3.5 — built 2026-11-22 | — | — | Built: T6.1 and release 3.5 (versionCode 20); the six large frames accepted by the owner on 2026-11-22, store shots 12–14 for a practice day and a common day of each calendar. Was: Build block 87: T6.1, the frames of the practice days painted by Gemini 4 Neon in the Tibetan manner, shown to the owner, then built into the page as T6.1 says; then release 3.5 (versionCode 20): the practice days and the L5 Russian of block 74 since 3.4, with the changelog drafted in the work state of 2026-11-21. |
 | <a id="block-88"></a>88 | [T6.2](#t6-2) The festival frames painted — built 2026-11-24 | [RD408](#rd408) | [87](#block-87) | Build block 88: T6.2, the eleven festival frames painted by Gemini (machine rule 15, the `paint` skill) by the motifs RD408 confirmed, shown to the owner, then built into the Tibetan page's festival headline as T6.2 says. |
 | <a id="block-89"></a>89 | [T6.3](#t6-3) The 旧暦 festival frames painted — built 2026-11-27 | [RD409](#rd409) | [87](#block-87) | Built: the nine frames, accepted by the owner on 2026-11-26, released in 3.6 (versionCode 21). Was: Build block 89: T6.3, the nine 旧暦 festival frames painted by Gemini in the manner of ukiyo-e (machine rule 15, the `paint` skill) by the motifs RD409 confirmed, shown to the owner, then built into the 旧暦 page's festival headline as T6.3 says; `FestivalGlyph` removed once block 88 is in. |
@@ -6502,7 +6502,7 @@ The text is out of the code: interface text in `strings.xml`, the engines'
 and readings' text in the catalog, dates and ordinals by the app's language
 (SPEC §8.2, §10.1). A language is added as files, not code.
 
-### <a id="l3"></a>L3. Russian, by the project
+### <a id="l3"></a>L3. Russian, by the project — closed 2026-12-02
 
 Built: the interface strings, the catalog and the ru-RU store listing, with
 the language switch in the menu (SPEC §8.2, §10.5).
@@ -6526,8 +6526,11 @@ the language switch in the menu (SPEC §8.2, §10.5).
   semicolons; «то же стихия»; Всходы пинеллии for 半夏生; the 旧暦 election note's «Пометка, называющая всё, хорошим…». In both
   languages "setting up a sel" named Wylie alone: now "a clearing rite
   (སེལ, sel)". What is left is the owner's own read on the phone.
+- **Closed 2026-12-02** with L5's block 86: the owner's "very good,
+  accepted" to the letter that asked for his read of the app in Russian
+  on the phone. A fix found on the phone later goes in as any other.
 
-### <a id="l5"></a>L5. The Russian rewritten by the translation rules — planned 2026-11-21, blocks 74–85 built by 2026-11-25, 86 rewritten 2026-12-02 (waits for the owner's word and his read on the phone)
+### <a id="l5"></a>L5. The Russian rewritten by the translation rules — planned 2026-11-21, blocks 74–85 built by 2026-11-25, 86 on 2026-12-02: built
 
 The owner asked on 2026-11-21 to bring the translation engine of the Riding
 the Boar site here, adapt it, and plan the Russian of the whole app with it.
@@ -6633,7 +6636,9 @@ taken into its block.
   «разрез тела» waits on the S3 letter's lus chad question); License.OWN
   loses its genitive chain (rule 9); License.CC_BY_SA keeps «Адаптировано»,
   the licence's own term. The letter «Zanshin L5 block 86: the last 11
-  units, and the phone read» sent the same day.
+  units, and the phone read» sent the same day; the owner's answer the same
+  day, "very good, accepted", to the letter that asked for his word and
+  for his read on the phone; `done` set.
 - Done when every block of `tools/ru_plan.toml` has its `done` date, and the
   owner has read the app in Russian on the phone (block 86).
 
