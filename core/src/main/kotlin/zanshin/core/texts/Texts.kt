@@ -642,6 +642,8 @@ object Sources {
     val WHITE_BERYL_MANSION_CLASSES = whiteBeryl("pp. 328–329")
     /** Chapter 34, the important works one by one, whose lists the kun phan me long's boxes digest (SPEC §5.10), with the times to beware of ch. 35 its work 52 points to. */
     val WHITE_BERYL_WORKS = whiteBeryl("pp. 378–428, 432")
+    /** Chapter 33: the results of the trigram and sme ba rising on the date, and their remedies (ROADMAP O13). */
+    val WHITE_BERYL_DATE_SIGNS = whiteBeryl("pp. 365–367")
     val WHITE_BERYL_EARTH_LORDS = whiteBeryl("pp. 223–226")
     /** The results of the twelve day animals, the *nyi ma*, and the six opposed pairs (docs/sources/day-animals.md). */
     val WHITE_BERYL_DAY_ANIMALS = whiteBeryl("pp. 356–359")
@@ -1444,8 +1446,27 @@ object Texts {
             key = "reading.BlaMkhyen", arg = glossKey(d),
         )
     }
+    /**
+     * The date's trigram: what the White Beryl names good and to avoid when it rises on the date (ch. 33, [DateSignVerses]),
+     * then the activity lists without the works it names the other way, since it counts above them (ROADMAP O13), and
+     * its remedy (p. 367) as the Remedy row.
+     */
     val ELECTIONAL_TRIGRAM: Map<Trigram, Reading> = Trigram.entries.associateWith { t ->
-        electional("trigram", Electional.good { t in it.trigrams }, Electional.bad { t in it.trigrams })
+        val (good, avoid) = verseFirst(DateSignVerses.TRIGRAM.getValue(t), Electional.good { t in it.trigrams }, Electional.bad { t in it.trigrams })
+        Reading(
+            goodKeys = good, avoidKeys = avoid, source = Sources.WHITE_BERYL_DATE_SIGNS,
+            also = listOf(Sources.KUN_PHAN_ME_LONG, Sources.WHITE_BERYL_WORKS, Sources.HENNING_ELECTIONAL),
+            key = "reading.Electional.trigram", alsoRows = listOf("reading.DateTrigram.${t.name}"),
+        )
+    }
+
+    /**
+     * The trigram row's sheet: the goddess's reading with what the trigram rising on the date is good and bad for
+     * ([ELECTIONAL_TRIGRAM], the White Beryl's ch. 33 above the boxes) and its remedy (ROADMAP O13).
+     */
+    val TRIGRAM_SHEET: Map<Trigram, Reading> = Trigram.entries.associateWith { t ->
+        val lists = ELECTIONAL_TRIGRAM.getValue(t)
+        TRIGRAM.getValue(t).let { it.copy(goodKeys = lists.goodKeys, avoidKeys = lists.avoidKeys, also = it.also + Sources.WHITE_BERYL_DATE_SIGNS, alsoRows = it.alsoRows + lists.alsoRows) }
     }
 
     /**
@@ -1820,9 +1841,12 @@ object Texts {
      * docs/sources/kp-activities.md). Weighed with the trigram and the link, below the seven factors (SPEC §5.12).
      */
     val DATE_SME_BA: Map<Int, Reading> = (1..9).associateWith { n ->
+        // The White Beryl's own lists for the sme ba on the date first (ch. 33, ROADMAP O13), then the boxes'.
+        val (good, avoid) = verseFirst(DateSignVerses.SME_BA.getValue(n), Electional.good { n in it.smeBa }, Electional.bad { n in it.smeBa })
         Reading(
-            goodKeys = Electional.good { n in it.smeBa }, avoidKeys = Electional.bad { n in it.smeBa },
-            source = Sources.KUN_PHAN_ME_LONG, also = listOf(Sources.WHITE_BERYL_LETTERS), key = "reading.DateSmeBa",
+            goodKeys = good, avoidKeys = avoid,
+            source = Sources.KUN_PHAN_ME_LONG, also = listOf(Sources.WHITE_BERYL_LETTERS, Sources.WHITE_BERYL_DATE_SIGNS), key = "reading.DateSmeBa",
+            alsoRows = listOf("reading.DateSmeBa.$n"),
         )
     }
 

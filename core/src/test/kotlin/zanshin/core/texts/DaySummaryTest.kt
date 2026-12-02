@@ -130,8 +130,9 @@ class DaySummaryTest {
         assertEquals(listOf("Sunday", "Ārdrā", "day 22", "Pig", "Khon"), s.activities.single { it.activity == Activity.FUNERALS }.avoid.map { it.kanji })
         // Destroying: the element pair, the death combination, names it good itself, and the others that agree
         // stand beside it. Rāhu's autumn course (fierce work good on the 22nd, WB p. 239) is not among them: its
-        // chapter counts the Chinese seasons, in which the 9th month is mid-winter.
-        assertEquals(listOf("Fire – Water", "Ārdrā", "day 22", "Viṣṭi"), s.activities.single { it.activity == Activity.DESTROYING }.good.map { it.kanji })
+        // chapter counts the Chinese seasons, in which the 9th month is mid-winter. Khon on the date is good for
+        // suppressing (WB ch. 33, p. 365; ROADMAP O13).
+        assertEquals(listOf("Fire – Water", "Ārdrā", "day 22", "Viṣṭi", "Khon"), s.activities.single { it.activity == Activity.DESTROYING }.good.map { it.kanji })
         // The bad combination makes the day unlucky, but does not decide works it does not name: bathing, which
         // Sunday, Ārdrā and the 22nd name good, stays good.
         assertEquals(listOf("Sunday", "Ārdrā", "day 22"), s.activities.single { it.activity == Activity.BATHING }.good.map { it.kanji })
@@ -151,10 +152,11 @@ class DaySummaryTest {
         assertVerdict(s, Tone.GOOD, VerdictBy.STRONGEST, DayFactor.WEEKDAY, "Wednesday")
         assertEquals(listOf("Wednesday", "Demon king", "Day of accomplishment", "Gara", "Śubha"), s.byTone.getValue(Tone.GOOD).map { it.kanji })
         // An activity goes the same way: building, which Wednesday names good, is avoided by Kṛttikā, the 10th and the
-        // snake; three weaker factors do not outweigh the planet.
+        // snake, and zon on the date avoids setting up a hand-mill (WB ch. 33, ROADMAP O13); weaker factors do not
+        // outweigh the planet.
         val building = s.activities.single { it.activity == Activity.BUILDING }
         assertEquals(listOf("Wednesday"), building.good.map { it.kanji })
-        assertEquals(listOf("Kṛttikā", "day 10", "Snake"), building.outweighed.map { it.kanji })
+        assertEquals(listOf("Kṛttikā", "day 10", "Snake", "Zon"), building.outweighed.map { it.kanji })
     }
 
     @Test
@@ -263,8 +265,8 @@ class DaySummaryTest {
         // from both, 1946 before the corrections from the readings (T2.28), 1945 before the councils' bad date was read
         // ༢༢ on the scan, 1947 before trade's dates, good for buying or for selling, went to neither side, 1955 before the
         // sme ba of funerals and of suppressing the sri were read again, 1956 before ch. 35's times to beware for
-        // learning joined (O14).
-        assertEquals(1942, against)
+        // learning joined (O14), 1942 before the White Beryl's lists for the trigram and sme ba on the date (O13).
+        assertEquals(1892, against)
         assertEquals(18263 to 9672, days to byCombination)
     }
 
@@ -272,9 +274,9 @@ class DaySummaryTest {
     fun `the Tibetan line of 1 November 2026 shows the heaviest works`() {
         val s = DaySummary.of(TibetanCalendar.of(LocalDate.of(2026, 11, 1)))
         val (good, avoid) = s.row()
-        // Crafts and astrology first; then destroying: the element pair (10), Ārdrā (7), the 22nd (5) and
-        // Viṣṭi (4); and killing, which Ārdrā's verse names good with the pair and Viṣṭi.
-        assertEquals(listOf(29, 29, 26), good.take(3).map { it.weight })
+        // Crafts and astrology first; then destroying: the element pair (10), Ārdrā (7), the 22nd (5), Viṣṭi (4)
+        // and khon (1, WB ch. 33); and killing, which Ārdrā's verse names good with the pair and Viṣṭi.
+        assertEquals(listOf(29, 29, 27), good.take(3).map { it.weight })
         assertEquals(
             listOf(ActivityFamily.BUILDING, ActivityFamily.LEARNING, ActivityFamily.DESTROYING, ActivityFamily.BLADE),
             good.map { it.activity.family },

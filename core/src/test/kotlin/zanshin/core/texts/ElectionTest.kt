@@ -90,7 +90,8 @@ class ElectionTest {
         // craving's shaving to avoid, grasping's beard good; and a bride on formation's, consciousness's, the sense
         // sources' and craving's days.
         assertEquals(listOf(26, 23, 2, 16, 30, 14, 12, 28, 7, 19, 21, 5, 9), best(Activity.HAIRCUTS))
-        assertEquals(listOf(26, 19, 7, 14, 16, 30, 2, 23, 29, 5, 12, 1, 8, 9, 15, 22), best(Activity.WEDDING))
+        // The 23rd rises: the six-white on its date is good for a bride by the White Beryl's ch. 33 (O13).
+        assertEquals(listOf(26, 19, 7, 14, 16, 23, 30, 2, 29, 5, 12, 1, 8, 9, 15, 22), best(Activity.WEDDING))
         assertEquals(listOf(28, 23, 2, 30, 16, 15, 22, 21, 7, 9, 29, 1, 8, 14, 25, 11), best(Activity.JOURNEY))
         // The site's days to avoid are ours, but for the wedding on the 7th (its element pair) and setting out on the 11th.
         assertTrue(avoid(Activity.HAIRCUTS).containsAll(listOf(10, 17, 20)))

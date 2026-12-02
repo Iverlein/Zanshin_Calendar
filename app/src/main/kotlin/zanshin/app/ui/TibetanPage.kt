@@ -969,7 +969,7 @@ fun TibetanPage(
                 goddessScript,
                 stringResource(R.string.tib_trigram_subtitle, day.trigram.english),
                 Tone.NEUTRAL,
-                Texts.TRIGRAM[day.trigram],
+                Texts.TRIGRAM_SHEET[day.trigram],
                 titleIsKanji = false,
                 details = listOf(tibetanLabel to goddessScript),
             )

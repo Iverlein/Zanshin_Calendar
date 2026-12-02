@@ -760,7 +760,7 @@ class CatalogTest {
                 "DusSbyor", "WorksSign", "HourWorks", "HourHidden", "HourEarthLords", "HourGnamKhyi", "HourBlaMkhyen", "HourSaRgyal",
                 "BlackHour", "RoughTime", "OwnYearHour", "NectarPeriods", "HourOverDay",
             ),
-            "X10" to listOf("BlaMkhyen", "TwelveLinks", "DateSmeBa", "Haircut"),
+            "X10" to listOf("BlaMkhyen", "TwelveLinks", "DateSmeBa", "DateTrigram", "Haircut"),
             // The year sheet, brought to the shape with its remedies as rows (Y1, block 57): no allowance.
             "Y1" to listOf(
                 "YearCare", "YearPebble", "YearPredictive", "YearSector", "YearDecline", "LogMen", "Harsh", "NineMultiple", "MewaObstacle",
