@@ -696,7 +696,11 @@ Written out whole in the O2 section below (*2. Learning*); its good dates are «
   Pāṇini's grammar the 13th and 28th besides, by the Sārasvata (དབྱངས་ཅན,
   dbyangs can) the 12th and 27th: on them teaching and listening are
   avoided. The work's own bad dates (6, 7, 12, 4, 15) and its 1st stand
-  apart from these; grammar's are not built (ROADMAP O14).
+  apart from these; grammar's are not built (ROADMAP O14). **Built
+  2026-12-02** (the owner: "add the 1st and grammar's"): two lists of
+  their own, teaching and hearing the sciences avoided on the 1st, grammar
+  on the 8th, 14th, 15th, 16th, 23rd, 29th and 30th; the two grammars'
+  own dates not taken.
 
 ### 53. Thread-cross and torma rites (p. 422, img. 430) — machine reading
 

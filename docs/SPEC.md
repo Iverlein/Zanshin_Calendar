@@ -2034,7 +2034,12 @@ Edward Henning, *Horary and electional astrology of the five components*
   numerals lost (khrums stod and smad, ༤ for ༦), and reverses the day
   animals of war and dice, which the box gives the other way. Its works
   that have no box are lists of their own: shows, hunting and theft,
-  taming horses, averting rites (which it gives plainly) and sorcery.
+  taming horses, averting rites (which it gives plainly) and sorcery; and
+  the times to beware its work 52 gives apart, in ch. 35 (p. 432; ROADMAP
+  O14, the owner, 2026-12-02): teaching and hearing the sciences avoided on
+  the 1st, grammar on the 8th, 14th, 15th, 16th, 23rd, 29th and 30th (the
+  two grammars' own dates not taken); grammar's list is an act of its
+  own, studying grammar (in the learning family), the sciences' is study.
   Forecasts (a birth, a prisoner, the sick, a death) are not works and
   are not built, nor the wheels counted from the Sun's or the Moon's
   mansion, which are moments.
