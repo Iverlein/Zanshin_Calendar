@@ -2359,7 +2359,14 @@ English (§8.1), each reading citing its pages:
   numeral beside it (ROADMAP O15, the owner, 2026-12-02): the five-yellow
   good for consecration and bad for opening the soil, the two-black and
   three-blue bad for marriage, the nine-red good for life and wealth, the
-  seven-red bad for hunting and theft. The hundred feet are
+  seven-red bad for hunting and theft. Above both stand WB's own results
+  of the trigram and the sme ba rising on the date (vol. 2, ch. 33,
+  pp. 365–367; ROADMAP O13, the owner, 2026-12-02; `DateSignVerses`): each
+  of the eight and the nine with its works good and bad, then the boxes'
+  lists without the works the verse names the other way, as for the link;
+  the words the reading leaves doubtful are left out. Each sign's remedy,
+  a skull or a figure that screens the day (p. 367), is its sheet's
+  Remedy row. The hundred feet are
   read as ch. 12 reads them (pp. 97–99, on the Zhol print, WBZ img.
   133–136; `HundredFeet`): from each body's mansion the right fang ends
   on one mansion, which it strikes; the sun, Mars, Saturn and Rāhu are the

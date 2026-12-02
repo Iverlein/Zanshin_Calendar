@@ -239,9 +239,11 @@ The sky doors follow (pp. 368–369, [earth-lord-courses.md](earth-lord-courses.
 KP's second part copies the remedies word for word (§18, BDRC I4CZ65599
 img. 115–116, Yigdzin-1: «ལི་ལ་བཤན་ཐོད་ཆུ་སྲིན་སྐྱོན། …»), and its boxes
 weigh the trigram and sme ba of the date in each work's list; the lists
-above are the chapter's own, by trigram and sme ba, and are not yet built
-(the app has the date's trigram and sme ba, and the goddesses' illness
-readings). Doubtful on the scan: «ས་འདུ» (five-yellow's bad, the second
+above are the chapter's own, by trigram and sme ba. **Built 2026-12-02**
+(ROADMAP O13, the owner: weighed, WB above the boxes): `DateSignVerses`
+holds the works each names plainly, the doubtful words below and the
+words given as printed left out; the remedies are the sheets' Remedy
+rows, the nine-red's left out («རྩད་པོ» not understood). Doubtful on the scan: «ས་འདུ» (five-yellow's bad, the second
 letter), «[ཚོམ]» (seven-red), «དམར་ཞབ» (sense not settled), «ཞིང་ཡུར» (the
 1996 etext «རྫིང་ཡུར»). The words *ma tshun*, *che 'don*, *ne'u gsing
 'dru ba*, *'du long* and *thar 'jal* are given as printed.
