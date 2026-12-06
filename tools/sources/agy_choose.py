@@ -34,6 +34,13 @@ FRAME = (
     "N: A\nN: B\nN: other <the printed syllables in Tibetan>\nN: unclear\n"
     "Judge only by the print; do not choose the more usual spelling if the print differs.\n\n"
 )
+# After the list, which runs to several kilobytes for four pages: what decides the answer, repeated.
+CHECK = (
+    "\n\nBefore answering, check: exactly one line for every item from 1 to {n}, none skipped; each line "
+    "is \"N: A\", \"N: B\", \"N: other <the printed syllables in Tibetan>\" or \"N: unclear\", with no other "
+    "words, no heading and no explanation; \"unclear\" wherever the print cannot be read with certainty, "
+    "never a guess."
+)
 
 
 def key(f):
@@ -45,7 +52,7 @@ def prompt(flags, scandir):
     for i, f in enumerate(flags, 1):
         img = (Path(scandir) / f"{f['page']}.jpg").resolve()
         items.append(f"{i}. image {img}: {f['before']} [A: {f['main'] or '(nothing)'} | B: {f['witness'] or '(nothing)'}] {f['after']}")
-    return FRAME + "\n".join(items)
+    return FRAME + "\n".join(items) + CHECK.format(n=len(items))
 
 
 def ask(text):

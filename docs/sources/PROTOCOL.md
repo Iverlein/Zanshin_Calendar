@@ -9,7 +9,8 @@ that can start, gives each to a subagent of its own, and does the
 bookkeeping that many hands cannot share; the subagents read. The rules
 of reading are [PLAN.md](PLAN.md)'s and are not repeated here. The
 arithmetic of this file is `tools/sources/schedule.py`; the launcher's
-steps are also the `/readings` skill (`.claude/skills/readings/`).
+steps are also the `readings` skill (`.claude/skills/readings/SKILL.md`,
+a plain file any agent can open and follow).
 
 ## What bounds the number
 
@@ -98,7 +99,12 @@ next report launches them. So the process is a pool, not fixed waves.
    each once: a prompt that needs a detail the row lacks (an image
    group id, a page that moved) gets it added by hand.
 5. **Launch** every planned reading as a background subagent with its
-   prompt. Then wait; nothing is built from this session meanwhile, so
+   prompt: a fresh executor with no context but the prompt (Claude Code:
+   the `Agent` tool, run in the background; OpenCode: the `subagent` tool;
+   Antigravity: a new conversation per reading). A harness that cannot
+   start one runs the readings one after another in this session, each
+   from its prompt file, and the end report says so. Then wait; nothing
+   is built from this session meanwhile, so
    the emulator and the build stay free for other sessions.
 6. **On each report**, in the order they arrive:
    The mechanical part of what follows is `tools/sources/launcher.py`
@@ -268,7 +274,11 @@ pages from step 1: every page appears with its image number;
 `grep -c '[ༀ-࿿]'` on the section is not zero; no sentence about the
 app or its code in the section; no Tibetan script or Wylie without its
 English; nothing written from memory, nothing under a non-commercial
-licence, no personal data.
+licence, no personal data; every doubt met in steps 3–5 (a flag left
+unsettled, an agy answer not confirmed on the scan, a page not found, a
+word not identified) is either settled in the text or a "Question:"
+line under *Open*, and every search without a result is under
+*Searched and not found*.
 
 ### 6. The tests and the commit
 
@@ -297,7 +307,10 @@ worktree. The launcher merges.
 
 ### 8. The report
 
-The final message, for the launcher, in this order:
+The final message, for the launcher, in this order, every sentence
+English (Tibetan script only in quoted passages and questions), each
+item under its number, "none" only where the section holds nothing of
+the kind:
 
 1. the branch, the commit hash, and whether `main` moved under it;
 2. the pages and images read, and with what (Yigdzin-1 only, with
@@ -339,4 +352,11 @@ agy is <your turn | not your turn: write doubts down as doubts>.
 Do not merge, push, edit the main checkout, number questions, edit
 ROADMAP.md, PLAN.md or questions/, or sign anything. Stop after
 the rebase and report in the shape of step 8.
+
+Before the report, check: step 5's check passed; every doubt met in
+steps 3-5 (…) is either settled in the text or written as a
+"Question:" line under *Open*; the report has step 8's eight items in
+that order, every sentence English (Tibetan only in quoted passages
+and questions), and items 4 and 5 say "none" only when the section's
+*Open* and *Searched and not found* are empty.
 ```

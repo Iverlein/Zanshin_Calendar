@@ -205,7 +205,8 @@ def prompt_for(r, head, files_sections):
     sections = "; ".join(f'section "{h}" in {f}' for f, h in files_sections.get(r.id, []))
     role = ", ".join(r.role)
     pages = r.source if not r.filler else r.topic
-    text = f"""Read {r.id} for Zanshin Calendar: {(r.prompt or r.name).rstrip(".")}.
+    task = re.sub(rf"^Read {r.id}\b:?\s*", "", (r.prompt or r.name)).rstrip(".")  # the cell repeats the opening
+    text = f"""Read {r.id} for Zanshin Calendar: {task}.
 
 You are one of several readers working at once; follow docs/sources/PROTOCOL.md,
 "The subagent's sequence", step by step, and docs/sources/PLAN.md for how to read.
@@ -217,6 +218,13 @@ which waits for a free GPU slot. The archive.org loan is {'yours' if r.loan else
 agy is {'your turn, for single crops the readers and the eye leave unsettled' if 'agy' in r.role else 'not your turn: write doubts down as doubts'}.
 Do not merge, push, edit the main checkout, number questions, edit ROADMAP.md, PLAN.md
 or questions/, or sign anything. Stop after the rebase and report in the shape of step 8.
+
+Before the report, check: step 5's check passed; every doubt met in steps 3-5 (a flag
+left unsettled, an agy answer not confirmed on the scan, a page not found, a word not
+identified) is either settled in the text or written as a "Question:" line under *Open*;
+the report has step 8's eight items in that order, every sentence English (Tibetan only
+in quoted passages and questions), and items 4 and 5 say "none" only when the section's
+*Open* and *Searched and not found* are empty.
 """
     return text
 

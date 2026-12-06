@@ -29,10 +29,15 @@ once before the first plan.
    and `python3 tools/sources/kb.py check`;
    commit `docs: topic file stubs for <ids>`; fast-forward into `main`.
 4. **Prompts.** `python3 tools/sources/schedule.py prompts DIR` (DIR in
-   the scratch directory); read each; add what the row lacks.
-5. **Launch** each prompt as a background general-purpose subagent, one
-   per reading, all at once. Do nothing else that builds or uses the
-   emulator while they run.
+   the session's scratch directory, or a new `mktemp -d`); read each; add
+   what the row lacks.
+5. **Launch** each prompt as a background subagent, one per reading, all
+   at once: a fresh executor whose only context is the prompt file (Claude
+   Code: the `Agent` tool, general-purpose, run in the background;
+   OpenCode: the `subagent` tool; Antigravity: a new conversation per reading).
+   A harness that cannot start one runs the readings one after another in
+   this session, each from its prompt file, and the end report says so. Do
+   nothing else that builds or uses the emulator while they run.
 6. **Each report**: `python3 tools/sources/launcher.py merge RD<n>` from
    `work/readings` (it rebases the reader's branch, resolves README, the corpus
    files and wb-contents.md keeping both sides, tests and fast-forwards
@@ -56,8 +61,14 @@ once before the first plan.
    left; `git worktree list` shows the main checkout alone (remove
    `work/readings` too), `~/ai/tibetan-ocr/scratch/` is empty, no
    `.playwright-mcp/` in the checkout: every subagent's worktree, branch
-   and scratch is gone, also a subagent's that reported nothing. Report
-   the readings done with their commits and what stays open. Do not push.
+   and scratch is gone, also a subagent's that reported nothing. Do not
+   push. Report to the owner in English, under these labels, verbatim:
+   *Done:* each reading with its commit on `main` and what it settled;
+   *Open:* each reading not finished, with what is left and why (a
+   blocked row names its block: access, a print, the owner);
+   *Waiting:* what waits on what; *Machine:* how many ran at once and,
+   when fewer than three, the reason `schedule.py` gave. "None" under a
+   label only after the plan and the roadmap were checked for it.
 
 Never: sign a commit, push, read from memory, edit the main checkout,
 or mark a reading done on a subagent's word alone.

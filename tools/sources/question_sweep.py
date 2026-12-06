@@ -9,8 +9,9 @@ the skill's readers judge each candidate. No model is called here.
       each place in docs/**/*.md (question files and README.md left out) that names it
       (q123 or q0123) near a word like "answered", "settled", "confirmed", "reads",
       "dead end". Writes OUTDIR/batch<i>.json (question number -> file, state, asked,
-      mentions[{at, snip}]) and OUTDIR/prompt<i>.txt, one reader's instructions per batch,
-      and prints the counts.
+      mentions[{at, snip, written}], `written` the date git blame gives for that line, or
+      null for a line not yet committed) and OUTDIR/prompt<i>.txt, one reader's instructions
+      per batch, and prints the counts.
 
   question_sweep.py narrow QID --date YYYY-MM-DD --source NAME --body FILE
       Sets `state: narrowed` in the question's frontmatter (an open question only) and
@@ -19,10 +20,12 @@ the skill's readers judge each candidate. No model is called here.
 Run from the repository root (or a worktree's root).
 """
 import argparse
+import datetime
 import glob
 import json
 import os
 import re
+import subprocess
 import sys
 
 QDIR = 'docs/sources/questions'
@@ -44,7 +47,8 @@ and work only inside ../Zanshin_Calendar-wt/qs{i}.
 
 Your list: {batch}
 It maps a question number to its file, state, asked date and "mentions": the places
-(file:line) where a later text names the question, with a snippet.
+(file:line) where a later text names the question, with a snippet and "written", the
+date that line was committed (null if it is not committed yet).
 
 For each question in the list:
 1. Read the question file. Read each mention in its file at that line, with the lines
@@ -53,16 +57,20 @@ For each question in the list:
 2. Decide one of three:
    ANSWERED - a later text plainly gives what the question asks (the syllable read on
      a print, the figure confirmed, the source found, or "a dead end" stated as final).
-     Write 2-5 sentences to a temporary file: the answer quoted as the pool has it
+     Write 2-5 English sentences to a temporary file outside the worktree (for example
+     under $TMPDIR, never in the repository): the answer quoted as the pool has it
      (Tibetan in «» exactly as written) and where it is (file, section or passage id,
      the reading's name and date). Then run:
        python3 tools/sources/pool.py answer q<n> --date <date of that text> --body <file> [--cites <passage ids>]
    NARROWED - the question is open, and a later text narrows it without settling it.
-     Write 1-3 sentences to a temporary file, then run:
+     Write 1-3 English sentences to a temporary file outside the worktree, then run:
        python3 tools/sources/question_sweep.py narrow q<n> --date <date of that text> --source <reading name> --body <file>
    LEAVE - anything else. A mention that only repeats or carries the question is LEAVE.
    If the question repeats another question that is answered, answer it by pointing to
    that one. If the other is not answered, LEAVE.
+   The date of a text, wherever a command above asks for one: the date the text itself
+   gives for its reading (a section heading or a line such as "2026-11-14 (inv-e)"); if
+   it gives none, the mention's "written" date; if that is null, LEAVE.
 3. After about 20 questions: python3 tools/sources/kb.py check, then commit:
      git commit -am "docs: questions answered or narrowed from the pool, sweep batch {i}"
    Never add a signature or a Co-Authored-By line.
@@ -77,8 +85,19 @@ At the end:
   (During a rebase "--ours" is main's side.)
 - Stop. Do not merge, do not push. Edit nothing but question files and the README index.
 
-Report: the branch and its last commit; answered (q number + one line each); narrowed
-(q number + one line each); how many were left; anything odd.
+Report: plain text, every sentence English (Tibetan only inside a quoted answer), these
+five labels verbatim, each at the start of a line, in this order and nothing else:
+  Branch: work/qs{i} <last commit hash>
+  Answered: one line per question, "q<n>: <what settled it, where>", or "none"
+  Narrowed: one line per question, the same shape, or "none"
+  Left: <how many questions of the list were left>
+  Odd: one line each for a mention that was unclear, a test or check that failed, a
+       conflict in the rebase, or a question that looked settled but whose date could not
+       be found; "none" only after each of these was looked for.
+
+Check before the report: every question of the list was decided ANSWERED, NARROWED or
+LEAVE, none skipped; no answer rests on anything but text in the repository; kb.py check
+and SourcesTest are clean; no commit carries a signature; the report has the five labels.
 """
 
 
@@ -96,6 +115,32 @@ def questions(root):
     return qs
 
 
+def blame_dates(path, lines):
+    """{line: 'YYYY-MM-DD'} for the given lines of path, the day git blame gives each.
+    A line not yet committed is left out (the reader then has no date to fall back on)."""
+    if not lines:
+        return {}
+    cmd = ['git', 'blame', '--line-porcelain']
+    for n in sorted(lines):
+        cmd += ['-L', f'{n},{n}']
+    out = subprocess.run(cmd + ['--', path], capture_output=True, text=True, check=False)
+    if out.returncode:
+        return {}
+    dates, line, commit, when = {}, None, None, None
+    for row in out.stdout.splitlines():
+        m = re.match(r'^([0-9a-f]{40}) \d+ (\d+)', row)
+        if m:
+            commit, line = m.group(1), int(m.group(2))
+        elif row.startswith('author-time '):
+            when = int(row.split()[1])
+        elif row.startswith('author-tz ') and line is not None and set(commit) != {'0'}:
+            tz = row.split()[1]                       # the author's own day, e.g. +0100
+            off = (1 if tz[0] == '+' else -1) * (int(tz[1:3]) * 60 + int(tz[3:5]))
+            zone = datetime.timezone(datetime.timedelta(minutes=off))
+            dates[line] = datetime.datetime.fromtimestamp(when, zone).strftime('%Y-%m-%d')
+    return dates
+
+
 def find(args):
     root = '.'
     qs = questions(root)
@@ -111,6 +156,16 @@ def find(args):
                 if HINT.search(snip):
                     qs[n]['mentions'].append({'at': f'{os.path.relpath(p, root)}:{i + 1}', 'snip': snip})
     cand = {n: v for n, v in sorted(qs.items()) if v['mentions']}
+    wanted = {}
+    for v in cand.values():
+        for m in v['mentions']:
+            f, _, line = m['at'].rpartition(':')
+            wanted.setdefault(f, set()).add(int(line))
+    dates = {f: blame_dates(f, lines) for f, lines in wanted.items()}
+    for v in cand.values():
+        for m in v['mentions']:
+            f, _, line = m['at'].rpartition(':')
+            m['written'] = dates[f].get(int(line))
     os.makedirs(args.outdir, exist_ok=True)
     keys = list(cand)
     n = max(1, args.batches)
