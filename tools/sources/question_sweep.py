@@ -16,6 +16,8 @@ the skill's readers judge each candidate. No model is called here.
   question_sweep.py narrow QID --date YYYY-MM-DD --source NAME --body FILE
       Sets `state: narrowed` in the question's frontmatter (an open question only) and
       appends "**Narrowed DATE (sweep from NAME).** <body>". Answering is `pool.py answer`.
+      Both refuse a body whose «…» is not verbatim in a file it cites, or that carries Chinese
+      or Japanese outside «…» those files do not hold (quote_lock.py).
 
 Run from the repository root (or a worktree's root).
 """
@@ -27,6 +29,10 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import quote_lock  # noqa: E402
 
 QDIR = 'docs/sources/questions'
 HINT = re.compile(r'answer|settl|confirm|dead end|resolv|reads? |is «|not «|closed', re.I)
@@ -59,12 +65,17 @@ For each question in the list:
      a print, the figure confirmed, the source found, or "a dead end" stated as final).
      Write 2-5 English sentences to a temporary file outside the worktree (for example
      under $TMPDIR, never in the repository): the answer quoted as the pool has it
-     (Tibetan in «» exactly as written) and where it is (file, section or passage id,
-     the reading's name and date). Then run:
+     (Tibetan in «» exactly as written, copied from the file, every mark kept) and where
+     it is (the file name or the passage id, the reading's name and date). Put «» only
+     around words copied from the file. Then run:
        python3 tools/sources/pool.py answer q<n> --date <date of that text> --body <file> [--cites <passage ids>]
    NARROWED - the question is open, and a later text narrows it without settling it.
      Write 1-3 English sentences to a temporary file outside the worktree, then run:
        python3 tools/sources/question_sweep.py narrow q<n> --date <date of that text> --source <reading name> --body <file>
+   Both commands refuse a body whose «…» is not word for word in the file or passage it
+   names (or anywhere in docs/ when it names none), or that has Chinese or Japanese
+   outside «…» not in that file. On a refusal copy the quotation again from the file, or
+   remove the «» if it is your own wording; never edit the pool to make a quotation fit.
    LEAVE - anything else. A mention that only repeats or carries the question is LEAVE.
    If the question repeats another question that is answered, answer it by pointing to
    that one. If the other is not answered, LEAVE.
@@ -196,6 +207,7 @@ def narrow(args):
     body = open(args.body, encoding='utf-8').read().strip()
     if not body:
         sys.exit('--body is empty')
+    quote_lock.refuse('.', body, Path(path), cmd='question_sweep.py narrow')
     text = re.sub(r'^state: *open\b', 'state: narrowed', text, count=1, flags=re.M)
     text = text.rstrip('\n') + f'\n\n**Narrowed {args.date} (sweep from {args.source}).** {body}\n'
     open(path, 'w', encoding='utf-8').write(text)

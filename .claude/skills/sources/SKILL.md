@@ -66,7 +66,12 @@ Every fact a session learns from a source goes into the pool in that session
   not number: it reports its questions verbatim and the launcher runs this.
 - **An answer**: `pool.py answer qN --date … --body FILE [--cites …]`, for
   every question, 1–257 included (moved out of `open-questions.md`
-  2026-12-02).
+  2026-12-02). It refuses a body whose «…» does not stand word for word,
+  every mark kept, in a file the body cites (a passage id there or in
+  `--cites`, a file name, a question number) or, citing none, anywhere in
+  `docs/` (`quote_lock.py`). An answer read from a scan therefore records
+  its passage first (`pool.py passage`) and cites it; words of your own
+  never stand in «…».
 - **A search with no result** is a result: PLAN.md, *Dead ends*, by hand.
 
 After writing: `kb.py check` clean (an error is fixed, never silenced); the
