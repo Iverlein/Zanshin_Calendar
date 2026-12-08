@@ -146,6 +146,7 @@ moves up as soon as it is unblocked.
 | <a id="block-89"></a>89 | [T6.3](#t6-3) The 旧暦 festival frames painted — built 2026-11-27 | [RD409](#rd409) | [87](#block-87) | Built: the nine frames, accepted by the owner on 2026-11-26, released in 3.6 (versionCode 21). Was: Build block 89: T6.3, the nine 旧暦 festival frames painted by Gemini in the manner of ukiyo-e (machine rule 15, the `paint` skill) by the motifs RD409 confirmed, shown to the owner, then built into the 旧暦 page's festival headline as T6.3 says; `FestivalGlyph` removed once block 88 is in. |
 | <a id="block-90"></a>90 | [T6.4](#t6-4) The days of the Nyingma and Kagyu schools and of the owner's lineages — days built 2026-11-24, frames 2026-11-27 | [RD410](#rd410), [RD411](#rd411) | [88](#block-88) | Built: the five days and their frames, Saga Dawa repainted, released in 3.6 (versionCode 21). Was: Build block 90: T6.4, the festival list of SPEC §5.7 extended by the days RD410 and RD411 confirm and the owner chooses, each with its reading from the pool, and a frame painted for each as T6.2's (machine rule 15, the `paint` skill), shown to the owner. |
 | <a id="block-91"></a>91 | [T6.5](#t6-5) Frames for the 旧暦 page's other great days — built 2026-11-27 | [RD412](#rd412), [RD413](#rd413) | [89](#block-89) | Built: the deities' yearly days and their eleven frames, released in 3.6 (versionCode 21). Was: Build block 91: T6.5, frames for 節分 and the two 彼岸 and for the days RD412 and RD413 found and the owner chose (Inari, Daikoku, Fudō, Jizō, Kannon, Amida, the Prajñāpāramita, 夏越の祓), each new day with its reading from the pool, painted in T6.3's ukiyo-e hand (machine rule 15, the `paint` skill), shown to the owner. |
+| <a id="block-92"></a>92 | [M3](#m3) The wheel's colours as pairs: dark, light and the five elements — planned 2026-12-08 | — (the elements' colours: T3, Berzin 4) | [64](#block-64) | Build block 92: M3, the prayer wheel's script and ground chosen as one of seventeen pairs in three groups (dark, light, five elements), each swatch ཨོཾ on its ground, M2's choices carried over, the wallpaper telling Android its colours for dark text on light grounds. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -3042,6 +3043,86 @@ it a bit, a swipe left or right a lot.
   25 px right to left with it off and 32 px left to right with it on,
   measured between two frames). The wallpaper draws through the same painter
   and was not run with it on.
+
+### <a id="m3"></a>M3. The wheel's colours as pairs — planned 2026-12-08 (SPEC §10.12)
+
+The owner's request of 2026-12-08: the wheel and its wallpaper change the
+colour of the ground and of the script from presets, never a free picker.
+Six script colours and six grounds were already built in M2, chosen
+apart; the owner then chose all three changes offered: ready-made pairs
+in place of the two rows, light grounds beside the dark ones, and a
+traditional set. His answers the same day: the traditional set is **the
+five elements**, from the colours the Tibetan page already shows (T3,
+Berzin 4: wood green, fire red, earth yellow, iron white, water blue), not
+the prayer flags, which no Buddhist passage in the pool gives and whose
+colours are often given to Bon; each choice is a circle of the ground with
+ཨོཾ in the script's colour; the list below as proposed.
+
+- **The pairs** (`WheelColours`, one enum in place of `WheelScript` and
+  `WheelGround`), in three groups shown under one heading "Colours",
+  each pair standing 4.5:1 or better:
+
+  | Group | Script on ground | Script | Ground | Contrast |
+  | --- | --- | --- | --- | --- |
+  | Dark | Gold on black (default) | `E3A94F` | `000000` | 10.1 |
+  | | Gold on maroon | `E3A94F` | `3A1117` | 7.9 |
+  | | White on maroon | `F2EEE4` | `3A1117` | 14.2 |
+  | | White on indigo | `F2EEE4` | `101B3A` | 14.6 |
+  | | Turquoise on indigo | `5FC9BC` | `101B3A` | 8.5 |
+  | | Green on forest | `9CCB98` | `0F2A1E` | 8.3 |
+  | | Red on ink | `EC8468` | `111311` | 7.2 |
+  | | Gold on umber | `E3A94F` | `2A1A0E` | 8.0 |
+  | Light | Maroon on paper | `6B1A24` | `F3EBDD` | 9.9 |
+  | | Red on paper | `8E2418` | `F3EBDD` | 7.3 |
+  | | Indigo on white | `1E2C5E` | `FAF8F2` | 12.5 |
+  | | Ink on saffron | `1A1410` | `E8A33D` | 8.5 |
+  | Five elements | Wood: white on green | `F2EEE4` | `2E6B3A` | 5.5 |
+  | | Fire: white on red | `F2EEE4` | `A3271F` | 6.3 |
+  | | Earth: maroon on yellow | `5A1018` | `E7B93C` | 7.5 |
+  | | Iron: blue on white | `1F3A7A` | `F4F1EA` | 9.6 |
+  | | Water: white on blue | `F2EEE4` | `1F4E9A` | 6.9 |
+
+  The elements in their generating order, as the Tibetan page gives them, named by the element alone on the swatch
+  row ("Wood", …) and in full for TalkBack ("Wood: white on green"). The
+  dark pairs keep M2's colours, so nothing set before looks different.
+- **Choosing:** a `FlowRow` per group under its small title, each swatch
+  48 dp, a circle of the ground with ཨོཾ (the bundled Noto Serif Tibetan)
+  in the script's colour, the chosen one ringed in saffron as now; a
+  radio role and the pair's name as its description.
+- **Carried over:** one key `wheel_colours` replaces `wheel_script` and
+  `wheel_ground`. On first read, a stored script and ground become the
+  pair with both colours if there is one, else the first dark pair on the
+  same ground (every M2 ground has one), else gold on black; the old keys are
+  then removed. `isWheelKey` still covers the new key, so the wallpaper
+  redraws at once.
+- **The painter:** unchanged in its drawing: the drum's fading edges
+  already blend into `look.ground` and so work on a light ground.
+  `WheelLook` keeps its two colours.
+- **The wallpaper on a light ground:** `WheelWallpaper.Engine` overrides
+  `onComputeColors` to give Android the pair's ground as primary colour,
+  with `HINT_SUPPORTS_DARK_TEXT` and `HINT_SUPPORTS_DARK_THEME` set from
+  its luminance, and calls `notifyColorsChanged` when the pair changes,
+  so the launcher's labels and the status bar's icons turn dark on paper,
+  white or saffron and stay light on the rest.
+- **Texts:** "Colours" in place of "Script" and "Ground"; the seventeen
+  pair names and the five element names; the old `wheel_color_*` strings
+  that no pair uses go. Russian by `docs/translation-style.md`, checked
+  with `tools/ru_check.py`; element names as on the Tibetan page.
+- **Tests (`WheelTest`):** every listed pair at 4.5:1 (replacing every
+  script on every ground); every one of M2's 36 script-and-ground
+  combinations carried over to a listed pair, the eight exact ones to
+  themselves; the dark-text hint set for the light grounds and the
+  elements' white and yellow grounds, and only for those.
+- **Checked on the emulator** (EN and RU): every group chosen on the
+  screen, drum and ring; a light pair and an element pair as wallpaper,
+  the launcher's labels dark on them and light on a dark pair; the change
+  reaching the wallpaper at once; only the wheel on a light ground; font
+  scale 2.0 and landscape; an emulator with M2's prefs set to a
+  combination no pair holds (gold on forest) opening on green on forest.
+- **Docs:** SPEC §10.12 *Colours* rewritten; README's prayer-wheel lines
+  and the listing's (EN, RU) name the light and the elements' pairs;
+  store shot 10 kept unless the swatch rows show in it (then retaken in
+  both languages).
 
 ## UX
 
