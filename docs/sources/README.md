@@ -3522,6 +3522,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1608.md](questions/q1608.md) | question q1608 | RD416 Taikhang u-sign control: a tail to set against p. 269's «ལྷུངས» stack | open; cites wb.2:p269 |
 | [questions/q1609.md](questions/q1609.md) | question q1609 | RD181 mouse wheel's old-couple box: the words two models read that the eye does not find | open; cites — |
 | [questions/q1610.md](questions/q1610.md) | question q1610 | RD181 I1LT0800 img. 383, the closing rule: «ཆུ» or «ཆུང» after «ཟློས» | open; cites — |
+| [questions/q1611.md](questions/q1611.md) | question q1611 | RD196 model almanac, 11th month, box 1: the top line and oval of day-letters.md | open; cites — |
 
 <!-- end pool index -->
 
