@@ -3514,6 +3514,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1600.md](questions/q1600.md) | question q1600 | RD436 Bhutan «ཁ་ནུབ། ལྷ་ཆེན།»: which mouse-wheel box? | open; cites — |
 | [questions/q1601.md](questions/q1601.md) | question q1601 | RD436 Taikhang img. 201: the wheel syllable after «ས་བདག» | open; cites — |
 | [questions/q1602.md](questions/q1602.md) | question q1602 | RD159 Gser thang reprint img. 320 (p. 314): the flagged stacks of lines 1, 4, 6, 9 | open; cites wb.2:p314 |
+| [questions/q1603.md](questions/q1603.md) | question q1603 | RD428 «ལྔ་པ་འཕྲོད»: a fifth ingredient in the medical formulas, or the astrologers' fifth-section term? | open; cites — |
 
 <!-- end pool index -->
 
