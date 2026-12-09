@@ -1863,7 +1863,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 189 passages: 159 scan, 30 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 190 passages: 160 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3489,6 +3489,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1576.md](questions/q1576.md) | question q1576 | WB vol. 1 ch. 13, month head stacks question 2 (RD201, thirteenth pass) | open; cites wb.1:p163 |
 | [questions/q1577.md](questions/q1577.md) | question q1577 | The Sūtra Requested by a God, question 1 (RD420, second pass) | open; cites zgt.1:p486-487 |
 | [questions/q1578.md](questions/q1578.md) | question q1578 | The Sūtra Requested by a God, question 2 (RD420, second pass) | open; cites zgt.1:p486-487 |
+| [questions/q1579.md](questions/q1579.md) | question q1579 | WB vol. 1 ch. 13, p. 139 upper chart question 1 (RD195, fourteenth pass) | open; cites wb.1:p139 |
+| [questions/q1580.md](questions/q1580.md) | question q1580 | WB vol. 1 ch. 13, p. 139 upper chart question 2 (RD195, fourteenth pass) | open; cites wb.1:p139 |
 
 <!-- end pool index -->
 
