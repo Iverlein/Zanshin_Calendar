@@ -8605,19 +8605,19 @@ Read 2026-12-09 (RD432, second run), by one reader, the card through `schedule.p
 
 *Open*
 
-Question: on img. 446 (printed p. 436), is the mouse box's word before «ལྷོ» «ཁ» (face), as the machine cuts give, or «བེ» (the sixth run of RD181 and q1483's line), and can the syllable be read by eye at 6× on the box's second line? (q1582, narrowed: «ཁ» on every cut that reaches the line.)
+Still open as [q1582](questions/q1582.md), sharpened: on img. 446 (printed p. 436), is the mouse box's word before «ལྷོ» «ཁ» (face), as the machine cuts give, or «བེ» (the sixth run of RD181 and q1483's line), and can the syllable be read by eye at 6× on the box's second line? (q1582, narrowed: «ཁ» on every cut that reaches the line.)
 
-Question: on img. 443 (printed p. 433), is the horse wheel's line «ཁ་རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་། ཁ་ཤར།» as the one machine cut reads it, and do the head word «ལྷོ» and the face word «བྱང» stand in the horse's old-couple box (q1476)?
+Still open as [q1476](questions/q1476.md), sharpened: on img. 443 (printed p. 433), is the horse wheel's line «ཁ་རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་། ཁ་ཤར།» as the one machine cut reads it, and do the head word «ལྷོ» and the face word «བྱང» stand in the horse's old-couple box (q1476)?
 
-Question: on img. 445 (printed p. 435), does the pig wheel's old-couple box carry «རྩང་རྩང་མགོ་ཤར ཁ་ལྷོ» (Yigdzin-1 only) as its second line, and is «རྒན་རྒོན» its first (both cuts agree on «རྒན»)? The eye has not been put to this box.
+Question 1616 ([q1616](questions/q1616.md)): on img. 445 (printed p. 435), does the pig wheel's old-couple box carry «རྩང་རྩང་མགོ་ཤར ཁ་ལྷོ» (Yigdzin-1 only) as its second line, and is «རྒན་རྒོན» its first (both cuts agree on «རྒན»)? The eye has not been put to this box.
 
-Question: on img. 441 (printed p. 431), which box of the hare wheel holds «རྩང་རྩང་མགོ» (q1476), and what is the word after «མགོ»? One cut gives the head word and cuts off.
+Still open as [q1476](questions/q1476.md), sharpened: on img. 441 (printed p. 431), which box of the hare wheel holds «རྩང་རྩང་མགོ» (q1476), and what is the word after «མགོ»? One cut gives the head word and cuts off.
 
-Question: on img. 443 (printed p. 433), the sheep wheel's right-hand box (q1484): is the word after «མགོ» «བྱང» (north) or another? The eye reads a syllable that begins like «བྱ» at 3×; the next syllables were not read.
+Still open as [q1484](questions/q1484.md), sharpened: on img. 443 (printed p. 433), the sheep wheel's right-hand box (q1484): is the word after «མགོ» «བྱང» (north) or another? The eye reads a syllable that begins like «བྱ» at 3×; the next syllables were not read.
 
-Question: on img. 078 (KP), which panel holds the «××» and «++» marks of q1497 and the «བབ» of q1498? The left block of img. 078 gives no such mark at 2×; the cells of the three summer panels of q1494–q1496 were not identified.
+Still open as [q1497](questions/q1497.md) and [q1498](questions/q1498.md), sharpened: on img. 078 (KP), which panel holds the «××» and «++» marks of q1497 and the «བབ» of q1498? The left block of img. 078 gives no such mark at 2×; the cells of the three summer panels of q1494–q1496 were not identified.
 
-Question: are the eight outer cells of KP's square (img. 078, right block) numerals of the square's own count, and do the corner cells (q1583) read as digits of that count? The eye sees digit-like forms with rings at 6×, and no key was matched.
+Still open as [q1583](questions/q1583.md), sharpened: are the eight outer cells of KP's square (img. 078, right block) numerals of the square's own count, and do the corner cells (q1583) read as digits of that count? The eye sees digit-like forms with rings at 6×, and no key was matched.
 
 *Searched and not found*
 

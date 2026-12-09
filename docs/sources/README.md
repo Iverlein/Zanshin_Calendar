@@ -3527,6 +3527,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1613.md](questions/q1613.md) | question q1613 | RD420 the Ladder of Liberation (pp. 347–379): who wrote it, and its colophon's lineage | open; cites — |
 | [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | open; cites — |
 | [questions/q1615.md](questions/q1615.md) | question q1615 | RD199 Zhol img. 152, the dragon chart's top-left cell: earth lords by name, and the heading | open; cites — |
+| [questions/q1616.md](questions/q1616.md) | question q1616 | RD432 pig wheel's old-couple box, img. 445: the second line and the head word | open; cites — |
 
 <!-- end pool index -->
 
