@@ -2337,3 +2337,33 @@ Read by RD407 (2026-11-11): I2KG212509 img. 87–139 odd (whole images) and 88�
 ### Searched and not found (RD407)
 
 - Narthang catalogue vol. 225 (I2KG212509) img. 87–140, Yigdzin-1, 2026-11-11: no second entry «རྨི་ལམ་བརྟག་པ»; machine reading only, img. 93, 105, 111, 121 nearly empty and unread.
+
+
+## The source-comparison questions: the Gser thang reprint's «ལྷོ» at WB p. 207, the Narthang bird of the Amoghasiddhi line, and the questions left on the scan or the print (q715, q732, q894, q898, q928, q929, q930, q935, q952, q969, q972, q1076, q1259, q1278) (RD422)
+
+Read by RD422 (2026-12-09): the Gser thang reprint of the White Beryl vol. 2 (I3CN5028) img. 207, lines 3 and 13, by eye at 12x; the Narthang manuscript I2KG212330 img. 290, line 2's end, contrast-stretched at 4x; BDRC exact-phrase searches on the festivals' multiplier; no model run.
+
+- **q715, settled on the scan.** In the passage of the Iron Tiger year (entry 27, reprint p. 207, img. 207), line 13 of the image ends with a stack that the pool's text had as «ལྟོ» («ལྟོ་ཡི་ཕྱོགས་སུ་དུས་འཁྲུག་དང་། ལྷོ་ནུབ་བཀྲེས་འགྲངས་བུད་མེད་བདེ།»). Cut from line 13 and from line 3 (where the stack is «ལྷོ» in «ལྷོ་ཡི་ཕྱོགས་སུ་བཀྲེས་འགྲངས་འབྱུང་»), enlarged 12x, the two stacks have the same outline: the flat head with the right-hand flick of the vowel, the body of the «ལ» and the same tail. So the print has «ལྷོ» in both places, as both etexts have it (the Gser thang etext and the 1996 etext); the «ལྟོ» of the pool's text of line 13 is the transcriber's misreading and is to be corrected to «ལྷོ་ཡི་ཕྱོགས་སུ་དུས་འཁྲུག་དང་།», "in the south, unrest of the times". The difference between a subjoined «ཏ» and «ཧ» is not separable at this resolution; the verdict rests on the identity of the two stacks and the two etexts.
+- **q898, not settled.** Img. 290 (3000 x 889), line 2's end at x 2300-3000, y 320-430: after the contrast stretch the last syllables, ending against the right frame rule, are still overlaid by the verso's show-through; the second syllable of «བྱ་ཤ?་ཏེའུ» and anything after «ཏེ» cannot be told. Third look, unchanged.
+- **q732, q894, q928, q929, q930, q935, q952, q969, q972, q1076, q1278:** nothing new in this pass; the routes (another edition's print, a library holding, the Narthang/Peking/Gser bris ma glosses read on a clearer scan, the series' first volume's preface page, the Palri and Kazi pages, the manuscripts' cursive) are scan- or print-bound and not reachable from BDRC's open etexts.
+- **q1259:** six new exact phrases on BDRC (below) found nothing; the multiplier stays on the authors' word.
+
+### Open (RD422)
+
+- Question: On the Narthang Amoghasiddhi line (I2KG212330 img. 290, end of line 2), what is the lower sign of the second syllable of the bird's name and what follows «ཏེ»? (Third look, 2026-12-09, contrast-stretched 4x: show-through and the frame rule still hide it.)
+- Question: Do the other Pad dkar zhal lung editions (the Zhol block-print) carry the figures 2567, 1058, 178 of the chain where the reprint and the 1996 print have 2587, 1048, 278? (q732, unchanged.)
+- Question: Does a library hold the Serthang typeset Four Tantras (611 pages) complete, so that its pp. 31-32 can be read for «བརྗེད་ངས» and «མི་བཟང་བ»? (q894, unchanged.)
+- Question: Is there a legible print of Nīlakaṇṭha's Ācāramayūkha with Rāmanātha's Hindi commentary (Benares 1876) whose fourth watch reads «māsena phalada» and dawn «daśāhena»? (q928, unchanged.)
+- Question: Is the colophon of the first text of SKP (p. 50, lines 3-4) «ཤཱཀྱའི་དགེ་སློང་ཀུན་དགའ་རྒྱལ་མཚན་དཔལ་བཟང་པོ» and does the second text's opening line read «གསུམ་པ» or «གསུངས་པ»? (q929, scan-bound.)
+- Question: Is «ལེགས་པར་བཤད་པ་པདྨ་དཀར» at the end of SKP's second text a title or a signature, and do NLM9419 and MDP's copy close so? (q930, unchanged.)
+- Question: Did the Lama Gongdü read «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» or «རང་གཞན་ལ་ཉེ་བརྟགས»? (q935, unchanged.)
+- Question: Does the Dpe bsdur ma name the Co ne wherever it differs from the Derge base? (q952; the preface of the series' first volume is not in the etext.)
+- Question: Who is the writer of the second colophon of the W1NLM9044 copy («ཅེས་པ་འདི་སྔ་སུམ་པ་མཁན་པོས་བྲིས་པའོ»), and does its numeral stand for «སུམ» or «གསུམ»? (q969, scan-bound.)
+- Question: Do the square brackets at the end of the Siddhasāra's fevers chapter stand on the print as at pp. 72 and 89, and which order of chapters 4 and 5 is older? (q972, scan-bound.)
+- Question: Who wrote the interlinear glosses of the Narthang, Peking and Gser bris ma prints at the dream verses, and are they of the hand of the Mchog dga' discussion? (q1076, unchanged.)
+- Question: Which sūtra or Vinaya sentence gives the multiplier of the four great festivals, a hundred koṭi or a hundred million? (q1259, unchanged.)
+- Question: Whose are the numbered foot notes of the Larung print of the Phyogs bcu'i mun sel, among them note 1035? (q1278, unchanged.)
+
+### Searched and not found (RD422)
+
+- BDRC exact phrases, 2026-12-09, all 0 hits: «དུས་ཆེན་བཞི་པོའི་དགེ་བ་བྱེ་བ», «ཡོངས་སུ་མྱ་ངན་ལས་འདས་པ་ཆེན་པོའི་མདོ་དུས་ཆེན་བཞི», «དུས་ཆེན་བཞི་པོ་བྱེ་བ་བརྒྱ་འགྱུར», «དུས་ཆེན་བཞི་ལ་ས་ཡ་ཕྲག་བརྒྱ», «དུས་ཆེན་བཞི་ལ་བྱེ་བ་ཕྲག་བརྒྱ», «སིལ་བུའི་མདོ་ལས་དུས་ཆེན».
