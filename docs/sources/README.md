@@ -3320,6 +3320,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1459.md](questions/q1459.md) | question q1459 | Model almanac 2nd month: klu with zhebs against klu bzlog | open; cites wb.1:p159f |
 | [questions/q1460.md](questions/q1460.md) | question q1460 | Model almanac 2nd month box 4: the blotted mewa numeral | open; cites wb.1:p159f |
 | [questions/q1461.md](questions/q1461.md) | question q1461 | WB p. 71: the syllable before «ཆུང», «གླུ» or «གཞུང» | open; cites wb.2:p71 |
+| [questions/q1462.md](questions/q1462.md) | question q1462 | WB ch. 2 p. 16 line 23: «གྲྀ» and «གྷུ» in one fused stack? | open; cites wb.1:p16 |
+| [questions/q1463.md](questions/q1463.md) | question q1463 | WB ch. 2 pp. 16–17: the Zhol rows need a larger print | open; cites wb.1:p16 |
 
 <!-- end pool index -->
 
