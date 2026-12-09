@@ -1890,7 +1890,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 71 passages: 40 scan, 31 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 33 passages: 29 scan, 3 machine, 1 etext |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 34 passages: 30 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3515,6 +3515,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1601.md](questions/q1601.md) | question q1601 | RD436 Taikhang img. 201: the wheel syllable after «ས་བདག» | open; cites — |
 | [questions/q1602.md](questions/q1602.md) | question q1602 | RD159 Gser thang reprint img. 320 (p. 314): the flagged stacks of lines 1, 4, 6, 9 | open; cites wb.2:p314 |
 | [questions/q1603.md](questions/q1603.md) | question q1603 | RD428 «ལྔ་པ་འཕྲོད»: a fifth ingredient in the medical formulas, or the astrologers' fifth-section term? | open; cites — |
+| [questions/q1604.md](questions/q1604.md) | question q1604 | RD158 WB vol. 2 p. 366: the head of the first verse, «ཟིན» or «ཟོན» | open; cites wb.2:p366-368 |
+| [questions/q1605.md](questions/q1605.md) | question q1605 | RD158 WB vol. 2 p. 366: the stack «རྫིང» in the Three verse, second line | open; cites wb.2:p366-368 |
 
 <!-- end pool index -->
 
