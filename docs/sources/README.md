@@ -1842,7 +1842,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 177 passages: 155 scan, 22 machine RD427 (2026-12-09, the calculation-rule questions q192, q234, q289, q401, q444, q567, q570, q1361, q1365 worked by arithmetic on the pool's passages; the Zhol blocks' model-almanac folios 181 and 199 looked at for q1365). |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 177 passages: 155 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -2081,7 +2081,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0189.md](questions/q0189.md) | question q189 | «དཀར་གསུམ་དཀར་གཉིས་སོགས་སུ་བོར» (DZ f. 22a, img. 047, l. 1). | answered; cites wb.1:p381-384 |
 | [questions/q0190.md](questions/q0190.md) | question q190 | A reading for a half verdict of the year of age (DZ f. 22b). | narrowed; cites — |
 | [questions/q0191.md](questions/q0191.md) | question q191 | The speckled predictive pebble and WB's "white and black, two" (WB vol. 1, pp. 381–385; the *Good Vase*; the Drukpa *Mirror*). | answered; cites wb.1:p381-385, wb.1:p381-384 |
-| [questions/q0192.md](questions/q0192.md) | question q192 | The son's place in the year of age: a pair or speckled (WB vol. 1, p. 380; the notes, vol. 2, pp. 490, 495). | open; cites wb.1:p380, wb.2:p490, wb.2:p495 |
+| [questions/q0192.md](questions/q0192.md) | question q192 | The son's place in the year of age: a pair or speckled (WB vol. 1, p. 380; the notes, vol. 2, pp. 490, 495). | answered; cites wb.1:p380, wb.2:p490, wb.2:p495 |
 | [questions/q0193.md](questions/q0193.md) | question q193 | The best of the six bad stages laid half (Mipham's *Deathless Elixir*, p. 798; the *Good Vase*; Zhechen Gyaltsab). | answered; cites wb.1:p258 |
 | [questions/q0194.md](questions/q0194.md) | question q194 | The faint letters in the *Deathless Elixir* (I1KG8550 img. 809). | open; cites — |
 | [questions/q0195.md](questions/q0195.md) | question q195 | «བསྔོ་རུ་མ་བཏུབ» (WB vol. 1, pp. 419, 423–425). | answered; cites wb.1:p419, wb.2:p495 |
@@ -2948,7 +2948,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1056.md](questions/q1056.md) | question q1056 | What are the Sanskrit names behind the twelve yud tsam of the day on p. 438 (དཀར, བྱམས་ལྡན, མིག་དམར, དྲག་བུ, དབང་ཆེན, དག་པ, བྱི་བཞིན, ལེགས་མཛེས, འཁོར, འཁོར་བར་བྱེད་པ, དགེ་བ་སྦྱིན, ཟླ་བ་མཆོག་སྦྱིན་པ), and do they belong to a list of muhūrta names? | answered; cites mmk.1:p438a |
 | [questions/q1057.md](questions/q1057.md) | question q1057 | The Derge has the measure of time and the earthquakes by watch; the Sanskrit edition (as far as its OCR shows) has neither: does the Sanskrit of another print or of part 2 carry them, or is this a different recension? | answered; cites mmk.2:p179-181, mmk.2:p158-160 |
 | [questions/q1058.md](questions/q1058.md) | question q1058 | Does the «middle watch» (བར་མའི་ཐུན) of the earthquake omens and of the births mean the second watch, or the middle of the night; and is the fourth watch of the dream verse named anywhere in the tantra? | answered; cites mmk.1:p435-436 |
-| [questions/q1059.md](questions/q1059.md) | question q1059 | The Sngags rim chen mo says Mar me mdzad bzang po (Dīpaṃkarabhadra) says the Ender of Obstructors (བགེགས་མཐར་བྱེད) destroys the obstructors of a bad dream; his Guhyasamāja rite in 450 verses (Derge etext VE23703_1358, pp. 155-156) has «ལས་ཀུན་བྱེད་པ» and «ཐབས་སྦྱོར»; does Tsong kha pa read these as the Ender of Obstructors, or does he cite another work or another reading? | open; cites mmb:p155-156 |
+| [questions/q1059.md](questions/q1059.md) | question q1059 | The Sngags rim chen mo says Mar me mdzad bzang po (Dīpaṃkarabhadra) says the Ender of Obstructors (བགེགས་མཐར་བྱེད) destroys the obstructors of a bad dream; his Guhyasamāja rite in 450 verses (Derge etext VE23703_1358, pp. 155-156) has «ལས་ཀུན་བྱེད་པ» and «ཐབས་སྦྱོར»; does Tsong kha pa read these as the Ender of Obstructors, or does he cite another work or another reading? | narrowed; cites mmb:p155-156 |
 | [questions/q1060.md](questions/q1060.md) | question q1060 | Does the Sngags rim chen mo's copy of Dārikapa's verse really read «ལྟས་དག་མཐོང་ན་སྤངས་ནས་ནི» and «ནང་པར་ང་ལ་རབ་ཏུ་ཟློས», where both Tengyur prints read «ལངས་ནས་ནི» and (Derge) «ནང་པར་དེ་ལའང་»; which is the sense, «having given up (the work)» or «on rising»? | narrowed; cites trt:p418-419 |
 | [questions/q1061.md](questions/q1061.md) | question q1061 | On the scan of the Derge Kanjur's Common Tantra (I1KG9222, image 295), does the line read «ཤར་ཕྱོགས་སྔས་ལྟས» (the etext) or «སྔས་བལྟས» (the Sngags rim chen mo)? | narrowed; cites sct:p295-297 |
 | [questions/q1062.md](questions/q1062.md) | question q1062 | Is the Garland of the Sngags rim chen mo the Vajrāvalī of Abhayākaragupta, as the matching wording of the whirling-mantra rite and of «ཐེག་པ་ཆེན་པོ་ཉིད་རྒྱུད་ནས་མཆོག་ཏུ་ཆེར་འབྱུང་བ» suggests, and what does the Derge print of the Vajrāvalī read at the line the OCR gives as «ཨ་རི་ལ་ལྷུང་བ» (the Sngags rim chen mo: «རི་ལས་ལྷུང་བ», falling from a mountain)? | answered; cites vjv:p230-231, vjv:p230-231b |
@@ -3250,7 +3250,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1358.md](questions/q1358.md) | question q1358 | Are the 七夕 strips in five colours in a published Japanese source? | answered; cites — |
 | [questions/q1359.md](questions/q1359.md) | question q1359 | Is a basket, or snow, a published part of the 七草 picture? | answered; cites — |
 | [questions/q1360.md](questions/q1360.md) | question q1360 | Do the British Museum's three carp kites in Hiroshige's Surugadai print stand against Wikipedia's single black carp? | answered; cites — |
-| [questions/q1361.md](questions/q1361.md) | question q1361 | Does the model almanac's 11th month start on mewa 1 (p. 154 box 1)? | open; cites — |
+| [questions/q1361.md](questions/q1361.md) | question q1361 | Does the model almanac's 11th month start on mewa 1 (p. 154 box 1)? | answered; cites wb.1:p154e |
 | [questions/q1362.md](questions/q1362.md) | question q1362 | ཕུང་རྒྱབ་ཅན (vol. 2 p. 314) against ཕུང་སྐྱབས་ཅན (vol. 1 p. 258) | narrowed; cites — |
 | [questions/q1363.md](questions/q1363.md) | question q1363 | The middle cells of the strip charts' sides (WB ch. 13 pp. 142-147) | narrowed; cites — |
 | [questions/q1364.md](questions/q1364.md) | question q1364 | The light-clearer's corner in the strip charts against the verse's grave, neighbour and slayer | narrowed; cites — |
@@ -3293,7 +3293,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
 | [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | narrowed; cites wb.1:p156-166l, wb.1:p167-171l |
-| [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
+| [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | narrowed; cites mmk.2:p150 |
 | [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | answered; cites ktd:i181-184, ktd:i185-187 |
 | [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | narrowed; cites ktd:i36-37, ktd:i40 |
 | [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | answered; cites ktd:i210, ktd:i181-184 |
@@ -3339,7 +3339,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
 | [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
 | [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | narrowed; cites wb.2:p358-359 |
-| [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | open; cites wb.2:p358-359 |
+| [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | narrowed; cites wb.2:p358-359 |
 | [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | narrowed; cites wb.1:p16 |
 | [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | narrowed; cites wb.1:p16 |
 | [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
