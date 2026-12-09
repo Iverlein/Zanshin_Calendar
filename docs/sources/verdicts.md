@@ -8562,11 +8562,11 @@ Read 2026-12-09 (RD432), by one reader, the card through `schedule.py slot`, Yig
 
 *Open*
 
-Question: on img. 446 (printed p. 436), the mouse wheel's middle-left box: is the word before «ལྷོ» in its second line «ཁ» (face) or «བེ», as RD181's sixth and seventh runs disagree? The box's first line is «ས་རྒྱལ་བཅུ་གཅིག། རྒན་རྒོན།» by machine text; the two syllables before «ཤར» were not told apart at 5× in this run, which found the box's neighbour (one large syllable) instead.
+Question 1582 ([q1582](questions/q1582.md)): on img. 446 (printed p. 436), the mouse wheel's middle-left box: is the word before «ལྷོ» in its second line «ཁ» (face) or «བེ», as RD181's sixth and seventh runs disagree? The box's first line is «ས་རྒྱལ་བཅུ་གཅིག། རྒན་རྒོན།» by machine text; the two syllables before «ཤར» were not told apart at 5× in this run, which found the box's neighbour (one large syllable) instead.
 
-Question: on img. 078 (KP), which panel of the left block holds the corner cells with «××» and «++» named in q1497 and the second words «བབ» of q1498, and is it the tiger's panel: the machine text gives no such mark, so the cells must be cut from the panel itself at 4× or more, which this run did not reach.
+Question 1497 ([q1497](questions/q1497.md)): on img. 078 (KP), which panel of the left block holds the corner cells with «××» and «++» named in q1497 and the second words «བབ» of q1498, and is it the tiger's panel: the machine text gives no such mark, so the cells must be cut from the panel itself at 4× or more, which this run did not reach.
 
-Question: are the four corner cells of KP's square (img. 078, right-hand grid) numerals of the square's own count or words of a panel's corner, as their two-line shapes suggest at 4×, and does the square's count (RD181's eighth run) agree with them?
+Question 1583 ([q1583](questions/q1583.md)): are the four corner cells of KP's square (img. 078, right-hand grid) numerals of the square's own count or words of a panel's corner, as their two-line shapes suggest at 4×, and does the square's count (RD181's eighth run) agree with them?
 
 *Searched and not found*
 
