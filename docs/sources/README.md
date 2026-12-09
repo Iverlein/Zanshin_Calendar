@@ -3345,6 +3345,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | open; cites wb.1:p154r |
 | [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | open; cites wb.1:p147u |
 | [questions/q1482.md](questions/q1482.md) | question q1482 | Zhol rat chart: «བྱིས་པ» heading or name | open; cites wb.1:p147u |
+| [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | open; cites — |
+| [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | open; cites — |
+| [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | open; cites — |
 
 <!-- end pool index -->
 
