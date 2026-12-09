@@ -3415,6 +3415,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1514.md](questions/q1514.md) | question q1514 | WB vol. 2 p. 359's 25 flags: which are settled on the reprint, which need agy | open; cites wb.2:p358-359 |
 | [questions/q1515.md](questions/q1515.md) | question q1515 | Taikhang img. 201: the wheel line under the gin seal, kham or gin | open; cites wb.2:p119-122 |
 | [questions/q1516.md](questions/q1516.md) | question q1516 | WB vol. 1 p. 155, the 11th month's box 17: the letters after the class word and inside the oval | open; cites wb.1:p154-166m |
+| [questions/q1517.md](questions/q1517.md) | question q1517 | The manuscript's closing rule for the repetition: white, black and mixed, from which practice | open; cites wb.2:p103-104 |
+| [questions/q1518.md](questions/q1518.md) | question q1518 | I1KG11905 img. 446: the bull wheel's old-couple box head word after the line break | open; cites — |
+| [questions/q1519.md](questions/q1519.md) | question q1519 | I1KG11905 img. 446: does «ཁ་ནུབ། ལྷ་ཆེན།» belong to the mouse box or the one above | open; cites — |
+| [questions/q1520.md](questions/q1520.md) | question q1520 | I1KG11905 img. 446: the first syllables of the mouse wheel's old-couple box second line | open; cites — |
+| [questions/q1521.md](questions/q1521.md) | question q1521 | The manuscript's long and short series against WB's examinations of the dead | open; cites wb.2:p53 |
 
 <!-- end pool index -->
 
