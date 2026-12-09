@@ -8517,7 +8517,7 @@ WB's course for the old couple (p. 203, year-month-earth-lords.md §21, «དཔ
 - Question 1519 ([q1519](questions/q1519.md)): in the mouse wheel of img. 446, do «ཁ་ནུབ། ལྷ་ཆེན།» (face west; the great god) belong to the blue mouse road's box «བྱི་ལམ། སྔོ།», or to the box above it?
 - Question 1520 ([q1520](questions/q1520.md)): the first syllables of the mouse wheel's old-couple box's second line («ཅུང་རྩང་», img. 446, the box in the middle of the left wheel) were not told apart by eye at 3×, nor the model's «ཅུང» from «རྩང»: which syllables stand there?
 - Question 1521 ([q1521](questions/q1521.md)): the manuscript's long series (to 26) and short series (to 30) against WB's fifteen examinations of the dead (vol. 2, p. 53): are the thirty short cells WB's lunar dates of death, and is the long series a reckoner's list of another kind?
-- Question: do the cursive numerals of KP's own square (I4CZ65599 img. 78, the outer cells), which the reader does not read and the eye does not read at the scan's size, give the same thirty dates, cell by cell, as the Bhutan print's square (I1KG11905 img. 426)?
+- Question 1569 ([q1569](questions/q1569.md)): do the cursive numerals of KP's own square (I4CZ65599 img. 78, the outer cells), which the reader does not read and the eye does not read at the scan's size, give the same thirty dates, cell by cell, as the Bhutan print's square (I1KG11905 img. 426)?
 
 
 ### Searched and not found

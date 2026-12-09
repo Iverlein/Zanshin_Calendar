@@ -3474,6 +3474,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1566.md](questions/q1566.md) | question q1566 | WB vol. 2 ch. 33, pp. 358-369 doubt 1 (RD158, twenty-sixth pass) | open; cites wb.2:p358-359 |
 | [questions/q1567.md](questions/q1567.md) | question q1567 | WB vol. 2 ch. 33, pp. 358-369 doubt 2 (RD158, twenty-sixth pass) | open; cites wb.2:p358 |
 | [questions/q1568.md](questions/q1568.md) | question q1568 | WB vol. 2 ch. 33, pp. 358-369 doubt 3 (RD158, twenty-sixth pass) | open; cites wb.2:p369 |
+| [questions/q1569.md](questions/q1569.md) | question q1569 | KP square, cursive numerals of KP img. 78 against the Bhutan print (RD181, eighth run) | open; cites kp:i078 |
 
 <!-- end pool index -->
 
