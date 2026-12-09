@@ -1801,7 +1801,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 24 passages: 18 scan, 6 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 25 passages: 18 scan, 7 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 21 passages: 16 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3313,6 +3313,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
 | [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | open; cites wb.2:p360-361 |
 | [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | open; cites wb.2:p360-361 |
+| [questions/q1456.md](questions/q1456.md) | question q1456 | WB vol. 1 p. 10's second long figure: its first twenty of 29 digits | open; cites wb.1:p10-11 |
 
 <!-- end pool index -->
 
