@@ -3094,10 +3094,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1223.md](questions/q1223.md) | question q1223 | KP box 56: is the order Lady, Khrag sgor, Tsa mundi, Vishnu a difference from WB, and the spellings «ཁྲག་སྒོར»/«ཙ་མུནྡི» against WB's «ཁྲག་ཟོར»/«ཙཱ་མུཀྟྲི»? | answered; cites kp:box56 |
 | [questions/q1224.md](questions/q1224.md) | question q1224 | KP's last four boxes run fierce, control, pacify, life and wealth; WB runs life and wealth, control, destructive, pacifying: why? | open; cites kp:box61 |
 | [questions/q1225.md](questions/q1225.md) | question q1225 | KP month panels: which cell of a panel stands for which animal's corner? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
-| [questions/q1226.md](questions/q1226.md) | question q1226 | KP month panels: does each seat the six sky-line gods (WB lords 23–28) and the six black ones of the shadow by WB's month animal pairs? | open; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1226.md](questions/q1226.md) | question q1226 | KP month panels: does each seat the six sky-line gods (WB lords 23–28) and the six black ones of the shadow by WB's month animal pairs? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
 | [questions/q1227.md](questions/q1227.md) | question q1227 | KP month panels: what does «བབ» (bab) at the end of many cells mean? | answered; cites kp:i91-96b, wb.2:p224-225 |
-| [questions/q1228.md](questions/q1228.md) | question q1228 | KP month panels: where are Ga-pa in the snake, rat and ox panels and Grum-bu in the snake, sheep, dog, rat and ox panels? | open; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
-| [questions/q1229.md](questions/q1229.md) | question q1229 | KP month panels: does the sheep (summer 3) panel carry the ox's time of day facing south, as WB's Wang-khyi has it? | open; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1228.md](questions/q1228.md) | question q1228 | KP month panels: where are Ga-pa in the snake, rat and ox panels and Grum-bu in the snake, sheep, dog, rat and ox panels? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1229.md](questions/q1229.md) | question q1229 | KP month panels: does the sheep (summer 3) panel carry the ox's time of day facing south, as WB's Wang-khyi has it? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
 | [questions/q1230.md](questions/q1230.md) | question q1230 | KP month panels: what do the signs ++ and ×× after cells mean, and is the first wide cell (head sign) a lord of WB's list? | narrowed; cites kp:i91-96b |
 | [questions/q1231.md](questions/q1231.md) | question q1231 | KP box 13's last line: «གདོང་ཐུག» or «གདོང་མ་ཐུག» as in WB? | answered; cites kp:i29 |
 | [questions/q1232.md](questions/q1232.md) | question q1232 | KP box 12: is «སའི་འཕུང་བྱེད» the same lord as WB's «ས་ཕུང་ནག་པོ», and «ཉི་ནུབ» the same as WB's «ཉི་ནག»? | narrowed; cites kp:i27 |
@@ -3367,6 +3367,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1496.md](questions/q1496.md) | question q1496 | KP month panels: «བསྟན་མ། ཚེ་དབང་།» in the right column's third cell | open; cites kp:i93-98i |
 | [questions/q1497.md](questions/q1497.md) | question q1497 | KP corner cells: the marks «××» and «++» | open; cites kp:i93-98i |
 | [questions/q1498.md](questions/q1498.md) | question q1498 | KP corner cells: the second word «བབ» | open; cites kp:i93-98i |
+| [questions/q1499.md](questions/q1499.md) | question q1499 | Pad rgyal gling pa's «ཡར་མར་དུས»: the tenths or the monastic days | open; cites — |
+| [questions/q1500.md](questions/q1500.md) | question q1500 | Lam ming ba Ngag dbang phun tshogs and the one-sitting vow | open; cites — |
+| [questions/q1501.md](questions/q1501.md) | question q1501 | The «གདགས་པའི་མདོ» of Zhe chen rgyal tshab's one-day vow | open; cites — |
+| [questions/q1502.md](questions/q1502.md) | question q1502 | Si tu Paṇ chen's list of inspection days: its sūtra | open; cites — |
 
 <!-- end pool index -->
 

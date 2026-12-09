@@ -187,13 +187,13 @@ No witness found names the half of the month for «ཚེས་བརྒྱད�
 
 ### Open
 
-Question: In Pad rgyal gling pa's closing verse «ཡར་མར་དུས་དང་རྒྱུན་དུ་འབད་གྱུར་ན» of the Ornament of Vajrasattva's Intent, is «ཡར་མར་དུས» the tenths of the waxing and the waning, as in Zhe chen rgyal tshab's list of good times «ཉ་སྟོང་བརྒྱད་གསུམ་ཡར་མར་གྱི་ཚེས་བཅུ», or the monastic restoring days of the full and the new moon?
+Question 1499 ([q1499](../../questions/q1499.md)): In Pad rgyal gling pa's closing verse «ཡར་མར་དུས་དང་རྒྱུན་དུ་འབད་གྱུར་ན» of the Ornament of Vajrasattva's Intent, is «ཡར་མར་དུས» the tenths of the waxing and the waning, as in Zhe chen rgyal tshab's list of good times «ཉ་སྟོང་བརྒྱད་གསུམ་ཡར་མར་གྱི་ཚེས་བཅུ», or the monastic restoring days of the full and the new moon?
 
-Question: Who is Lam ming ba Ngag dbang phun tshogs, whose text on the restoring vow stands in the Gser thang fasting collection (etext pp. 298–306), and does his Thub bstan byi dor quotation reflect a Nyingma lay practice of taking the vow beforehand for all the nya stong brgyad gsum of a year?
+Question 1500 ([q1500](../../questions/q1500.md)): Who is Lam ming ba Ngag dbang phun tshogs, whose text on the restoring vow stands in the Gser thang fasting collection (etext pp. 298–306), and does his Thub bstan byi dor quotation reflect a Nyingma lay practice of taking the vow beforehand for all the nya stong brgyad gsum of a year?
 
-Question: Which sūtra is the «གདགས་པའི་མདོ» whose sentence on the one-day vow Zhe chen rgyal tshab quotes (the one-day vow once, rebirth as Indra), if it is not in the Tengyur's 'Jig rten gzhag pa?
+Question 1501 ([q1501](../../questions/q1501.md)): Which sūtra is the «གདགས་པའི་མདོ» whose sentence on the one-day vow Zhe chen rgyal tshab quotes (the one-day vow once, rebirth as Indra), if it is not in the Tengyur's 'Jig rten gzhag pa?
 
-Question: Do the Si tu Paṇ chen's Rest for the Fortunate (Skal ldan ngal gso) pages 224–285 of the collection's etext give the list of inspection days (the first, eighth, fourteenth and so on) from a named sūtra, and which, so that the fourteenth's place among them can be told from the authors' own days?
+Question 1502 ([q1502](../../questions/q1502.md)): Do the Si tu Paṇ chen's Rest for the Fortunate (Skal ldan ngal gso) pages 224–285 of the collection's etext give the list of inspection days (the first, eighth, fourteenth and so on) from a named sūtra, and which, so that the fourteenth's place among them can be told from the authors' own days?
 
 ### Searched and not found
 
