@@ -3362,6 +3362,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1491.md](questions/q1491.md) | question q1491 | 1996 rat chart: the bold right-hand caption | open; cites wb.1:p147u |
 | [questions/q1492.md](questions/q1492.md) | question q1492 | 1996 strip charts: the five-line list of names (ku ku, khri drug bya, grams 'dzin) | open; cites wb.1:p147u |
 | [questions/q1493.md](questions/q1493.md) | question q1493 | 1996 charts: stove god or garuda | open; cites wb.1:p147u |
+| [questions/q1494.md](questions/q1494.md) | question q1494 | KP summer panels: the belly-crawler's head «ལྷོ» for the horse and the sheep | open; cites kp:i93-98i |
+| [questions/q1495.md](questions/q1495.md) | question q1495 | KP sheep panel: the frame caption's Wang-khyi clause, another copy | open; cites kp:i93-98i |
+| [questions/q1496.md](questions/q1496.md) | question q1496 | KP month panels: «བསྟན་མ། ཚེ་དབང་།» in the right column's third cell | open; cites kp:i93-98i |
+| [questions/q1497.md](questions/q1497.md) | question q1497 | KP corner cells: the marks «××» and «++» | open; cites kp:i93-98i |
+| [questions/q1498.md](questions/q1498.md) | question q1498 | KP corner cells: the second word «བབ» | open; cites kp:i93-98i |
 
 <!-- end pool index -->
 
