@@ -3350,6 +3350,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | open; cites — |
 | [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | open; cites — |
 | [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | open; cites — |
+| [questions/q1486.md](questions/q1486.md) | question q1486 | Model almanac: what moves the zhing phung run by quarter | open; cites wb.1:p163j |
+| [questions/q1487.md](questions/q1487.md) | question q1487 | Model almanac: btsan with sunrise every third month | open; cites wb.1:p163j |
+| [questions/q1488.md](questions/q1488.md) | question q1488 | Model almanac: the framed letter ཀ | open; cites wb.1:p163j |
+| [questions/q1489.md](questions/q1489.md) | question q1489 | Model almanac 4th month box 25: sprel and BAG | open; cites wb.1:p163j |
+| [questions/q1490.md](questions/q1490.md) | question q1490 | Model almanac: the longest boxes' words | open; cites wb.1:p163j |
 
 <!-- end pool index -->
 
