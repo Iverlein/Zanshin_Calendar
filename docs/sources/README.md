@@ -3445,6 +3445,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1540.md](questions/q1540.md) | question q1540 | WB vol. 1 ch. 13, 1st head's sgang and link stacks | open; cites wb.1:p157w |
 | [questions/q1541.md](questions/q1541.md) | question q1541 | WB vol. 1 ch. 13, 1st head's fourth line, the ice on the lake | open; cites wb.1:p157w |
 | [questions/q1542.md](questions/q1542.md) | question q1542 | WB vol. 1 ch. 13, does the Zhol print read the two heads better | open; cites wb.1:p155v |
+| [questions/q1543.md](questions/q1543.md) | question q1543 | WB vol. 1 ch. 2, p. 16 line 21's middle letter (q1440) (RD418) | open; cites wb.1:p16 |
+| [questions/q1544.md](questions/q1544.md) | question q1544 | WB vol. 1 ch. 2, p. 17 line 16's letter under the ས (q1442) (RD418) | open; cites wb.1:p17 |
+| [questions/q1545.md](questions/q1545.md) | question q1545 | WB vol. 1 ch. 2, pp. 16 lines 23–28 rows (q1452) (RD418) | open; cites wb.1:p16 |
 
 <!-- end pool index -->
 
