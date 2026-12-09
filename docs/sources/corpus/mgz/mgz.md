@@ -382,27 +382,27 @@ So the word names an inauspicious point of the day table and of a life, the twen
 
 ### Open
 
-Question: Does a commentary on the restoring rite's verse (Pad rgyal gling pa's Ornament of Vajrasattva's intent) gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, the monastic full and new moon, or the upward and downward course of the light that the same cycle calls «ཡར་མར»? (q1587, cites vol. 28 pp. 111, 132, 232; the Dil mgo summary MW27888, not opened.)
+Still open as [q1587](../../questions/q1587.md), sharpened: Does a commentary on the restoring rite's verse (Pad rgyal gling pa's Ornament of Vajrasattva's intent) gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, the monastic full and new moon, or the upward and downward course of the light that the same cycle calls «ཡར་མར»? (q1587, cites vol. 28 pp. 111, 132, 232; the Dil mgo summary MW27888, not opened.)
 
-Question: In the 30-volume Gter chos OCR (MW4CZ42297, search only, offset 449023), which volume and which passage carry «yar mar dus kyi mchod pa'i skabs» beside the six periods of day and night, and does that passage name the tenths, the monastic days or another day for the offering?
+Still open as [q1587](../../questions/q1587.md), sharpened: In the 30-volume Gter chos OCR (MW4CZ42297, search only, offset 449023), which volume and which passage carry «yar mar dus kyi mchod pa'i skabs» beside the six periods of day and night, and does that passage name the tenths, the monastic days or another day for the offering?
 
-Question: Is «lam ming ba ngag dbang phun tshogs» of the Gser thang and Gser ljongs collections the same person as «lam rim pa ngag dbang phun tshogs» of the 1984 commentary on the «lta mgur» and of the autobiography (BDRC P5957, 1922–1997); and in which school is the Gser thang author? (q1588.)
+Still open as [q1588](../../questions/q1588.md), sharpened: Is «lam ming ba ngag dbang phun tshogs» of the Gser thang and Gser ljongs collections the same person as «lam rim pa ngag dbang phun tshogs» of the 1984 commentary on the «lta mgur» and of the autobiography (BDRC P5957, 1922–1997); and in which school is the Gser thang author? (q1588.)
 
-Question: Which Kangyur witness of the «'Jig rten gdags pa'i mdo» carries the sentence that the one-day vow kept once brings rebirth as Indra, since the Derge and the dpe bsdur ma prints of the Tengyur do not have it (q1589)? The Kangyur title itself has not been found.
+Still open as [q1589](../../questions/q1589.md), sharpened: Which Kangyur witness of the «'Jig rten gdags pa'i mdo» carries the sentence that the one-day vow kept once brings rebirth as Indra, since the Derge and the dpe bsdur ma prints of the Tengyur do not have it (q1589)? The Kangyur title itself has not been found.
 
-Question: Which Nirmāṇa-king instruction (sprul pa'i rgyal po'i zhal gdams) names the order of practice and the list of inspection days on the fourteenth (Gser thang p. 239, p. 237; Pad ma nyin byed p. 16, pp. 13–14), and is it one of the outlined Ma ni texts (MW1KG10871, MW3CN800, MW27939, MW4CZ46031) or a text not yet found? (q1590.)
+Still open as [q1590](../../questions/q1590.md), sharpened: Which Nirmāṇa-king instruction (sprul pa'i rgyal po'i zhal gdams) names the order of practice and the list of inspection days on the fourteenth (Gser thang p. 239, p. 237; Pad ma nyin byed p. 16, pp. 13–14), and is it one of the outlined Ma ni texts (MW1KG10871, MW3CN800, MW27939, MW4CZ46031) or a text not yet found? (q1590.)
 
-Question: Is the «Rest for the Fortunate» the work of Si tu Pad ma nyin byed dbang po (1774–1853), whose collected works carry it with a colophon that names «Si tu Padma», or of the other Si tu, to whom the Gser thang collection attributes it as «Si tu Paṇ chen»? (q1590.)
+Question 1606 ([q1606](../../questions/q1606.md)): Is the «Rest for the Fortunate» the work of Si tu Pad ma nyin byed dbang po (1774–1853), whose collected works carry it with a colophon that names «Si tu Padma», or of the other Si tu, to whom the Gser thang collection attributes it as «Si tu Paṇ chen»? (q1590.)
 
-Question: Does the Heruka rite (hmv:p588-589) name the Ender of Obstructors as the remedy of a bad dream, and is Tsong kha pa's line on Mar me mdzad bzang po (Sngags rim chen mo; Gsung 'bum) taken from it, since no other witness in a Guhyasamāja rite was found beside the later quoters Pad ma rdo rje and the Gangs ljongs compilation? (q1591.)
+Still open as [q1591](../../questions/q1591.md), sharpened: Does the Heruka rite (hmv:p588-589) name the Ender of Obstructors as the remedy of a bad dream, and is Tsong kha pa's line on Mar me mdzad bzang po (Sngags rim chen mo; Gsung 'bum) taken from it, since no other witness in a Guhyasamāja rite was found beside the later quoters Pad ma rdo rje and the Gangs ljongs compilation? (q1591.)
 
-Question: Which word do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa carry at «atyarthaṃ sevitā hy ete svapnā …», and does the Vaidya edition of 1964 read «śuddhārtha», «śuddhyārtha» or «śūnyārtha» at this verse, (the 84000 apparatus, as the pool records it, says Śāstrī reads «śuddhyārtha» and the editors emend to «śūnyārtha» on the Tibetan's authority; the 84000 page as served gave no apparatus). (q1592)
+Still open as [q1592](../../questions/q1592.md), sharpened: Which word do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa carry at «atyarthaṃ sevitā hy ete svapnā …», and does the Vaidya edition of 1964 read «śuddhārtha», «śuddhyārtha» or «śūnyārtha» at this verse, (the 84000 apparatus, as the pool records it, says Śāstrī reads «śuddhyārtha» and the editors emend to «śūnyārtha» on the Tibetan's authority; the 84000 page as served gave no apparatus). (q1592)
 
-Question: Do the 84000 editors' manuscripts for Toh 543 include the Trivandrum manuscript that Śāstrī's text rests on, and on which manuscripts does the 84000 Sanskrit for the chapter-15 verse rest? (q1592; the claim of five manuscripts comes from a search summary and is unverified.)
+Question 1607 ([q1607](../../questions/q1607.md)): Do the 84000 editors' manuscripts for Toh 543 include the Trivandrum manuscript that Śāstrī's text rests on, and on which manuscripts does the 84000 Sanskrit for the chapter-15 verse rest? (q1592; the claim of five manuscripts comes from a search summary and is unverified.)
 
-Question: Is the word of the White Beryl's day table «rtsa mig» (the eye-root, in the White Beryl's own text) or «rtsa gcig» (the one root, in the Phug lugs explanation) for the entry that names the great brub khung, and does the table's great brub khung of the twenty-first day mean the same thing as the hour of p. 359 (q1593)?
+Still open as [q1593](../../questions/q1593.md), sharpened: Is the word of the White Beryl's day table «rtsa mig» (the eye-root, in the White Beryl's own text) or «rtsa gcig» (the one root, in the Phug lugs explanation) for the entry that names the great brub khung, and does the table's great brub khung of the twenty-first day mean the same thing as the hour of p. 359 (q1593)?
 
-Question: Is the word on p. 359 of the White Beryl's volume 2 (after «གཞན་ཡང་དུས་ཚོད», the hour list) «བྲུབ་ཁུང» in the sense of the great brub khung of the twenty-first day and of the bride's twenty-first year (inauspicious), or a different word? The scan reading stays doubtful (wb.2:p358-359).
+Still open as [q1593](../../questions/q1593.md), sharpened: Is the word on p. 359 of the White Beryl's volume 2 (after «གཞན་ཡང་དུས་ཚོད», the hour list) «བྲུབ་ཁུང» in the sense of the great brub khung of the twenty-first day and of the bride's twenty-first year (inauspicious), or a different word? The scan reading stays doubtful (wb.2:p358-359).
 
 ### Searched and not found
 
