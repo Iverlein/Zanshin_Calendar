@@ -1815,7 +1815,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 158 passages: 136 scan, 22 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 163 passages: 141 scan, 22 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3343,6 +3343,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1478.md](questions/q1478.md) | question q1478 | The manuscript's long cells: the key beside the number | open; cites — |
 | [questions/q1479.md](questions/q1479.md) | question q1479 | 11th head: the stack after the cold, 16 or 36 (reprint img. 161) | open; cites wb.1:p154r |
 | [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | open; cites wb.1:p154r |
+| [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | open; cites wb.1:p147u |
+| [questions/q1482.md](questions/q1482.md) | question q1482 | Zhol rat chart: «བྱིས་པ» heading or name | open; cites wb.1:p147u |
 
 <!-- end pool index -->
 
