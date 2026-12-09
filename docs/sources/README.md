@@ -1598,8 +1598,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-zhol-ox-chart-layout.md](claims/wb1-ch13-zhol-ox-chart-layout.md) | claim, note | Ch. 13 Zhol ox chart: same layout and set word as the rat chart | cites wb.1:p147y, wb.1:p147z; feeds — |
 | [claims/wb1-ch13-zhol-strip-charts-legible.md](claims/wb1-ch13-zhol-strip-charts-legible.md) | claim, note | Ch. 13 strip charts: the Zhol print's hand is the legible one, syllables still unsettled | cites wb.1:p147z, wb.1:p136-147; feeds — |
 | [claims/wb1-ch2-mansion-list-dots.md](claims/wb1-ch2-mansion-list-dots.md) | claim, note | WB ch. 2 p. 19: the dots under the mansion-name syllables are printed marks | cites wb.1:p19; feeds — |
+| [claims/wb1-p17-dawn-is-the-hares-time-sunrise-the-dragons.md](claims/wb1-p17-dawn-is-the-hares-time-sunrise-the-dragons.md) | claim, definition | Dawn (nam langs) is the hare's time and sunrise the dragon's | cites wb.1:p17b, wb.1:p179; feeds q238 |
 | [claims/wb1-p205-rku-phrog-ra-head.md](claims/wb1-p205-rku-phrog-ra-head.md) | claim, note | WB p. 205: the stack in «རྐུ་འཕྲོག» has a ra head | cites wb.1:p205; feeds — |
 | [claims/wb1-p468-rdel-khra-whole-board.md](claims/wb1-p468-rdel-khra-whole-board.md) | claim, note | WB vol. 1, p. 468: «རྡེལ་ཁྲ» is the speckled board, whose rite is the 26th's speckled rite | cites wb.1:p468b, wb.1:p468-469; feeds block-31 |
+| [claims/wb2-ch31-klu-bzlog-dates-in-the-model-almanac.md](claims/wb2-ch31-klu-bzlog-dates-in-the-model-almanac.md) | claim, rule | The almanac's klu bzlog on dates no month head names are ch. 31's nāga turnings | cites wb.2:p234r; feeds q1445 |
+| [claims/wb2-p387-soil-colour-verse-reads-dkar-on-the-reprint.md](claims/wb2-p387-soil-colour-verse-reads-dkar-on-the-reprint.md) | claim, note | p. 387: the soil-colour verse reads «དཀར» on the reprint and the 1996 etext | cites wb.2:p387; feeds q1420 |
+| [claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md](claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md) | claim, note | p. 475's worked table: the cycle of elements does not fix which mark is white | cites wb.2:p475b; feeds q581 |
+| [claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md](claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md) | claim, table | Mipham's p. 513 counts for the twelfth examination: identifications and the pebbles set aside | cites wb.2:p513r; feeds q568 |
 | [claims/wb30-dream-fourth-riding-animal-horse.md](claims/wb30-dream-fourth-riding-animal-horse.md) | claim, list | Ch. 30's good dreams name four riding animals: lion, elephant, buffalo, horse | cites wb.2:p144r, wb.2:p144; feeds — |
 | [claims/wbt-p104-sgab-on-taikhang.md](claims/wbt-p104-sgab-on-taikhang.md) | claim, note | The run of deaths at p. 104 on the Taikhang: the same ga-stack, held with doubt | cites wb.2:p104-105, wbz:i778; feeds block-31 |
 | [claims/wbt-shi-sgab-places-by-machine.md](claims/wbt-shi-sgab-places-by-machine.md) | claim, note | The run of deaths' places on the Taikhang located, the stack not yet read by eye | cites wb.2:p104-105, wb.2:p105-106, wb.2:p107-108; feeds block-31 |
@@ -1864,7 +1869,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
 | [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 63 passages: 33 scan, 21 machine, 9 etext |
-| [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
+| [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 67 passages: 40 scan, 27 machine |
