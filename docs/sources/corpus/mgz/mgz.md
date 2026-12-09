@@ -205,6 +205,32 @@ A search of the same name turned up a commentary in the Tengyur that uses the ph
 
 The Kangyur title of the sūtra was not found. BDRC phrase searches, 2026-12-09 (bdrc_search.py, two runs): «ལྷ་ཡིས་ཞུས་པ་ལས» 0, «ལྷ་སྲས་ཞུས་པ» 0, «ལྷ་ཡི་བུས་ཞུས་པ» 0, «ལྷས་ཞུས་པའི་མདོ» 0, «ལྷས་ཞུས་པའི་མདོ་ལས» 0, «ལྷ་ཞུས་པའི་མདོ» 0 and «ལྷ་ཞུས་པ་ལས» 0. «ལྷས་ཞུས་པ་ལས» gave 5 hits, all quotations in fasting, liturgical and commentarial texts (MW3CN4918, MW1KG16611, MW1KG13001, MW23703_4100 and MW1PD95844_3329). The first run returned «Server error» for two phrases, and the second run gave 0 for the bare «ལྷས་ཞུས་པ», which should have matched those five; the zeros are not reliable and need a rerun. The 84000 catalogue (read.84000.co, reached in a headed browser) was not searched through: the search address first tried gave a 404, and the reading-room search was not reached before this pass ended.
 
+### The fasting rite's day list: the tenth, the twenty-fifth and the twenty-ninth (q1270, q1282; context for q1268), launch 12
+
+*Read: etext only, BDRC VEIE0OPI258FAEAA_I3CN4920 (MW3CN4918, the Gser thang fasting collection), etext pp. 347–366, 2026-12-09; not on a scan. The Ladder of Liberation («བསྙུང་གནས་ཀྱི་ཆོ་ག་ཐར་པའི་ཐེམ་སྐས», p. 347 on) is read at pp. 355–366 only; its pp. 366–379 are not read.*
+
+The Ladder opens at p. 347 with its title, «བསྙུང་གནས་ཀྱི་ཆོ་ག་ཐར་པའི་ཐེམ་སྐས་ཞེས་བྱ་བ་བཞུགས་སོ།» ("the rite of the fast called the Ladder of Liberation is set down"). Its benefits section (pp. 355–357) quotes the Samādhi-king sūtra («ཏིང་འཛིན་རྒྱལ་པོའི་མདོ་ལས», p. 355) on one day of the eight-branch vow; a passage headed «ཁང་བུ་བརྩེགས་པའི་མདོ་ལས» (the Khang bu brtsegs pa sūtra, p. 356, not identified); and the verse «ལྷས་ཞུས་པ་ལས» (p. 356) with the eighth and the fifteenth, in the wording quoted above from the collection's own proof of the restoring vow. The same Sūtra Requested by a God is cited again on p. 361 beside a text named «རྟོགས་བརྗོད» (not identified) for the benefits of the one-day vow.
+
+The day list follows at pp. 363–366. The passage read names no source for the list, and no header between p. 357 and p. 363 names one. Three entries matter here. On the tenth, at p. 364:
+
+> ཚེས་བཅུ་ཨོ་རྒྱན་རིན་པོ་ཆེའི་དུས་ཆེན་ལ་ཚོགས་བསྐང་བཤགས་བྱས་ན་དཔལ་རིར་སྐྱེ།
+
+"On the tenth, the great time of Orgyen Rinpoche (ཨོ་རྒྱན་རིན་པོ་ཆེ, o rgyan rin po che): whoever makes the tshogs and the fulfilment-and-confession (བསྐང་བཤགས, bskang bshags) is reborn on the Glorious Mountain."
+
+On the twenty-fifth, at p. 365:
+
+> ཉེར་ལྔ་མ་མཁའ་འགྲོའི་དུས་ཆེན་ཚོགས་མཆོད་སོགས་བསྒྲུབ་ན་མཁའ་སྤྱོད་དུ་སྐྱེ།
+
+"On the great time of the dākinīs of the twenty-fifth («ཉེར་ལྔ་མ་མཁའ་འགྲོ»), if the tshogs offering and the rest are accomplished, one is reborn as one who moves in the sky (མཁའ་སྤྱོད, mkha' spyod)."
+
+On the twenty-ninth, at p. 365:
+
+> ཉེར་དགུར་ཕྱོགས་སྐྱོང་བཅུ་མྱུལ་དུས་ཆོས་སྐྱོང་སྲུང་མའི་བསྐང་གསོལ་བྱས་ན་ཕྲིན་ལས་མྱུར། སྨན་བླའི་མཚན་སྔགས་ཀྱིས་བསྐལ་བ་སྟོང་གི་སྡིག་པ་བྱང་།
+
+"On the twenty-ninth, when the ten guardians of the directions go about, if the fulfilment (བསྐང་གསོལ, bskang gsol) of the Dharma-protecting guardians is made, activity quickly succeeds; by the name and mantra of the Medicine Buddha the evil of a thousand aeons is cleansed." The Si tu list of pp. 236–237 gives the same twenty-ninth in the same collection without the bskang gsol clause («ཉེར་དགུར་ཕྱོགས་སྐྱོང་བཅུ་ཉུལ་ཏེ། དེའི་ཉིན་སངས་རྒྱས་སྨན་བླའི་མཚན་བཟུང་བས་…»), and it has no tenth and no twenty-fifth.
+
+What this gives the questions. For q1270, the fasting collection does set the twenty-fifth as a day of a great time with an offering, in a lay fasting rite; the lineage's own four volumes (tsl vols. 27–30, read above) still name no twenty-fifth feast, so the answer to whether that lineage keeps the day stays as it was, and the twenty-fifth is now attested in another text of the collection. For q1282, the fulfilment of the protectors on the twenty-ninth is attested for the lay fast as a benefit of the day's practice, not as an obligation laid on laity; the question stays open for an observance text. For q1268 nothing changes: the tenth is here a day of tshogs and bskang bshags, a practice of its own, which does not settle the verse's line about the tenth.
+
 ### Open
 
 Question 1577 ([q1577](../../questions/q1577.md)): Which Kangyur sūtra is the Sūtra Requested by a God (ལྷས་ཞུས་པ, lhas zhus pa) that the fasting collection and Zhe chen rgyal tshab both cite? The BDRC phrase search finds only quotations, and the 84000 catalogue entry has not been looked up.
@@ -222,6 +248,17 @@ Question 1502 ([q1502](../../questions/q1502.md)): Do the Si tu Paṇ chen's Res
 Question 1560 ([q1560](../../questions/q1560.md)): Which text is Padma gling's Recitations (པད་གླིང་ཁ་ཐུན, pad gling kha thun), from which Mipham cites the count of the full moon, the new moon and the eighth, and does it give that count for the lay fast?
 Question 1561 ([q1561](../../questions/q1561.md)): Does the Sūtra Requested by a God (ལྷས་ཞུས་པའི་མདོ, lhas zhus pa'i mdo), which Zhe chen quotes beside the Avadāna for the verse with the fourteenth, stand in the Derge Lokaprajñapti, whose Śakra verse closes with a line of the same sense?
 
+Question: In the day list's twenty-fifth entry (p. 365), does «ཉེར་ལྔ་མ» name the twenty-fifth day, or the twenty-five dākinīs (the count of q1270's «ཉེར་ལྔ» in the lineage's volumes)? The entry's place between the twenty-fourth and the twenty-eighth suggests the day.
+
+Question: Which text does the Ladder's day list (pp. 363–366) quote? The Samādhi-king quotation opens at p. 355 and is followed by the Khang bu brtsegs pa passage and the Sūtra Requested by a God; the list itself is not headed by any title that was read.
+
+Question: Who wrote the Ladder of Liberation (pp. 347–379), and does its colophon, which lies after p. 366 and was not read, name a lineage such as the one of Rtsa gsum gling pa?
+
+Question: Is the twenty-ninth's bskang gsol of the Dharma-protecting guardians (p. 365) prescribed anywhere as an observance for the lay fast, or only stated as a benefit, as here?
+
+Question: Which sūtra is the «ཁང་བུ་བརྩེགས་པའི་མདོ» (p. 356), quoted for the one-day vow kept for a single day? No Kangyur title was found (see *Searched and not found*).
+
+
 ### Searched and not found
 
 - Derge Lokaprajñapti (VE23703_1455, etext searched, not read through): the phrase «བསྙེན་གནས་ལན་གཅིག» (one fast-day vow, once) 0 hits; «བརྒྱ་བྱིན་དུ་སྐྱེ» (reborn as Śakra) 0; «ཡར་མར» (waxing and waning) 0; «དཔལ་ལྡན་ལྷ་མོ» (Palden Lhamo) 0; «ཉེར་དྲུག» (twenty-sixth) 0; «ཉེར་བཞི» (twenty-fourth) 0.
@@ -233,6 +270,12 @@ Question 1561 ([q1561](../../questions/q1561.md)): Does the Sūtra Requested by 
 - BDRC exact phrases for the Sūtra Requested by a God, 2026-12-09 (bdrc_search.py, two runs; the zeros are not reliable, see the section above): «ལྷ་ཡིས་ཞུས་པ་ལས», «ལྷ་སྲས་ཞུས་པ», «ལྷ་ཡི་བུས་ཞུས་པ», «ལྷས་ཞུས་པའི་མདོ», «ལྷས་ཞུས་པའི་མདོ་ལས», «ལྷ་ཞུས་པའི་མདོ», «ལྷ་ཞུས་པ་ལས» and «ལྷས་ཞུས་པ», 0 hits each.
 - The Sde dge commentary on the Ched du brjod pa'i tshoms (MW23703_4100), its passage on the caravan verse: it attributes that verse to the Sūtra Requested by a God («གཞན་དག་ནི་ལྷས་ཞུས་པ་ལས་གསུངས་པའི་ཚིགས་སུ་བཅད་པ་ཡིན་ནོ»), not the fasting verse; no Kangyur title is given there.
 - 84000 (read.84000.co, headed browser, 2026-12-09): the address tried for a search of «Requested by a God» gave 404; the reading-room search was not reached, so the sūtra's catalogue entry is not looked up.
+
+- BDRC phrase «ཁང་བུ་བརྩེགས་པའི་མདོ» (bdrc_search.py, 2026-12-09): 0 hits.
+- BDRC phrase «ལྷས་ཞུས་པ» alone: a server error, not a count; «ལྷས་ཞུས་པའི་མདོ»: 0. «ལྷས་ཞུས་པ་ལས»: 5 hits, the five of the earlier pass plus the Dpe bsdur ma edition of the Ched du brjod pa'i tshoms commentary (VEIE0OPIA3E40644_I1PD95928), none giving a sūtra title. The line form «ཚེས་བརྒྱད་དག་དང་བཅོ་ལྔ་དང» gave 0 (a tokenization miss; the earlier line-break search had 9 hits).
+- 84000 (headed browser, 2026-12-09): the site search for «Requested by a God» returns blog posts only (read); the site search for «Devaputraparipṛcchā» was run but its results were not read; the Discourses category page rendered no sūtra titles containing god, deva, requested or fast. The old read.84000.co address redirects to the 84000.co front page; the reading-room search was not reached. The Sūtra Requested by a God and the Khang bu brtsegs pa sūtra are therefore not identified from a catalogue.
+- Etext of Mipham's vol. 27 (VEIE0OPI08B0BB3C_I1PD84586), searched whole: «ཚེས་བརྒྱད» 1 hit (the rule of mgz.27:p19-20, already read); «ཟླ་ཕྱེད» 5 hits, none a day rule. No other passage of the commentary names the eighth and fourteenth, so q1298's halves stay undecided.
+- Gser thang collection etext, searched whole: «ཉེར་དགུ» 3 hits: a monastic story on p. 122, the Si tu list of pp. 236–237, and the day list of p. 365 (above).
 
 ## RD433 (2026-12-09): the questions q1499–q1505, read in the etexts and the BDRC snippets
 
