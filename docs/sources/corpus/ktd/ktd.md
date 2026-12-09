@@ -161,12 +161,12 @@ Not a passage: the record of RD423's look-ups for q1346, q1377, q1380, q1381, q1
 
 *Open*
 
-- Question: In «ཟླ་བའི་ཤེར་ཕྱོགས་ཀྱི་ཉེར་དགུ» (KTD image 192, line 16, printed p. 182; the print is clear, «ཤེར» with the vowel) is «ཤེར་ཕྱོགས» a day-word, for «ཤར་ཕྱོགས» or «ནག་ཕྱོགས», the side of the month? Only the 29th and the miracle month are certain.
-- Question: What are «མགོ་ཉར» (KTD image 194, line 2) in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར», and «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» (image 195, line 11)? Neither is in any dictionary of the set.
-- Question: Does the print's «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ» (image 199) mean the 5th (waxing) or the 20th (waning) of the Nag pa month, and what is the «ཉ་བ»?
-- Question: Is the fifteenth of the first month in image 205 (7 March 1985, Chötrul Düchen) the festival, or a particular rite, that Dudjom Rinpoche meant?
-- Question: Which Tibetan count does KTD use for «བོད་ཟླ་དྲུག་པ» on image 36 (the Nyingma count, monkey month = 6, is the one that makes it agree with image 40), and why does KTD's 11th month of the passing differ from the Chanteloube list's 10th (10/18)?
-- Question: Is any day of the year kept for Tilopa and Nāropa, for Rtsa gsum gling pa's passing, for Ma gcig (the 21st of the Mindroling list) or for Phadampa Sangye's passing, in the Karma Kagyu, the lineage of Rtsa gsum gling pa, Mindroling and the Ding ri tradition? The searches below name none.
+- Question 1409 ([q1409](../../questions/q1409.md)): In «ཟླ་བའི་ཤེར་ཕྱོགས་ཀྱི་ཉེར་དགུ» (KTD image 192, line 16, printed p. 182; the print is clear, «ཤེར» with the vowel) is «ཤེར་ཕྱོགས» a day-word, for «ཤར་ཕྱོགས» or «ནག་ཕྱོགས», the side of the month? Only the 29th and the miracle month are certain.
+- Question 1413 ([q1413](../../questions/q1413.md)): What are «མགོ་ཉར» (KTD image 194, line 2) in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར», and «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» (image 195, line 11)? Neither is in any dictionary of the set.
+- Question 1412 ([q1412](../../questions/q1412.md)): Does the print's «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ» (image 199) mean the 5th (waxing) or the 20th (waning) of the Nag pa month, and what is the «ཉ་བ»?
+- Question 1408 ([q1408](../../questions/q1408.md)): Is the fifteenth of the first month in image 205 (7 March 1985, Chötrul Düchen) the festival, or a particular rite, that Dudjom Rinpoche meant?
+- Question 1406 ([q1406](../../questions/q1406.md)): Which Tibetan count does KTD use for «བོད་ཟླ་དྲུག་པ» on image 36 (the Nyingma count, monkey month = 6, is the one that makes it agree with image 40), and why does KTD's 11th month of the passing differ from the Chanteloube list's 10th (10/18)?
+- Question 1377 ([q1377](../../questions/q1377.md)): Is any day of the year kept for Tilopa and Nāropa, for Rtsa gsum gling pa's passing, for Ma gcig (the 21st of the Mindroling list) or for Phadampa Sangye's passing, in the Karma Kagyu, the lineage of Rtsa gsum gling pa, Mindroling and the Ding ri tradition? The searches below name none.
 
 *Searched and not found* (2026-12-09)
 

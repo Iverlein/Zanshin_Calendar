@@ -1848,7 +1848,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 63 passages: 33 scan, 21 machine, 9 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
-| [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 59 scan, 2 machine, 7 etext |
+| [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 67 passages: 40 scan, 27 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 32 passages: 29 scan, 2 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
@@ -3276,13 +3276,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
 | [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | narrowed; cites wb.1:p156-166l, wb.1:p167-171l |
 | [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
-| [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | open; cites ktd:i181-184, ktd:i185-187 |
+| [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | answered; cites ktd:i181-184, ktd:i185-187 |
 | [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | open; cites ktd:i36-37, ktd:i40 |
-| [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | open; cites ktd:i210 |
+| [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | answered; cites ktd:i210, ktd:i181-184 |
 | [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | open; cites ktd:i205-206 |
 | [questions/q1409.md](questions/q1409.md) | question q1409 | KTD i192: «ཤེར་ཕྱོགས» in the dating of the work made at 35 | open; cites ktd:i192 |
-| [questions/q1410.md](questions/q1410.md) | question q1410 | KTD i201: which Phugpa month is the «ས་ཟླ» (earth month) of age 68? | open; cites ktd:i201-202 |
-| [questions/q1411.md](questions/q1411.md) | question q1411 | KTD i202: is «གྲོ་བཞིན་ཟླ་བ» of age 69 the Phugpa 7th month or the next? | open; cites ktd:i201-202 |
+| [questions/q1410.md](questions/q1410.md) | question q1410 | KTD i201: which Phugpa month is the «ས་ཟླ» (earth month) of age 68? | answered; cites ktd:i201-202, ktd:i181-184 |
+| [questions/q1411.md](questions/q1411.md) | question q1411 | KTD i202: is «གྲོ་བཞིན་ཟླ་བ» of age 69 the Phugpa 7th month or the next? | answered; cites ktd:i201-202, ktd:i181-184 |
 | [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | open; cites ktd:i199 |
 | [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
 | [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | open; cites ktd:i195 |
@@ -3320,12 +3320,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | open; cites wb.1:p158-165k |
 | [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
 | [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
-| [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | open; cites wb.2:p358-359 |
+| [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | narrowed; cites wb.2:p358-359 |
 | [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | open; cites wb.2:p358-359 |
 | [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | narrowed; cites wb.1:p16 |
 | [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | narrowed; cites wb.1:p16 |
 | [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
-| [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | open; cites wb.2:p360-361 |
+| [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | narrowed; cites wb.2:p360-361 |
 | [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | open; cites wb.2:p360-361 |
 | [questions/q1456.md](questions/q1456.md) | question q1456 | WB vol. 1 p. 10's second long figure: its first twenty of 29 digits | open; cites wb.1:p10-11 |
 | [questions/q1457.md](questions/q1457.md) | question q1457 | WB ch. 13 pp. 136–141: what the ring charts' cells stand for | open; cites wb.1:p136e |
