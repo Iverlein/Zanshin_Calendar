@@ -197,8 +197,9 @@ Question 1502 ([q1502](../../questions/q1502.md)): Do the Si tu Paṇ chen's Res
 
 ### Searched and not found
 
-- BDRC full-text phrases for the Kālacakra rule of the eighth and fourteenth, 2026-12-09: «ཚེས་བརྒྱད་བཅུ་བཞི་ལ་རྣལ་འབྱོར་མ», «ཡར་མར་གྱི་ཚེས་བརྒྱད་དང་བཅུ་བཞི» (1 hit, etext VEIE0OPI3DA1616D_I4PD2754 at offset 794, not opened), «ཉ་བཅུ་གཉིས་སུ་རྣལ་འབྱོར་མ» (1 hit: Mipham's own passage). No text states the half of the month.
-- The vajra restoring rite: «རྡོ་རྗེ་གསོ་སྦྱོང» 2 hits (the two prints of the same text, vol. 28 of the Gter chos and MW4CZ42297).
-- The twenty-fifth in Rtsa gsum gling pa's lineage: the four typeset volumes read whole for «ཉེར་ལྔ», see above; nothing.
-- The Lokaprajñapti and the one-day vow's sentence: not in the Derge text, see above.
-- «ཁྱིམ་པ» rules for the fulfilment offering of the twenty-ninth, and a rite text that fixes the fourth month and pairs of days of the fasting practice: not found in the Gser thang collection either; its fasting rite (the Ladder of Liberation, etext p. 347) was not read through.
+- Derge Lokaprajñapti (VE23703_1455, etext searched, not read through): the phrase «བསྙེན་གནས་ལན་གཅིག» (one fast-day vow, once) 0 hits; «བརྒྱ་བྱིན་དུ་སྐྱེ» (reborn as Śakra) 0; «ཡར་མར» (waxing and waning) 0; «དཔལ་ལྡན་ལྷ་མོ» (Palden Lhamo) 0; «ཉེར་དྲུག» (twenty-sixth) 0; «ཉེར་བཞི» (twenty-fourth) 0.
+- Rtsa gsum gling pa's treasures, vols. 27, 28 and 30 (IE0OPI46409446, etext, the twenty-fifth «ཉེར་ལྔ» as a feast day): 2, 13 and 16 occurrences by volume, all of them the twenty-five disciples, the hosts, chapter numbers or narrative dates (one a visit on the twenty-fifth of the second Hor month); no feast on the twenty-fifth in the lineage text read. Vol. 29 not fetched.
+- Zhe chen's collected works, vols. 1 and 13 (etext): «ཟླ་བ་བཞི་པའི་སྨྱུང་གནས» (fasting of the fourth month) and «སྨྱུང་གནས་ཟླ་བ་བཞི་པ་ཚེས་» (fasting on the fourth month's days) not found; vol. 1 uses the fourth month only in a narrative date of a life.
+- Karma chags med's manual, «དཔལ་ལྡན་ལྷ་མོ» (Palden Lhamo, five occurrences in the etext): only the one in the run of days (lines 7105–7123) gives her a day.
+- Mipham's vol. 27, «ཚེས་བརྒྱད་དང་བཅུ་བཞི» (the 8th and 14th) and «ཟླ་ཕྱེད» (half-month): one rule on the 8th and 14th (lines 548–559); the other «ཟླ་ཕྱེད» (lines 1718, 1719, 2586) is a shape, the half-moon form of a water circle or of a black mark, not a fast day.
+- Padma gling's Recitations (པད་གླིང་ཁ་ཐུན): not in the pool; not searched for on BDRC in this pass (named only by Mipham, mgz.33:p180).

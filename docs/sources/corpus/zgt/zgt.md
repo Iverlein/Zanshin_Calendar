@@ -7,6 +7,27 @@ Sigla, numbering and quoting rules are in [README.md](../../README.md);
 the shape of this file, [STRUCTURE.md](../../STRUCTURE.md). Passages in the
 text's order, each under its id, with its `*Read:*` line.
 
+## <a id="zgt-1-p21-22"></a>zgt.1:p21-22 Zhe chen's Restoring of the Three Vows: the good times, the three nya or the tenths of the waxing and the waning
+
+*Read: etext, 2026-12-09.*
+
+> [p63]
+> ༄༅། །ཚོགས་གསོག་ཡན་ལག་བདུན་པ་དང་འབྲེལ་བར་སྡོམ་གསུམ་
+> གསོ་སྦྱོང་ལེན་པའི་ཚུལ་ཀུན་མཁྱེན་ཞལ་ལུང་དག་བྱེད་
+> བདུད་རྩིའི་སྨན་ཆར་ཞེས་བྱ་བ་
+> ཨོཾ་སྭསྟི། གང་མཚན་ཐོས་དང་དྲན་པས་ཀྱང་། །ཉེས་ལྟུང་དྲི་མ་འཁྲིད་མཛད་པའི། །བླ་མ་རྡོ་རྗེ་སེམས་
+> དཔའ་ལ། །བཏུད་ནས་སྡོམ་གསུམ་གསོ་སྦྱོང་བྲི། །འདིར་བདག་རྐྱེན་དགེ་བའི་བཤེས་གཉེན་ལ་བརྟེན་ནས་
+> རང་རྒྱུད་སྡོམ་པ་གསུམ་ལྡན་དུ་སྒྲུབ་པའི་གང་ཟག་ལས་དང་པོ་པ་རྣམས་ལ་མེད་དུ་མི་རུང་བ་ནི། རང་རྒྱུད་ལ་
+> བཅས་འགལ་གྱི་ཉེས་པ་བྱུང་བ་རྣམས་ཕྱིར་བཅོས་ཤིང་བཤགས་པ་ཉིད་ཡིན་ལ། དེའི་ཚུལ་མདོ་རྒྱུད་ཀྱི་ཁུངས་
+> དང་འབྲེལ་བར་རིག་འཛིན་བརྒྱུད་པའི་ཕྱག་བཞེས་ལས་ཇི་ལྟར་འབྱུང་བ་བཞིན་མདོར་བསྡུས་སུ་འགོད་པ་ལ་
+> གསུམ༑ སྦྱོར་བ། དངོས་གཞི། རྗེས་སོ། །དང་པོ་ནི་དུས་ཆེན་བཞི་དང་ཉ་སྟོང་བརྒྱད་གསུམ་ཡར་མར་གྱི་
+
+Zhe chen rgyal tshab's Restoring of the Three Vows, called the Medicine Nectar Rain that makes the Omniscient One's words of teaching heard (ཀུན་མཁྱེན་ཞལ་ལུང, kun mkhyen zhal lung), vol. 1, etext [p63] (the volume's image 63; by the volume's offset the printed page is 21, not checked on the scan). The text opens with the verse of homage to the teacher who guides out of faults, and then sets out the restoring in three parts: preparation, the main rite and the closing.
+
+"The first part: is it a good time such as the four great occasions and the three nya of the full moon, the new moon and the eighth, or the tenths of the waxing and the waning (ཡར་མར་གྱི་ཚེས་བཅུ, yar mar gyi tshes bcu)? If it can be managed, it is important to do it at the times continually. First, clean the place of practice; then, in the afternoon, set out before the shrine the best offerings one has, clean and pure, for the three jewels and the three roots."
+
+Summary in our words: the first part of Zhe chen's restoring names as its good times the four great occasions, the three nya counted as the full moon, the new moon and the eighth, and the tenths of the waxing and the waning, and says to do it at such a time if one can, and continually if one can manage it. The text gives the tenths of the waxing and the waning as a kind of time of good quality beside the great occasions; it does not say they are the only days. The same passage is not a rule for laity.
+
 ## <a id="zgt-12-p270"></a>zgt.12:p270 The recitation retreat: a feast offering each day if it can be managed, else at the start and the end and without fail on the tenth and the twenty-fifth
 
 *Read: scan, 2026-11-16.*
