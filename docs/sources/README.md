@@ -3431,6 +3431,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1528.md](questions/q1528.md) | question q1528 | RD195 rat chart cells, p. 147 (doubt) | open; cites wb.1:p147s |
 | [questions/q1529.md](questions/q1529.md) | question q1529 | RD195 ox chart cells, p. 147 (doubt) | open; cites wb.1:p147s |
 | [questions/q1530.md](questions/q1530.md) | question q1530 | RD202 the 11th head's third-line stack, p. 154 (doubt) | open; cites wb.1:p154-166m |
+| [questions/q1531.md](questions/q1531.md) | question q1531 | WB vol. 1 ch. 13, the 4th head's line 3 (p. 162, img. 169): «ཙི་ཙི» or «རྩི་ཙི» | open; cites wb.1:p162w |
+| [questions/q1532.md](questions/q1532.md) | question q1532 | WB vol. 1 ch. 13, the 4th and 12th heads' weekday braces: the same set of figures? | open; cites wb.1:p155w |
+| [questions/q1533.md](questions/q1533.md) | question q1533 | WB vol. 1 ch. 13, the 4th head's day and night stacks, upper tiers (p. 162, img. 169) | open; cites wb.1:p162w |
+| [questions/q1534.md](questions/q1534.md) | question q1534 | WB vol. 1 ch. 13, the 6th head's sun-arrival line (p. 165, img. 172): the letter in the gap | open; cites wb.1:p154-166m |
 
 <!-- end pool index -->
 
