@@ -3426,6 +3426,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1525.md](questions/q1525.md) | question q1525 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 4 (RD199) | open; cites wb.1:p136u |
 | [questions/q1526.md](questions/q1526.md) | question q1526 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 5 (RD199) | open; cites wb.1:p136l |
 | [questions/q1527.md](questions/q1527.md) | question q1527 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 6 (RD199) | open; cites wb.1:p136l |
+| [questions/q1528.md](questions/q1528.md) | question q1528 | RD195 rat chart cells, p. 147 (doubt) | open; cites wb.1:p147s |
+| [questions/q1529.md](questions/q1529.md) | question q1529 | RD195 ox chart cells, p. 147 (doubt) | open; cites wb.1:p147s |
+| [questions/q1530.md](questions/q1530.md) | question q1530 | RD202 the 11th head's third-line stack, p. 154 (doubt) | open; cites wb.1:p154-166m |
 
 <!-- end pool index -->
 
