@@ -246,3 +246,8 @@ website/.hugo_build.lock
 
 # Machine transcriptions of the White Beryl, kept locally (docs/sources/wb/README.md)
 docs/sources/wb/
+
+# The IDE's Java/Kotlin language server writes its build output here; Gradle does not use it
+/core/bin/
+/cli/bin/
+/app/bin/
