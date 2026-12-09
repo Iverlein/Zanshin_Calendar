@@ -2035,7 +2035,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0173.md](questions/q0173.md) | question q173 | «ཁ་སྦྲང» and «ངོ་ཐེག» (WB vol. 1, ch. 24, p. 381, img. 391, l. 2–4). | answered; cites — |
 | [questions/q0174.md](questions/q0174.md) | question q174 | «ཁ་སྨྲང» (WB vol. 2, ch. 29, p. 50, img. 58, l. 28). | answered; cites wb.2:p114 |
 | [questions/q0175.md](questions/q0175.md) | question q175 | «སྐབ» or «སྒབ» (WB vol. 1, ch. 22, p. 331). | answered; cites — |
-| [questions/q0176.md](questions/q0176.md) | question q176 | «ཏ» in «དར་གུད་ཏ་ལ་བསྐྱོན» (p. 334). | open; cites — |
+| [questions/q0176.md](questions/q0176.md) | question q176 | «ཏ» in «དར་གུད་ཏ་ལ་བསྐྱོན» (p. 334). | answered; cites — |
 | [questions/q0177.md](questions/q0177.md) | question q177 | «བེ་ལུག» (p. 334). | narrowed; cites — |
 | [questions/q0178.md](questions/q0178.md) | question q178 | «རག་མི་ལ» (p. 338). | answered; cites — |
 | [questions/q0179.md](questions/q0179.md) | question q179 | «ཟླ་བའི་སྒང» or «སྣང» (p. 339; the notes, vol. 2, p. 484). | answered; cites wb.2:p484 |
@@ -2095,7 +2095,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0233.md](questions/q0233.md) | question q233 | The turtle's left side and left leg on p. 358 (WB vol. 1, p. 358). | answered; cites wb.1:p358, wbz:i468 |
 | [questions/q0234.md](questions/q0234.md) | question q234 | The luck's mewa: the birth mewa or the life force's (WB vol. 1, p. 255; the *Moonbeams*). | open; cites wb.1:p255 |
 | [questions/q0235.md](questions/q0235.md) | question q235 | «དགྲ་དུར» in point 10 (WB vol. 1, p. 360). | answered; cites wb.1:p360, wb.2:p98 |
-| [questions/q0236.md](questions/q0236.md) | question q236 | «ཕ་ཡི་དྭ་ཟླས་མ་འཆི» (the notes, vol. 2, p. 488). | open; cites wb.2:p488 |
+| [questions/q0236.md](questions/q0236.md) | question q236 | «ཕ་ཡི་དྭ་ཟླས་མ་འཆི» (the notes, vol. 2, p. 488). | answered; cites wb.2:p488 |
 | [questions/q0237.md](questions/q0237.md) | question q237 | A child born on Revatī (WB vol. 1, p. 348). | narrowed; cites wb.1:p348 |
 | [questions/q0238.md](questions/q0238.md) | question q238 | The moment's dawn (WB vol. 2, ch. 30; the notes, p. 535). | open; cites — |
 | [questions/q0239.md](questions/q0239.md) | question q239 | The moment's direction within the day (the notes, p. 535; the *Moonbeams*). | open; cites — |
