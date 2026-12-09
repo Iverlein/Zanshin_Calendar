@@ -1864,7 +1864,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 192 passages: 162 scan, 30 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 193 passages: 163 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3531,6 +3531,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1617.md](questions/q1617.md) | question q1617 | RD434 p. 359 at lines 13 and 19: «ཤིས» or «ཤེས» | open; cites — |
 | [questions/q1618.md](questions/q1618.md) | question q1618 | RD434 p. 358 line 1: «ཕོ» or «པོ» in «ཕོ་ཆས» | open; cites — |
 | [questions/q1619.md](questions/q1619.md) | question q1619 | RD434 p. 359 line 18: which Taikhang strip carries the hour line | open; cites — |
+| [questions/q1620.md](questions/q1620.md) | question q1620 | RD195 rat chart of p. 147: the top row's cells 3 and 4 and the bottom row's cell 3 | open; cites wb.1:p147r, wb.1:p147t |
 
 <!-- end pool index -->
 
