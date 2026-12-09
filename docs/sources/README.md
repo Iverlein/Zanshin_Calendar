@@ -1858,7 +1858,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 184 passages: 158 scan, 26 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 188 passages: 158 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3451,6 +3451,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1543.md](questions/q1543.md) | question q1543 | WB vol. 1 ch. 2, p. 16 line 21's middle letter (q1440) (RD418) | open; cites wb.1:p16 |
 | [questions/q1544.md](questions/q1544.md) | question q1544 | WB vol. 1 ch. 2, p. 17 line 16's letter under the ས (q1442) (RD418) | open; cites wb.1:p17 |
 | [questions/q1545.md](questions/q1545.md) | question q1545 | WB vol. 1 ch. 2, pp. 16 lines 23–28 rows (q1452) (RD418) | open; cites wb.1:p16 |
+| [questions/q1546.md](questions/q1546.md) | question q1546 | WB vol. 1 ch. 13, 10th head's dar brace, third figure 2 or 3 (RD202) | open; cites wb.1:p171m |
+| [questions/q1547.md](questions/q1547.md) | question q1547 | WB vol. 1 ch. 13, 8th head's stacks, 10 51 30 15 or 63 61 20 15 (RD202) | open; cites wb.1:p168m |
 
 <!-- end pool index -->
 
