@@ -8547,3 +8547,27 @@ WB's course for the old couple (p. 203, year-month-earth-lords.md §21, «དཔ
 - 2026-12-09, RD181 ninth run, MITRA over the twelve crops of img. 446's left wheel (I1KG11905, `run9/mitra-wheel`): the lines agree with the eye's readings of the mouse boxes except at the old couple's line (above); crops L01 and L22 loop on one line or one letter and are not used; the right (bull) wheel's old-couple box not run.
 - 2026-12-09, RD181 ninth run, MITRA over the eight outer cells of KP's square (I4CZ65599 img. 78, `run9/mitra-kp`): empty text, a chat-template preamble, or one to three syllables matching no cell; no numeral read, so KP's digits remain unread by both models and by eye.
 - 2026-12-09, RD181 ninth run, the lent leaves of KD vol. 3 (pp. 723–726, q552, q553): the loan not opened; the leaves are served at 1002 × 1440 px in every run, so no colour word of p. 726 or black pebble of p. 724 was read at a larger size.
+
+## The Bhutan wheels, KP's square and its month panels, the Lto-'phye labels: the second cut (RD432)
+
+Read 2026-12-09 (RD432), by one reader, the card through `schedule.py slot`, Yigdzin-1 only (MITRA not run), no agy turn, no archive.org loan (not this reading's; KD vol. 3 not opened). Pages: the Bhutan collection (I1KG11905) img. 446 (printed p. 436, 5216 × 1152 px) and img. 426 (printed p. 416, the reset square with its key), KP (I4CZ65599) img. 78 (2550 × 679 px). Yigdzin-1 over each whole page (img. 426, 446, 078) gave machine text only; those readings are not checked line by line and are marked as machine text where quoted. By eye: img. 446's left block cut into four crops at 2.5× and its bottom rows at 3×; img. 446's mouse box at 5×, which held one large syllable and not the two-line box the questions name; img. 078's square cut whole at 4× and its four corner cells at 6×, not yet read. Img. 441, 443 and 445, where the hare, horse, sheep and pig wheels are, were not in this reading's pages and were not looked at.
+
+**Where the two cuts stand.** The second cut that RD432 asks for was not reached for any wheel box or corner cell of this run. The boxes read by RD181 in its fifth to seventh runs (the mouse, bull and pig wheels' «རྩང་རྩང་» lines, the horse's «ལྷོ» box, the earth's mouse road in the bull wheel) stand as RD181 wrote them; this run adds no reading to them. What RD181 disagrees with itself on is the mouse box's word before «ལྷོ»: its sixth run gave «བེ» (the same line as the pig's and the bull's), its seventh gave «ཁ» (face, «ཁ་ལྷོ»), and the machine text of img. 446 gives «ཁ་ལྷོ». The question is open and no second cut settles it here.
+
+**The square of img. 426 and img. 078.** The square on img. 426 is the one RD181's eighth run read cell by cell with the print's key; this run's whole-page machine text of img. 426 gives its day-phrases, not its cells. The square of img. 078 (the right-hand grid of Tibetan numerals, east at the top) enlarged 4× shows two-line numerals in its outer cells, the clusters RD181 gave as not read digit by digit; the four corner cells cut at 6× were not read in this run. The corner words that questions q1497 and q1498 name («××», «++», «བབ») are not in that square: they stand in the month panels on img. 078's left block, and the machine text of img. 078 shows no «××» or «++» mark. Which panel of the left block holds the tiger's and the hare's corner cells was not identified in this run, so the summer panels (q1494, q1495, q1496) and the corners were not read.
+
+**The Lto-'phye labels of KD vol. 3 (q1211, q1213).** Not read here. q1213 needs the lent leaf 762 (p. 743), which is not this reading's loan and is not open; q1211 has no new search in this run.
+
+**The Bhutan square's and the wheels' readings that stay as RD181 has them.** The horse wheel's «རྩང་རྩང་མགོ་ལྷོ» and the pig wheel's «རྩང་རྩང་། མགོ་ཤར། བེ་ལྷོ།» are on img. 443 and img. 445 respectively, outside this reading's pages; they are not confirmed here.
+
+*Open*
+
+Question: on img. 446 (printed p. 436), the mouse wheel's middle-left box: is the word before «ལྷོ» in its second line «ཁ» (face) or «བེ», as RD181's sixth and seventh runs disagree? The box's first line is «ས་རྒྱལ་བཅུ་གཅིག། རྒན་རྒོན།» by machine text; the two syllables before «ཤར» were not told apart at 5× in this run, which found the box's neighbour (one large syllable) instead.
+
+Question: on img. 078 (KP), which panel of the left block holds the corner cells with «××» and «++» named in q1497 and the second words «བབ» of q1498, and is it the tiger's panel: the machine text gives no such mark, so the cells must be cut from the panel itself at 4× or more, which this run did not reach.
+
+Question: are the four corner cells of KP's square (img. 078, right-hand grid) numerals of the square's own count or words of a panel's corner, as their two-line shapes suggest at 4×, and does the square's count (RD181's eighth run) agree with them?
+
+*Searched and not found*
+
+None in this run. The searches of q1211, q1219 and q1224 (2026-11-21 and 2026-11-29, recorded in their question files) stand; none was repeated.
