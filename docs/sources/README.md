@@ -3410,6 +3410,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | open; cites wb.2:p157-161 |
 | [questions/q1510.md](questions/q1510.md) | question q1510 | WB p. 185: do the nine numerals 17 to 25 stand for the five mothers and five sons, and which pair is unnumbered? | open; cites wb.2:p185b |
 | [questions/q1511.md](questions/q1511.md) | question q1511 | WB p. 155, the 11th month's box 16: the letters of the top line and the oval | open; cites wb.2:p155 |
+| [questions/q1512.md](questions/q1512.md) | question q1512 | WB vol. 2 p. 359: what is «བྲུབ་ཁུང» in the hour list | open; cites wb.2:p358-359 |
+| [questions/q1513.md](questions/q1513.md) | question q1513 | WB vol. 2 p. 358: the first line, read by Yigdzin-1 alone | open; cites wb.2:p358-359 |
+| [questions/q1514.md](questions/q1514.md) | question q1514 | WB vol. 2 p. 359's 25 flags: which are settled on the reprint, which need agy | open; cites wb.2:p358-359 |
 
 <!-- end pool index -->
 
