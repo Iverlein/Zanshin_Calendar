@@ -3409,6 +3409,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1508.md](questions/q1508.md) | question q1508 | p. 319 line 5: «གོལ» or «རྒོལ» after «ཕར» on the Gser thang reprint | open; cites wb.2:p319 |
 | [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | open; cites wb.2:p157-161 |
 | [questions/q1510.md](questions/q1510.md) | question q1510 | WB p. 185: do the nine numerals 17 to 25 stand for the five mothers and five sons, and which pair is unnumbered? | open; cites wb.2:p185b |
+| [questions/q1511.md](questions/q1511.md) | question q1511 | WB p. 155, the 11th month's box 16: the letters of the top line and the oval | open; cites wb.2:p155 |
 
 <!-- end pool index -->
 
