@@ -141,6 +141,71 @@ Chen Zhensun, 直齋書錄解題 juan 12 (a Song catalogue of books), as transcr
 
 P.3908 images 4-13 (right leaf of image 13), the chapter headings of chapters 3 to 18, read by eye on the spreads (images 5 to 12 shown here at 1500 px wide, the headings in the larger hand at the foot of a column; each chapter is a run of lines of the one form "a dream of X means Y"). The chapters, as headed: 3 mountain, forest, grass and tree; 4 water, fire, thieves and robbers; 5 official rank and brothers (the heading is doubtful); 6 the body, the comb and the mirror; 7 food and drink; 8 Buddha, the Way, sound and music; 9 estate, fields and house; 10 clothing; 11 the six domestic animals, field and fowl (doubtful); 12 dragons and snakes; 13 swords, bows and crossbows; 14 husband and wife, man and woman (doubtful); 15 tower, household things, money and silk; 16 boat, cart, bridge, market and grain; 17 life, death and sickness; 18 tomb, coffin and burial goods. All eighteen are chapters of dream objects. They are followed by the three chapters of the day (cdb:i13-16, chapters 19-21: day branch, double-hour, day officer), the taboos of bad dreams (22) and the driving off of a bad dream (23), so the book has twenty-three chapters, which agrees with the compiler's "more than twenty" (cdb:i1-4). There is no chapter of the ten stems. The bodies of chapters 3 to 18 were not copied out; only their headings were read, so nothing in them is quoted as a rule.
 
+## <a id="cdb-box6"></a>cdb:box6 選擇紀要 上編: the table 陰陽不將, five stems and five branches for each month (RD425)
+
+*Read: etext (zh.wikisource.org 選擇紀要/上編, wikitext fetched 2026-12-09); the page images were not seen. Two letters are slips of the transcription (巳 for 己 in the eleventh month's stems, 巳 for 辰 in the twelfth month's branches) and are corrected above as stated in the English.*
+
+> 〔選擇紀要 上編、嫁娶類「陰陽不將〈壓前干配壓後支。〉」。zh.wikisource.org の転写から。月ごとに、月厭の前の五干と後の五支〕
+> 正月〈月厭戌。厭對辰。〉厭前取干丙・丁・己・庚・辛。厭後取支亥・子・丑・寅・卯。
+> 二月〈月厭酉。厭對卯。〉厭前取干乙・丙・丁・庚・己。厭後取支戌・亥・子・丑・寅。
+> 三月〈月厭申。厭對寅。〉厭前取干甲・乙・丙・丁・己。厭後取支酉・戌・亥・子・丑。
+> 四月〈月厭未。厭對丑。〉厭前取干甲・乙・丙・丁・戊。厭後取支申・酉・戌・亥・子。
+> 五月〈月厭午。厭對子。〉厭前取干癸・甲・乙・丙・戊。厭後取支未・申・酉・戌・亥。
+> 六月〈月厭巳。厭對亥。〉厭前取干壬・癸・甲・乙・戊。厭後取支午・未・申・酉・戌。
+> 七月〈月厭辰。厭對戌。〉厭前取干壬・癸・甲・乙・戊。厭後取支巳・午・未・申・酉。
+> 八月〈月厭卯。厭對酉。〉厭前取干辛・壬・癸・甲・戊。厭後取支辰・巳・午・未・申。
+> 九月〈月厭寅。厭對申。〉厭前取干庚・辛・壬・癸・戊。厭後取支卯・辰・巳・午・未。
+> 十月〈月厭丑。厭對未。〉厭前取干庚・辛・壬・癸・己。厭後取支寅・卯・辰・巳・午。
+> 十一月〈月厭子。厭對午。〉厭前取干丁・巳・庚・辛・壬。厭後取支丑・寅・卯・辰・巳。
+> 十二月〈月厭亥。厭對巳。〉厭前取干丙・丁・己・庚・辛。厭後取支子・丑・寅・卯・巳。
+> 陰陽不將吉日、凡事可用、非僅施之嫁娶也。惟六月戊・午爲逐陣殺、不可用耳。
+
+[From the Xuanze jiyao (選擇紀要), upper part, the marriage section, "yin and yang not carried" (the note: the stem before the Month-Oppressor paired with the branch after it). As transcribed on zh.wikisource.org. For each month the book gives the Month-Oppressor's branch and its opposite, then five stems ("before" the Oppressor) and five branches ("after" it).]
+First month (Oppressor at 戌, opposite 辰): stems 丙 丁 己 庚 辛; branches 亥 子 丑 寅 卯.
+Second month (酉, opposite 卯): stems 乙 丙 丁 庚 己; branches 戌 亥 子 丑 寅.
+Third month (申, opposite 寅): stems 甲 乙 丙 丁 己; branches 酉 戌 亥 子 丑.
+Fourth month (未, opposite 丑): stems 甲 乙 丙 丁 戊; branches 申 酉 戌 亥 子.
+Fifth month (午, opposite 子): stems 癸 甲 乙 丙 戊; branches 未 申 酉 戌 亥.
+Sixth month (巳, opposite 亥): stems 壬 癸 甲 乙 戊; branches 午 未 申 酉 戌.
+Seventh month (辰, opposite 戌): stems 壬 癸 甲 乙 戊; branches 巳 午 未 申 酉.
+Eighth month (卯, opposite 酉): stems 辛 壬 癸 甲 戊; branches 辰 巳 午 未 申.
+Ninth month (寅, opposite 申): stems 庚 辛 壬 癸 戊; branches 卯 辰 巳 午 未.
+Tenth month (丑, opposite 未): stems 庚 辛 壬 癸 己; branches 寅 卯 辰 巳 午.
+Eleventh month (子, opposite 午): stems 丁, "巳" (a slip for 己, I take it), 庚 辛 壬; branches 丑 寅 卯 辰 巳.
+Twelfth month (亥, opposite 巳): stems 丙 丁 己 庚 辛; branches 子 丑 寅 卯 and "巳" (a slip for 辰, I take it, as the series of five consecutive branches requires).
+The days of "yin and yang not carried" are lucky and usable for any matter, not only for marriage; only 戊 and 午 in the sixth month is the "Day of the Pursuing Array" (逐陣殺) and cannot be used.
+
+## <a id="cdb-box7"></a>cdb:box7 黃帝龍首經 卷上: the lucky days of the month for marriage, 陰陽不將 and the Month-Oppressor (RD425)
+
+*Read: etext (zh.wikisource.org 黃帝龍首經, wikitext fetched 2026-12-09); the page images were not seen.*
+
+> 〔黃帝龍首經 卷上「占月吉日嫁娶祠把法第三」。zh.wikisource.org の転写から〕
+> 欲令魁臨月厭，以魁順數左行，登明神后大吉。功曹太衝天罡為陽也，以魁逆數右行，從魁傳送小吉。勝先太一天罡為陰也，陽將五干，陰將六屬，二謂甲乙丙丁等，亦為日也。六屬謂子午等為辰也。陽將日殺男，陰將辰殺女，陰陽不將，乃為吉也。日辰若得陽中之辰，陰中之日，舉百事，福及子孫矣。
+> 假令正月厭在戌，魁臨壬癸甲乙，為陽將五干日也。酉申未辰巳午，為陰將六辰也。吉日若得丙子、丙寅、庚子、庚寅、丁亥、丁丑、丁卯、辛亥、辛卯、辛丑，皆陰陽不將日辰也。十二月皆效此。魁罡下辰為厭，衝破大凶。月厭正月戌，二月酉，三月申，四月未●●，五月午，六月巳，逆行十二辰。
+
+[From the Huangdi longshou jing (黃帝龍首經), upper scroll, section 3, "the lucky days of the month for marriage and sacrifice". As transcribed on zh.wikisource.org; the two black dots are in the transcription.]
+When the "Chief" (魁) is made to stand on the Month-Oppressor, count the Chief forward, to the left, through Dengming, Shenhou and Daji; Gongcao, Taichong and Tiangang are yang. Count the Chief backward, to the right, through Congkui, Chuansong and Xiaoji; Shengxian, Taiyi and Tiangang are yin. "Yang carries five stems, yin carries six branches": the stems are jia, yi, bing, ding and so on, which are also the days; the six belonging branches are zi, wu and so on, which are the branches of the days. A yang carrying kills the man, a yin carrying kills the woman; when yin and yang do not carry, it is lucky. If the day and its branch obtain a branch within the yang and a day within the yin, any undertaking brings blessing to the descendants.
+For example, when in the first month the Oppressor is at 戌, the Chief stands over 壬 癸 甲 乙 (four stems named, though the text says five), the yang-carrying stem days; 酉 申 未 辰 巳 午 are the six yin-carrying branches. If a lucky day is 丙子, 丙寅, 庚子, 庚寅, 丁亥, 丁丑, 丁卯, 辛亥, 辛卯 or 辛丑, all are days "yin and yang not carried". The twelve months follow this. The branch under the Chief and Tiangang is the Oppressor, and a clash or breaking of it is very bad. The Month-Oppressor is 戌 in the first month, 酉 in the second, 申 in the third, 未 in the fourth, 午 in the fifth, 巳 in the sixth, going backward through the twelve branches.
+
+## <a id="cdb-box8"></a>cdb:box8 浅井虎夫 新京都めぐり (1915), 凡例: 二月廿三日の上醍醐仁王會 (RD425)
+
+*Read: the NDL's machine text (lab.ndl.go.jp full-text of pid 954922, through the Japanese exit, 2026-12-09), and the leaf itself, image 7 of the NDL scan (dl.ndl.go.jp IIIF, R0000007), read by eye in enlarged crops: the lines quoted stand on the scan as printed, in the 1915 print's spelling.*
+
+> 〔浅井虎夫『新京都めぐり』（緑猗軒、大正4年）、凡例〕
+> 各社寺の寶物に關しては、本書之を略せり。……但主要なる者は、京都帝室博物館に寄託されたり。尙社寺は、平時開放して、拜觀に便する者あり。普通料金は五錢にして、特に殿舍庭園を分ちたる者は十錢とす。……其平時開放せざる者も、例月の法要臨時の開帳等には、拜觀の便あり。例へば例月廿一日の東寺、二月廿三日の上醍醐仁王會等の如し。但一部の門跡寺院及巨刹を除き、他は請に應じ、容易に拜觀の便を得べし。
+
+[Asai Torao, Shin Kyoto meguri (A new round of Kyoto), Ryokuiken, 1915, the prefatory notes (凡例), the leaf at image 7 of the NDL scan, pid 954922; the lines on the opening of temples to visitors, the middle passage on prices left out.]
+As to the treasures of the shrines and temples, this book leaves them out [...] Some shrines and temples are open at ordinary times and may be visited. The usual fee is five sen, and ten sen where the buildings and the garden are charged separately [...] Even those not open at ordinary times can be visited at their monthly services and special openings of the shrine, for example Toji on the 21st of each month and the Nio-e (仁王會) of the upper Daigo on the 23rd of the second month. Except for some of the princely temples and the great ones, the others can be visited easily on request.
+
+## <a id="cdb-box9"></a>cdb:box9 Met JP1222, 栄之 浮世源氏八景: the insets of the two sheets, one circular (RD425)
+
+*Read: the museum's open-access image (images.metmuseum.org LC-JP1222_001.jpg, 599 x 457 px) and its catalogue page, looked at 2026-12-09; the circle and the fan-shaped inset were seen at that size only, and the catalogue wording is not copied.*
+
+> 〔Metropolitan Museum of Art, JP1222 (object 37317): 鳥文斎栄之 (Chōbunsai Eishi), 浮世源氏八景, 1797-99、二枚続の一対。上部の題簽に読める題〕
+> 浮世源氏八景
+
+[Metropolitan Museum of Art, JP1222 (object 37317), Chobunsai Eishi, Eight Views of the Tale of Genji in the Floating World, 1797-99, a diptych. The title as it reads in the cartouches at the top of the two sheets, on the museum's open-access image seen on 2026-12-09: "Ukiyo Genji hakkei". On the right sheet the inset at the top is a circle with a landscape (geese over a shore), on the left sheet the inset is fan-shaped, with a landscape of pines by water; the museum's catalogue text calls both "landscapes in insets" and does not name their shape.]
+
 ## <a id="cdb-i13-16"></a>cdb:i13-16 P.3908 新集周公解夢書, chapters 19-23: the dream by day branch, by hour, by officer; the bad-dream taboos; not telling a bad dream (RD375)
 
 *Read: by eye on the page images (images 13-16 at full size, crops enlarged 2x; the tool's state field says machine because it takes the state scan for Tibetan script only), 2026-11-10.*
@@ -253,3 +318,31 @@ Found: the Edo cells of the 六甲の夢うらなひ (mdz:i426556b) agree with n
 - P.3908 bodies of chapters 3 to 18: looked through on the images and not copied; no line on days or silence in the pages looked at, but this was not read line by line.
 - Other manuscripts of the Zhou duke's dream book (for q1053): not seen; IDP, Gallica and ctext.org were not tried again (RD375: bot check and a notice forbidding scraping).
 
+
+## RD425: the Japanese-side questions left without a reading (q1393, q1367, q1352, q1079, q502)
+
+Found, question by question; the facts are claims (`daigoji-nio-e-date-1915-and-the-old-date`, `round-inset-in-eishis-ukiyo-genji-hakkei`, `yongle-bujiang-against-the-monthly-rule-of-the-books`).
+
+**q1079, the 不將 of the Yongle lines (narrowed).** Two published texts state the rule of "yin and yang not carried" (陰陽不將) for marriage as one that depends on the month: the 黃帝龍首經 (cdb:box7) gives the first month's days (丙子 丙寅 庚子 庚寅 丁亥 丁丑 丁卯 辛亥 辛卯 辛丑) from the Month-Oppressor at 戌 and says the other months follow, and the 選擇紀要 (cdb:box6) gives for each of the twelve months five stems and five branches (the Month-Oppressor going back one branch a month, 戌 酉 申 未 午 巳 辰 卯 寅 丑 子 亥). A day is "not carried" in a month when its stem is among the month's five stems and its branch among its five branches. Run over the eighteen days of the Yongle lines (cdb:box1, 甲辰 to 辛酉), the table gives no month at all for nine of them (丙午, 丁未, 壬子, 癸丑, 甲寅, 乙卯, 己未, 庚申, 辛酉), and one month or a few for the other nine (甲辰 eighth month; 乙巳 seventh; 己酉 third; 庚戌 second; 辛亥 first; 丙辰 twelfth; 丁巳 eleventh; 戊午 sixth to ninth; 戊申 fourth to eighth). So 壬子 and 癸丑 have no "not carried" month, which agrees with 選擇要略's saying that they have no 不將 (cdb:box3), and the Yongle lines print 不將 on both. The word the Yongle lines print on every day, after the place of the 牛黃, is therefore not the day's own marriage quality of this rule; it is either a word of the ox-yellow note, a different 不將 system, or the line's general mark. Not settled which; the 協紀辨方書 has no per-day table of it (the earlier searches of juan 1-36).
+
+**q1393, the old date of Daigo-ji's 五大力尊仁王会 (narrowed).** A published guide of 1915 (cdb:box8) names the upper Daigo's 仁王會 on "the 23rd of the second month", as an opening of a temple otherwise closed, beside Tōji on "the 21st of each month"; the guide's calendar of the year, in the NDL's machine text, sets it in the second month among the February events (the setsubun, the first-horse days). By 1915 the festival therefore stood at 23 February of the solar calendar, as Daigo-ji's own page still says. No text before the calendar change was found that names the date.
+
+**q1367, a round koma-e (answered as to existence).** The Met's open-access print of Chōbunsai Eishi's *Ukiyo Genji hakkei* (cdb:box9, JP1222, 1797-99) has, on its right sheet, a landscape inset in a circle, and on its left sheet a fan-shaped one; the museum's own text calls them "landscapes in insets" and does not use the word koma-e or name the shape. So a published nishiki-e with a round inset is catalogued at the Met (JP1222); that the museum or the Japanese literature calls this inset a koma-e, I did not find.
+
+**q1352 and q502 (not advanced).** No page was found for a fixed emblem painters put at the crown of a Tibetan festival day, and none for the 金神, 遊行 or 間日 of the paper 高島暦; see *Searched and not found*.
+
+### Open
+
+- Question: Is the 不將 printed after the place of the 牛黃 on every day of the Yongle dadian's day lines (cdb:box1) the marriage term of the month table (cdb:box6, cdb:box7), given that this table makes 壬子, 癸丑 and seven more of the eighteen days "not carried" in no month at all, or is it a word of the ox-yellow note or of another system of the day lines?
+- Question: Does a text from before 1873 (a Kyoto guide such as the 都名所図会, the 日次紀事 or a calendar of the year's events) name the day of the Daigo-ji Nio-e (the later 五大力尊仁王会) as the 23rd of the second month of the lunar calendar, and does any of them say that the day was moved to the solar 23 February?
+- Question: Is the inset of Eishi's *Ukiyo Genji hakkei* (JP1222), or of any other nishiki-e with a circular inset, named a koma-e (コマ絵) in a Japanese catalogue or study, so that the word covers a round inset as it does the rectangular ones of the Tokyo National Museum's catalogue?
+
+### Searched and not found
+
+- NDL Lab book search (lab.ndl.go.jp/dl/api/book/search, through the Japanese exit, one joined keyword each, 2026-12-09): 五大力尊仁王会, 五大力さん, 五大力餅, 醍醐寺五大力, 醍醐の五大力, 醍醐五大力, 醍醐五大力尊, 五大力尊像醍醐, 五大力菩薩醍醐, 醍醐寺五大力尊, 五大力尊御影, 醍醐寺仁王会, 醍醐二月廿三日, 醍醐寺二月廿三日, 醍醐山仁王, 都名所図会醍醐: 0 hits, or only the 1915 guide (醍醐仁王會, 上醍醐仁王會), a note of a fire at 醍醐 on the 23rd of the second month in a table of disasters (二月廿三日醍醐, a town fire, not the rite), and the Court's 仁王会 of 延喜九年二月廿三日 (西宮記 and 大日本史料, the court rite of 909, unrelated to Daigo-ji's). No Edo book with the rite.
+- NDL Search (ndlsearch.ndl.go.jp opensearch, through the Japanese exit): 醍醐寺 五大力 仁王会 and 日次紀事 二月 醍醐: no title that is the rite's own record.
+- Kotobank 五大力尊仁王会 (404) and the daigoji.or.jp /godairiki/index.html (404, the site's page list shows the rite's pages only).
+- Web search engines (DuckDuckGo's HTML page asks for a human check, Bing's results for the Japanese and English queries on the Daigo-ji date and on the festival emblems were unrelated pages): no result, so nothing from them is used.
+- q1367: Metropolitan Museum search (collectionapi v1.1) for koma-e inset, koma-e circular, roundel inset ukiyo-e calendar, Kuniyoshi circular vignette inset, Kunisada round cartouche landscape, Toyokuni round inset landscape; the catalogue pages of 54388, 51087, 56053, 812249 and 51085 gave no mention of a round inset; ColBase's keyword URL for コマ絵 with 円形 or 丸 answered "page not found" and a script-drawn page. The word koma-e for Eishi's insets: not found.
+- q502: the NDL holds the paper 高島暦 only as printed volumes in the library (昭和五十八年高島暦, 運勢暦 of several years, 神聖館運勢本暦): not digitised; NDL Lab text search for 高島曆金神, 高島曆八將神, 高島曆間日, 高島曆遊行, 高島暦遊行, 高島易断暦: 0 hits (the 高島曆 hits are advertisements and a court case that cites the 1953 神宮館高島暦 for the 六曜 of one day); the article 今井功一, 柄澤照覚の神誠館と高島暦 (國學院大學日本文化研究所年報 16, 2023, k-rain.repo.nii.ac.jp/records/2001549, 14 pages read as text) describes the publishing history and says the 高島暦 carries 暦注, 九星, 観相 and 家相, and names no 金神 table, 遊行 or 間日; 神宮館's site search (jingukan.co.jp, 金神, 間日, 遊行): no result page.
+- q1352: the festivals' emblems: the search engines gave no page (above); no new page beyond the earlier searches; the painters' manuals are not online as text.

@@ -258,6 +258,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/cited-texts-no-watch-or-day.md](claims/cited-texts-no-watch-or-day.md) | claim, table | None of the five cited texts names a watch of the night or a day for the dream; what each names as a remedy (RD373) | cites snr:p367-371, sct:p295-297, vjv:p230-231, mmb:p155-156, nbv:p273-274, trt:p418-419; feeds — |
 | [claims/clan-twelve-years.md](claims/clan-twelve-years.md) | claim, table | The clan element's cut-off, power, mother, son, friend and enemy years for all five clans | cites lt:p26-28, lt:p12, ut:p56, wb.2:p499-500; feeds block-31 |
 | [claims/clear-lamp-root-five-topics.md](claims/clear-lamp-root-five-topics.md) | claim, list | The five topics of the Clear Lamp's root are its five roots, earth-examination the fourth | cites kd.1:p643-646, wb.1:p249; feeds — |
+| [claims/daigoji-nio-e-date-1915-and-the-old-date.md](claims/daigoji-nio-e-date-1915-and-the-old-date.md) | claim, note | Daigo-ji's Nio-e on the 23rd of the second month in a 1915 guide; no Edo date found | cites cdb:box8; feeds — |
 | [claims/daizassho-tokygk-no-dream-table-seen.md](claims/daizassho-tokygk-no-dream-table-seen.md) | claim, note | The two Tokyo Gakugei Daizassho prints (1780, 1828) show no day table for a dream on the sheets | cites mdz:i100408974; feeds S4 |
 | [claims/dbyangs-char-dream-verses-prints-agree-against-the-derge-etext.md](claims/dbyangs-char-dream-verses-prints-agree-against-the-derge-etext.md) | claim, conflict | The Narthang and Peking prints agree against the Derge etext at the dream verses: fire, not «absent», and the red things' dream as «rmi ba» | cites dyc:p121-122, dyc:i121-122, dycn:i127-128, dycp:i119-120, dycg:i176-178; feeds block-73 |
 | [claims/dbyangs-char-half-watch-verse-and-the-eight-planet-naga-pairs.md](claims/dbyangs-char-half-watch-verse-and-the-eight-planet-naga-pairs.md) | claim, note | The Dbyangs 'char's half-watch verse in the 'Bri lugs bang mdzod and the eight planet-nāga pairs in the later books (RD326) | cites svo:p271w, svo:p271x; feeds block-73 |
@@ -952,6 +953,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/rnam-dpyod-blo-gros-spyan-stong-bkra-ba-orgyan-bstan-dzin.md](claims/rnam-dpyod-blo-gros-spyan-stong-bkra-ba-orgyan-bstan-dzin.md) | claim, note | The Rnam dpyod blo gros spyan stong bkra ba was written by Orgyan bstan 'dzin, a Gsho thang mantrin (RD326, q947) | cites svo:p271w; feeds block-73 |
 | [claims/rokko-yume-uranai-day-of-cycle-dream-divination.md](claims/rokko-yume-uranai-day-of-cycle-dream-divination.md) | claim, note | The 夢合長寿鑑絵抄 has a dream divination by each day of the sixty-day cycle (六甲の夢うらなひ), a different table from the days a dream is not told | cites mdz:i426556; feeds S3 |
 | [claims/rokko-yume-uranai-no-cell-on-silence.md](claims/rokko-yume-uranai-no-cell-on-silence.md) | claim, note | No cell of the 六甲の夢うらなひ or the 十二直夢占 speaks of keeping a dream silent | cites mdz:i426556b; feeds S3 |
+| [claims/round-inset-in-eishis-ukiyo-genji-hakkei.md](claims/round-inset-in-eishis-ukiyo-genji-hakkei.md) | claim, note | A nishiki-e with a circular inset: Eishi's Ukiyo Genji hakkei at the Met (JP1222) | cites cdb:box9; feeds ROADMAP, T6.3 |
 | [claims/rrd-4-p13-is-the-verse-life-of-rang-byung-rdo-rje.md](claims/rrd-4-p13-is-the-verse-life-of-rang-byung-rdo-rje.md) | claim, note | The verses of rrd.4:p13 are in the verse life of Rang byung rdo rje (vol. 4, third text), written in his own person, with no title of their own (RD402) | cites rrd.4:p13, rrd.4:p1b, rrd.4:p22; feeds S1 |
 | [claims/rrd-colophons-of-the-gdams-ngag-mdzod-texts-of-rrd-21-and-rrd-22.md](claims/rrd-colophons-of-the-gdams-ngag-mdzod-texts-of-rrd-21-and-rrd-22.md) | claim, note | The Gdams ngag mdzod texts of rrd.21:p19 and rrd.22:p38-39 are by Chos kyi grags pa and by Nam mkha' rdo rje, by their colophons (RD402) | cites rrd.21:p19, rrd.21:p1, rrd.21:p40-41, rrd.22:p38-39, rrd.22:p1-2, rrd.22:p45-46; feeds S1 |
 | [claims/rrd-dka-chen-modern-demons-hour-early-night-midnight-habit.md](claims/rrd-dka-chen-modern-demons-hour-early-night-midnight-habit.md) | claim, note | A modern teacher puts the demons' hours in the early night, midnight is the day's habit, dawn prophecy: the reverse of Marpa's song on evening and midnight (RD397) | cites rrd.28:p79-80; feeds S2 |
@@ -1609,6 +1611,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wheel-mantras.md](claims/wheel-mantras.md) | claim, list | The mantras of the prayer wheel, as printed | cites wb.2:p128-129, lg:i42, lg:i63, lg:i103, mgz.6:p4, mgz.28:p182, mcw.32:p289, sk.13:p258, st:p92, ak:p268, bk.1:p613; feeds SPEC §10.12 |
 | [claims/yamagashu-first-dream-poem-two-texts.md](claims/yamagashu-first-dream-poem-two-texts.md) | claim, conflict | The 山家集 first-dream poem: the common text and the old 異本 text differ in headnote and in the third line | cites skf:p3, skf:p4, skf:p5, skf:p1, skf:p2; feeds S3 |
 | [claims/yoginisancara-ch10-offering-on-the-tenth.md](claims/yoginisancara-ch10-offering-on-the-tenth.md) | claim, note | The Yoginisancara line on the tenth stands in ch. 10 of Toh 375, on the torma and the offering on the tenth | cites ysn:p79-80, dpk.1:p380-381; feeds — |
+| [claims/yongle-bujiang-against-the-monthly-rule-of-the-books.md](claims/yongle-bujiang-against-the-monthly-rule-of-the-books.md) | claim, note | The Yongle lines' 不將 against the monthly 陰陽不將 table of the 選擇紀要: nine of eighteen days never 'not carried' | cites cdb:box1, cdb:box3, cdb:box6, cdb:box7; feeds S3 |
 | [claims/yongle-dream-omens-by-day-and-month.md](claims/yongle-dream-omens-by-day-and-month.md) | claim, note | Yongle dadian 20181-20182: per-day lists of months for the omen of a dream seen on that day; not the Edo table | cites cdb:box1, mdz:p11; feeds S3 |
 | [claims/yongle-ox-yellow-bujiang-and-the-books.md](claims/yongle-ox-yellow-bujiang-and-the-books.md) | claim, note | 牛黃, 廨 欄 倉, 不將 in the Yongle day lines; the books of 雷英發 and 呂茂明 and their dates | cites cdb:box1, cdb:box2, cdb:box3, cdb:box4, cdb:box5; feeds S3 |
 | [claims/ys-particular-over-grouping.md](claims/ys-particular-over-grouping.md) | claim, rule | The regent: where the mansions' grouping and particular results disagree, the particular leads | cites ys.2:i049; feeds T2.26 |
@@ -1651,7 +1654,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/cbd/cbd.md](corpus/cbd/cbd.md) | corpus | CBD | 1 passages: 1 etext |
 | [corpus/cbl/cbl.md](corpus/cbl/cbl.md) | corpus | CBL | 5 passages: 1 scan, 4 etext |
 | [corpus/cbs/cbs.md](corpus/cbs/cbs.md) | corpus | CBS | 4 passages: 1 scan, 3 etext |
-| [corpus/cdb/cdb.md](corpus/cdb/cdb.md) | corpus | CDB | 9 passages: 4 scan, 5 etext |
+| [corpus/cdb/cdb.md](corpus/cdb/cdb.md) | corpus | CDB | 13 passages: 5 scan, 1 machine, 7 etext |
 | [corpus/ckg/ckg.md](corpus/ckg/ckg.md) | corpus | CKG | 3 passages: 3 etext |
 | [corpus/dbl/dbl.md](corpus/dbl/dbl.md) | corpus | DBL | 1 passages: 1 scan |
 | [corpus/dds/dds.md](corpus/dds/dds.md) | corpus | DDS | 75 passages: 75 etext |
@@ -3217,7 +3220,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1343.md](questions/q1343.md) | question q1343 | What is nya stong brgyad gsum at bgs:i658 (the one-day fast of householders in 'Jigs med gling pa's own commentary Bden gnyis shing rta), and is sa chen bzhi a spelling of dus chen bzhi | answered; cites zgt.1:p445-446, zkt:p582, bgs:i658, dtn:i316 |
 | [questions/q1344.md](questions/q1344.md) | question q1344 | Which days are the six times (dus drug) of the Kun bzang bla ma'i zhal lung (kzl:i275) and of lcb:p568 | narrowed; cites — |
 | [questions/q1345.md](questions/q1345.md) | question q1345 | In mdb:p165 (the Mindroling rule-book's monthly list) which day precedes gcig la after the Rgyal tshab Drung pa tea-day, where the OCR has a gap | answered; cites mdb:p163-166 |
-| [questions/q1346.md](questions/q1346.md) | question q1346 | Does the Mindroling 25th (mdb:p163-166) count the waning tenth by the almanac or only as the 25th of the month | open; cites — |
+| [questions/q1346.md](questions/q1346.md) | question q1346 | Does the Mindroling 25th (mdb:p163-166) count the waning tenth by the almanac or only as the 25th of the month | narrowed; cites — |
 | [questions/q1347.md](questions/q1347.md) | question q1347 | WB ch. 17 pp. 195, 213 and 215: three figures against their word-numerals | answered; cites wb.1:p215 |
 | [questions/q1348.md](questions/q1348.md) | question q1348 | WB ch. 3 p. 34 and ch. 7 p. 49: figures against their word-numerals (429/439, 3111/211, 741/746, 178, 488) | answered; cites — |
 | [questions/q1349.md](questions/q1349.md) | question q1349 | WB ch. 16 p. 185 ma nu (18 or 14) and vol. 2 p. 334's three digits | answered; cites — |
@@ -3277,15 +3280,15 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | narrowed; cites wb.1:p156-166l, wb.1:p167-171l |
 | [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | open; cites mmk.2:p150 |
 | [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | answered; cites ktd:i181-184, ktd:i185-187 |
-| [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | open; cites ktd:i36-37, ktd:i40 |
+| [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | narrowed; cites ktd:i36-37, ktd:i40 |
 | [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | answered; cites ktd:i210, ktd:i181-184 |
-| [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | open; cites ktd:i205-206 |
-| [questions/q1409.md](questions/q1409.md) | question q1409 | KTD i192: «ཤེར་ཕྱོགས» in the dating of the work made at 35 | open; cites ktd:i192 |
+| [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | narrowed; cites ktd:i205-206 |
+| [questions/q1409.md](questions/q1409.md) | question q1409 | KTD i192: «ཤེར་ཕྱོགས» in the dating of the work made at 35 | narrowed; cites ktd:i192 |
 | [questions/q1410.md](questions/q1410.md) | question q1410 | KTD i201: which Phugpa month is the «ས་ཟླ» (earth month) of age 68? | answered; cites ktd:i201-202, ktd:i181-184 |
 | [questions/q1411.md](questions/q1411.md) | question q1411 | KTD i202: is «གྲོ་བཞིན་ཟླ་བ» of age 69 the Phugpa 7th month or the next? | answered; cites ktd:i201-202, ktd:i181-184 |
-| [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | open; cites ktd:i199 |
+| [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | narrowed; cites ktd:i199 |
 | [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
-| [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | open; cites ktd:i195 |
+| [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | narrowed; cites ktd:i195 |
 | [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
 | [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | open; cites wb.2:p407-411 |
 | [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | answered; cites wb.2:p23d |
