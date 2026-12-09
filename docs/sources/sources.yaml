@@ -1602,6 +1602,28 @@ trt:
   locator: page
   notes: "RD373 (2026-11-10): etext only; the Derge number of the work was not found in what was read"
 
+hmv:
+  title: "The Śrīherukābhyudaya-nāma-maṇḍalavidhi (Dpal he ru ka 'byung ba zhes bya ba'i dkyil 'khor gyi cho ga), a Heruka mandala rite in the Derge Bstan 'gyur"
+  author: "Mkhas pa chen po Nyin mo'i 'byung gnas zla ba'i zhabs by the Tibetan colophon (the Sanskrit form of the name not read)"
+  edition: "the Derge Bstan 'gyur as the BDRC etext VE23703_1325 (MW23703); the text runs from etext [p573] to [p660]; the dawn dream at [p588]-[p589]; the etext's page markers [pN]"
+  bdrc: {work: MW23703, etext: VE23703_1325}
+  licence: public-domain
+  rank: 3
+  role: witness
+  locator: page
+  notes: "RD426 (2026-12-09): etext only, read in the dream passage; the Derge number and the translators were not read"
+
+pkm:
+  title: "Padma dkar po, Mchog gi dang po'i sangs rgyas rnam par phye ba gsang ba thams cad bshad pa'i mdzod (a Kālacakra work on the three days' kinds, the vowels' rising and the like), Gsung 'bum vol. 13"
+  author: "Padma dkar po (1527-1592)"
+  edition: "Padma dkar po's gsung 'bum, Darjeeling reprint, BDRC etext VE10736_013 (MW10736); the etext's page markers [pN]"
+  bdrc: {work: MW10736, etext: VE10736_013}
+  licence: public-domain
+  rank: 3
+  role: witness
+  locator: page
+  notes: "RD426 (2026-12-09): etext only (OCR), read at the vowel-of-the-day passage [p162]"
+
 sbk:
   title: "The Śrībuddhakapālamaṇḍalavidhikramaprakāśa (Dpal sangs rgyas thod pa zhes bya ba'i dkyil 'khor gyi cho ga'i rim pa gsal ba) of Saraha, Derge Bstan 'gyur"
   author: "the master who obtained the supreme accomplishment, Saraha (Sa ra ha), by the colophon; translated by Gayādhara and 'Gyi jo zla ba'i 'od zer"

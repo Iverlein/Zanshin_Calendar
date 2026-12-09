@@ -589,6 +589,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/hatsuyume-takarabune.md](claims/hatsuyume-takarabune.md) | claim, remedy | The treasure ship under the pillow and the remedies for a bad first dream | cites nip:p1, nip:p2; feeds S3 |
 | [claims/hatsuyume-toto-saijiki-kanso-eve-night.md](claims/hatsuyume-toto-saijiki-kanso-eve-night.md) | claim, note | The 東都歳事記 second-day entry has no 初夢; the 栞草 puts the 初夢 on New Year's Eve, citing 紀事 | cites mdz:i70618, mdz:i7333115; feeds S3 |
 | [claims/hidden-body-cut-turtle.md](claims/hidden-body-cut-turtle.md) | claim, conflict | The body cut's turtle: the blocks carve the left side 7 and the left leg 6 | cites wb.1:p358, wb.2:p524; feeds block-58 |
+| [claims/hmv-ender-of-obstructors-for-a-bad-dream-in-a-heruka-rite.md](claims/hmv-ender-of-obstructors-for-a-bad-dream-in-a-heruka-rite.md) | claim, note | A Heruka mandala rite of the Derge Bstan 'gyur gives the Ender of Obstructors' mantra for a non-virtuous dream (q1059, RD426) | cites hmv:p588-589, mmb:p155-156, snr:p367-371; feeds — |
 | [claims/hour-entry-bed-lines-the-diviners-seeing-not-a-sick-bed.md](claims/hour-entry-bed-lines-the-diviners-seeing-not-a-sick-bed.md) | claim, note | The hour entries' bed and pillow lines: four copies, the verb of seeing, no word of illness; «ཚིག་པ་ཟ» doubtful (RD396, q1082) | cites kd.3:p588-589b, kd.3:p588-589; feeds S1 |
 | [claims/household-fold-box-print.md](claims/household-fold-box-print.md) | claim, note | The box over the fold on Mipham's own print | cites wb.2:p490-491; feeds — |
 | [claims/household-mewa-verdicts.md](claims/household-mewa-verdicts.md) | claim, table | The household's general verdicts when many share a mewa of the year | cites wb.1:p407-408; feeds block-58, R4 |
@@ -814,6 +815,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/mmk-no-day-or-month-for-dreams.md](claims/mmk-no-day-or-month-for-dreams.md) | claim, note | The root tantra's dream chapter gives no lunar day or month for a dream, only the half-month, a good day and the watches (RD370) | cites mmk.1:p396-397, mmk.1:p403-404; feeds — |
 | [claims/mmk-not-certain-wording-in-drukpa-phur-pa-and-nyingma-manuals.md](claims/mmk-not-certain-wording-in-drukpa-phur-pa-and-nyingma-manuals.md) | claim, note | The Drukpa, Phur pa and Shes rab 'od zer manuals give the reason in Tsong kha pa's words, not the Sakya reason (RD377) | cites dkb:p163-164, bpp:p236-237, snz:p428-429, snr:p370; feeds — |
 | [claims/mmk-other-dream-pages-none-counts-the-watches.md](claims/mmk-other-dream-pages-none-counts-the-watches.md) | claim, note | The other dream pages of the root tantra: asked dreams, sent dreams and bad dreams removed, none by watch, day or month (RD372) | cites mmk.1:p252, mmk.1:p318, mmk.1:p371, mmk.1:p374, mmk.1:p405, mmk.1:p416, mmk.1:p422-423, mmk.1:p461, mmk.1:p473, mmk.1:p482, mmk.1:p485, mmk.1:p487, mmk.1:p574-575, mmk.1:p599, mmk.1:p629; feeds — |
+| [claims/mmk-p150-suddhyartha-print-against-sunyartha-tibetan.md](claims/mmk-p150-suddhyartha-print-against-sunyartha-tibetan.md) | claim, conflict | MMK 15.59: Śāstrī's «śuddhyārtha-» against the Tibetan's «empty of sense»; the 84000 editors emend to «śūnyārtha-» (q1404, RD426) | cites mmk.2:p150, mmk.2:p150b, mmk.1:p401-403; feeds — |
 | [claims/mmk-rd370-watch-page-correction.md](claims/mmk-rd370-watch-page-correction.md) | claim, note | Correction: the watches of the omens are at [p436]-[p439], not at [p699] and [p656] (RD372) | cites mmk.1:p436-437, mmk.1:p438-439, mmk.1:p408; feeds — |
 | [claims/mmk-reason-for-the-fourth-watch-in-sakya-manuals.md](claims/mmk-reason-for-the-fourth-watch-in-sakya-manuals.md) | claim, note | The reason for using the last watch (evening mixed with the day, midnight too deep, dawn clear) is in Kun dga' rin chen and later manuals, not in the root tantra (RD372) | cites mmk.1:p396-397; feeds — |
 | [claims/mmk-rim-pa-is-krama-not-sama.md](claims/mmk-rim-pa-is-krama-not-sama.md) | claim, note | In the Mañjuśrī root tantra's «བྱ་བ་དུས་ཀྱི་རིམ་པ» the Tibetan is krama, «sama» is mnyam pa (RD395, q1048, q1032) | cites svo:p395e, mmk.1:p400-401, mmk.2:p147-149; feeds S1 |
@@ -1451,9 +1453,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb-p359-363-date-lords-in-order.md](claims/wb-p359-363-date-lords-in-order.md) | claim, list | WB pp. 359–363: the date's earth lords after the Black Moon, in the print's order | cites wb.2:p360-361, wb.2:p362-363; feeds — |
 | [claims/wb-p359-364-arrival-is-ch31-courses.md](claims/wb-p359-364-arrival-is-ch31-courses.md) | claim, note | The lords after the Black Moon on WB pp. 359-364 are ch. 31's earth lords of the courses, in the same order | cites wb.2:p360-361, wb.2:p362-363, wb.2:p226-235, wb.2:p377; feeds T2.26 |
 | [claims/wb-p359-364-date-earth-lords-after-black-moon.md](claims/wb-p359-364-date-earth-lords-after-black-moon.md) | claim, note | WB pp. 359-364: after the Black Moon the date earth lords are a named run of fierce lords of day, date and hour, not the lords of the date by number | cites wb.2:p359-364; feeds — |
+| [claims/wb-p359-brub-khung-hour-is-the-destruction-rite-pit.md](claims/wb-p359-brub-khung-hour-is-the-destruction-rite-pit.md) | claim, note | WB p. 359: the «བྲུབ་ཁུང» hour is the hour of the destruction rite's pit, the same four rough times as the maras' moving (q1450, RD426) | cites wb.2:p358-359; feeds — |
 | [claims/wb-p359-hours-against-animals.md](claims/wb-p359-hours-against-animals.md) | claim, note | WB p. 359: the twelve double-hours against the animals run Hare, Dragon at sunrise, Snake, Horse at midday and so on, the Bird omitted; the hour is a sharp weapon | cites wb.2:p359; feeds — |
 | [claims/wb-p365-368-sky-doors-riders-skulls.md](claims/wb-p365-368-sky-doors-riders-skulls.md) | claim, note | WB pp. 365-368: the sky doors are headed by numbered pairs (three-three to ten-three), not weekdays; riders and skulls of the eight trigrams and nine mewa as the etext has them, unchecked on the scan | cites wb.2:p365-368; feeds — |
 | [claims/wb-p370-invocation-earth-lords-of-time.md](claims/wb-p370-invocation-earth-lords-of-time.md) | claim, note | WB p. 370: the invocation names Thé-se, Li and the nine mewa for the year, Grwa-pa for the month, the Golden Treasure Yellow for the day and the Turquoise Treasure Blue for the hour | cites wb.2:p370; feeds — |
+| [claims/wb-p407-good-meets-i-and-the-e-is-a-slip-of-the-text.md](claims/wb-p407-good-meets-i-and-the-e-is-a-slip-of-the-text.md) | claim, conflict | WB p. 407: the meeting of Good, Mercury and Mchu falls on the vowel I; the E is a slip in the text both prints share (q1416, RD426) | cites wb.2:p407-411, wb.2:p305, pkm:p162; feeds — |
 | [claims/wb-p435-fever-five-is-rnyogs-tshad.md](claims/wb-p435-fever-five-is-rnyogs-tshad.md) | claim, definition | «[རྙོངས]་ཚད» on WB p. 435 is the turbid fever (rnyogs tshad): the fevers run in the Instruction Tantra's order | cites wb.1:p435b, st:p202; feeds block-32 |
 | [claims/wb-p448-gud-sbas-by-usage.md](claims/wb-p448-gud-sbas-by-usage.md) | claim, note | «གུད་སྦས» is WB's own word on p. 448, not «ཧྲུལ» | cites wb.2:p448; feeds — |
 | [claims/wb-p50-order-of-rites-is-a-list.md](claims/wb-p50-order-of-rites-is-a-list.md) | claim, note | p. 50: «གཏོ་རིམ་ཆེ་ཆུང་འབྲིང» names the three sizes; it does not pair them with white, black and even | cites wb.2:p50a; feeds block-31 |
@@ -1686,6 +1690,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/gt/gt.md](corpus/gt/gt.md) | corpus | Rgyud bzhi, the Four Tantras, in the Drathang woodblock print with interlinear notes | 6 passages: 4 machine, 2 etext |
 | [corpus/gtb/gtb.md](corpus/gtb/gtb.md) | corpus | GTB | 3 passages: 3 etext |
 | [corpus/har/har.md](corpus/har/har.md) | corpus | HAR | 1 passages: 1 etext |
+| [corpus/hmv/hmv.md](corpus/hmv/hmv.md) | corpus | HMV | 1 passages: 1 etext |
 | [corpus/jgl/jgl.md](corpus/jgl/jgl.md) | corpus | JGL | 1 passages: 1 scan |
 | [corpus/kbs/kbs.md](corpus/kbs/kbs.md) | corpus | KBS | 2 passages: 2 machine |
 | [corpus/kcd/kcd.md](corpus/kcd/kcd.md) | corpus | KCD | 9 passages: 5 machine, 4 etext |
@@ -1735,7 +1740,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/mgz/mgz.md](corpus/mgz/mgz.md) | corpus | MGZ, Mi pham gsung 'bum las gzhung 'grel skor | 11 passages: 11 scan |
 | [corpus/mlc/mlc.md](corpus/mlc/mlc.md) | corpus | MLC | 1 passages: 1 etext |
 | [corpus/mmb/mmb.md](corpus/mmb/mmb.md) | corpus | MMB | 2 passages: 2 etext |
-| [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 48 passages: 9 scan, 3 machine, 36 etext |
+| [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 49 passages: 9 scan, 3 machine, 37 etext |
 | [corpus/mnb/mnb.md](corpus/mnb/mnb.md) | corpus | Man ngag rgyud, the Instruction Tantra in the Bhutan print of Bum thang chos 'khor rab brtan | 2 passages: 1 scan, 1 etext |
 | [corpus/mph/mph.md](corpus/mph/mph.md) | corpus | MPH | 14 passages: 4 scan, 8 machine, 2 etext |
 | [corpus/mrs/mrs.md](corpus/mrs/mrs.md) | corpus | MRS, the short life of Mipham by Dilgo Khyentse | 2 passages: 2 etext |
@@ -1757,6 +1762,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/pgl/pgl.md](corpus/pgl/pgl.md) | corpus | PGL | 1 passages: 1 scan |
 | [corpus/pgz/pgz.md](corpus/pgz/pgz.md) | corpus | PGZ, the Phung po gzan skyur gyi rnam bshad, Lhasa 2016: Machig Labdrön's life | 6 passages: 4 scan, 2 etext |
 | [corpus/pk/pk.md](corpus/pk/pk.md) | corpus | PK | 1 passages: 1 machine |
+| [corpus/pkm/pkm.md](corpus/pkm/pkm.md) | corpus | PKM | 1 passages: 1 etext |
 | [corpus/pl/pl.md](corpus/pl/pl.md) | corpus | PL: the Mchog dga' in the Mongolian dbu can print | 1 passages: 1 machine |
 | [corpus/pn1871/pn1871.md](corpus/pn1871/pn1871.md) | corpus | PN1871 | 4 passages: 4 scan |
 | [corpus/pn2730/pn2730.md](corpus/pn2730/pn2730.md) | corpus | PN2730 | 1 passages: 1 scan |
@@ -2657,7 +2663,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0780.md](questions/q0780.md) | question q780 | Ch. 3 p. 24 line 9: the year name «ཛ་ཆེན་ལོ» | answered; cites wb.1:p24 |
 | [questions/q0781.md](questions/q0781.md) | question q781 | Ch. 3 p. 23 line 12: Nāgārjuna's year prints (༧༡༦༧) and (༢༩༤) | answered; cites wb.1:p23 |
 | [questions/q0782.md](questions/q0782.md) | question q782 | Ch. 3 p. 24: figures (༩༣), (༥༤), (༧༩༠), (༦༩༠), (༦༠༧) against the chain | answered; cites wb.1:p24 |
-| [questions/q0783.md](questions/q0783.md) | question q783 | Ch. 3 p. 27 line 26: the stack in «བིགས» | open; cites wb.1:p27 |
+| [questions/q0783.md](questions/q0783.md) | question q783 | Ch. 3 p. 27 line 26: the stack in «བིགས» | narrowed; cites wb.1:p27 |
 | [questions/q0784.md](questions/q0784.md) | question q784 | Written sources on reading dreams, and whether any ties them to the calendar | answered; cites wb.2:p144, wb.2:p144e |
 | [questions/q0785.md](questions/q0785.md) | question q785 | What does the slash inside each cell of the 大雑書 table 夢を見て語らざる日 divide? | answered; cites mdz:p11, mdz:i772010 |
 | [questions/q0786.md](questions/q0786.md) | question q786 | Does EB9's 大雑書 or 夢占吉凶秘伝書 name a date, a day of the cycle or a season for a dream beyond the 万代大雑書? | narrowed; cites eb9:p1-378, mdz:p5, mdz:p11, mdz:i898153 |
@@ -3495,6 +3501,8 @@ The prints read for the mantras of the prayer wheel ([claims/wheel-mantras.md](c
 | **VAB** | The Vairocanābhisaṃbodhi (Rnam par snang mdzad chen po mngon par rdzogs par byang chub pa, Toh 494) in the Derge Kanjur: the pupils' dream told to the teacher at dawn, the good and bad dreams. The etext VE4CZ5369_I1KG9212 at pp. 327-330 and 494-495. Read in inv-d, 2026-11-13. |
 | **VJV** | The Garland (Phreng ba), Abhayākaragupta's Vajrāvalī, in the Peking Bstan 'gyur as the Dpe bsdur ma prints it: the pupil's staying, the whirling mantra and the dawn dream. An OCR etext (VEIE0OPIA3E40644_I1PD95884, pp. 228-231). Read in RD373. |
 | **MMB** | Mar me mdzad bzang po's (Dīpaṃkarabhadra's) Guhyasamāja mandala rite in 450 verses, Derge Bstan 'gyur etext VE23703_1358 pp. 139-175: the dawn dream and the All-Doer. Read in RD373. |
+| **HMV** | A Heruka mandala rite (Dpal he ru ka 'byung ba), Derge Bstan 'gyur etext VE23703_1325 pp. 573-660: the pupil's dawn dream and the Ender of Obstructors' mantra at pp. 588-589. Read in RD426. |
+| **PKM** | Padma dkar po's Kālacakra work «Mchog gi dang po'i sangs rgyas rnam par phye ba gsang ba thams cad bshad pa'i mdzod», gsung 'bum vol. 13 (BDRC etext VE10736_013), the vowels of the five kinds of date at p. 162. Read in RD426. |
 | **NBV** | Klu'i byang chub's (Nāgabodhi's) Guhyasamāja mandala rite in twenty parts, Derge Bstan 'gyur etext VE23703_1351 pp. 263-292: the dawn dream purified by the talk of selflessness. Read in RD373. |
 | **TRT** | Dārika's Cakrasaṃvara mandala rite Entering Reality (Tattvāvatāra), Derge Bstan 'gyur etext VE23703_1337 pp. 408-440: the dawn dream, the All-Doer and the teacher's seven acts. Read in RD373. |
 | **SBK** | Saraha's rite of the Buddhakapāla mandala (Śrībuddhakapālamaṇḍalavidhikramaprakāśa), Derge Bstan 'gyur etext VE23703_1342 pp. 462-488: the dawn verse the Sngags rim chen mo quotes as Saraha's. Read in RD373. |

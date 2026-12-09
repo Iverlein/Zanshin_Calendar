@@ -186,6 +186,16 @@ Printed p. 150 of Gaṇapati Śāstrī's edition (leaf n155, page number «१�
 Corrections to the machine reading of 2026-11-10 (OCR): «sevitā(ḥ) [dhṛtā?] svapnā [aśuddha(?)-artha-sambhavāḥ]» is «sevitā hy ete svapnā śuddhārthasambhavā» (the print: «śuddha», pure, not «aśuddha»); «tān na seveta tadā mantrī [ ... ]» is «tā na seve tadā mantrī bhidyarthā tu varṇitaḥ»; «yuktimanto vicakṣaṇāḥ» (plural) is «yuktimanto vicakṣaṇaḥ» (as printed, singular ending). This bears on the Tibetan: mmk.1:p401 «རྨི་ལམ་དོན་གྱིས་སྟོང་འགྱུར་བས» "the dream becomes empty of sense" does not match «śuddhārthasambhavā» ("born of pure sense"); either the Tibetan translated a different Sanskrit (a reading of the manuscripts, with «aśuddha» or a negative) or the print's «śuddha» is a misprint for «aśuddha» "impure": a doubt, to be asked with the passage (the edition's own footnotes mark none at this place).
 Unseen: the bile-natured lines below the verse quoted in sense are not copied syllable by syllable here (read once, small); the doubts «bhidyarthā», «gunirūrjitām» and «nirmuktoḥ» are the print's own spelling as I read it.
 
+## <a id="mmk-2-p150b"></a>mmk.2:p150b The Sanskrit of the verse of the phlegm foods and the dreams: Śāstrī's «śuddhyārtha-» (as keyed) against the 84000 editors' emendation «śūnyārtha-»
+
+*Read: etext, 2026-12-09.*
+
+> atyarthaṃ sevitā hyete svapnā śuddhyārthasambhavā /
+> tā na seve tadā mantrī bhidyarthā tu varṇitaḥ // mmk_15.52 //
+> (the 84000 Sanskrit appendix, 15.59:) atyarthaṃ sevitā hy ete svapnā śūnyārtha sambhavā || 15.59 ||
+
+GRETIL's keying of Gaṇapati Śāstrī's edition (Digital Sanskrit Buddhist Canon, sa_maJjuzrImUlakalpa.txt of the GRETIL corpus, line 3022-3023, verse 15.52 in its numbering): «atyarthaṃ sevitā hyete svapnā śuddhyārthasambhavā»: "these [foods], taken in excess, [make] dreams with sense born of purification (or: for the sake of purity)"; the print on the page image (mmk.2:p150) has «śuddhārtha-», and the keying «śuddhyārtha-»: the two agree that the word is «śuddha/śuddhi», not «aśuddha». The edition of the 84000 translation (Toh 543, Sanskrit appendix, verse 15.59 in its numbering) has «śūnyārtha-sambhavā», with an apparatus note that «śūnyārtha» is the editors' emendation "on the authority of the Tibetan" and that «śuddhyārtha°» is Śāstrī's reading. The Tibetan (mmk.1:p401) «རྨི་ལམ་དོན་གྱིས་སྟོང་འགྱུར་བས» is then "arthena śūnya", sense-empty: Tibetan «སྟོང» (stong) is śūnya in the dictionaries (Mahāvyutpatti and Negi: stong = sahasra, stong pa = śūnya), and «དག་པ» (dag pa) is śuddha (Hopkins's Sanskrit index, Mahāvyutpatti), so the Tibetan did not translate «śuddha» by «stong». No manuscript reading is cited by either edition for this word.
+
 ## <a id="mmk-2-p152-153"></a>mmk.2:p152-153 The Sanskrit of the true-dream marks, the classes of beings and the use of the dream, on the page images: the eighth sign is «vṛścī»
 
 *Read: scan, 2026-11-29 (flags only).*
