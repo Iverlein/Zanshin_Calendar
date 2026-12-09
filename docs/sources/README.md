@@ -1863,7 +1863,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 191 passages: 161 scan, 30 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 192 passages: 162 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3494,6 +3494,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1581.md](questions/q1581.md) | question q1581 | Bhutan mouse wheel, the old-couple box of I1KG11905 img. 446 (RD181, ninth run) | open; cites — |
 | [questions/q1582.md](questions/q1582.md) | question q1582 | Bhutan mouse wheel, the box before ལྷོ on img. 446, face or བེ (RD432, second cut) | open; cites — |
 | [questions/q1583.md](questions/q1583.md) | question q1583 | KP corner cells, numerals or panel corners, and the square count (RD432) | open; cites — |
+| [questions/q1584.md](questions/q1584.md) | question q1584 | WB vol. 1 ch. 13, 2nd month boxes, question 1 (RD430) | open; cites wb.1:p159q |
+| [questions/q1585.md](questions/q1585.md) | question q1585 | WB vol. 1 ch. 13, 2nd month boxes, question 2 (RD430) | open; cites wb.1:p159q |
+| [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | open; cites wb.1:p159q |
 
 <!-- end pool index -->
 
