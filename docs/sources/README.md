@@ -2042,7 +2042,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0180.md](questions/q0180.md) | question q180 | The fierce planets' meeting (p. 340). | open; cites — |
 | [questions/q0181.md](questions/q0181.md) | question q181 | «དུས་ཚོད་ཚང་གི་རྩིས» (p. 349). | narrowed; cites — |
 | [questions/q0182.md](questions/q0182.md) | question q182 | «འཛོམས» or «འཇོམས» (the notes, vol. 2, p. 484). | answered; cites wb.2:p484 |
-| [questions/q0183.md](questions/q0183.md) | question q183 | The birth wind's 54 (p. 342). | open; cites — |
+| [questions/q0183.md](questions/q0183.md) | question q183 | The birth wind's 54 (p. 342). | answered; cites — |
 | [questions/q0184.md](questions/q0184.md) | question q184 | The board of the hundred pebbles (WB vol. 1, ch. 22, p. 331). | answered; cites — |
 | [questions/q0185.md](questions/q0185.md) | question q185 | How many conditions make a child (pp. 338–340). | answered; cites — |
 | [questions/q0186.md](questions/q0186.md) | question q186 | A son meeting in the year of age's verdict: the notes' table against Dorje's chart (WB vol. 2, p. 489; Gyurme Dorje, chart 6.2). | narrowed; cites wb.2:p489, wb.1:p381, wb.2:p490 |
