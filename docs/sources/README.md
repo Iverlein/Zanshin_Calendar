@@ -2128,7 +2128,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0231.md](questions/q0231.md) | question q231 | «རྙོངས» and «ཉ་བཞི» (WB vol. 1, p. 435, ll. 21, 26). | answered; cites wb.1:p435 |
 | [questions/q0232.md](questions/q0232.md) | question q232 | «བླངས་ལན་པའི» (the notes, vol. 2, p. 497, l. 2). | narrowed; cites wb.2:p497 |
 | [questions/q0233.md](questions/q0233.md) | question q233 | The turtle's left side and left leg on p. 358 (WB vol. 1, p. 358). | answered; cites wb.1:p358, wbz:i468 |
-| [questions/q0234.md](questions/q0234.md) | question q234 | The luck's mewa: the birth mewa or the life force's (WB vol. 1, p. 255; the *Moonbeams*). | open; cites wb.1:p255 |
+| [questions/q0234.md](questions/q0234.md) | question q234 | The luck's mewa: the birth mewa or the life force's (WB vol. 1, p. 255; the *Moonbeams*). | narrowed; cites wb.1:p255 |
 | [questions/q0235.md](questions/q0235.md) | question q235 | «དགྲ་དུར» in point 10 (WB vol. 1, p. 360). | answered; cites wb.1:p360, wb.2:p98 |
 | [questions/q0236.md](questions/q0236.md) | question q236 | «ཕ་ཡི་དྭ་ཟླས་མ་འཆི» (the notes, vol. 2, p. 488). | answered; cites wb.2:p488 |
 | [questions/q0237.md](questions/q0237.md) | question q237 | A child born on Revatī (WB vol. 1, p. 348). | narrowed; cites wb.1:p348 |
@@ -2183,7 +2183,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0286.md](questions/q0286.md) | question q286 | «གཡང་[ཤེན]་གཅིག» and «ཚགས་བྱ» in U. Phalgunī's entry | answered; cites wb.2:p65-66, wbz:i720 |
 | [questions/q0287.md](questions/q0287.md) | question q287 | Objects and rites of the third examination left unexplained | narrowed; cites wb.2:p58-60, wb.2:p60-62, wb.2:p63-65, wb.2:p65-66, wb.2:p66-68 |
 | [questions/q0288.md](questions/q0288.md) | question q288 | «གནམ་གྱི་བྱི་ལམ» or «བྱ་ལམ»: the sky's road | answered; cites wb.2:p94-96 |
-| [questions/q0289.md](questions/q0289.md) | question q289 | The five parts of each direction on the grid of the sun and moon | open; cites wb.2:p96-97 |
+| [questions/q0289.md](questions/q0289.md) | question q289 | The five parts of each direction on the grid of the sun and moon | narrowed; cites wb.2:p96-97 |
 | [questions/q0290.md](questions/q0290.md) | question q290 | «ས་བདག་ཁྲུ་ལུ» and the khar bu of p. 224 | narrowed; cites wb.2:p96-97 |
 | [questions/q0291.md](questions/q0291.md) | question q291 | Who the «བཙད་པོ» is | answered; cites wb.2:p97-100, wb.2:p126-128 |
 | [questions/q0292.md](questions/q0292.md) | question q292 | Two pegs on the nine-red, none on the eight-white | narrowed; cites wb.2:p126-128 |
@@ -2295,7 +2295,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0398.md](questions/q0398.md) | question q398 | The Spor thang sheet of seven members: fold, leftovers and colours | narrowed; cites kd.3:p726, wb.2:p490-491 |
 | [questions/q0399.md](questions/q0399.md) | question q399 | «བཙས་པ་སྲོག་རླུང» in question 134: the life-wind or the life force and wind-horse | answered; cites ys:i099, wb.2:p497 |
 | [questions/q0400.md](questions/q0400.md) | question q400 | «དཔྱད་འགོག་བྱེད་དུ» in reply 134 | narrowed; cites ys:i491-492 |
-| [questions/q0401.md](questions/q0401.md) | question q401 | What spirits and conditions add to a split of a third and two thirds | open; cites wb.1:p438 |
+| [questions/q0401.md](questions/q0401.md) | question q401 | What spirits and conditions add to a split of a third and two thirds | narrowed; cites wb.1:p438 |
 | [questions/q0402.md](questions/q0402.md) | question q402 | What «བཞི་བརྒྱ་དོན་བཞི» counts among the earth lords' comings | answered; cites wb.2:p175-176, wb.2:p175b |
 | [questions/q0403.md](questions/q0403.md) | question q403 | The measure of the digging rite's earth figure | answered; cites wb.2:p387 |
 | [questions/q0404.md](questions/q0404.md) | question q404 | Two rites of the day's twelve for the dead, p. 225 | answered; cites wb.2:p224-225 |
@@ -2338,7 +2338,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0441.md](questions/q0441.md) | question q441 | Why is a tent drawn at the door's right against the black times (p. 236) | open; cites wb.2:p236c |
 | [questions/q0442.md](questions/q0442.md) | question q442 | Does «ཉི་དུས» in Wangkhyi's lines mean the daytime hours of the animal's day or its double-hour | answered; cites wb.2:p210c, wb.2:p210a |
 | [questions/q0443.md](questions/q0443.md) | question q443 | Which animal does the «དུར» of «དུར་གྱི་སྟེང» name for each of the four first months of the seasons | narrowed; cites wb.2:p219c |
-| [questions/q0444.md](questions/q0444.md) | question q444 | Does the light-clearer's «དུར» follow the element of the month's animal or the triads of ch. 23 | open; cites wb.2:p219c |
+| [questions/q0444.md](questions/q0444.md) | question q444 | Does the light-clearer's «དུར» follow the element of the month's animal or the triads of ch. 23 | narrowed; cites wb.2:p219c |
 | [questions/q0445.md](questions/q0445.md) | question q445 | Must Wangkhyi's animal day and animal hour fall together | open; cites wb.2:p210a |
 | [questions/q0446.md](questions/q0446.md) | question q446 | What is «ཡོ» («ཁ་ཡོ») in the rat day's «ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན» and what is served or led from it | narrowed; cites wb.1:p133, wb.2:p224b |
 | [questions/q0447.md](questions/q0447.md) | question q447 | What does «སྦྲང་མ» stand for in «སྦྲང་མ་ཕུད་གཏོར» on p. 224 | answered; cites wb.2:p224b |
@@ -2461,10 +2461,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0564.md](questions/q0564.md) | question q564 | The limbs' verdict in Sprugtön's reckoning | narrowed; cites wb.2:p23 |
 | [questions/q0565.md](questions/q0565.md) | question q565 | Revatī among p. 348's very bad and accomplishing mansions | narrowed; cites wb.1:p348 |
 | [questions/q0566.md](questions/q0566.md) | question q566 | p. 349's «དྭ་ཟླ་རུས་ཁམས་ཟླ་བ་ན»: the clan element's months and the executioner year | answered; cites wb.1:p349 |
-| [questions/q0567.md](questions/q0567.md) | question q567 | The tenth examination's «རྡེལ་དོན་གཉིས» of the strikes | open; cites wb.2:p48 |
+| [questions/q0567.md](questions/q0567.md) | question q567 | The tenth examination's «རྡེལ་དོན་གཉིས» of the strikes | narrowed; cites wb.2:p48 |
 | [questions/q0568.md](questions/q0568.md) | question q568 | Mipham's reading of the twelfth's day, hour and Rahu as identifying counts | open; cites wb.2:p50 |
 | [questions/q0569.md](questions/q0569.md) | question q569 | The hour's sky dog 43 in the twelfth's and fourteenth's blocks | open; cites wb.2:p50, wb.2:p51 |
-| [questions/q0570.md](questions/q0570.md) | question q570 | Which course gives each date its one direction in KP's square for Rāhu | open; cites kp:i078 |
+| [questions/q0570.md](questions/q0570.md) | question q570 | Which course gives each date its one direction in KP's square for Rāhu | narrowed; cites kp:i078 |
 | [questions/q0571.md](questions/q0571.md) | question q571 | Work 14: the 14th, and the 21st to 25th as a run or two dates | answered; cites wb.2:p395 |
 | [questions/q0572.md](questions/q0572.md) | question q572 | The Zhol print's son line: «དཀར་ནག་ཟུང་དུ» or «དཀར་ན་གཟུང་དུ» | narrowed; cites wb.1:p380 |
 | [questions/q0573.md](questions/q0573.md) | question q573 | The Moonbeams' son line: a half, or the etext's «བྱེད་མ» | answered; cites dz:i046 |
@@ -3259,7 +3259,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1362.md](questions/q1362.md) | question q1362 | ཕུང་རྒྱབ་ཅན (vol. 2 p. 314) against ཕུང་སྐྱབས་ཅན (vol. 1 p. 258) | narrowed; cites — |
 | [questions/q1363.md](questions/q1363.md) | question q1363 | The middle cells of the strip charts' sides (WB ch. 13 pp. 142-147) | narrowed; cites — |
 | [questions/q1364.md](questions/q1364.md) | question q1364 | The light-clearer's corner in the strip charts against the verse's grave, neighbour and slayer | narrowed; cites — |
-| [questions/q1365.md](questions/q1365.md) | question q1365 | The two boxes of the model almanac that break the mewa rule (p. 154 box 11, p. 161 box 19) | open; cites — |
+| [questions/q1365.md](questions/q1365.md) | question q1365 | The two boxes of the model almanac that break the mewa rule (p. 154 box 11, p. 161 box 19) | narrowed; cites — |
 | [questions/q1366.md](questions/q1366.md) | question q1366 | The begging verse's stack against the monk's own བནྡེ on Zhol img. 717 | narrowed; cites — |
 | [questions/q1367.md](questions/q1367.md) | question q1367 | Is there a published nishiki-e whose koma-e is round (a round window, 丸窓, or a circular inset), and where is it catalogued? | narrowed; cites — |
 | [questions/q1368.md](questions/q1368.md) | question q1368 | Is the cucumber horse and aubergine ox (精霊馬) of Bon drawn in any Edo-period print or named in an Edo text? | answered; cites kdh:p1, sck:p1 |
@@ -3339,7 +3339,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | open; cites wb.1:p17 |
 | [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
 | [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | open; cites wb.1:p156f, wb.1:p157f |
-| [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | open; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e |
+| [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | answered; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e, wb.2:p234r |
 | [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | open; cites wb.1:p158-165k |
 | [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
 | [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
@@ -3400,6 +3400,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1503.md](questions/q1503.md) | question q1503 | Mar me mdzad bzang po's Ender of Obstructors: from the Heruka rite or another work | open; cites hmv:p588-589 |
 | [questions/q1504.md](questions/q1504.md) | question q1504 | MMK 15.52: «śūnyārtha», «śuddhyārtha» or another word in the manuscripts | open; cites mmk.2:p150b |
 | [questions/q1505.md](questions/q1505.md) | question q1505 | The hour «བྲུབ་ཁུང»: a commentary's gloss | open; cites wb.2:p358-359 |
+| [questions/q1506.md](questions/q1506.md) | question q1506 | Model almanac 3rd month: klu bzlog on 18, 20 and 22 against the engine's {8, 15} | open; cites wb.2:p234r |
 
 <!-- end pool index -->
 
