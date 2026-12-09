@@ -1832,7 +1832,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 57 passages: 28 scan, 20 machine, 9 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 62 passages: 32 scan, 21 machine, 9 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 59 scan, 2 machine, 7 etext |
@@ -3325,6 +3325,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1464.md](questions/q1464.md) | question q1464 | WB p. 369: «བཏུད» or «བདུད» of the grave's sri | open; cites wb.2:p369b |
 | [questions/q1465.md](questions/q1465.md) | question q1465 | WB p. 369: «ཀུང» or «ཀྱང» closing the dhāraṇī clauses | open; cites wb.2:p369b |
 | [questions/q1466.md](questions/q1466.md) | question q1466 | WB p. 367: «སྨྱོན་མའི» or «སྐྱོན་མའི», and «ཟིན» or «ཐིན» | open; cites wb.2:p366-368 |
+| [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | open; cites wb.2:p71 |
+| [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p71 |
 
 <!-- end pool index -->
 
