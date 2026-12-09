@@ -1883,7 +1883,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 68 passages: 40 scan, 28 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 69 passages: 40 scan, 29 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 33 passages: 29 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3471,6 +3471,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1563.md](questions/q1563.md) | question q1563 | WB vol. 1 ch. 13, earth-lord charts question 2 (RD195) | open; cites wb.1:p137 |
 | [questions/q1564.md](questions/q1564.md) | question q1564 | WB vol. 1 ch. 13, earth-lord charts question 3 (RD195) | open; cites wb.1:p137 |
 | [questions/q1565.md](questions/q1565.md) | question q1565 | WB vol. 2 ch. 29, wheel line of Taikhang img. 201 (RD180, twentieth pass) | open; cites wb.2:p119 |
+| [questions/q1566.md](questions/q1566.md) | question q1566 | WB vol. 2 ch. 33, pp. 358-369 doubt 1 (RD158, twenty-sixth pass) | open; cites wb.2:p358-359 |
+| [questions/q1567.md](questions/q1567.md) | question q1567 | WB vol. 2 ch. 33, pp. 358-369 doubt 2 (RD158, twenty-sixth pass) | open; cites wb.2:p358 |
+| [questions/q1568.md](questions/q1568.md) | question q1568 | WB vol. 2 ch. 33, pp. 358-369 doubt 3 (RD158, twenty-sixth pass) | open; cites wb.2:p369 |
 
 <!-- end pool index -->
 
