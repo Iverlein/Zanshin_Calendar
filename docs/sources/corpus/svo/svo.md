@@ -2395,3 +2395,18 @@ Read by RD426 (2026-12-09): the seven questions' cited passages and their *Searc
 - A gloss of «བྲུབ་ཁུང» as an hour in Steinert's 64 dictionaries: none (all entries are the pit of a rite or a hollow in rock and water); in the Rin chen gter mdzod and the marriage and year-of-life verses of this pool it is a pit of bad omen.
 - The Blue Beryl's scans (I1PD411, I1PD412) and a Co ne image sharper than 2055 px: as in RD353 and RD356, nothing served.
 - Vaidya's or any other Sanskrit edition of the Mañjuśrīmūlakalpa and the manuscripts' reading at the verse: not reached (a web search for the two spellings found only the 84000 and Wisdomlib pages).
+
+## RD422 (2026-12-09): the source-comparison questions left without a reading
+
+Read by RD422 (2026-12-09): the Narthang manuscript I2KG212330 img. 290, the line 2 end, by eye at 4× and 6×; the Gser thang reprint I3CN5028 img. 207, line 13, at mid-height by eye; BDRC phrase searches (`bdrc_search.py`) for the festival multiplier; the question files' own searches read. No model run; no new etext read beyond those searches. Nothing is answered in this pass, and each question's state is below.
+
+*Searched and not found:*
+
+- q1259 (festival multiplier, a hundred koṭi or a hundred million): BDRC exact phrases «དུས་ཆེན་བཞི་ལ་བྱེ་བ་བརྒྱ» 0, «དུས་ཆེན་བཞི་ལ་ས་ཡ་ཕྲག་བརྒྱ» 0, «དུས་ཆེན་བཞི་ལ་དགེ་བ་བྱེ་བ» 0 (2026-12-09). The Mahāparinirvāṇa, not searched before, gives no phrase for the festivals under these forms.
+
+*Open:*
+
+- q715 (ལྟོ for ལྷོ, entry 27): the answer recorded in questions/ on 2026-12-09 points to line 13 of the Gser thang reprint's img. 207 as carrying ལྷོ. Read at mid-height by eye (`scans.py line` with fraction 0.5), that line shows another syllable sequence, so the claim is not confirmed here. Question: on which line of img. 207 does the Gser thang reprint print the ལྷོ of entry 27, and is the stack's outline the same as the certain ལྷོ of line 3?
+- q898 (Narthang Amoghasiddhi line, the second syllable and the «ཏེ» that follows): the line 2 end of img. 290 read by eye at 4× and 6×: the lower sign of the second syllable (ར against ད) and the syllable after «ཏེ» are crowded against the frame rule and show-through; neither Yigdzin-1's nor MITRA's reading is confirmed. Question: is the second syllable's lower sign ར or ད, and does a fourth syllable stand after «ཏེ» on the manuscript's line 2?
+- q952 (the Co ne's named differences in the Tengyur series): the series' first volume and vol. 14 etexts carry no statement of the sigla's practice (RD323's searches stand); the preface that explains them is on a page no etext holds. Question: on which page of the Tengyur series' first volume is the explanation of the sigla, and does it say the Co ne is named wherever it differs from the Derge base?
+- q1076, q1278, q928, q929, q930, q969, q972, q894, q732, q935: no new source reached in this pass; each stays as its question file records, scan-bound or outside the etexts that BDRC serves. Question: the glossator of the Narthang, Peking and Gser bris ma interlinear glosses of the dream verses (q1076) and the author of the numbered note 1035 in the Larung print of the Phyogs bcu'i mun sel (q1278) are not named by any source reached; which edition, if any, names them?
