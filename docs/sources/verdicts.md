@@ -8593,6 +8593,18 @@ Read 2026-12-09 (RD436), by one reader, the card through `schedule.py slot` (Yig
 
 **The Taikhang wheel line under the seal (q1515).** On img. 201, the page's first verse-line carries the seal «ཁོན་གྱི་ཕྱག་རྒྱས་སྟེང་ནས་མནན» and, after «ཕྱུགས་ནག་ཕག་ཐོད་དུ།», the wheel line «ས་བདག་ཁམ་གྱི་ཙཀྲ་བཅུག». The line `scans.py line` numbers 5 holds the second, parallel pair: «ཟོན་གྱི་ཕྱག་རྒྱས་སྟེང་ནས་མནན།» and, after «བཙུན་པ་གླང་གི་ཐོད་པ་རུ།», «ས་བདག་གིན་གྱི་ཙཀྲ་བཅུག» (Yigdzin-1 on the page's text and on the line's quarters agrees). Line 6 holds no wheel line: it runs from «མནན། །བདུད་ཀྱི་ཁོག་པ» on, and its quarters give no «ས་བདག». So the wheel line under the seal is read as «གིན» on line 5 and «ཁམ» on the page's first verse-line, and whether the q1515 "two lines below" line is the line 5 pair or the first is a matter of the scan's line count, not settled here. The eye at 3× on line 5's wheel phrase did not resolve the syllable after «ས་བདག»; q1467's identity with q637's gin seal stays open.
 
+**Second reading, 2026-12-09 (RD436 again, the mouse box first).** Yigdzin-1 and MITRA through `schedule.py slot` (the card shared with another process; one slot at a time), no agy turn, no archive.org loan. Pages: I1KG11905 img. 446 (printed p. 436), the mouse wheel's old-couple box cut from the scan at 4× with its frame and a white margin (2080 × 960 px), read by both models and by eye on the same cut; the bull wheel's bottom-left box cut the same way at 4× (Yigdzin-1 only); and I5878 img. 201 line 6 cut whole by `scans.py line … --scale 3` (21804 × 417 px), padded, read by Yigdzin-1 only.
+
+**The mouse box (q1520, q1598).** Yigdzin-1 gives «ས་རྒྱལ་བ་བཅུ་གཅིག། གན་རྒོད་ན།» and «ཅུང་ཟད་ཆག་པ་བཤད། ཁ་ལྷོ།»; MITRA gives «ས་རྒྱལ་བཅུ་གཅིག། ན་ན་ནོ། ཙྩ་ཙྩ་མགོ་ཤར། ཁ་ལྷོ།». Both models give the first line's «ས་རྒྱལ་བཅུ་གཅིག» and the second line's «ཁ་ལྷོ» on this cut. The eye at 4× reads the first line's «ས་རྒྱལ» and does not settle the last group of that line, nor the first two syllables of the second line, whose stacks are not told apart; the eye's check failed on those places and they are not raised to a reading. Against the whole-wheel cuts of the earlier run, which gave «རྩང་རྩང་མགོ་ཤར། ཁ་ལྷོ།» in both models, the padded single-box cut changes the second line in both models: MITRA keeps a doubled shape («ཙྩ་ཙྩ»), Yigdzin-1 drops it and reads «ཅུང་ཟད». So the first syllables of the second line are not settled by any cut, and the doubled shape is the only thing the cuts share. This matches the earlier finding that a single box at this scale returns text the models do not agree on; the whole-wheel cuts remain the better witness, and the box's line 2 is not read here.
+
+**The bull box (q1518).** The bottom-left box of the right wheel, cut at 4× (taken from the preview's position of the bottom row; not checked against the box q1518 names), gives in Yigdzin-1 «ཟླ་དངོས། བསྟན་མ། སད་ཆག། ས་ཁྱི་» and two lines more, which degenerate into a repetition (63 characters). Neither «རྒན་རྒོན» nor the earlier «ཟླ་རླུངས» after «མགོ།» appears, and «བྱང» (north) does not appear. MITRA was not run on this cut, and the eye was not applied to it in this run, so no line is raised to a reading. The question is not answered; this cut does not reproduce the earlier head word and does not confirm or exclude «བྱང».
+
+**The mouse road's box (q1519).** The mouse box cut above does not include the box of «ཁ་ནུབ། ལྷ་ཆེན།», so q1519 is not read in this run; the earlier MITRA crop (ninth run) placed the words in the box with «བྱི་ལམ། སྔོ།», on one cut only.
+
+**The Taikhang line 6 (q1515).** Yigdzin-1 on the whole padded line 6 reads the verse «མནན། །བདུད་ཀྱི་ཁོག་པ་…» and repeats its last verse; it gives no «ས་བདག» phrase. This agrees with the earlier run: line 6 holds no wheel line. It is one cut by one reader; the eye was not applied to line 6 in this run, and line 5's pair («གིན») and the first verse-line's («ཁམ») stand as the earlier run wrote them. Which of the two is two lines below the seal stays open.
+
+**The Bhutan etext (etext only, not read on the scan).** The volume's etext (VEIE0OPI1829B6AF_I1KG11905, 604 pages, fetched into the scratch directory) carries the wheel pages as a garbled run of OCR: «ཁ་ནུབ་ལྷ་ཆེན», «རྒན་རྒོན» and «རྩང་རྩང» occur, each inside lines of noise, so it places the words but does not read them. It is not a witness for the boxes.
+
 *Open*
 
 Question 1598 ([q1598](questions/q1598.md)): on img. 446 (printed p. 436) of I1KG11905, does the mouse wheel's old-couple box's second line begin «ཅུང» before «རྩང་རྩང་མགོ་ཤར», as the question q1520 names, or is it «རྩང་རྩང» alone? Both models give «རྩང་རྩང་མགོ་ཤར» and neither gives «ཅུང»; the box's first syllables were not read by eye at 5×.
@@ -8603,8 +8615,21 @@ Question 1600 ([q1600](questions/q1600.md)): on img. 446, does «ཁ་ནུབ
 
 Question 1601 ([q1601](questions/q1601.md)): on img. 201 of I5878 (Taikhang), is the wheel syllable after «ས་བདག» «ཁམ» (as on the page's first verse-line, under the seal «ཁོན») or «གིན» (as on line 5, under the seal «ཟོན»)? Which of the two lines is two lines below the seal line of q1515 depends on the scan's line count, which this reading did not settle.
 
+Question: on I1KG11905 img. 446, what are the first two syllables of the mouse old-couple box's second line? The whole-wheel cuts read «རྩང་རྩང», the padded 4× cut reads «ཅུང་ཟད» (Yigdzin-1) and «ཙྩ་ཙྩ» (MITRA), and no cut lets the eye tell the stacks apart. A cut of that line alone at 3–4× with the stacks counted by eye is the missing check.
+
+Question: in the mouse box's first line, is the last group «རྒན་རྒོན» (the earlier runs), «གན་རྒོད་ན» (Yigdzin-1 here) or «ནན་ནོ» (MITRA here)? The eye at 4× did not settle it.
+
+Question: is the bull wheel's old-couple box's head word after the line break «ཟླ་རླུངས» (the whole-wheel cuts) or «ཟླ་དངོས» (Yigdzin-1 on the 4× cut), and is it «བྱང» at all? The 4× cut of the bottom-left box needs a MITRA run and an eye reading of its second line at 3×; it is also not yet shown that this cut holds the box q1518 names.
+
+Question: is the box of «ཁ་ནུབ། ལྷ་ཆེན།» (q1519) in the blue mouse road's box or in the box above it? No cut of this run contains both boxes; a cut of the mouse wheel's bottom row alone, read by MITRA and by eye, is the missing check.
+
+Question: on I5878 img. 201, is the wheel line under the seal «ཁམ» or «གིན», and which line is two lines below the seal (q1515)? Line 6 carries no wheel line in one cut; a second cut of lines 4 and 5 by eye, with the line numbering of `scans.py line` checked against the page's verse-lines, is the missing check.
+
 *Searched and not found*
 
 - «བྱང» (north) as the head word of the bull wheel's old-couple box, in the whole-wheel cuts of img. 446 (Yigdzin-1 and MITRA) and by eye at 5×: not found.
 - «ཅུང» before «རྩང་རྩང་» in the mouse wheel's old-couple box, by both models and by eye at 3–5×: not found.
 - Taikhang img. 201 line 6 for the wheel line under the seal: none (line 6 holds no «ས་བདག» phrase).
+- 2026-12-09, RD436 second reading, «ཟླ་རླུངས» after «མགོ།» in the bull box's 4× padded cut (Yigdzin-1): not found; the cut reads «ཟླ་དངོས».
+- 2026-12-09, RD436 second reading, «བྱང» (north) in the bull box's 4× padded cut (Yigdzin-1): not found.
+- 2026-12-09, RD436 second reading, «ས་བདག» phrase in I5878 img. 201 line 6 (Yigdzin-1, 3× padded): not found.
