@@ -3311,7 +3311,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | open; cites wb.2:p358-359 |
 | [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | open; cites wb.2:p358-359 |
 | [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | open; cites wb.1:p16 |
-| [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | open; cites wb.1:p16 |
+| [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | narrowed; cites wb.1:p16 |
 | [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
 | [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | open; cites wb.2:p360-361 |
 | [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | open; cites wb.2:p360-361 |
@@ -3328,6 +3328,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1466.md](questions/q1466.md) | question q1466 | WB p. 367: «སྨྱོན་མའི» or «སྐྱོན་མའི», and «ཟིན» or «ཐིན» | open; cites wb.2:p366-368 |
 | [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | open; cites wb.2:p71 |
 | [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p71 |
+| [questions/q1469.md](questions/q1469.md) | question q1469 | Model almanac: the framed run of extra words on dates 1 and 11 | open; cites wb.1:p154h |
+| [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | open; cites wb.1:p155h |
+| [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | open; cites wb.1:p154h |
 
 <!-- end pool index -->
 
