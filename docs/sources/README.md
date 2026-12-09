@@ -3409,11 +3409,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1508.md](questions/q1508.md) | question q1508 | p. 319 line 5: «གོལ» or «རྒོལ» after «ཕར» on the Gser thang reprint | open; cites wb.2:p319 |
 | [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | open; cites wb.2:p157-161 |
 | [questions/q1510.md](questions/q1510.md) | question q1510 | WB p. 185: do the nine numerals 17 to 25 stand for the five mothers and five sons, and which pair is unnumbered? | open; cites wb.2:p185b |
-| [questions/q1511.md](questions/q1511.md) | question q1511 | WB p. 155, the 11th month's box 16: the letters of the top line and the oval | open; cites wb.2:p155 |
+| [questions/q1511.md](questions/q1511.md) | question q1511 | WB p. 155, the 11th month's box 16: the letters of the top line and the oval | open; cites wb.1:p154-166m |
 | [questions/q1512.md](questions/q1512.md) | question q1512 | WB vol. 2 p. 359: what is «བྲུབ་ཁུང» in the hour list | open; cites wb.2:p358-359 |
 | [questions/q1513.md](questions/q1513.md) | question q1513 | WB vol. 2 p. 358: the first line, read by Yigdzin-1 alone | open; cites wb.2:p358-359 |
 | [questions/q1514.md](questions/q1514.md) | question q1514 | WB vol. 2 p. 359's 25 flags: which are settled on the reprint, which need agy | open; cites wb.2:p358-359 |
 | [questions/q1515.md](questions/q1515.md) | question q1515 | Taikhang img. 201: the wheel line under the gin seal, kham or gin | open; cites wb.2:p119-122 |
+| [questions/q1516.md](questions/q1516.md) | question q1516 | WB vol. 1 p. 155, the 11th month's box 17: the letters after the class word and inside the oval | open; cites wb.1:p154-166m |
 
 <!-- end pool index -->
 
