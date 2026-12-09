@@ -8615,15 +8615,15 @@ Question 1600 ([q1600](questions/q1600.md)): on img. 446, does «ཁ་ནུབ
 
 Question 1601 ([q1601](questions/q1601.md)): on img. 201 of I5878 (Taikhang), is the wheel syllable after «ས་བདག» «ཁམ» (as on the page's first verse-line, under the seal «ཁོན») or «གིན» (as on line 5, under the seal «ཟོན»)? Which of the two lines is two lines below the seal line of q1515 depends on the scan's line count, which this reading did not settle.
 
-Question: on I1KG11905 img. 446, what are the first two syllables of the mouse old-couple box's second line? The whole-wheel cuts read «རྩང་རྩང», the padded 4× cut reads «ཅུང་ཟད» (Yigdzin-1) and «ཙྩ་ཙྩ» (MITRA), and no cut lets the eye tell the stacks apart. A cut of that line alone at 3–4× with the stacks counted by eye is the missing check.
+Still open as [q1520](questions/q1520.md), sharpened: on I1KG11905 img. 446, what are the first two syllables of the mouse old-couple box's second line? The whole-wheel cuts read «རྩང་རྩང», the padded 4× cut reads «ཅུང་ཟད» (Yigdzin-1) and «ཙྩ་ཙྩ» (MITRA), and no cut lets the eye tell the stacks apart. A cut of that line alone at 3–4× with the stacks counted by eye is the missing check.
 
-Question: in the mouse box's first line, is the last group «རྒན་རྒོན» (the earlier runs), «གན་རྒོད་ན» (Yigdzin-1 here) or «ནན་ནོ» (MITRA here)? The eye at 4× did not settle it.
+Still open as [q1581](questions/q1581.md), sharpened: in the mouse box's first line, is the last group «རྒན་རྒོན» (the earlier runs), «གན་རྒོད་ན» (Yigdzin-1 here) or «ནན་ནོ» (MITRA here)? The eye at 4× did not settle it.
 
-Question: is the bull wheel's old-couple box's head word after the line break «ཟླ་རླུངས» (the whole-wheel cuts) or «ཟླ་དངོས» (Yigdzin-1 on the 4× cut), and is it «བྱང» at all? The 4× cut of the bottom-left box needs a MITRA run and an eye reading of its second line at 3×; it is also not yet shown that this cut holds the box q1518 names.
+Still open as [q1518](questions/q1518.md), sharpened: is the bull wheel's old-couple box's head word after the line break «ཟླ་རླུངས» (the whole-wheel cuts) or «ཟླ་དངོས» (Yigdzin-1 on the 4× cut), and is it «བྱང» at all? The 4× cut of the bottom-left box needs a MITRA run and an eye reading of its second line at 3×; it is also not yet shown that this cut holds the box q1518 names.
 
-Question: is the box of «ཁ་ནུབ། ལྷ་ཆེན།» (q1519) in the blue mouse road's box or in the box above it? No cut of this run contains both boxes; a cut of the mouse wheel's bottom row alone, read by MITRA and by eye, is the missing check.
+Still open as [q1519](questions/q1519.md), sharpened: is the box of «ཁ་ནུབ། ལྷ་ཆེན།» (q1519) in the blue mouse road's box or in the box above it? No cut of this run contains both boxes; a cut of the mouse wheel's bottom row alone, read by MITRA and by eye, is the missing check.
 
-Question: on I5878 img. 201, is the wheel line under the seal «ཁམ» or «གིན», and which line is two lines below the seal (q1515)? Line 6 carries no wheel line in one cut; a second cut of lines 4 and 5 by eye, with the line numbering of `scans.py line` checked against the page's verse-lines, is the missing check.
+Still open as [q1565](questions/q1565.md) and [q1515](questions/q1515.md), sharpened: on I5878 img. 201, is the wheel line under the seal «ཁམ» or «གིན», and which line is two lines below the seal (q1515)? Line 6 carries no wheel line in one cut; a second cut of lines 4 and 5 by eye, with the line numbering of `scans.py line` checked against the page's verse-lines, is the missing check.
 
 *Searched and not found*
 
