@@ -8588,13 +8588,13 @@ Read 2026-12-09 (RD436), by one reader, the card through `schedule.py slot` (Yig
 
 *Open*
 
-Question: on img. 446 (printed p. 436) of I1KG11905, does the mouse wheel's old-couple box's second line begin «ཅུང» before «རྩང་རྩང་མགོ་ཤར», as the question q1520 names, or is it «རྩང་རྩང» alone? Both models give «རྩང་རྩང་མགོ་ཤར» and neither gives «ཅུང»; the box's first syllables were not read by eye at 5×.
+Question 1598 ([q1598](questions/q1598.md)): on img. 446 (printed p. 436) of I1KG11905, does the mouse wheel's old-couple box's second line begin «ཅུང» before «རྩང་རྩང་མགོ་ཤར», as the question q1520 names, or is it «རྩང་རྩང» alone? Both models give «རྩང་རྩང་མགོ་ཤར» and neither gives «ཅུང»; the box's first syllables were not read by eye at 5×.
 
-Question: on img. 446, the bull wheel's old-couple box «རྒན་རྒོན། མགོ།» (bottom row, multi-line box): what is its head word after the line break, and is it «བྱང»? Both whole-wheel cuts give «ཟླ་རླུངས» after «མགོ།» and no «བྱང» anywhere; the eye did not read the box's second line.
+Question 1599 ([q1599](questions/q1599.md)): on img. 446, the bull wheel's old-couple box «རྒན་རྒོན། མགོ།» (bottom row, multi-line box): what is its head word after the line break, and is it «བྱང»? Both whole-wheel cuts give «ཟླ་རླུངས» after «མགོ།» and no «བྱང» anywhere; the eye did not read the box's second line.
 
-Question: on img. 446, does «ཁ་ནུབ། ལྷ་ཆེན།» belong to the mouse wheel's blue mouse road box «བྱི་ལམ། སྔོ།» or to the box above it? Yigdzin-1 gives it after «ནལ་སྒྱེད་རྦོ།» in the mouse wheel and before «སའི་བྱི་ལམ» in the bull wheel; MITRA gives it in neither.
+Question 1600 ([q1600](questions/q1600.md)): on img. 446, does «ཁ་ནུབ། ལྷ་ཆེན།» belong to the mouse wheel's blue mouse road box «བྱི་ལམ། སྔོ།» or to the box above it? Yigdzin-1 gives it after «ནལ་སྒྱེད་རྦོ།» in the mouse wheel and before «སའི་བྱི་ལམ» in the bull wheel; MITRA gives it in neither.
 
-Question: on img. 201 of I5878 (Taikhang), is the wheel syllable after «ས་བདག» «ཁམ» (as on the page's first verse-line, under the seal «ཁོན») or «གིན» (as on line 5, under the seal «ཟོན»)? Which of the two lines is two lines below the seal line of q1515 depends on the scan's line count, which this reading did not settle.
+Question 1601 ([q1601](questions/q1601.md)): on img. 201 of I5878 (Taikhang), is the wheel syllable after «ས་བདག» «ཁམ» (as on the page's first verse-line, under the seal «ཁོན») or «གིན» (as on line 5, under the seal «ཟོན»)? Which of the two lines is two lines below the seal line of q1515 depends on the scan's line count, which this reading did not settle.
 
 *Searched and not found*
 

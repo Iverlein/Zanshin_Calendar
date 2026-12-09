@@ -3508,6 +3508,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1595.md](questions/q1595.md) | question q1595 | RD434 Western-side question 2 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p319-320 |
 | [questions/q1596.md](questions/q1596.md) | question q1596 | RD434 Western-side question 3 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p358-359 |
 | [questions/q1597.md](questions/q1597.md) | question q1597 | RD434 Western-side question 4 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p358-359 |
+| [questions/q1598.md](questions/q1598.md) | question q1598 | RD436 Bhutan mouse wheel: «ཅུང» before «རྩང་རྩང་མགོ་ཤར»? | open; cites — |
+| [questions/q1599.md](questions/q1599.md) | question q1599 | RD436 Bhutan bull wheel: head word of the old-couple box after «མགོ།»? | open; cites — |
+| [questions/q1600.md](questions/q1600.md) | question q1600 | RD436 Bhutan «ཁ་ནུབ། ལྷ་ཆེན།»: which mouse-wheel box? | open; cites — |
+| [questions/q1601.md](questions/q1601.md) | question q1601 | RD436 Taikhang img. 201: the wheel syllable after «ས་བདག» | open; cites — |
 
 <!-- end pool index -->
 
