@@ -3335,6 +3335,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1472.md](questions/q1472.md) | question q1472 | Ring charts pp. 140–141: «ཤུལ་ཁུགས» or «ཤུལ་ཁུང» | open; cites wb.1:p139e |
 | [questions/q1473.md](questions/q1473.md) | question q1473 | Ring charts pp. 139–141: the queen of the dragon-god lists | open; cites wb.1:p139e |
 | [questions/q1474.md](questions/q1474.md) | question q1474 | Ring charts: the third word of the body-part cell | open; cites wb.1:p139e |
+| [questions/q1475.md](questions/q1475.md) | question q1475 | Model almanac: the text lines of the 12th and 1st month heads, word by word | open; cites wb.1:p158-165k |
 
 <!-- end pool index -->
 
