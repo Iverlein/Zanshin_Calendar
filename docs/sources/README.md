@@ -2132,7 +2132,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0235.md](questions/q0235.md) | question q235 | «དགྲ་དུར» in point 10 (WB vol. 1, p. 360). | answered; cites wb.1:p360, wb.2:p98 |
 | [questions/q0236.md](questions/q0236.md) | question q236 | «ཕ་ཡི་དྭ་ཟླས་མ་འཆི» (the notes, vol. 2, p. 488). | answered; cites wb.2:p488 |
 | [questions/q0237.md](questions/q0237.md) | question q237 | A child born on Revatī (WB vol. 1, p. 348). | narrowed; cites wb.1:p348 |
-| [questions/q0238.md](questions/q0238.md) | question q238 | The moment's dawn (WB vol. 2, ch. 30; the notes, p. 535). | open; cites — |
+| [questions/q0238.md](questions/q0238.md) | question q238 | The moment's dawn (WB vol. 2, ch. 30; the notes, p. 535). | narrowed; cites — |
 | [questions/q0239.md](questions/q0239.md) | question q239 | The moment's direction within the day (the notes, p. 535; the *Moonbeams*). | open; cites — |
 | [questions/q0240.md](questions/q0240.md) | question q240 | The Mentsikhang's commentary in twenty (MW4CZ354964; WB vol. 1, p. 248). | open; cites wb.1:p248 |
 | [questions/q0241.md](questions/q0241.md) | question q241 | The *Little Red Tiger-Head* (MW1GS66241). | open; cites — |
@@ -2462,7 +2462,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0565.md](questions/q0565.md) | question q565 | Revatī among p. 348's very bad and accomplishing mansions | narrowed; cites wb.1:p348 |
 | [questions/q0566.md](questions/q0566.md) | question q566 | p. 349's «དྭ་ཟླ་རུས་ཁམས་ཟླ་བ་ན»: the clan element's months and the executioner year | answered; cites wb.1:p349 |
 | [questions/q0567.md](questions/q0567.md) | question q567 | The tenth examination's «རྡེལ་དོན་གཉིས» of the strikes | narrowed; cites wb.2:p48 |
-| [questions/q0568.md](questions/q0568.md) | question q568 | Mipham's reading of the twelfth's day, hour and Rahu as identifying counts | open; cites wb.2:p50 |
+| [questions/q0568.md](questions/q0568.md) | question q568 | Mipham's reading of the twelfth's day, hour and Rahu as identifying counts | narrowed; cites wb.2:p50 |
 | [questions/q0569.md](questions/q0569.md) | question q569 | The hour's sky dog 43 in the twelfth's and fourteenth's blocks | open; cites wb.2:p50, wb.2:p51 |
 | [questions/q0570.md](questions/q0570.md) | question q570 | Which course gives each date its one direction in KP's square for Rāhu | narrowed; cites kp:i078 |
 | [questions/q0571.md](questions/q0571.md) | question q571 | Work 14: the 14th, and the 21st to 25th as a run or two dates | answered; cites wb.2:p395 |
@@ -2475,7 +2475,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0578.md](questions/q0578.md) | question q578 | p. 381's «ངོ་ཐོག» or «ངོ་ཐེག» on the Zhol blocks | narrowed; cites wb.1:p381 |
 | [questions/q0579.md](questions/q0579.md) | question q579 | The daughter's secret obstacle named last with no symptoms | narrowed; cites wb.1:p390 |
 | [questions/q0580.md](questions/q0580.md) | question q580 | The hand reckoning's «ལཱུ་བཞིན» with a long-vowel sign | answered; cites wb.2:p538 |
-| [questions/q0581.md](questions/q0581.md) | question q581 | Which mark of the notes' worked table is the white | open; cites wb.2:p475 |
+| [questions/q0581.md](questions/q0581.md) | question q581 | Which mark of the notes' worked table is the white | narrowed; cites wb.2:p475 |
 | [questions/q0582.md](questions/q0582.md) | question q582 | p. 331's «སྒབ» or «སྐབ» on a sharper impression | narrowed; cites wb.1:p331 |
 | [questions/q0583.md](questions/q0583.md) | question q583 | The Taikhang's «བེ་ལུགས་རུ་བལྟ» against «བེ་ལུག་ས་རུ་བལྟ» | narrowed; cites wb.1:p334 |
 | [questions/q0584.md](questions/q0584.md) | question q584 | «སྣང་པར་བཤད» or «སྣད་པར་བཤད» on p. 391 | narrowed; cites wb.1:p391 |
@@ -3314,8 +3314,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | answered; cites wb.2:p23d |
 | [questions/q1418.md](questions/q1418.md) | question q1418 | The model almanac's cycle of twelve second words (phrug … snang): what they name, why byi twice | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
 | [questions/q1419.md](questions/q1419.md) | question q1419 | The model almanac's last words: what sets zhing phung's place, and what gnas, klu bzlog, ki gang, btsan, gdod, dbyul name | narrowed; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
-| [questions/q1420.md](questions/q1420.md) | question q1420 | p. 387: the castes' soil colours, the royal caste without a colour and red without a caste | open; cites wb.2:p387 |
-| [questions/q1421.md](questions/q1421.md) | question q1421 | q1399's first witness: the Taikhang leaf 190 is the 4th head's; the 7th head is img. 206, read «རི་ཥི» | open; cites wb.1:p158-165k |
+| [questions/q1420.md](questions/q1420.md) | question q1420 | p. 387: the castes' soil colours, the royal caste without a colour and red without a caste | narrowed; cites wb.2:p387 |
+| [questions/q1421.md](questions/q1421.md) | question q1421 | q1399's first witness: the Taikhang leaf 190 is the 4th head's; the 7th head is img. 206, read «རི་ཥི» | answered; cites wb.1:p158-165k |
 | [questions/q1422.md](questions/q1422.md) | question q1422 | The 2nd month head's unseparated stacks on the Taikhang (img. 196) | narrowed; cites wb.1:p158-165k |
 | [questions/q1423.md](questions/q1423.md) | question q1423 | The 3rd and 6th month heads' unseparated stacks on the Taikhang (img. 198, 204) | narrowed; cites wb.1:p158-165k |
 | [questions/q1424.md](questions/q1424.md) | question q1424 | The rest of WB vol. 2's «བརྗེ» persons (pp. 17, 23, 63, 99, 107, 111, 121, 131, 155, ch. 30's green mewa): «བནྡེ» on the Taikhang? | answered; cites wb.2:p54-55 |
