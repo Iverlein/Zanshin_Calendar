@@ -3439,6 +3439,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1534.md](questions/q1534.md) | question q1534 | WB vol. 1 ch. 13, the 6th head's sun-arrival line (p. 165, img. 172): the letter in the gap | open; cites wb.1:p154-166m |
 | [questions/q1535.md](questions/q1535.md) | question q1535 | WB vol. 1 p. 10 doubt 1 (RD414) | open; cites wb.1:p10 |
 | [questions/q1536.md](questions/q1536.md) | question q1536 | WB vol. 1 p. 10 doubt 2 (RD414) | open; cites wb.1:p10 |
+| [questions/q1537.md](questions/q1537.md) | question q1537 | WB vol. 1 ch. 13, 12th head's breath-taking stack, 19 over 43 | open; cites wb.1:p155v |
+| [questions/q1538.md](questions/q1538.md) | question q1538 | WB vol. 1 ch. 13, 1st head's dated entry, the 23rd or the 3rd | open; cites wb.1:p157w |
+| [questions/q1539.md](questions/q1539.md) | question q1539 | WB vol. 1 ch. 13, 12th head's weekday skyod or gyod | open; cites wb.1:p155v |
+| [questions/q1540.md](questions/q1540.md) | question q1540 | WB vol. 1 ch. 13, 1st head's sgang and link stacks | open; cites wb.1:p157w |
+| [questions/q1541.md](questions/q1541.md) | question q1541 | WB vol. 1 ch. 13, 1st head's fourth line, the ice on the lake | open; cites wb.1:p157w |
+| [questions/q1542.md](questions/q1542.md) | question q1542 | WB vol. 1 ch. 13, does the Zhol print read the two heads better | open; cites wb.1:p155v |
 
 <!-- end pool index -->
 
