@@ -3491,6 +3491,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1578.md](questions/q1578.md) | question q1578 | The Sūtra Requested by a God, question 2 (RD420, second pass) | open; cites zgt.1:p486-487 |
 | [questions/q1579.md](questions/q1579.md) | question q1579 | WB vol. 1 ch. 13, p. 139 upper chart question 1 (RD195, fourteenth pass) | open; cites wb.1:p139 |
 | [questions/q1580.md](questions/q1580.md) | question q1580 | WB vol. 1 ch. 13, p. 139 upper chart question 2 (RD195, fourteenth pass) | open; cites wb.1:p139 |
+| [questions/q1581.md](questions/q1581.md) | question q1581 | Bhutan mouse wheel, the old-couple box of I1KG11905 img. 446 (RD181, ninth run) | open; cites — |
 
 <!-- end pool index -->
 
