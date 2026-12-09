@@ -333,9 +333,9 @@ Found, question by question; the facts are claims (`daigoji-nio-e-date-1915-and-
 
 ### Open
 
-- Question: Is the 不將 printed after the place of the 牛黃 on every day of the Yongle dadian's day lines (cdb:box1) the marriage term of the month table (cdb:box6, cdb:box7), given that this table makes 壬子, 癸丑 and seven more of the eighteen days "not carried" in no month at all, or is it a word of the ox-yellow note or of another system of the day lines?
-- Question: Does a text from before 1873 (a Kyoto guide such as the 都名所図会, the 日次紀事 or a calendar of the year's events) name the day of the Daigo-ji Nio-e (the later 五大力尊仁王会) as the 23rd of the second month of the lunar calendar, and does any of them say that the day was moved to the solar 23 February?
-- Question: Is the inset of Eishi's *Ukiyo Genji hakkei* (JP1222), or of any other nishiki-e with a circular inset, named a koma-e (コマ絵) in a Japanese catalogue or study, so that the word covers a round inset as it does the rectangular ones of the Tokyo National Museum's catalogue?
+- Question 1079 ([q1079](../../questions/q1079.md)): Is the 不將 printed after the place of the 牛黃 on every day of the Yongle dadian's day lines (cdb:box1) the marriage term of the month table (cdb:box6, cdb:box7), given that this table makes 壬子, 癸丑 and seven more of the eighteen days "not carried" in no month at all, or is it a word of the ox-yellow note or of another system of the day lines?
+- Question 1393 ([q1393](../../questions/q1393.md)): Does a text from before 1873 (a Kyoto guide such as the 都名所図会, the 日次紀事 or a calendar of the year's events) name the day of the Daigo-ji Nio-e (the later 五大力尊仁王会) as the 23rd of the second month of the lunar calendar, and does any of them say that the day was moved to the solar 23 February?
+- Question 1367 ([q1367](../../questions/q1367.md)): Is the inset of Eishi's *Ukiyo Genji hakkei* (JP1222), or of any other nishiki-e with a circular inset, named a koma-e (コマ絵) in a Japanese catalogue or study, so that the word covers a round inset as it does the rectangular ones of the Tokyo National Museum's catalogue?
 
 ### Searched and not found
 
