@@ -248,15 +248,15 @@ Question 1502 ([q1502](../../questions/q1502.md)): Do the Si tu Paṇ chen's Res
 Question 1560 ([q1560](../../questions/q1560.md)): Which text is Padma gling's Recitations (པད་གླིང་ཁ་ཐུན, pad gling kha thun), from which Mipham cites the count of the full moon, the new moon and the eighth, and does it give that count for the lay fast?
 Question 1561 ([q1561](../../questions/q1561.md)): Does the Sūtra Requested by a God (ལྷས་ཞུས་པའི་མདོ, lhas zhus pa'i mdo), which Zhe chen quotes beside the Avadāna for the verse with the fourteenth, stand in the Derge Lokaprajñapti, whose Śakra verse closes with a line of the same sense?
 
-Question: In the day list's twenty-fifth entry (p. 365), does «ཉེར་ལྔ་མ» name the twenty-fifth day, or the twenty-five dākinīs (the count of q1270's «ཉེར་ལྔ» in the lineage's volumes)? The entry's place between the twenty-fourth and the twenty-eighth suggests the day.
+Still open as [q1270](../../questions/q1270.md), sharpened: In the day list's twenty-fifth entry (p. 365), does «ཉེར་ལྔ་མ» name the twenty-fifth day, or the twenty-five dākinīs (the count of q1270's «ཉེར་ལྔ» in the lineage's volumes)? The entry's place between the twenty-fourth and the twenty-eighth suggests the day.
 
-Question: Which text does the Ladder's day list (pp. 363–366) quote? The Samādhi-king quotation opens at p. 355 and is followed by the Khang bu brtsegs pa passage and the Sūtra Requested by a God; the list itself is not headed by any title that was read.
+Question 1612 ([q1612](../../questions/q1612.md)): Which text does the Ladder's day list (pp. 363–366) quote? The Samādhi-king quotation opens at p. 355 and is followed by the Khang bu brtsegs pa passage and the Sūtra Requested by a God; the list itself is not headed by any title that was read.
 
-Question: Who wrote the Ladder of Liberation (pp. 347–379), and does its colophon, which lies after p. 366 and was not read, name a lineage such as the one of Rtsa gsum gling pa?
+Question 1613 ([q1613](../../questions/q1613.md)): Who wrote the Ladder of Liberation (pp. 347–379), and does its colophon, which lies after p. 366 and was not read, name a lineage such as the one of Rtsa gsum gling pa?
 
-Question: Is the twenty-ninth's bskang gsol of the Dharma-protecting guardians (p. 365) prescribed anywhere as an observance for the lay fast, or only stated as a benefit, as here?
+Still open as [q1282](../../questions/q1282.md), sharpened: Is the twenty-ninth's bskang gsol of the Dharma-protecting guardians (p. 365) prescribed anywhere as an observance for the lay fast, or only stated as a benefit, as here?
 
-Question: Which sūtra is the «ཁང་བུ་བརྩེགས་པའི་མདོ» (p. 356), quoted for the one-day vow kept for a single day? No Kangyur title was found (see *Searched and not found*).
+Question 1614 ([q1614](../../questions/q1614.md)): Which sūtra is the «ཁང་བུ་བརྩེགས་པའི་མདོ» (p. 356), quoted for the one-day vow kept for a single day? No Kangyur title was found (see *Searched and not found*).
 
 
 ### Searched and not found

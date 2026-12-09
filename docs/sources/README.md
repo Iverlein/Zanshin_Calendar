@@ -1833,7 +1833,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ssk/ssk.md](corpus/ssk/ssk.md) | corpus | SSK | 2 passages: 2 etext |
 | [corpus/st/st.md](corpus/st/st.md) | corpus | ST, the Four Tantras, Serthang edition | 30 passages: 10 scan, 8 machine, 12 etext |
 | [corpus/svi/svi.md](corpus/svi/svi.md) | corpus | SVI | 13 passages: 6 scan, 5 machine, 2 etext |
-| [corpus/svo/svo.md](corpus/svo/svo.md) | corpus | SVO | 94 passages: 21 scan, 9 machine, 64 etext |
+| [corpus/svo/svo.md](corpus/svo/svo.md) | corpus | SVO | 95 passages: 22 scan, 9 machine, 64 etext |
 | [corpus/sy/sy.md](corpus/sy/sy.md) | corpus | SY, Nam mkha' seng ge's *Mirror*: the results of the star chart | 1 passages: 1 scan |
 | [corpus/szb/szb.md](corpus/szb/szb.md) | corpus | Sha za brtsegs pa'i rgyud, the dream-sign chapter | 2 passages: 2 machine |
 | [corpus/tbc/tbc.md](corpus/tbc/tbc.md) | corpus | TBC | 1 passages: 1 etext |
@@ -3523,6 +3523,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1609.md](questions/q1609.md) | question q1609 | RD181 mouse wheel's old-couple box: the words two models read that the eye does not find | open; cites — |
 | [questions/q1610.md](questions/q1610.md) | question q1610 | RD181 I1LT0800 img. 383, the closing rule: «ཆུ» or «ཆུང» after «ཟློས» | open; cites — |
 | [questions/q1611.md](questions/q1611.md) | question q1611 | RD196 model almanac, 11th month, box 1: the top line and oval of day-letters.md | open; cites — |
+| [questions/q1612.md](questions/q1612.md) | question q1612 | RD420 the Ladder's day list (pp. 363–366): which text does it quote | open; cites — |
+| [questions/q1613.md](questions/q1613.md) | question q1613 | RD420 the Ladder of Liberation (pp. 347–379): who wrote it, and its colophon's lineage | open; cites — |
+| [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | open; cites — |
 
 <!-- end pool index -->
 
