@@ -9,18 +9,20 @@ text's order, each under its id, with its `*Read:*` line.
 
 ## The Dunhuang Tibetan dream texts (RD366)
 
-Read 2026-11-10 from published descriptions only: no edition of the Tibetan was
-open, so no Tibetan passage is quoted and no passage id is written. The one
-manuscript found is below; the images were looked at, not read.
+Read 2026-11-10 from published descriptions; 2026-12-09 the lower text of one
+image (view 3) was read by machine, as dhd:f3. The one manuscript found is below;
+its other views were looked at, not read.
 
 ### Pelliot tibétain 55, part IX (also numbered part 4 by Chen Jian)
 
-*Read:* not read. Facts from the open abstracts and a footnote, in our own words;
-the manuscript's images (13 views, 1024 px at most, IDP record
+*Read:* the lower text of view 3 by machine only (Yigdzin-1 on three enlarged
+crops, 2026-12-09), set down as dhd:f3 below and not checked by eye; the other
+views not read. The facts from the open abstracts and a footnote are in our own
+words, as before. The manuscript's images (13 views, 1024 px at most, IDP record
 idp.bl.uk/collection/8F997A5E41D90F41AD24A4C68ACDE288, Bibliothèque nationale
-de France, "Dunhuang Mogao") were looked at on 2026-11-10 and the cursive
-(དབུ་མེད, dbu med) could not be transcribed with certainty at that size, so
-nothing of it is set down as read.
+de France, "Dunhuang Mogao"; the manifest served through the UK exit) were looked
+at on 2026-11-10 and 2026-12-09; the cursive (དབུ་མེད, dbu med) is not certain at
+that size.
 
 - **What it is.** A scroll of several divination texts. A footnote in van Schaik's
   study of Or.8210/S.6878 (*Revue d'Études Tibétaines* 64, "Travel, Love and Lost
@@ -73,6 +75,40 @@ nothing of it is set down as read.
   claim is the authors' inference; it is recorded as theirs, not as a fact of the
   manuscript.
 
+## <a id="dhd-f3"></a>dhd:f3 Pelliot tibétain 55 IX, IDP view 3 (canvas labelled 2): the text below the diagram, good and bad dream
+
+*Read: machine, 2026-12-09.*
+
+> །།རྨི་ལམ་བཟང་པོ་ཞིག་རྨིས་ན།ཕྱྀ་དེ་ཉིད་པར་།མྱི་བཟང་པོ་རྨི་ལམ་བཟང་ངན་གསོད་ཤེས་པ་མྱེད་ན
+> ཁ་ངོ་ཁྲུས་ལ་ཉི་མ་ཤར་པ་ལོགསུ་།མཁན་སྤུ་དང་པོགི་སོངས་ལ་ཉྀ་མ་དང་ལྷ་ལ་ཕྱག་འཙལ
+> ལ་།ལྷ་ལ་གཏམ་དུ་བྱས་ན་དགེའོ།ཟན་ཟ་ཁའྀ་ཁར་ཡང་མ་དང་སུམ་རྨི་ལམ་བཟང་པོ་ཞིག
+> རྨིས་ན་།གནམ་དང་ལྷ་དང་དཔལ་བྱས་ཏེ་།སྲིད་མཐོ་ཞིང་ལེགས་འཚོང་ལྟ་སྲིད་ངམ་ཅི
+> །།རྨྱི་ལམ་ངན་པ་ཞྀག་རྨྱིས་ན་ནང་པར་ཁ་ངོ་ཁྲུས
+> མ་སྡྀག་།ཤིང་བུ་ཁྱོད་ལ་སྡི་ཆེས་བྱས་ལ་མྱྀའོ་ནང་དུ་བསྲེས་ལ་།རྨྱི་ལམ་ངན་པ་དེ་ང་ལ
+> བཞྀན་དུ་མྱེས་ཆྀག་སྟེ།མྱེད་པར་ཤོག་ཤིག་ཅེས་བྱས་ཏེ།ཤིང་བུ་མྱེས་པའི་
+> བླངས་ཏེ།བདགི་མགོ་ལ་རེས་གསུམ་བསྐོར་ཏེ།བོང་པ་ཆུར་མཉེས་ལ་།མདང་སུམ་རྨི་ལམ
+> ངན་པ་འདྀ་ང་ལ་མ་སྡིག།བོང་པ་འདི་ལ་སྲིད་སྟེ།བོང་པ་ཆུར་མཉེས་ལ་།འདྀ་ང་ལ་མ་ཞིག
+> ང་ལ་མྱི་སྡིགོ་ཞེས་གྱྀས་ཤིག།ནང་པ་ནམ་མཁའ་རྨའི་འགལ་པས་ཤུགས་ཏེ། །
+
+Provisional English of the machine reading (not checked by eye; the cursive is
+not certain at 1024 px, so the wording of each clause is a guess at its sense).
+The text under the diagram has two parts, a good dream and a bad one, which
+agrees with the abstracts of Chen Jian 2017 and Zheng and Chen.
+
+Good dream (lines 1-4 of view 3, as read): a good dream, of a good kind, is
+dreamt; the reading begins at sunrise, at washing the face, and the dreamer
+prostrates to the gods; to tell the dream to the gods is held good; food is
+eaten; the dream is set against the sky, the gods and fortune, and it is said
+to bring height, long life and good health. Whether the sunrise names the time
+of the dream or the time of the rite is not settled by the reading.
+
+Bad dream (lines 5-7 and 8-11, as read): a bad dream is dreamt; at face washing
+the dreamer takes small wooden sticks, lays them against the ... and burns them,
+saying that the bad dream is to be undone; then three turns round the head;
+then the clods of earth are dissolved in water and the dreamer is pleased with
+the water; the dream is said to be driven off by the sky's ... (the last words
+are not read).
+
 ### Other Dunhuang Tibetan manuscripts
 
 - No Tibetan translation of the Chinese Duke of Zhou dream book (周公解夢書) was
@@ -93,9 +129,25 @@ Question: Does the 19-line text of PT 55 (Crescenzi and Torricelli 1995, Chen
 2017) give any time of the dream (watch of the night, month, day) or only the
 good/bad division and the three remedies? The abstracts are silent.
 
-Question: Which view of the 13 that IDP gives for PT 55 holds the dream text
-(the 19 lines below the diagram), and can it be read at a higher resolution
-(Gallica, or the BnF's own viewer) than IDP's 1024 px?
+Question: The machine reading of view 3 (dhd:f3) has not been checked by eye on the
+1024 px image: which of its syllables are certain, which are guessed (the first
+line's opening, the sticks' count, the last words of the bad-dream part), and does
+the text give the mugwort ashes that Chen Jian's abstract names as the third
+removal? Gallica's own images of PT 55 would be larger than IDP's 1024 px; the
+Gallica search answers a Cloudflare check to the FR exit, so they were not reached.
+
+Question: The two readers of view 3 agree on the frame of dhd:f3 (a good dream, a bad
+dream, sticks, three turns round the head, clods dissolved in water) but not on most
+syllables; the first crop agrees best, the second and third far less, and the MITRA
+reading of the third crop repeats one clause until it stops. The sticks are seven
+(བདུན) in MITRA's reading of the second crop only; the word after the clods, read as
+མདང་སུམ (mdang sum) by both, is not identified; the first line's opening word
+differs (ཕྱྀ in Yigdzin-1, ཕྱི in MITRA). Which reading the eye of a reader of the
+tradition would give, and the count of the sticks, are not settled.
+
+Question: The good-dream lines of dhd:f3 have words for sunrise and for washing the
+face: does the text name the time of the dream by them, or the time of the rite
+that follows?
 
 ### Searched and not found
 
@@ -114,6 +166,13 @@ Question: Which view of the 13 that IDP gives for PT 55 holds the dream text
   only bibliographic records, the Biblissima index lists manifests of other Pelliot
   tibétain shelfmarks (20, 25, 26, 856-891) but none for 55. No Tibetan of PT 55 IX
   was reached, so no passage was written.
+
+- Fifth attempt 2026-12-09: the old address otdo.aa.tufs.ac.jp was not used. Old
+  Tibetan Documents Online now runs at otdo.aa-ken.jp; its archive list (through the
+  JP exit, 438 texts) has no Pt_0055 and no entry whose title mentions a dream.
+  Gallica's search (SRU and the results page) answers a Cloudflare check to the FR
+  exit, and a web search for a Gallica ark of PT 55 found none. IDP's manifest and
+  the view-3 image came through the UK exit; the other views were not downloaded.
 
 - Old Tibetan Documents Online (otdo.aa.tufs.ac.jp): server refused the
   connection (2026-11-10), so the transcription could not be reached.

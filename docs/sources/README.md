@@ -392,6 +392,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/departure-singled-out-lords-by-time.md](claims/departure-singled-out-lords-by-time.md) | claim, list | The departure's singled-out lords are the year's, month's, day's and hour's: seats and courses shunned, a remedy when met | cites wb.1:p375, wb.2:p96-97, wb.2:p370, wb.2:p362-363, wb.2:p531, ut:p234, kd.3:p644; feeds — |
 | [claims/dgd-dream-step-no-signs.md](claims/dgd-dream-step-no-signs.md) | claim, note | Dbang chen dgyes rab rdo rje's dream step: kusha, lion posture, dawn question, the Vairocana mandala; no sign named | cites dgd:i80-82, tkg:i385-388; feeds S1 |
 | [claims/dgd-fifth-step-follows-sngags-rim-chen-mo.md](claims/dgd-fifth-step-follows-sngags-rim-chen-mo.md) | claim, note | Dbang chen dgyes rab rdo rje's fifth step is the Sngags rim chen mo's fifth part, verse by verse, and the Sngags rim chen mo reads the dawn dream (RD360) | cites dgd:i80-82, snr:p349, snr:p367-371; feeds S1 |
+| [claims/dhd-pt55-bad-dream-remedies.md](claims/dhd-pt55-bad-dream-remedies.md) | claim, remedy | PT 55 IX gives three removals of a bad dream's harm: wooden sticks burnt, clods dissolved in water, mugwort ashes (RD366) | cites dhd:f3; feeds — |
+| [claims/dhd-pt55-good-bad-dream.md](claims/dhd-pt55-good-bad-dream.md) | claim, note | PT 55 IX divides its dream text into good dreams and bad dreams (RD366) | cites dhd:f3; feeds — |
+| [claims/dhd-pt55-time-of-dream.md](claims/dhd-pt55-time-of-dream.md) | claim, note | Whether PT 55 IX gives the time of the dream is not settled (RD366) | cites dhd:f3; feeds — |
 | [claims/do-gcig-glossed-once-in-the-notes.md](claims/do-gcig-glossed-once-in-the-notes.md) | claim, definition | The do gcig is glossed once, in Mipham's note on the birth reckoning's results | cites wb.2:p480, wb.1:p317; feeds — |
 | [claims/dpal-sprul-names-no-fast-day-in-the-collected-works-searched.md](claims/dpal-sprul-names-no-fast-day-in-the-collected-works-searched.md) | claim, note | Dpal sprul's collected works and the Yon tan mdzod commentary tie no 8th, 10th, 25th, 29th or 30th to the fast or the one-day vow | cites dpk.3:p135-136, kzl:i177-178, kzl:i315; feeds SPEC, §5.8 |
 | [claims/dpk-calendar-verses-the-eleventh-good-for-the-vows-and-the-great-festivals.md](claims/dpk-calendar-verses-the-eleventh-good-for-the-vows-and-the-great-festivals.md) | claim, list | Dpal sprul's calendar verses: the results of the lunar days (the eleventh good to 'bog the vows) and the series of the great festivals | cites dpk.2:p138-140; feeds SPEC, §5.8 |
@@ -1690,7 +1693,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/dds/dds.md](corpus/dds/dds.md) | corpus | DDS | 75 passages: 75 etext |
 | [corpus/dgd/dgd.md](corpus/dgd/dgd.md) | corpus | Dbang chen dgyes rab rdo rje, the instruction to examine dreams | 1 passages: 1 machine |
 | [corpus/dgk/dgk.md](corpus/dgk/dgk.md) | corpus | DGK | 1 passages: 1 etext |
-| [corpus/dhd/dhd.md](corpus/dhd/dhd.md) | corpus | DHD | 0 passages: nothing read yet |
+| [corpus/dhd/dhd.md](corpus/dhd/dhd.md) | corpus | DHD | 1 passages: 1 machine |
 | [corpus/dkb/dkb.md](corpus/dkb/dkb.md) | corpus | DKB | 1 passages: 1 etext |
 | [corpus/dkm/dkm.md](corpus/dkm/dkm.md) | corpus | dkm | 1 passages: 1 etext |
 | [corpus/dl5/dl5.md](corpus/dl5/dl5.md) | corpus | DL5 | 1 passages: 1 etext |
