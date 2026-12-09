@@ -3458,6 +3458,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1550.md](questions/q1550.md) | question q1550 | WB vol. 1 ch. 13, model almanac question 2 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
 | [questions/q1551.md](questions/q1551.md) | question q1551 | WB vol. 1 ch. 13, model almanac question 3 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
 | [questions/q1552.md](questions/q1552.md) | question q1552 | WB vol. 1 ch. 13, model almanac question 4 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
+| [questions/q1553.md](questions/q1553.md) | question q1553 | WB vol. 2 ch. 32, bracketed stack question 1 (RD416, tenth run) | open; cites wb.2:p269 |
+| [questions/q1554.md](questions/q1554.md) | question q1554 | WB vol. 2 ch. 32, bracketed stack question 2 (RD416, tenth run) | open; cites wb.2:p269 |
+| [questions/q1555.md](questions/q1555.md) | question q1555 | WB vol. 2 ch. 32, bracketed stack question 3 (RD416, tenth run) | open; cites wb.2:p286 |
+| [questions/q1556.md](questions/q1556.md) | question q1556 | WB vol. 2 ch. 32, bracketed stack question 4 (RD416, tenth run) | open; cites wb.2:p275 |
+| [questions/q1557.md](questions/q1557.md) | question q1557 | WB vol. 2 ch. 32, bracketed stack question 5 (RD416, tenth run) | open; cites wb.2:p290 |
+| [questions/q1558.md](questions/q1558.md) | question q1558 | WB vol. 2 ch. 32, bracketed stack question 6 (RD416, tenth run) | open; cites wb.2:p294 |
+| [questions/q1559.md](questions/q1559.md) | question q1559 | WB vol. 2 ch. 32, bracketed stack question 7 (RD416, tenth run) | open; cites wb.2:p296 |
 
 <!-- end pool index -->
 
