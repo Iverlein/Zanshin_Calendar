@@ -3336,6 +3336,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1473.md](questions/q1473.md) | question q1473 | Ring charts pp. 139–141: the queen of the dragon-god lists | open; cites wb.1:p139e |
 | [questions/q1474.md](questions/q1474.md) | question q1474 | Ring charts: the third word of the body-part cell | open; cites wb.1:p139e |
 | [questions/q1475.md](questions/q1475.md) | question q1475 | Model almanac: the text lines of the 12th and 1st month heads, word by word | open; cites wb.1:p158-165k |
+| [questions/q1476.md](questions/q1476.md) | question q1476 | Bhutan month wheels: the old couple's box in the other four months | open; cites — |
+| [questions/q1477.md](questions/q1477.md) | question q1477 | KP's square turns a quarter per seven dates, eight exceptions | open; cites — |
+| [questions/q1478.md](questions/q1478.md) | question q1478 | The manuscript's long cells: the key beside the number | open; cites — |
 
 <!-- end pool index -->
 
