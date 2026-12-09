@@ -3366,7 +3366,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1465.md](questions/q1465.md) | question q1465 | WB p. 369: «ཀུང» or «ཀྱང» closing the dhāraṇī clauses | open; cites wb.2:p369b |
 | [questions/q1466.md](questions/q1466.md) | question q1466 | WB p. 367: «སྨྱོན་མའི» or «སྐྱོན་མའི», and «ཟིན» or «ཐིན» | open; cites wb.2:p366-368 |
 | [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | open; cites wb.2:p119-122 |
-| [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p71 |
+| [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p119-122 |
 | [questions/q1469.md](questions/q1469.md) | question q1469 | Model almanac: the framed run of extra words on dates 1 and 11 | open; cites wb.1:p154h |
 | [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | open; cites wb.1:p155h |
 | [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | narrowed; cites wb.1:p154h |
@@ -3413,6 +3413,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1512.md](questions/q1512.md) | question q1512 | WB vol. 2 p. 359: what is «བྲུབ་ཁུང» in the hour list | open; cites wb.2:p358-359 |
 | [questions/q1513.md](questions/q1513.md) | question q1513 | WB vol. 2 p. 358: the first line, read by Yigdzin-1 alone | open; cites wb.2:p358-359 |
 | [questions/q1514.md](questions/q1514.md) | question q1514 | WB vol. 2 p. 359's 25 flags: which are settled on the reprint, which need agy | open; cites wb.2:p358-359 |
+| [questions/q1515.md](questions/q1515.md) | question q1515 | Taikhang img. 201: the wheel line under the gin seal, kham or gin | open; cites wb.2:p119-122 |
 
 <!-- end pool index -->
 
