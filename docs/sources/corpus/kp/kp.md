@@ -556,6 +556,98 @@ Layout, as seen on every page: each panel is one block of ruled cells round a sq
 
 What the tiles settle: the tiger frame names «ཐེ་སེ་གྲུམ་བུ» (Te-se Grum-bu); the snake panel's right-hand wide column has «རྩང་རྩང་མགོ་ནུབ། ཁ་བྱང་།» and «ཆུ་ཚགས། སྦྲ་ལྷ།» as the machine gave them; the sheep panel's right column has «བསྟན་མ། ཚེ་དབང་། ཧལ་ཁྱི།» and the bottom left cell «རྔ་ཟོར། པི་ལིང་། ཆུ་ཚགས།». No «ཀ་པ» (Ga-pa) was seen in the snake cells read, and no «གྲུམ་བུ» in the snake or the sheep cells read (the cells that stay unread are named above).
 
+## <a id="kp-i93-98i"></a>kp:i93-98i §14 the month chart, labels 93-98: the panels' cells laid against WB's seats of the sky-line and shadow lords
+
+*Read: scan, 2026-12-09.*
+
+> Tiger (label 93 left). Top-left corner cell: གསེར་དབང་། རྣམ་ཐོས། ××
+> Tiger. Left wide column, second cell: ཆུ་ཚགས། བབ།
+> Tiger. Left wide column, third cell: འབྲུག་ལྷ། ཐེ་སེ་གྲུམ་བུ། གཉན། / བྱི་ལམ་སྔོན། རྒྱལ་མོ། བྲན་ལྷ། / ཐབ་སེར།
+> Tiger. Left wide column, fourth cell: ཟླ་དངོས། གཟིག་སློག། གནམ་གཤེད། ས་ཁྱི། རྔམ་པ། / བབ། …
+> Tiger. Bottom-left corner cell: ས་དམག། བསས་ཁང་། ++
+> Tiger. Top-right corner cell: ཤེལ་ཁང་། ++ ; right column, third cell: བསྟན་མ། ཚེ་དབང་། ; fourth cell: ཧང་བུ། བབ། ; bottom-right corner, line 2: …ཀེ་ཚིགས།
+> Hare (label 93 right). Top-left corner cell, line 1: ཐེ་སེ་གྲུམ་བུ། བྱི་ལམ་ཕག། ས་ཟླ་ཀླུངས། ; line 2 (in part): … གནམ་གཤེད། … ཆུ་ཚགས། ཕག་མོ།
+> Hare. Left column, bottom cell: འབྲུག་སྔོན། བབ།
+> Hare. Right column, top cell: རྣམ་ཐོས། བྱ་མ། ×× ; fourth cell: བསྟན་མ། པི་ལིང། ཤེལ་ཁང་། ; bottom-right corner: ཧང་བུ། … གནམ་མཛོད། (the second word in doubt)
+> Hare. Bottom-left corner cell, line 2: …མཇུག། ཀེ་ཚིགས། བབ།
+> Dragon (label 94 left). Top-left corner cell: ཟླ་དངོས། ས་ཁྱི། འབྲུག་སྔོན། བསྟན་མ། / གཟིག་སློག། རྔམ་པ། བབ། བསས་ཁང་།
+> Dragon. Left column, second cell: ཀེ་ཚིགས། བེ་སྣ། བབ། ; fourth cell: ཚེ་དབང་། ××
+> Dragon. Right column, second cell: ཝང་ཁྱི། ཁྱི་ཡི་ཉི་དུས་ཤར། … ×× ; third cell: བསྟན་མ། ཚེ་དབང་། ; fourth cell: རྣམ་ཐོས། ××
+> Dragon. Bottom row, cell beside the bottom-right corner: ཤེལ་ཁང་། …
+> Snake (label 94 right). Top-left corner cell: ས་རྒྱལ་བཅུ་གཅིག གཟིག / ཟླ་དངོས། ཀེ་ཚིགས། ××
+> Snake. Left column, first and fourth cells: ཧང་བུ། … བབ། ; ཤེལ་ཁང་། …
+> Snake. Right column, third cell: རྩང་རྩང་མགོ་ནུབ། ཁ་བྱང་། ; fourth cell: ཆུ་ཚགས། སྦྲ་ལྷ། བབ། ; bottom-right corner: ས་དམག། གསེར་དབང་། ××
+> Horse (label 95 left). Top-left corner cell: གནམ་མཛོད། ས་དམག། / … ++ ; bottom-left corner cell: རྣམ་ཐོས། … ++
+> Horse. Right column, top cell: ཐེ་སེ་གྲུམ་བུ། ཀེ་ཚིགས། / བབ། ; third cell: རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་།
+> Sheep (label 95 right). Right column, third cell: ཐེ་སེ། རྩང་རྩང་མགོ་ལྷོ། ཁ། / བྱང་། ; fourth cell: ཀེ་ཚིགས། བབ།
+> Rat (label 98 left). Bottom-left corner cell: ཐེ་སེ་གྲུམ་བུ། རྣམ་ཐོས། ++ ; top-left corner cell: བསྟན་མ། གནམ་མཛོད། ++
+> Ox (label 98 right). Left column, second cell: ཧང་བུ(?)། རྣམ་ཐོས། ++ ; third cell: བསྟན་མ། རྩང་རྩང་མགོ། … ཤར། ཁ་ལྷོ། (in part)
+> Boxes 61 to 65 (label 63). Lower title cell: དབང་བའི་ལས་ལ་བཟང་བ།
+
+The twelve month panels of KP's month chart (§14), BDRC I4CZ65599 labels 93-98 (pool img. 91-96, files img093-img098, 2550 x 675 px), read on the scan by eye at 2.3-2.9x in greyscale crops of a panel's halves (the print is a loose woodcut hand and breaks up into grey beyond 5x, so 2.5x was the useful scale), with Yigdzin-1 over 3x tiles (eight to a page) as a guide for the words; the lines above are the ones read by eye, each flagged where the eye was in doubt (an ellipsis marks words not resolved). 2026-12-09.
+
+How a panel is built, as the cells show it. The cells of the outer frame are lists of the month's earth lords (the names of the lords of WB vol. 2 ch. 31 nos. 1-50, with «བབ» (bab, "comes to rest / lands") and the marks «××» and «++» after some cells). Round the figure the wide cells run in a ring of sixteen: a top row of five (the top-left corner cell, three cells and the top-right corner cell), a bottom row of five, and three cells at each side. The turn is the chart's own, south at the top and east at the left. Three facts fix it. (1) The month's own lord, «ཟླ་དངོས» (the month itself), stands in the tiger panel in the left column's fourth cell, which is the tiger's place (WB seats it "on the month that has risen"), together with the sky slayer, WB's «tiger» lord of the tiger month. (2) In the hare panel the blue dragon, WB's «tiger» lord of the hare month, stands in the left column's bottom cell, the same place. (3) The four corner cells hold the lords of two neighbouring animals each, as the table shows: the top-left corner the dragon's and the snake's (tiger, hare, dragon, snake panels), the top-right corner the sheep's (tiger, hare, horse), the bottom-left corner the ox's (tiger, hare, horse, rat), the bottom-right corner the dog's and the pig's (tiger, hare, snake). Between the corners a side's three cells are one side of the house: east at the left, south at the top, west at the right, north at the bottom.
+
+WB's seats (wb.2:p220-221, the six gods of the yellow-black sky line, nos. 23-28, and the six black ones of the shadow, nos. 29-34, by pairs of months) laid against what the cells give:
+
+| Panel | WB's seat | What the cell shows |
+| --- | --- | --- |
+| tiger | golden power (གསེར་དབང) the dragon, Vaisravana (རྣམ་ཐོས) the snake | both in the top-left corner |
+| tiger | god-house (གསས་ཁང, printed «བསས་ཁང» in KP) the ox | bottom-left corner |
+| tiger | crystal house (ཤེལ་ཁང) the sheep | top-right corner |
+| tiger | water sieve (ཆུ་ཚགས) the hare | left column, second cell |
+| tiger | sky slayer (གནམ་གཤེད) the tiger | left column, fourth cell, with the month itself |
+| tiger | hang bu (ཧང་བུ) the bird | right column, fourth cell |
+| tiger | ke tshigs (ཀེ་ཚིགས) the pig, lord of life (ཚེ་དབང) the dog | bottom-right corner (the second word of the corner's last line is «ཀེ་ཚིགས» to the eye, «ཚེ་དབང» to the machine) |
+| hare | sky slayer the dragon, water sieve the snake | top-left corner |
+| hare | blue dragon (འབྲུག་སྔོན) the tiger | left column, bottom cell |
+| hare | Vaisravana the sheep | top-right corner |
+| hare | crystal house the bird | right column, fourth cell |
+| hare | ke tshigs the ox | bottom-left corner |
+| hare | sky treasury (གནམ་མཛོད) the dog, hang bu the pig | bottom-right corner (read in part) |
+| dragon | month itself, blue dragon the dragon, god-house the snake | top-left corner |
+| dragon | ke tshigs the hare | left column, second cell |
+| dragon | lord of life the tiger | left column, fourth cell |
+| dragon | Vaisravana the bird | right column, fourth cell |
+| dragon | crystal house the pig | bottom row, beside the bottom-right corner |
+| snake | month itself, ke tshigs the snake | top-left corner |
+| snake | water sieve the bird | right column, fourth cell |
+| snake | golden power the dog | bottom-right corner |
+| horse | sky treasury the dragon | top-left corner |
+| horse | Vaisravana the ox | bottom-left corner |
+| horse | ke tshigs the sheep | top-right corner (with Grum-bu) |
+| rat | Vaisravana the ox | bottom-left corner (with Grum-bu) |
+| rat | sky treasury the dragon | top-left corner |
+| ox | Vaisravana the hare | left column, second cell |
+
+Every one of these places is where WB's pair puts it; none disagrees. The six good gods and the six black ones were not all placed in any panel: the tiger panel gives nine of the twelve by eye (the white tiger, the horse's, and the blue dragon, the mouse's, stand in the top and bottom rows in the machine's tile text, the sky treasury, the monkey's, in the right half of the middle band, none placed by cell), the hare eight, the dragon six, the snake three, the horse three, the rat two, the ox one; the monkey, bird, dog, pig and sheep panels were looked at and their lords' cells not resolved well enough to put a name to a seat.
+
+The fixed cell of the right column. In the tiger, hare, dragon, horse and sheep panels the third cell of the right column reads «བསྟན་མ། ཚེ་དབང་།» (bstan ma, the Tenma goddesses; tshe dbang, the lord of life), with «ཧལ་ཁྱི» (hal khyi, the month's hal dog) added in some; it is the same in every month, so it is not a seat of the lord of life by WB's pairs. In the snake panel the same place holds «རྩང་རྩང་མགོ་ནུབ། ཁ་བྱང་།» (head west, mouth north).
+
+The belly-crawler's clause (WB no. 50: spring head south and mouth west, summer head west and mouth north, autumn head north and mouth east, winter head east and mouth south). Read: tiger top row «…མགོ་ལྷོ། ཁ་ནུབ།» (machine, spring, agrees with WB); snake «མགོ་ནུབ། ཁ་བྱང་།» (summer, agrees); horse «རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་།» and sheep «ཐེ་སེ། རྩང་རྩང་མགོ་ལྷོ། ཁ། བྱང་།» (the word after «མགོ» is shaped «ལྷོ» in both, not «ནུབ» as in the snake's cell, at 5x in the sheep panel; WB has «head west» for all of summer); ox «རྩང་རྩང་མགོ… ཤར། ཁ་ལྷོ།» (winter, agrees; read in part).
+
+Wang-khyi's clause (WB no. 49, the time of day of the last month of each season and the side it faces): the dragon panel's right column, second cell reads «ཝང་ཁྱི། ཁྱི་ཡི་ཉི་དུས་ཤར…» (the dog's time of day, east: WB's spring 3), the dog panel's «འབྲུག་གི་ཉི་དུས་ནུབ» (the dragon's time, west) and the ox panel's «ལུག་ཉི་དུས་བྱང» (the sheep's time, north) are in the kp:i95c and kp:i96c readings. The sheep panel's clause was not found: its frame caption (two lines, the first beginning with a word shaped «ཝང་ཁྱི») was cut at 7x with sharpening and stays unresolved after the first word, and no cell of the sheep panel read as that clause.
+
+Ga-pa is written «འབྲུག་ལྷ» ('brug lha, the dragon god) in the cells, not «ཀ་པ»; the earlier searches for «ཀ་པ» could not have found it. Yigdzin-1's tile text has «འབྲུག་ལྷ» in the tiger, hare, dragon, snake, horse, sheep, monkey, bird, dog and rat panels and not in the pig and ox panels. Grum-bu is written «ཐེ་སེ་གྲུམ་བུ» (the se grum bu): by eye in the tiger (left column, third cell, and the frame's caption), the hare (top-left corner), the horse (top-right corner) and the rat (bottom-left corner, WB's winter 2 seat, the ox) panels, in the snake (the machine, top row beside the corner), monkey (kp:i94c) and bird (machine, lower right) panels; not found in the dog, pig and ox panels, and in the sheep panel only the word «ཐེ་སེ» stands in the cell above.
+
+The box titles of label 63 (kp:box61), read at 5.5x: the lower box's title is «དབང་བའི་ལས་ལ་བཟང་བ» (good for the works of control), the first word clear; the upper box's title begins with a word shaped «ཀྲག་པའི» or «དྲག་པའི» (of the fierce), the first letter not told apart; the numbers in the cartouches at the titles' tops were seen, not read.
+**Open.**
+
+- Question: KP's summer panels for the horse and the sheep read the belly-crawler's clause as «རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་།» (head south, mouth north), the snake's as «མགོ་ནུབ། ཁ་བྱང་།» (head west, mouth north) as in WB no. 50, which has «head west, mouth north» for all of summer; is the horse's and the sheep's «ལྷོ» a copyist's change or a reading of «ནུབ» that the print blurs?
+- Question: The sheep panel's frame caption («ཝང་ཁྱི» then, on its second line, a clause ending «…བལྟ།»), where WB no. 49 puts «the ox's time of day, facing south» for summer 3, was cut at 5x and 7x with sharpening and is grey beyond its first word: the ox («གླང») and the south («ལྷོ») cannot be told apart on this impression; is there another copy of KP's month chart (or the same chart in a better impression) in which this caption can be read?
+- Question: In the tiger, hare, dragon, horse and sheep panels the third cell of the right column reads «བསྟན་མ། ཚེ་དབང་།» whatever the month; what does it name there, the Tenma goddesses (བསྟན་མ, bstan ma) and the lord of life as a standing pair, and why does it not move with WB's pairs?
+- Question: The marks «××» and «++» stand after the corner cells' last words: «××» follows the tiger's top-left corner, which holds the good golden power and Vaisravana, and the hare's top-right corner, which holds Vaisravana; so the marks do not follow the six good and the six black lords (cf. the claim on the marks); what do they count or mark?
+- Question: The corner cells carry second words that WB's lists do not have («བབ», bab, after most cells; «བྱ་མ», «ཀུབ», «མཇེ» in some); is «བབ» (bab) the lord's "coming to rest" at that place, as the word's ordinary sense gives, or a mark of the cell?
+
+**Searched and not found.**
+
+- «ཀ་པ» (Ga-pa) in all twelve panels, by Yigdzin-1's tile text and by eye: no hit; the god is written «འབྲུག་ལྷ» ('brug lha) there, which is found by the machine in ten panels (not the pig and the ox).
+- «ཐེ་སེ་གྲུམ་བུ» (Grum-bu) in the dog, pig and ox panels, and the sheep panel's own cell (only «ཐེ་སེ» found, above): the machine's tiles of labels 96-98 and the eye over the panels' halves at 2.5x, no full word.
+- WB's sheep-month clause of Wang-khyi, «the ox's time of day, south», in the sheep panel: no cell and not the frame caption (above).
+- The seats of the monkey, bird, dog and pig panels' good and black lords: looked at in the halves at 2.5x, not resolved to names by cell; the sheep panel's left column was read in part («ཧལ་ཁྱི། … ཟླ་དངོས», «འབྲུག་ལྷ། …»).
+- A reason for KP's order of the last boxes (fierce, control, pacify, life and wealth) against WB's (q1224): none in the pool; the title cells of label 63 read at 5.5x give «དབང་བའི» clear, the fierce box's first word not resolved, the numbers in the cartouches not read.
+
+
 ## <a id="kp-i94c"></a>kp:i94c the month panels, scan label 96: ring and frame words by cell (scan, flags only)
 
 *Read: scan, 2026-11-29.*

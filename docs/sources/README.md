@@ -690,8 +690,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/kp-charts-13-16-hold-names-not-verdicts.md](claims/kp-charts-13-16-hold-names-not-verdicts.md) | claim, note | KP §13-§16: the charts of the year's, month's, day's and hour's earth lords are names by cell, with no work and no verdict | cites kp:i87, kp:i101, kp:i102; feeds T2.28 |
 | [claims/kp-dur-zhugs-stage-name-in-wb-work-9.md](claims/kp-dur-zhugs-stage-name-in-wb-work-9.md) | claim, note | «དུར་ཞུགས» and «ལུས» in WB work 9 and KP box 21 are stages of the twelve of rise and decline; the later manuals' variant | cites kp:i34, lt:p12; feeds — |
 | [claims/kp-mansions-by-compass-side-for-the-earth-lord-remedy.md](claims/kp-mansions-by-compass-side-for-the-earth-lord-remedy.md) | claim, note | KP §18: the 27 mansions in eight groups by compass side, the side towards which a skull is thrown | cites kp:i109-110; feeds T2.28 |
+| [claims/kp-month-panels-ga-pa-is-brug-lha.md](claims/kp-month-panels-ga-pa-is-brug-lha.md) | claim, note | KP writes Ga-pa as 'brug lha and Grum-bu in full; both follow WB's seats in the panels where found | cites kp:i93-98i, kp:i94c, wb.2:p199-200; feeds — |
 | [claims/kp-month-panels-seat-lords-by-season.md](claims/kp-month-panels-seat-lords-by-season.md) | claim, note | KP's month panels: Ga-pa and Grum-bu stand on the side WB gives their season, south up, east left | cites kp:i91-96b, kp:i91-96, wb.2:p199-200; feeds RD4 |
+| [claims/kp-month-panels-seats-follow-wb-pairs.md](claims/kp-month-panels-seats-follow-wb-pairs.md) | claim, note | KP's month panels seat the sky-line and shadow lords where WB's pairs of months put them (every cell read) | cites kp:i93-98i, kp:i91-96b, wb.2:p220-221; feeds — |
 | [claims/kp-month-panels-signs-good-bad-marks.md](claims/kp-month-panels-signs-good-bad-marks.md) | claim, note | KP's month panels: ++ follows the good sky-line gods, ×× the bad lords (read on one panel) | cites kp:i91-96b; feeds — |
+| [claims/kp-month-panels-summer-belly-crawler-head-south.md](claims/kp-month-panels-summer-belly-crawler-head-south.md) | claim, note | KP's horse and sheep panels read the belly-crawler's head as south where WB has west for summer | cites kp:i93-98i, wb.2:p210-211; feeds — |
 | [claims/kp-sky-doors-same-pairs-as-wb.md](claims/kp-sky-doors-same-pairs-as-wb.md) | claim, note | KP §18: the sky doors are WB's pairs, each with a remedy; the two headings the machine read differently agree with WB on the scan | cites kp:i114-116, wb.2:p365-368; feeds T2.28 |
 | [claims/kp-year-ring-horse-to-pig-against-wb.md](claims/kp-year-ring-horse-to-pig-against-wb.md) | claim, table | KP's year ring, the Horse to Pig panels: WB's places for most lords, Se-lo, the dog-headed, Phe'u and Zin-phung exchanged | cites kp:i89b, kp:i90b, kp:i87b, wb.2:p177-189; feeds RD4 |
 | [claims/kp-year-ring-offsets-against-wb.md](claims/kp-year-ring-offsets-against-wb.md) | claim, table | KP's year ring: the lords keep WB's offsets from the year in six panels; Se-lo, Phe'u and Kungs-myul do not | cites kp:i87b, kp:i87c, kp:i88c, wb.2:p177-189; feeds RD4 |
@@ -1694,7 +1697,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kgy/kgy.md](corpus/kgy/kgy.md) | corpus | KGY | 1 passages: 1 etext |
 | [corpus/kho/kho.md](corpus/kho/kho.md) | corpus | KHO | 4 passages: 4 scan |
 | [corpus/kls/kls.md](corpus/kls/kls.md) | corpus | KLS | 1 passages: 1 etext |
-| [corpus/kp/kp.md](corpus/kp/kp.md) | corpus | KP, the *Kun phan me long*: its prose | 49 passages: 37 scan, 12 machine |
+| [corpus/kp/kp.md](corpus/kp/kp.md) | corpus | KP, the *Kun phan me long*: its prose | 50 passages: 38 scan, 12 machine |
 | [corpus/kpd/kpd.md](corpus/kpd/kpd.md) | corpus | KPD | 1 passages: 1 scan |
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
 | [corpus/ksl/ksl.md](corpus/ksl/ksl.md) | corpus | KSL | 2 passages: 2 etext |
@@ -1839,7 +1842,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 62 passages: 32 scan, 21 machine, 9 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 63 passages: 33 scan, 21 machine, 9 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 27 passages: 26 scan, 1 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 68 passages: 59 scan, 2 machine, 7 etext |
