@@ -3454,6 +3454,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1546.md](questions/q1546.md) | question q1546 | WB vol. 1 ch. 13, 10th head's dar brace, third figure 2 or 3 (RD202) | open; cites wb.1:p171m |
 | [questions/q1547.md](questions/q1547.md) | question q1547 | WB vol. 1 ch. 13, 8th head's stacks, 10 51 30 15 or 63 61 20 15 (RD202) | open; cites wb.1:p168m |
 | [questions/q1548.md](questions/q1548.md) | question q1548 | WB vol. 1 ch. 13, 10th head's first word, smin drug (RD202) | open; cites wb.1:p171m |
+| [questions/q1549.md](questions/q1549.md) | question q1549 | WB vol. 1 ch. 13, model almanac question 1 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
+| [questions/q1550.md](questions/q1550.md) | question q1550 | WB vol. 1 ch. 13, model almanac question 2 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
+| [questions/q1551.md](questions/q1551.md) | question q1551 | WB vol. 1 ch. 13, model almanac question 3 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
+| [questions/q1552.md](questions/q1552.md) | question q1552 | WB vol. 1 ch. 13, model almanac question 4 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
 
 <!-- end pool index -->
 
