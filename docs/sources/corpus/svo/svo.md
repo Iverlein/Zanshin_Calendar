@@ -2421,8 +2421,8 @@ Read by RD422 (2026-12-09, launch 13): the Larung print I1KG9074 img. 567, 568 a
 
 ### Open (RD422, launch 13)
 
-- Question: Whose are the numbered foot notes of the Larung print of the Phyogs bcu'i mun sel (I1KG9074 img. 567–588), among them note 1035, whose text is a long gloss and not a variant reading, while the notes 1031–1034 of p. 567 are variant readings with no name? (q1278)
-- Question: On img. 207 of the Gser thang reprint (I3CN5028), on which line does entry 27's «ལྷོ་ཡི་ཕྱོགས་སུ» stand, and is its stack the same outline as the certain «ལྷོ» of line 3? (q715; the line of the entry must be cut by hand before the answer on questions/ q0715 is relied on.)
+- Still open as [q1278](../../questions/q1278.md), sharpened: Whose are the numbered foot notes of the Larung print of the Phyogs bcu'i mun sel (I1KG9074 img. 567–588), among them note 1035, whose text is a long gloss and not a variant reading, while the notes 1031–1034 of p. 567 are variant readings with no name? (q1278)
+- Still open as [q715](../../questions/q0715.md), sharpened: On img. 207 of the Gser thang reprint (I3CN5028), on which line does entry 27's «ལྷོ་ཡི་ཕྱོགས་སུ» stand, and is its stack the same outline as the certain «ལྷོ» of line 3? (q715; the line of the entry must be cut by hand before the answer on questions/ q0715 is relied on.)
 
 ### Searched and not found (RD422, launch 13)
 
