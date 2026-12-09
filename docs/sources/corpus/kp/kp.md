@@ -558,7 +558,7 @@ What the tiles settle: the tiger frame names «ཐེ་སེ་གྲུམ་
 
 ## <a id="kp-i93-98i"></a>kp:i93-98i §14 the month chart, labels 93-98: the panels' cells laid against WB's seats of the sky-line and shadow lords
 
-*Read: scan, 2026-12-09.*
+*Read: scan, 2026-12-09 (RD419).*
 
 > Tiger (label 93 left). Top-left corner cell: གསེར་དབང་། རྣམ་ཐོས། ××
 > Tiger. Left wide column, second cell: ཆུ་ཚགས། བབ།
