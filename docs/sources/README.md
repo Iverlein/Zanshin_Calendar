@@ -2959,7 +2959,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1076.md](questions/q1076.md) | question q1076 | Do the interlinear glosses of the Narthang, Peking and Gser bris ma prints, which open at the dream verses with a note on whether the instant (tattāla) or the nine-part is looked at (dycn:i127-128), come from the same hand as the Mchog dga's discussion of the field lord (kd.3:p177-179)? | open; cites dyc:i121-122 |
 | [questions/q1077.md](questions/q1077.md) | question q1077 | The Edo 六甲の夢うらなひ gives each of the sixty days a cell of one quarter, one person and one outcome, and no Chinese table read has that shape; does a Japanese 大雑書, 夢合 or 暦注 text before the 夢合長寿鑑絵抄 carry the same sixty cells? | answered; cites cdb:box1 |
 | [questions/q1078.md](questions/q1078.md) | question q1078 | The Yongle dadian's day lines for 甲子 to 癸卯 and 壬戌 to 癸亥 are lost with the volumes; is the book 雷英發編萬曆錦囊拾遺備用 or the Yuan 新編萬曆錦囊星家總括 (the day part, 日纂) held in a library with an open scan readable at size? | narrowed; cites cdb:box1 |
-| [questions/q1079.md](questions/q1079.md) | question q1079 | In the Yongle dadian's lines the word 不將 stands after 牛黃's place on every day, yet 選擇要略 says 壬子 and 癸丑 have no 不將; is the Yongle line's 不將 the marriage term or a word of the ox-yellow note? | open; cites cdb:box1 |
+| [questions/q1079.md](questions/q1079.md) | question q1079 | In the Yongle dadian's lines the word 不將 stands after 牛黃's place on every day, yet 選擇要略 says 壬子 and 癸丑 have no 不將; is the Yongle line's 不將 the marriage term or a word of the ox-yellow note? | narrowed; cites cdb:box1 |
 | [questions/q1080.md](questions/q1080.md) | question q1080 | What does «བྱེས་སུ» (byes su) mean in «རྨི་ལམ་བྱེས་སུ་ཉལ་བ་རྨི» (he dreams of lying down «byes su»; kd.3:p647-648, WB vol. 1 p. 381)? WB's verses use it also in «བྱེས་སུ་འཁྱམས» and «བྱེས་སུ་ཤི་བ» (wandering, dying «byes su»), and no gloss has been found. | answered; cites kd.3:p647-648 |
 | [questions/q1081.md](questions/q1081.md) | question q1081 | What is «ཙབ་ཙུབ» (tsab tsub) in «རྨི་ལམ་ཙབ་ཙུབ་ཤིན་ཏུ་མང» (the five yellow of birth, kd.3:p597, WB vol. 1 pp. 290-291)? The pool's «རྨི་ལམ་རྩུབ» (rough) and «ཟ་ཟི» (confused) do not gloss it. | answered; cites kd.3:p597 |
 | [questions/q1082.md](questions/q1082.md) | question q1082 | In the entries of the hour's elements, do the lines on the asker's bed, pillow and burnt food, with «the dream is troubled; the father and the forefathers; of five or three brothers a death by the knife; the god a white man on a white horse» (kd.3:p588-589; WB vol. 2 p. 160), tell of the asker's own last night before coming, as the diviner's patter of a pebble asking, or of the sleep of a sick one? | open; cites kd.3:p588-589 |
@@ -3247,7 +3247,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1364.md](questions/q1364.md) | question q1364 | The light-clearer's corner in the strip charts against the verse's grave, neighbour and slayer | narrowed; cites — |
 | [questions/q1365.md](questions/q1365.md) | question q1365 | The two boxes of the model almanac that break the mewa rule (p. 154 box 11, p. 161 box 19) | open; cites — |
 | [questions/q1366.md](questions/q1366.md) | question q1366 | The begging verse's stack against the monk's own བནྡེ on Zhol img. 717 | narrowed; cites — |
-| [questions/q1367.md](questions/q1367.md) | question q1367 | Is there a published nishiki-e whose koma-e is round (a round window, 丸窓, or a circular inset), and where is it catalogued? | open; cites — |
+| [questions/q1367.md](questions/q1367.md) | question q1367 | Is there a published nishiki-e whose koma-e is round (a round window, 丸窓, or a circular inset), and where is it catalogued? | narrowed; cites — |
 | [questions/q1368.md](questions/q1368.md) | question q1368 | Is the cucumber horse and aubergine ox (精霊馬) of Bon drawn in any Edo-period print or named in an Edo text? | answered; cites kdh:p1, sck:p1 |
 | [questions/q1369.md](questions/q1369.md) | question q1369 | Which days does the Karma Kagyu keep for the passing of Milarepa and Marpa: Milarepa 1/14 and Marpa 1/15 (the Rigpa students' calendar, Jeff Watt, the Tsurphu almanac of 2015), Marpa 1/14 and Milarepa 1/15 (a Kagyu house in Rin chen dbang rgyal's memoir, MW1KG1356), or Milarepa in the third (horse) month (Rta rna dgon; a house in Gtor bshig dang gsar bskrun gyi bang rtsal)? The Karmapa's conference of 2023 set none (claim milarepa-and-marpa-days-differ). | narrowed; cites mtl:p1, rcw:p1, rtd:p604, gtb:p3, kgo:p1 |
 | [questions/q1370.md](questions/q1370.md) | question q1370 | Is the first autumn month (ston zla ra ba) at whose full moon Tsurphu held Gampopa's passing offering (Mtshur phu dgon gyi dkar chag, MW20850) the sixth month of the calendars' 6/15, or another? | narrowed; cites mtk:p1 |
@@ -3273,7 +3273,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1390.md](questions/q1390.md) | question q1390 | 東都歳事記 frame 35: 一町に三五社 | answered; cites — |
 | [questions/q1391.md](questions/q1391.md) | question q1391 | 東都歳事記 frame 38: the drum-sellers before 初午 | narrowed; cites — |
 | [questions/q1392.md](questions/q1392.md) | question q1392 | 東都歳事記 frame 56: the 節分 beans on the first thunder | answered; cites — |
-| [questions/q1393.md](questions/q1393.md) | question q1393 | The old date of Daigo-ji's 五大力尊仁王会 | open; cites — |
+| [questions/q1393.md](questions/q1393.md) | question q1393 | The old date of Daigo-ji's 五大力尊仁王会 | narrowed; cites — |
 | [questions/q1394.md](questions/q1394.md) | question q1394 | Is the 仁王会 a Prajñāpāramita day | answered; cites — |
 | [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | narrowed; cites — |
 | [questions/q1396.md](questions/q1396.md) | question q1396 | HN frame 33's «仕丁武則以下» | narrowed; cites — |
@@ -3296,7 +3296,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
 | [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | narrowed; cites ktd:i195 |
 | [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
-| [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | open; cites wb.2:p407-411 |
+| [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | answered; cites wb.2:p407-411, pkm:p162 |
 | [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | answered; cites wb.2:p23d |
 | [questions/q1418.md](questions/q1418.md) | question q1418 | The model almanac's cycle of twelve second words (phrug … snang): what they name, why byi twice | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
 | [questions/q1419.md](questions/q1419.md) | question q1419 | The model almanac's last words: what sets zhing phung's place, and what gnas, klu bzlog, ki gang, btsan, gdod, dbyul name | narrowed; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
@@ -3383,6 +3383,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1500.md](questions/q1500.md) | question q1500 | Lam ming ba Ngag dbang phun tshogs and the one-sitting vow | open; cites — |
 | [questions/q1501.md](questions/q1501.md) | question q1501 | The «གདགས་པའི་མདོ» of Zhe chen rgyal tshab's one-day vow | open; cites — |
 | [questions/q1502.md](questions/q1502.md) | question q1502 | Si tu Paṇ chen's list of inspection days: its sūtra | open; cites — |
+| [questions/q1503.md](questions/q1503.md) | question q1503 | Mar me mdzad bzang po's Ender of Obstructors: from the Heruka rite or another work | open; cites hmv:p588-589 |
+| [questions/q1504.md](questions/q1504.md) | question q1504 | MMK 15.52: «śūnyārtha», «śuddhyārtha» or another word in the manuscripts | open; cites mmk.2:p150b |
+| [questions/q1505.md](questions/q1505.md) | question q1505 | The hour «བྲུབ་ཁུང»: a commentary's gloss | open; cites wb.2:p358-359 |
 
 <!-- end pool index -->
 

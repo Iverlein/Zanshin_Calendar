@@ -2382,12 +2382,12 @@ Read by RD426 (2026-12-09): the seven questions' cited passages and their *Searc
 
 ### Open (RD426)
 
-- Question: Does a commentary on the Sngags rim chen mo, or a Guhyasamāja rite of Tsong kha pa's own, say whether the Ender of Obstructors that «Mar me mdzad bzang po» is said to use for a bad dream is taken from the Heruka rite hmv:p588-589 or from another work, or is a gloss of the All-Doer? (q1059)
-- Question: Do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa (or Vaidya's edition) read «śūnyārtha», «śuddhyārtha» or another word at the verse «atyarthaṃ sevitā hy ete svapnā …sambhavā» (Śāstrī 15.52, 84000's 15.59)? (q1404)
-- Question: Does a commentary on the White Beryl or on the Kālacakra reckoning of the days gloss «བྲུབ་ཁུང» in the hours of the maras' moving? (q1450)
-- Question: On the Co ne print (rgyud sha, vol. 28, 133b3-135a3) does the end of the Svapnohana's fourth-watch line read «བར་དུ», «པར་དུ» or «པར་བྱ»? (q873; a sharper Co ne image or a reader holding the volume is needed.)
-- Question: Does the Blue Beryl's printed page for ch. 81's dream list (Dpe tshogs print, part 3, p. 1148) read «ལྷས» or «ལྟས» in the closing clause? (q910; no served image.)
-- Question: Does a hand note between the lines of the Drathang print of ch. 81 (GT I4CZ327131 img. 463) carry a dream clause in the second way's line? (q995; not legible in the 2658 px frame, colour separation fails.)
+- Question 1503 ([q1503](../../questions/q1503.md)): Does a commentary on the Sngags rim chen mo, or a Guhyasamāja rite of Tsong kha pa's own, say whether the Ender of Obstructors that «Mar me mdzad bzang po» is said to use for a bad dream is taken from the Heruka rite hmv:p588-589 or from another work, or is a gloss of the All-Doer? (q1059)
+- Question 1504 ([q1504](../../questions/q1504.md)): Do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa (or Vaidya's edition) read «śūnyārtha», «śuddhyārtha» or another word at the verse «atyarthaṃ sevitā hy ete svapnā …sambhavā» (Śāstrī 15.52, 84000's 15.59)? (q1404)
+- Question 1505 ([q1505](../../questions/q1505.md)): Does a commentary on the White Beryl or on the Kālacakra reckoning of the days gloss «བྲུབ་ཁུང» in the hours of the maras' moving? (q1450)
+- Question 873 ([q873](../../questions/q0873.md)): On the Co ne print (rgyud sha, vol. 28, 133b3-135a3) does the end of the Svapnohana's fourth-watch line read «བར་དུ», «པར་དུ» or «པར་བྱ»? (q873; a sharper Co ne image or a reader holding the volume is needed.)
+- Question 910 ([q910](../../questions/q0910.md)): Does the Blue Beryl's printed page for ch. 81's dream list (Dpe tshogs print, part 3, p. 1148) read «ལྷས» or «ལྟས» in the closing clause? (q910; no served image.)
+- Question 995 ([q995](../../questions/q0995.md)): Does a hand note between the lines of the Drathang print of ch. 81 (GT I4CZ327131 img. 463) carry a dream clause in the second way's line? (q995; not legible in the 2658 px frame, colour separation fails.)
 
 ### Searched and not found (RD426)
 
