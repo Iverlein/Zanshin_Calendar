@@ -1858,7 +1858,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 188 passages: 158 scan, 30 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 189 passages: 159 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3467,6 +3467,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1559.md](questions/q1559.md) | question q1559 | WB vol. 2 ch. 32, bracketed stack question 7 (RD416, tenth run) | open; cites wb.2:p296 |
 | [questions/q1560.md](questions/q1560.md) | question q1560 | Nyingma and Kadampa sources of the practice-day counts, question 1 (RD420) | open; cites mgz.33:p180 |
 | [questions/q1561.md](questions/q1561.md) | question q1561 | Nyingma and Kadampa sources of the practice-day counts, question 2 (RD420) | open; cites zgt.1:p486-487 |
+| [questions/q1562.md](questions/q1562.md) | question q1562 | WB vol. 1 ch. 13, earth-lord charts question 1 (RD195) | open; cites wb.1:p142-147 |
+| [questions/q1563.md](questions/q1563.md) | question q1563 | WB vol. 1 ch. 13, earth-lord charts question 2 (RD195) | open; cites wb.1:p137 |
+| [questions/q1564.md](questions/q1564.md) | question q1564 | WB vol. 1 ch. 13, earth-lord charts question 3 (RD195) | open; cites wb.1:p137 |
 
 <!-- end pool index -->
 
