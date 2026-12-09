@@ -1844,7 +1844,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 25 passages: 18 scan, 7 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 26 passages: 19 scan, 7 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 22 passages: 17 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3435,6 +3435,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1532.md](questions/q1532.md) | question q1532 | WB vol. 1 ch. 13, the 4th and 12th heads' weekday braces: the same set of figures? | open; cites wb.1:p155w |
 | [questions/q1533.md](questions/q1533.md) | question q1533 | WB vol. 1 ch. 13, the 4th head's day and night stacks, upper tiers (p. 162, img. 169) | open; cites wb.1:p162w |
 | [questions/q1534.md](questions/q1534.md) | question q1534 | WB vol. 1 ch. 13, the 6th head's sun-arrival line (p. 165, img. 172): the letter in the gap | open; cites wb.1:p154-166m |
+| [questions/q1535.md](questions/q1535.md) | question q1535 | WB vol. 1 p. 10 doubt 1 (RD414) | open; cites wb.1:p10 |
+| [questions/q1536.md](questions/q1536.md) | question q1536 | WB vol. 1 p. 10 doubt 2 (RD414) | open; cites wb.1:p10 |
 
 <!-- end pool index -->
 
