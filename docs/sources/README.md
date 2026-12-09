@@ -3356,6 +3356,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1488.md](questions/q1488.md) | question q1488 | Model almanac: the framed letter ཀ | open; cites wb.1:p163j |
 | [questions/q1489.md](questions/q1489.md) | question q1489 | Model almanac 4th month box 25: sprel and BAG | open; cites wb.1:p163j |
 | [questions/q1490.md](questions/q1490.md) | question q1490 | Model almanac: the longest boxes' words | open; cites wb.1:p163j |
+| [questions/q1491.md](questions/q1491.md) | question q1491 | 1996 rat chart: the bold right-hand caption | open; cites wb.1:p147u |
+| [questions/q1492.md](questions/q1492.md) | question q1492 | 1996 strip charts: the five-line list of names (ku ku, khri drug bya, grams 'dzin) | open; cites wb.1:p147u |
+| [questions/q1493.md](questions/q1493.md) | question q1493 | 1996 charts: stove god or garuda | open; cites wb.1:p147u |
 
 <!-- end pool index -->
 
