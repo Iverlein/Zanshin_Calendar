@@ -3497,6 +3497,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1584.md](questions/q1584.md) | question q1584 | WB vol. 1 ch. 13, 2nd month boxes, question 1 (RD430) | open; cites wb.1:p159q |
 | [questions/q1585.md](questions/q1585.md) | question q1585 | WB vol. 1 ch. 13, 2nd month boxes, question 2 (RD430) | open; cites wb.1:p159q |
 | [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | open; cites wb.1:p159q |
+| [questions/q1587.md](questions/q1587.md) | question q1587 | RD433 Tibetan and Sanskrit question 1 (the practice days and Mipham) | open; cites — |
+| [questions/q1588.md](questions/q1588.md) | question q1588 | RD433 Tibetan and Sanskrit question 2 (the practice days and Mipham) | open; cites — |
+| [questions/q1589.md](questions/q1589.md) | question q1589 | RD433 Tibetan and Sanskrit question 3 (the practice days and Mipham) | open; cites zgt.1:p486-487 |
+| [questions/q1590.md](questions/q1590.md) | question q1590 | RD433 Tibetan and Sanskrit question 4 (the practice days and Mipham) | open; cites — |
+| [questions/q1591.md](questions/q1591.md) | question q1591 | RD433 Tibetan and Sanskrit question 5 (the practice days and Mipham) | open; cites — |
+| [questions/q1592.md](questions/q1592.md) | question q1592 | RD433 Tibetan and Sanskrit question 6 (the practice days and Mipham) | open; cites — |
+| [questions/q1593.md](questions/q1593.md) | question q1593 | RD433 Tibetan and Sanskrit question 7 (the practice days and Mipham) | open; cites — |
 
 <!-- end pool index -->
 

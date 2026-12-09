@@ -298,19 +298,19 @@ The verse «atyarthaṃ sevitā hy ete svapnā …» (mmk.2:p150b, the Sanskrit 
 
 ### Open
 
-Question: Does a commentary on Pad rgyal gling pa's closing line gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, or as the monastic days of the full and new moon, or as something else?
+Question 1587 ([q1587](../../questions/q1587.md)): Does a commentary on Pad rgyal gling pa's closing line gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, or as the monastic days of the full and new moon, or as something else?
 
-Question: Is the Lam ming ba who is the author of the Gser ljongs restoring-vow text the same person as «lam rim pa ngag dbang phun tshogs» of the 1984 Delhi commentary on the «lta mgur», and is the Thub bstan byi dor that his text quotes a Nyingma or another school's work?
+Question 1588 ([q1588](../../questions/q1588.md)): Is the Lam ming ba who is the author of the Gser ljongs restoring-vow text the same person as «lam rim pa ngag dbang phun tshogs» of the 1984 Delhi commentary on the «lta mgur», and is the Thub bstan byi dor that his text quotes a Nyingma or another school's work?
 
-Question: Which Kangyur or Tengyur witness of the 'Jig rten gdags pa'i mdo carries the sentence that the one-day vow kept once brings rebirth as Indra, given that the Derge Tengyur's text (VE23703_1455) does not have it?
+Question 1589 ([q1589](../../questions/q1589.md)): Which Kangyur or Tengyur witness of the 'Jig rten gdags pa'i mdo carries the sentence that the one-day vow kept once brings rebirth as Indra, given that the Derge Tengyur's text (VE23703_1455) does not have it?
 
-Question: Which text is the «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས» from which Si tu takes the order of practice (Gser thang collection, p. 239), and is the list of inspection days on pp. 236–237 taken from it or from another source?
+Question 1590 ([q1590](../../questions/q1590.md)): Which text is the «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས» from which Si tu takes the order of practice (Gser thang collection, p. 239), and is the list of inspection days on pp. 236–237 taken from it or from another source?
 
-Question: Does any witness other than the Heruka rite (hmv:p588-589) name the Ender of Obstructors as the remedy of a bad dream in a Guhyasamāja rite, and does Tsong kha pa's line on Mar me mdzad bzang po depend on it?
+Question 1591 ([q1591](../../questions/q1591.md)): Does any witness other than the Heruka rite (hmv:p588-589) name the Ender of Obstructors as the remedy of a bad dream in a Guhyasamāja rite, and does Tsong kha pa's line on Mar me mdzad bzang po depend on it?
 
-Question: Which word do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text at all, as the question assumes?
+Question 1592 ([q1592](../../questions/q1592.md)): Which word do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text at all, as the question assumes?
 
-Question: Does the White Beryl's own day-table, which names «བྲུབ་ཁུང་ཆེན་མོ» (the great pit) for the twenty-first day and in one more entry (the «རྩ་གཅིག» entry of MW3CN5026, Wylie snippet), use the word in the sense of the hour of p. 359?
+Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's own day-table, which names «བྲུབ་ཁུང་ཆེན་མོ» (the great pit) for the twenty-first day and in one more entry (the «རྩ་གཅིག» entry of MW3CN5026, Wylie snippet), use the word in the sense of the hour of p. 359?
 
 ### Searched and not found
 
