@@ -3182,7 +3182,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1285.md](questions/q1285.md) | question q1285 | Zhe chen rgyal tshab and Zhabs dkar give no month or day for the fasting practice beyond the full moon, new moon and eighth: which rite text fixes the fourth month and the pairs of days, and what is the «སྨྱུང་གནས་ཕན་ཡོན་ཆེན་མོ» he quotes? | narrowed; cites zgt.1:p446-450, zkt:p582 |
 | [questions/q1286.md](questions/q1286.md) | question q1286 | Karma chags med says the householder's one-day vow may not be taken before a support, Lo chen Dharma shrI that one who pledged the days beforehand may: which do Nyingma lay people follow? | narrowed; cites rcz:p150-151, dpn:i58 |
 | [questions/q1287.md](questions/q1287.md) | question q1287 | Who is Thub bstan chos kyi grags pa, author of the Tshe thar srog bslu'i phan yon (BDRC: D+hAr+ma kIr+ti Kun bzang bsod nams, Mi nyag Kun bsod), and when did he live? Until then only its rule-carrying sentences are quoted. | narrowed; cites tct:i351 |
-| [questions/q1288.md](questions/q1288.md) | question q1288 | Zhe chen rgyal tshab settles the monkey month as the fifth Hor month for followers of the Phugpa: who holds the sixth Hor month, which 'Jigs med gling pa's prayer implies for the birth, and by which count? | narrowed; cites zgp.13:p541, jgl.8:p739-742 |
+| [questions/q1288.md](questions/q1288.md) | question q1288 | Zhe chen rgyal tshab settles the monkey month as the fifth Hor month for followers of the Phugpa: who holds the sixth Hor month, which 'Jigs med gling pa's prayer implies for the birth, and by which count? | answered; cites zgp.13:p541, jgl.8:p739-742 |
 | [questions/q1289.md](questions/q1289.md) | question q1289 | Is Zhe chen rgyal tshab's «མར་ངོའི་མཚན་མོ་དང་། ཡར་ངོའི་ཉིན་མོ» a rule that the waning tenth's rite is held at night and the waxing tenth's by day? | narrowed; cites zgp.13:p536-537 |
 | [questions/q1290.md](questions/q1290.md) | question q1290 | The Guru's names for the monkey, hare, snake, horse, dog, pig and mouse months differ between Kong sprul's prayer of the twelve tenths and Zhe chen rgyal tshab's summary, though both rest on Mgon po rin chen's treasure: which names does that treasure give? | narrowed; cites sgc:i208-214, zgp.13:p537-540, sgc:i214-215 |
 | [questions/q1291.md](questions/q1291.md) | question q1291 | Does Dbyangs can dga' ba'i blo gros's «[གཉིས]་པའི་ཡར་ངོ་ཆོ་འཕྲུལ་ཆེ» place the great miracles in the waxing half of the second month, and by which count of months, when the same verse puts the birth in the month of mchu? | answered; cites dbl.2:p54-55, dpk.2:p138-140, dgk:i491 |
@@ -3336,11 +3336,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | narrowed; cites wb.1:p166-171k |
 | [questions/q1440.md](questions/q1440.md) | question q1440 | p. 16 l. 21: «ལཱ» or «ཝཱ» after «བཟུང»? | narrowed; cites wb.1:p16 |
 | [questions/q1441.md](questions/q1441.md) | question q1441 | p. 18 l. 23: «སྐྲ་གཉིས་པ» or «སྒྲ་གཉིས་པ»? | answered; cites wb.1:p18 |
-| [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | open; cites wb.1:p17 |
+| [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | narrowed; cites wb.1:p17 |
 | [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
 | [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | open; cites wb.1:p156f, wb.1:p157f |
 | [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | answered; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e, wb.2:p234r |
-| [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | open; cites wb.1:p158-165k |
+| [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | narrowed; cites wb.1:p158-165k |
 | [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
 | [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
 | [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | narrowed; cites wb.2:p358-359 |
@@ -3365,7 +3365,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p71 |
 | [questions/q1469.md](questions/q1469.md) | question q1469 | Model almanac: the framed run of extra words on dates 1 and 11 | open; cites wb.1:p154h |
 | [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | open; cites wb.1:p155h |
-| [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | open; cites wb.1:p154h |
+| [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | narrowed; cites wb.1:p154h |
 | [questions/q1472.md](questions/q1472.md) | question q1472 | Ring charts pp. 140–141: «ཤུལ་ཁུགས» or «ཤུལ་ཁུང» | open; cites wb.1:p139e |
 | [questions/q1473.md](questions/q1473.md) | question q1473 | Ring charts pp. 139–141: the queen of the dragon-god lists | open; cites wb.1:p139e |
 | [questions/q1474.md](questions/q1474.md) | question q1474 | Ring charts: the third word of the body-part cell | open; cites wb.1:p139e |
