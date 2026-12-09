@@ -3487,6 +3487,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1574.md](questions/q1574.md) | question q1574 | PT 55 IX, dream text question 5 (RD366) | open; cites dhd:f3 |
 | [questions/q1575.md](questions/q1575.md) | question q1575 | WB vol. 1 ch. 13, month head stacks question 1 (RD201, thirteenth pass) | open; cites wb.1:p165 |
 | [questions/q1576.md](questions/q1576.md) | question q1576 | WB vol. 1 ch. 13, month head stacks question 2 (RD201, thirteenth pass) | open; cites wb.1:p163 |
+| [questions/q1577.md](questions/q1577.md) | question q1577 | The Sūtra Requested by a God, question 1 (RD420, second pass) | open; cites zgt.1:p486-487 |
+| [questions/q1578.md](questions/q1578.md) | question q1578 | The Sūtra Requested by a God, question 2 (RD420, second pass) | open; cites zgt.1:p486-487 |
 
 <!-- end pool index -->
 

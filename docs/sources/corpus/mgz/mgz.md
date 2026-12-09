@@ -207,9 +207,9 @@ The Kangyur title of the sūtra was not found. BDRC phrase searches, 2026-12-09 
 
 ### Open
 
-Question: Which Kangyur sūtra is the Sūtra Requested by a God (ལྷས་ཞུས་པ, lhas zhus pa) that the fasting collection and Zhe chen rgyal tshab both cite? The BDRC phrase search finds only quotations, and the 84000 catalogue entry has not been looked up.
+Question 1577 ([q1577](../../questions/q1577.md)): Which Kangyur sūtra is the Sūtra Requested by a God (ལྷས་ཞུས་པ, lhas zhus pa) that the fasting collection and Zhe chen rgyal tshab both cite? The BDRC phrase search finds only quotations, and the 84000 catalogue entry has not been looked up.
 
-Question: Is the Sūtra Requested by a God's verse in the fasting collection's form (the eighth and the fifteenth, MW3CN4918) the same verse as Zhe chen rgyal tshab's, which has the fourteenth and the gnam stong (zgt.1:p442-443)? If the sūtra has one form, which, and where does the other form's fourteenth come from?
+Question 1578 ([q1578](../../questions/q1578.md)): Is the Sūtra Requested by a God's verse in the fasting collection's form (the eighth and the fifteenth, MW3CN4918) the same verse as Zhe chen rgyal tshab's, which has the fourteenth and the gnam stong (zgt.1:p442-443)? If the sūtra has one form, which, and where does the other form's fourteenth come from?
 
 Question 1499 ([q1499](../../questions/q1499.md)): In Pad rgyal gling pa's closing verse «ཡར་མར་དུས་དང་རྒྱུན་དུ་འབད་གྱུར་ན» of the Ornament of Vajrasattva's Intent, is «ཡར་མར་དུས» the tenths of the waxing and the waning, as in Zhe chen rgyal tshab's list of good times «ཉ་སྟོང་བརྒྱད་གསུམ་ཡར་མར་གྱི་ཚེས་བཅུ», or the monastic restoring days of the full and the new moon?
 
