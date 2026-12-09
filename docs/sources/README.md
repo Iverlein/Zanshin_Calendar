@@ -1851,7 +1851,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 179 passages: 155 scan, 24 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 180 passages: 156 scan, 24 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3424,8 +3424,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1523.md](questions/q1523.md) | question q1523 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 2 (RD199) | open; cites wb.1:p136u |
 | [questions/q1524.md](questions/q1524.md) | question q1524 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 3 (RD199) | open; cites wb.1:p136u |
 | [questions/q1525.md](questions/q1525.md) | question q1525 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 4 (RD199) | open; cites wb.1:p136u |
-| [questions/q1526.md](questions/q1526.md) | question q1526 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 5 (RD199) | open; cites wb.1:p136u |
-| [questions/q1527.md](questions/q1527.md) | question q1527 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 6 (RD199) | open; cites wb.1:p136u |
+| [questions/q1526.md](questions/q1526.md) | question q1526 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 5 (RD199) | open; cites wb.1:p136l |
+| [questions/q1527.md](questions/q1527.md) | question q1527 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 6 (RD199) | open; cites wb.1:p136l |
 
 <!-- end pool index -->
 
