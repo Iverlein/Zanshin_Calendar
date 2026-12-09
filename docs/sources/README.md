@@ -3484,6 +3484,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1572.md](questions/q1572.md) | question q1572 | PT 55 IX, dream text question 3 (RD366) | open; cites dhd:f3 |
 | [questions/q1573.md](questions/q1573.md) | question q1573 | PT 55 IX, dream text question 4 (RD366) | open; cites dhd:f3 |
 | [questions/q1574.md](questions/q1574.md) | question q1574 | PT 55 IX, dream text question 5 (RD366) | open; cites dhd:f3 |
+| [questions/q1575.md](questions/q1575.md) | question q1575 | WB vol. 1 ch. 13, month head stacks question 1 (RD201, thirteenth pass) | open; cites wb.1:p165 |
+| [questions/q1576.md](questions/q1576.md) | question q1576 | WB vol. 1 ch. 13, month head stacks question 2 (RD201, thirteenth pass) | open; cites wb.1:p163 |
 
 <!-- end pool index -->
 
