@@ -233,3 +233,90 @@ Question 1561 ([q1561](../../questions/q1561.md)): Does the Sūtra Requested by 
 - BDRC exact phrases for the Sūtra Requested by a God, 2026-12-09 (bdrc_search.py, two runs; the zeros are not reliable, see the section above): «ལྷ་ཡིས་ཞུས་པ་ལས», «ལྷ་སྲས་ཞུས་པ», «ལྷ་ཡི་བུས་ཞུས་པ», «ལྷས་ཞུས་པའི་མདོ», «ལྷས་ཞུས་པའི་མདོ་ལས», «ལྷ་ཞུས་པའི་མདོ», «ལྷ་ཞུས་པ་ལས» and «ལྷས་ཞུས་པ», 0 hits each.
 - The Sde dge commentary on the Ched du brjod pa'i tshoms (MW23703_4100), its passage on the caravan verse: it attributes that verse to the Sūtra Requested by a God («གཞན་དག་ནི་ལྷས་ཞུས་པ་ལས་གསུངས་པའི་ཚིགས་སུ་བཅད་པ་ཡིན་ནོ»), not the fasting verse; no Kangyur title is given there.
 - 84000 (read.84000.co, headed browser, 2026-12-09): the address tried for a search of «Requested by a God» gave 404; the reading-room search was not reached, so the sūtra's catalogue entry is not looked up.
+
+## RD433 (2026-12-09): the questions q1499–q1505, read in the etexts and the BDRC snippets
+
+*Read: etext only, 2026-12-09; no page image was read and no model was run. The etexts: the Gser thang fasting collection VEIE0OPI258FAEAA_I3CN4920 (MW3CN4918), pp. 222–239 read in Tibetan; the Derge Tengyur's 'Jig rten gzhag pa VE23703_1455 (MW23703), read at pp. 40–47 and searched whole; the Co ne commentary on the Sngags rim chen mo's preparation chapter VE1ALS00215A (MW1ALS00215A), read at p. 44 and searched whole. The BDRC snippets (Wylie, as the search returns them) are marked as such.*
+
+The sources of the Gser thang collection, the Tengyur's 'Jig rten gzhag pa and the Co ne commentary have no siglum in `sources.yaml`, so their passages are quoted here as the RD420 section quotes its witnesses; the registry needs entries before `pool.py passage` can take them (see *Open*).
+
+### Pad rgyal gling pa's «ཡར་མར་དུས» (q1499): the tenths or the monastic days
+
+The closing line of the verse, in the vajra restoring rite (tsl.28:i232, the etext of Gter chos vol. 28): «ཡར་མར་དུས་དང་རྒྱུན་དུ་འབད་གྱུར་ན». BDRC's exact phrase «ཡར་མར་དུས་དང་རྒྱུན་དུ» gives two hits, both the same line: MW4CZ1042 (Rtsa gsum gling pa's «zab gter pod nyer brgyad pa», the twenty-eighth volume, excellent etext) and MW4CZ42297 (the Gter chos in 30 volumes, OCR). The line carries no variant in either.
+
+The phrase «ཡར་མར་གྱི་ཚེས་བཅུ» (the tenth of the waxing and the waning) gives 222 hits; the Nyingma ritual texts that use it name it as a day of good time for the rites they teach. Kongtrul's Treasury of Precious Revelations (MW1KG14, VE1KG14_003; Wylie in the snippet): «rje gter chen bla ma'i dus chen dang yar mar gyi tshes bcu la sogs pa'i dus dge bar» ("the good times, such as the great time of the Gter chen lama and the tenths of the waxing and the waning"). The Gdams ngag mdzod (MW23605, Wylie): «dus yar mar gyi tshes bcu sogs la dbu brtsams» ("begin at the time of the tenths of the waxing and the waning and the like"). The Sgrub thabs kun btus (MW23681, Wylie): «tshogs kyi 'khor lo yar mar gyi tshes bcu la sogs pa dus bzang po» ("for the wheel of the tshogs, the good times such as the tenths of the waxing and the waning"). Zhe chen rgyal tshab's list of good times (quoted in the RD420 section above, zgt.1) names «ཡར་མར་གྱི་ཚེས་བཅུ» beside the four great festivals and the nya stong brgyad gsum.
+
+So in the Nyingma usage the phrase «ཡར་མར» with «ཚེས་བཅུ» is the tenth, and no text read here puts the monastic full and new moon under the word «ཡར་མར་དུས». The verse's own «ཡར་མར་དུས» is not glossed in any witness found; the BDRC search for «ཡར་མར་དུས» alone gave no hit, and «ཡར་མར་གྱི་དུས» none. The reading toward the tenths is narrowed, not settled.
+
+### Lam ming ba Ngag dbang phun tshogs and the one-sitting vow (q1500)
+
+The BDRC phrase «ལམ་མིང་ངག་དབང་ཕུན་ཚོགས» gives eleven hits. Two are of interest. The contents list of the Gser ljongs collection on the restoring vow (MW1KG13001, twin of the Gser thang volume; the collection compiled by Brag dkar Blo bzang dpal ldan bstan snyan grags, Gser ljongs 2006) gives beside the Dpal sprul rin po che's piece on keeping the eighth-branch vow the item «theg chen gso sbyong gi sdom pa'i phan yon», "the benefits of the Mahāyāna restoring vow", under the name «lam ming ba ngag dbang phun tshogs» (Wylie snippet). The second is a commentary: «lta mgur gyi rnam 'grel legs bshad sman gyi snye ma» (MW19638, Gene Smith's collection, Delhi 1984, 70 ff., "a commentary on a verse work on the essentials of Buddhist philosophy and practice by Tenzin Trinle Kunkyen"); its author field reads «lam rim pa ngag dbang phun tshogs», and the snippet, in Wylie, reads «btsun gzugs lam ming ngag dbang phun tshogs su 'bod pas», the name by which Tibetans knew the monk; the rest of that sentence is cut off. The etext is not available for MW19638, so the snippet is all there is.
+
+The Thub bstan byi dor, which the Gser thang text quotes (etext p. 305, RD420 above), was searched for by its exact title, «ཐུབ་བསྟན་བྱི་དོར», with no hit. The school of the author is not stated in the pages read. The 1984 commentary's author field and the Gser ljongs contents name the same monk with two spellings of the lineage name; whether they are one person is not settled.
+
+### The «གདགས་པའི་མདོ» (q1501): the Lokaprajñapti, and the one-day vow once
+
+The exact phrase «གདགས་པའི་མདོ་ལས» gives 21 hits, and «གདགས་པའི་མདོར» 7. In the quotations of Klong chen's Treasury and the works that copy it, the source is named in full as «འཇིག་རྟེན་གདགས་པའི་མདོ» ("the sūtra of the designation of the world"), e.g. the Yid bzhin mdzod 'grel (MW3CN4963, Wylie): «'jig rten gdags pa'i mdo las/ lha ma yin rnams kyang de dang 'dra ba yin no» ("in the sūtra of the designation of the world: the asuras too are like that"), a cosmological sentence. So the «གདགས་པའི་མདོ» of the fasting texts is the sūtra whose Tibetan title is «འཇིག་རྟེན་གདགས་པའི་མདོ», which the Tengyur calls «འཇིག་རྟེན་གཞག་པ» (Lokaprajñapti).
+
+The Tengyur's text (VE23703_1455, 456 pages) has, at p. 45, Indra's verse in the Four Kings' scene, the form in which the sūtra gives the restoring days:
+
+> «འདི་ནི་ཟླ་ཕྱེད་ཚེས་བརྒྱད་དང་། །དེ་བཞིན་བཅུ་བཞི་བཅོ་ལྔ་དང་། །ཆོ་འཕྲུལ་གྱི་ནི་ཟླ་ཕྱེད་ལ་འང་། །གསོ་སྦྱོང་ཡན་ལག་བརྒྱད་པ་ལ། །ཤིན་ཏུ་མཉམ་གཞག་གནས་བྱེད་འདིར། །ང་ཅི་འདྲ་བར་དེ་བཞིན་འགྱུར། །»
+
+Etext p. 45, the speech of Indra (dbang po brgya byin) in the Four Kings' account. It names the eighth, the fourteenth and the fifteenth of the half-month and the half-month of the great miracle, for the eight-branch restoring, and closes with the line «ང་ཅི་འདྲ་བར་དེ་བཞིན་འགྱུར» ("as I am, so it will be") that q1561 expects. The verse therefore has the fourteenth; it has no gnam stong.
+
+The sentence Zhe chen quotes, that the one-day vow kept once brings rebirth as Indra, is not in this text. The Tengyur's etext has «བསྙེན་གནས» once, as the name of an elephant (p. 240); «སྨྱུང་གནས» and «ཉ་སྟོང» not at all; «གསོ་སྦྱོང» at pp. 42–47, 130, 133, 226, 227, 230, 232, 234–236, 239, and later. The Gser thang collection's own text on p. 228 gives the sentence with its source named as «གདགས་པའི་མདོར» (see the next section), so the fasting texts do cite it. Whether a Kangyur copy of the 'Jig rten gdags pa'i mdo carries it is not settled: the BDRC phrase search for «འཇིག་རྟེན་གདགས་པ» found the Derge Kangyur's Mañjuśrīmūlakalpa (MW4CZ5369) and a Hemis Kangyur (MW4CZ45313) that quotes «'jig rten gdags pa las tshigs gnyis pa'o» ("the second verse of the 'jig rten gdags pa"), and no Kangyur volume titled so was identified.
+
+### Si tu Paṇ chen's Rest for the Fortunate (q1502): the list of inspection days and its sūtra
+
+The etext of the Gser thang collection (VEIE0OPI258FAEAA_I3CN4920), pp. 224–239, is Si tu's text on the eight-branch restoring, «ཡན་ལག་བརྒྱད་པའི་གསོ་སྦྱོང་སྨྱུང་གནས་སྒྲུབ་ཐབས་དང་འབྲེལ་བའི་ཕན་ཡོན་མདོར་བསྡུས་སྐལ་ལྡན་ངལ་གསོ» (p. 224). On p. 227 it introduces the benefit of the vow by «གནས་འཇོག་གི་མདོ་ལས» (the sūtra of the abiding). On p. 228 it gives the benefits in a series of sūtra citations; the sentence in question reads:
+
+> «གདགས་པའི་མདོར་བསྙེན་གནས་ལན་གཅིག་གིས་བརྒྱ་བྱིན་ཏུ་སྐྱེ་བ་དང་བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་སོགས་མདོ་སྡེ་མང་པོར་སྐྱེ་བ་ཀུན་ཏུ་ངན་འགྲོ་ལོག་པར་མི་ལྟུང་།»
+
+On the same page, Si tu gives, from «ལྷས་ཞུས་པའི་མདོ» and the Rtogs brjod, the verse of the fourteenth and the gnam stong: «བཅུ་བཞི་དང་ནི་བཅོ་ལྔ་དང༌། །ཚེས་བརྒྱད་དང་ནི་གནམ་སྟོང་ལ། །བསྙེན་གནས་ཡན་ལག་བརྒྱད་པ་སྲུང༌། །ང་ཉིད་ཅི་འདྲ་དེ་འདྲར་འགྱུར། །» ("…the fourteenth and the fifteenth, the eighth and the gnam stong…"), spoken by Indra.
+
+The list of inspection days is on pp. 236–237, introduced by «དུས་ནི» ("the time is"): the first day of the month, the eighth (the prince Be con), the fourteenth, the fifteenth, the eighteenth, the twenty-third, the twenty-fourth, the twenty-eighth, the twenty-ninth (the Medicine Buddha's day), and the thirtieth or gnam stong (Brahmā, then Śākyamuni). The fourteenth reads (p. 237):
+
+> «ཚེས་བཅུ་བཞིར་གཤིན་རྗེའི་འཁོར་དབང་པོ་འཆར་བྱེད་དགེ་སྡིག་གང་བྱེད་ཡི་གེར་བྲི་བར་ཉུལ་དུ་མཆི་སྟེ།»
+
+("On the fourteenth the lord of Yama's retinue, Dbang po 'char byed, goes about writing down the good and bad that beings do.") The practice given for it is the recitation of the names of the thousand buddhas of the fortunate aeon. No day of this list is named as a fast day; on the first the practice includes keeping one meal (ཟས་གཅིག་པ).
+
+The list names no sūtra. Its heading is a summary of «དམིགས་བསལ་གྱི་ཕན་ཡོན་མདོར་བསྡུས» (p. 237). On p. 239 Si tu says that the fixed days (ངེས་པ) are found «མདོ་སྡེ་ལས་འབྱུང» ("in the sūtra collections", with no title), and that the order of practice comes from «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས་ལས་འབྱུང» ("from the instruction of the Nirmāṇa king", with no title). So the source of the list is a sūtra collection in general and an unnamed «ཞལ་གདམས». The fourteenth's place is that of an inspection day with its own practice, not a fasting day, in this text.
+
+### Mar me mdzad bzang po's Ender of Obstructors (q1503)
+
+The line of the Sngags rim chen mo (snr:p370, already in the pool) is «མར་མེ་མཛད་བཟང་པོས་ཀྱང་བགེགས་མཐར་བྱེད་ཀྱིས་གཞོམ་པར་བཤད», and the same line is quoted in the Gsung 'bum of Tsong kha pa (MW3PD188, etext, Wylie snippet). The exact phrase «མར་མེ་མཛད་བཟང་པོས་ཀྱང་བགེགས་མཐར་བྱེད» and «བགེགས་མཐར་བྱེད་ཀྱིས་གཞོམ» each give four hits: the two Tsong kha pa texts, Pad ma rdo rje's book on dreams and sleep (MW25126, search only), and one further hit whose title was not read. No commentary on the Sngags rim chen mo's line was found among these.
+
+The Sngags rim chen mo's passage gives two remedies for a bad dream, by its own words «ངན་པའི་ཟློག་ཐབས་གཉིས»: the protection by the nectar-whirl mantra (bdud rtsi 'khyil ba'i sngags), and the meditation on selflessness that Klu byang taught. The Ender is given in the same passage as Mar me's own remedy, without its source named.
+
+The Co ne commentary on the Sngags rim chen mo's preparation chapter (VE1ALS00215A, p. 44; Wylie title «rgyud sde rnam bzhi'i dgongs 'grel sngags rim chen mo'i dgongs pa yang gsal sgron me legs par bshad pa'i snang ba», author Co ne Grags pa bshad sgrub) says, in the dream check, «ནང་པར་རྨི་ལམ་དྲིས་ཏེ་ངན་ན། བདུད་རྩི་འཁྱིལ་བའི་སྔགས་ཀྱིས་བསྲུང་བའམ། སྦྱིན་བསྲེག་གམ་བདག་མེད་བསྒོམ་པ་སོགས་ཀྱི་ཟློག་ཐབས་བྱའོ།» ("if on inquiry the inner dream is bad, the remedy is the protection by the nectar-whirl mantra, or a burnt offering, or the meditation on selflessness, and the like"). The volume holds no «བགེགས་མཐར» and no «མར་མེ་མཛད»: the commentary follows Tsong kha pa's first and third remedies and not the Ender.
+
+The Heruka rite (hmv:p588-589, etext VE23703_1325, already in the pool) gives the Ender for a non-virtuous dream; Mar me's 450-verse rite (mmb:p155-156) gives the All-Doer. Neither is named as the source of Tsong kha pa's line.
+
+### The Sanskrit at MMK 15.52 (q1504): the manuscripts
+
+The verse «atyarthaṃ sevitā hy ete svapnā …» (mmk.2:p150b, the Sanskrit of Śāstrī's print as keyed in GRETIL, and the 84000 Sanskrit appendix's verse 15.59, which reads «śūnyārtha-sambhavā») stands in the Mañjuśrīmūlakalpa, the siglum `mmk`, not in the Mūlamadhyamakakārikā; the question's title says "MMK", which is not the siglum of the Mūlamadhyamakakārikā here. The pool's record of the 84000 apparatus (mmk.2:p150b) says that «śūnyārtha» is the editors' emendation on the authority of the Tibetan and that «śuddhyārtha» is Śāstrī's reading; it cites no manuscript for either. The 84000 translation's page was not located on 2026-12-09: `web-page --browser` on read.84000.co's search for «Root Manual of the Rites of Mañjuśrī» and for «Mañjuśrī Toh 543» returned no matching text, and the Toh 543 page was not guessed at. The Sanskrit manuscripts, and Vaidya's edition named in the question, were not reached.
+
+### Open
+
+Question: Does a commentary on Pad rgyal gling pa's closing line gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, or as the monastic days of the full and new moon, or as something else?
+
+Question: Is the Lam ming ba who is the author of the Gser ljongs restoring-vow text the same person as «lam rim pa ngag dbang phun tshogs» of the 1984 Delhi commentary on the «lta mgur», and is the Thub bstan byi dor that his text quotes a Nyingma or another school's work?
+
+Question: Which Kangyur or Tengyur witness of the 'Jig rten gdags pa'i mdo carries the sentence that the one-day vow kept once brings rebirth as Indra, given that the Derge Tengyur's text (VE23703_1455) does not have it?
+
+Question: Which text is the «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས» from which Si tu takes the order of practice (Gser thang collection, p. 239), and is the list of inspection days on pp. 236–237 taken from it or from another source?
+
+Question: Does any witness other than the Heruka rite (hmv:p588-589) name the Ender of Obstructors as the remedy of a bad dream in a Guhyasamāja rite, and does Tsong kha pa's line on Mar me mdzad bzang po depend on it?
+
+Question: Which word do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text at all, as the question assumes?
+
+Question: Does the White Beryl's own day-table, which names «བྲུབ་ཁུང་ཆེན་མོ» (the great pit) for the twenty-first day and in one more entry (the «རྩ་གཅིག» entry of MW3CN5026, Wylie snippet), use the word in the sense of the hour of p. 359?
+
+### Searched and not found
+
+- BDRC exact phrases, 2026-12-09 (bdrc_search.py): «ཡར་མར་དུས» 0 hits; «ཡར་མར་གྱི་དུས» 0; «ཐུབ་བསྟན་བྱི་དོར» 0; «ཁ་ཐུན་པད་གླིང» 0 (Padma gling's Recitations, not in the pool or found under this name; Mipham's mgz.33:p180 is its only quotation); «ལས་ཀུན་བྱེད་པ» 0; «ལྷས་ཞུས་པའི་མདོ» 0; «བསྙེན་གནས་ལན་གཅིག» first returned a server error and was found on retry (32 hits, not a dead end); «བྲུབ་ཁུང» 0 on retry, while «བྲུབ་ཁུང་ཆེན་མོ» gives seven hits (the Phug lugs WB, the Gyalrong and Bon almanacs); «བདུད་བཞི་འགྱུ་བ» 0; «བྲུབ་ཁུང་ངམ» 0; «དུས་ཚོད་བྲུབ་ཁུང» 0.
+- The Derge Tengyur's 'Jig rten gzhag pa (VE23703_1455), searched whole: «སྨྱུང་གནས» 0, «ཉ་སྟོང» 0; «བསྙེན་གནས» once, as the name of an elephant (p. 240); the one-day-vow sentence not present.
+- The Co ne commentary (VE1ALS00215A), searched whole: «བགེགས་མཐར» 0, «མར་མེ་མཛད» 0, «ལས་ཀུན» 0, «མཛད་བཟང» 0.
+- The 84000 translation of Toh 543: the reading-room search for the title and for «Toh 543» gave no matching text on 2026-12-09.
+- The Sanskrit manuscripts and Vaidya's edition named in q1504: not reached.
+- The commentaries on the Sngags rim chen mo: the exact phrase «སྔགས་རིམ་ཆེན་མོའི» returns 199 hits, of which the first titles were the Co ne, Blo bzang bstan pa'i rgyal mtshan's notes (MW30533_4B82E2) and the lineage note of Blo bzang rta mgrin (MW13536_2DA763); the others were not read.
