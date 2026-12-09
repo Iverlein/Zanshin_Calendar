@@ -1889,7 +1889,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 71 passages: 40 scan, 31 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 72 passages: 40 scan, 32 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 34 passages: 30 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3528,6 +3528,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | open; cites — |
 | [questions/q1615.md](questions/q1615.md) | question q1615 | RD199 Zhol img. 152, the dragon chart's top-left cell: earth lords by name, and the heading | open; cites — |
 | [questions/q1616.md](questions/q1616.md) | question q1616 | RD432 pig wheel's old-couple box, img. 445: the second line and the head word | open; cites — |
+| [questions/q1617.md](questions/q1617.md) | question q1617 | RD434 p. 359 at lines 13 and 19: «ཤིས» or «ཤེས» | open; cites — |
+| [questions/q1618.md](questions/q1618.md) | question q1618 | RD434 p. 358 line 1: «ཕོ» or «པོ» in «ཕོ་ཆས» | open; cites — |
+| [questions/q1619.md](questions/q1619.md) | question q1619 | RD434 p. 359 line 18: which Taikhang strip carries the hour line | open; cites — |
 
 <!-- end pool index -->
 
