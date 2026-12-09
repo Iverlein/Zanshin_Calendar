@@ -2410,3 +2410,20 @@ Read by RD422 (2026-12-09): the Narthang manuscript I2KG212330 img. 290, the lin
 - q898 (Narthang Amoghasiddhi line, the second syllable and the «ཏེ» that follows): the line 2 end of img. 290 read by eye at 4× and 6×: the lower sign of the second syllable (ར against ད) and the syllable after «ཏེ» are crowded against the frame rule and show-through; neither Yigdzin-1's nor MITRA's reading is confirmed. Question: is the second syllable's lower sign ར or ད, and does a fourth syllable stand after «ཏེ» on the manuscript's line 2?
 - q952 (the Co ne's named differences in the Tengyur series): the series' first volume and vol. 14 etexts carry no statement of the sigla's practice (RD323's searches stand); the preface that explains them is on a page no etext holds. Question: on which page of the Tengyur series' first volume is the explanation of the sigla, and does it say the Co ne is named wherever it differs from the Derge base?
 - q1076, q1278, q928, q929, q930, q969, q972, q894, q732, q935: no new source reached in this pass; each stays as its question file records, scan-bound or outside the etexts that BDRC serves. Question: the glossator of the Narthang, Peking and Gser bris ma interlinear glosses of the dream verses (q1076) and the author of the numbered note 1035 in the Larung print of the Phyogs bcu'i mun sel (q1278) are not named by any source reached; which edition, if any, names them?
+
+## RD422, launch 13 (2026-12-09): the Larung notes of p. 568 and the Gser thang line of entry 27 again
+
+Read by RD422 (2026-12-09, launch 13): the Larung print I1KG9074 img. 567, 568 and 588 (printed pp. 567–568, the foot notes numbered 1031–1038) by eye at 2× and the foot of img. 588 enlarged 2×; the Gser thang reprint I3CN5028 img. 207 at native size in bands, and lines 3 and 13 as `scans.py line` cuts. No model run; no agy; no new etext.
+
+- **q1278 (the note numbered 1035), narrowed.** On img. 588 the foot of the page carries the notes 1034–1038; note 1035 reads «ཡར་ངོའི་དུས་བརྒྱད་དང་བཅུ་དང་བཅོ་ལྔ་གསུམ། མར་ངོའི་དུས་ཉེར་ལྔ་ཉེར་དགུ་གནམ་སྟོང་གསུམ་སྟེ» as lcb:p568 has it, with no name, siglum or «ཀུན་མཁྱེན» or other attribution beside it. On img. 587 (p. 567) the notes 1031–1034 are short variant readings with no name either. So the page itself does not say whose the notes are; the two notes of the same page are the one long gloss and the variant readings, both anonymous. Still open.
+- **q715 (ལྟོ or ལྷོ, entry 27), contested, not settled.** On img. 207 the bands at native size did not show the entry's line clearly enough to read its stack; `scans.py line 13` cut a line of another passage (the numbering of the scan's text lines differs from the pool's line count), so the stack the answer rests on was not located here. The answer recorded on 2026-12-09 in questions/ and the earlier RD422 section disagree about line 13 (one says ལྷོ at the certain stack, the other says another syllable sequence at mid-height). Both remain unresolved until the entry's line is cut by hand from the scan.
+- **Not attempted in this pass:** q732, q894, q898, q928, q929, q930, q935, q952, q969, q972, q1076, q1259. Each stays as the previous RD422 section recorded it (the searches named there); no new route was found in this pass.
+
+### Open (RD422, launch 13)
+
+- Question: Whose are the numbered foot notes of the Larung print of the Phyogs bcu'i mun sel (I1KG9074 img. 567–588), among them note 1035, whose text is a long gloss and not a variant reading, while the notes 1031–1034 of p. 567 are variant readings with no name? (q1278)
+- Question: On img. 207 of the Gser thang reprint (I3CN5028), on which line does entry 27's «ལྷོ་ཡི་ཕྱོགས་སུ» stand, and is its stack the same outline as the certain «ལྷོ» of line 3? (q715; the line of the entry must be cut by hand before the answer on questions/ q0715 is relied on.)
+
+### Searched and not found (RD422, launch 13)
+
+- Nothing new searched in this pass beyond the scan reads above; the neighbouring pages img. 566 and 569 were fetched into the shared cache (bdrc.py scans I1KG9074 566-569, 587-589) and show no attribution of the notes either (img. 566 and 569 not read).
