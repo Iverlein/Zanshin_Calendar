@@ -185,7 +185,31 @@ For q1268 nothing new was found: no other print of the verse of vol. 27 or comme
 
 No witness found names the half of the month for «ཚེས་བརྒྱད་དང་བཅུ་བཞི» in the Kālacakra rule (mgz.27:p19-20): the only two occurrences of the sentence in BDRC's full text are Mipham's and a Sakya sādhana rule that names no half. His «རྟག་ཏུ» ("always") and the monthly frame of the sentence before it (the twelve full moons) do not decide it. For q1340, the verse stays a line of Karma chags med's own manual; no new route.
 
+### The Sūtra Requested by a God, as the fasting collection quotes it (q1283, q1561)
+
+*Read: etext only, BDRC VEIE0OPI258FAEAA_I3CN4920 (MW3CN4918), the window at character 470000–476000, 2026-12-09; not on a scan.*
+
+The Gser thang fasting collection quotes the verse in the proof of the benefit of the restoring vow, introduced as «ལྷས་ཞུས་པ་ལས» ("from the Sūtra Requested by a God"):
+
+> ལྷས་ཞུས་པ་ལས། ཚེས་བརྒྱད་དག་དང་བཅོ་ལྔ་དང༌། །ཆོ་འཕྲུལ་ཆེན་པོའི་ཟླ་བ་ལ། །བསྙེན་གནས་ཡན་ལག་བརྒྱད་བསྲུང་བས། །དེ་ནི་སངས་རྒྱས་ཉིད་དུ་འགྱུར་རོ། །
+
+"From the Sūtra Requested by a God: on the eighth and the fifteenth, and in the month of the great miracle, whoever keeps the eight-branch one-day vow becomes a buddha himself."
+
+It comes after a quotation from a sūtra named «ཁང་བུ་བརྩེགས་པའི་མདོ» (the title as the text gives it; not identified here) on the eight-branch vow kept for one day, and before the words of the Bodhisattva Zla rgyal mtshan on the one who keeps the fast once. **This verse names the eighth and the fifteenth, not the fourteenth.** Zhe chen rgyal tshab's version of the verse, quoted in zgt.1:p442-443 and cited by q1283, has the fourteenth and the gnam stong as well («བཅུ་བཞི་དང་ནི་བཅོ་ལྔ་དང་། །ཚེས་བརྒྱད་དང་ནི་གནམ་སྟོང་ལ»). So the two quotations, both given as the sūtra's, differ in the days they name; the fourteenth of q1283 rests on Zhe chen's form alone, as far as the texts read show.
+
+A search of the same name turned up a commentary in the Tengyur that uses the phrase in another connection. The Sde dge commentary on the Ched du brjod pa'i tshoms (BDRC MW23703_4100, etext VE23703_1465; the phrase hit at character 347249, the passage at about 350000) quotes a verse on a caravan's road with fear and says:
+
+> གཞན་དག་ནི་ལྷས་ཞུས་པ་ལས་གསུངས་པའི་ཚིགས་སུ་བཅད་པ་ཡིན་ནོ་ཞེས་ཟེར་རོ།
+
+"Others say it is a verse spoken in the Sūtra Requested by a God." This is the attribution of the caravan verse, not of the fasting verse; it is recorded so that it is not taken for the eighth-and-fifteenth verse.
+
+The Kangyur title of the sūtra was not found. BDRC phrase searches, 2026-12-09 (bdrc_search.py, two runs): «ལྷ་ཡིས་ཞུས་པ་ལས» 0, «ལྷ་སྲས་ཞུས་པ» 0, «ལྷ་ཡི་བུས་ཞུས་པ» 0, «ལྷས་ཞུས་པའི་མདོ» 0, «ལྷས་ཞུས་པའི་མདོ་ལས» 0, «ལྷ་ཞུས་པའི་མདོ» 0 and «ལྷ་ཞུས་པ་ལས» 0. «ལྷས་ཞུས་པ་ལས» gave 5 hits, all quotations in fasting, liturgical and commentarial texts (MW3CN4918, MW1KG16611, MW1KG13001, MW23703_4100 and MW1PD95844_3329). The first run returned «Server error» for two phrases, and the second run gave 0 for the bare «ལྷས་ཞུས་པ», which should have matched those five; the zeros are not reliable and need a rerun. The 84000 catalogue (read.84000.co, reached in a headed browser) was not searched through: the search address first tried gave a 404, and the reading-room search was not reached before this pass ended.
+
 ### Open
+
+Question: Which Kangyur sūtra is the Sūtra Requested by a God (ལྷས་ཞུས་པ, lhas zhus pa) that the fasting collection and Zhe chen rgyal tshab both cite? The BDRC phrase search finds only quotations, and the 84000 catalogue entry has not been looked up.
+
+Question: Is the Sūtra Requested by a God's verse in the fasting collection's form (the eighth and the fifteenth, MW3CN4918) the same verse as Zhe chen rgyal tshab's, which has the fourteenth and the gnam stong (zgt.1:p442-443)? If the sūtra has one form, which, and where does the other form's fourteenth come from?
 
 Question 1499 ([q1499](../../questions/q1499.md)): In Pad rgyal gling pa's closing verse «ཡར་མར་དུས་དང་རྒྱུན་དུ་འབད་གྱུར་ན» of the Ornament of Vajrasattva's Intent, is «ཡར་མར་དུས» the tenths of the waxing and the waning, as in Zhe chen rgyal tshab's list of good times «ཉ་སྟོང་བརྒྱད་གསུམ་ཡར་མར་གྱི་ཚེས་བཅུ», or the monastic restoring days of the full and the new moon?
 
@@ -206,3 +230,6 @@ Question 1561 ([q1561](../../questions/q1561.md)): Does the Sūtra Requested by 
 - Karma chags med's manual, «དཔལ་ལྡན་ལྷ་མོ» (Palden Lhamo, five occurrences in the etext): only the one in the run of days (lines 7105–7123) gives her a day.
 - Mipham's vol. 27, «ཚེས་བརྒྱད་དང་བཅུ་བཞི» (the 8th and 14th) and «ཟླ་ཕྱེད» (half-month): one rule on the 8th and 14th (lines 548–559); the other «ཟླ་ཕྱེད» (lines 1718, 1719, 2586) is a shape, the half-moon form of a water circle or of a black mark, not a fast day.
 - Padma gling's Recitations (པད་གླིང་ཁ་ཐུན): not in the pool; not searched for on BDRC in this pass (named only by Mipham, mgz.33:p180).
+- BDRC exact phrases for the Sūtra Requested by a God, 2026-12-09 (bdrc_search.py, two runs; the zeros are not reliable, see the section above): «ལྷ་ཡིས་ཞུས་པ་ལས», «ལྷ་སྲས་ཞུས་པ», «ལྷ་ཡི་བུས་ཞུས་པ», «ལྷས་ཞུས་པའི་མདོ», «ལྷས་ཞུས་པའི་མདོ་ལས», «ལྷ་ཞུས་པའི་མདོ», «ལྷ་ཞུས་པ་ལས» and «ལྷས་ཞུས་པ», 0 hits each.
+- The Sde dge commentary on the Ched du brjod pa'i tshoms (MW23703_4100), its passage on the caravan verse: it attributes that verse to the Sūtra Requested by a God («གཞན་དག་ནི་ལྷས་ཞུས་པ་ལས་གསུངས་པའི་ཚིགས་སུ་བཅད་པ་ཡིན་ནོ»), not the fasting verse; no Kangyur title is given there.
+- 84000 (read.84000.co, headed browser, 2026-12-09): the address tried for a search of «Requested by a God» gave 404; the reading-room search was not reached, so the sūtra's catalogue entry is not looked up.
