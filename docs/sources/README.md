@@ -2057,7 +2057,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0196.md](questions/q0196.md) | question q196 | «སྔོ་བགྲང» (the notes, vol. 2, p. 495, img. 503). | answered; cites wb.2:p495 |
 | [questions/q0197.md](questions/q0197.md) | question q197 | A son meeting in the birth's hundred pebbles (WB vol. 2, the notes, p. 475, img. 483). | answered; cites wb.1:p417 |
 | [questions/q0198.md](questions/q0198.md) | question q198 | The marks of the notes' worked table (WB vol. 2, p. 475, img. 483). | open; cites wb.2:p475 |
-| [questions/q0199.md](questions/q0199.md) | question q199 | The table's first row (WB vol. 2, the notes, p. 475). | open; cites — |
+| [questions/q0199.md](questions/q0199.md) | question q199 | The table's first row (WB vol. 2, the notes, p. 475). | answered; cites wb.2:p475b |
 | [questions/q0200.md](questions/q0200.md) | question q200 | The planets-and-mansions round's identifying pebbles: 1,874 or 1,828 (WB vol. 2, p. 50; the notes, p. 513). | narrowed; cites wb.2:p50 |
 | [questions/q0201.md](questions/q0201.md) | question q201 | "The learned secretary Ratna" (WB vol. 2, the notes, p. 538, img. 546). | narrowed; cites — |
 | [questions/q0202.md](questions/q0202.md) | question q202 | The collection of the reckoning's deep points (WB vol. 2, the notes, p. 538). | narrowed; cites — |
@@ -2366,7 +2366,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0505.md](questions/q0505.md) | question q505 | Which root tantra is the «མཱུ་ལ་ཏནྟྲ» of p. 450 | narrowed; cites wb.2:p450 |
 | [questions/q0506.md](questions/q0506.md) | question q506 | The black nine-eye's sky years on p. 16: «མི་སྟག» and «ས་ཡོས» | answered; cites wb.2:p16 |
 | [questions/q0507.md](questions/q0507.md) | question q507 | The stack «བརྗེ» or «བནྡེ» on p. 23 and p. 17: a monk's set or the spiritual friend's | answered; cites wb.2:p23c, wb.2:p23d |
-| [questions/q0508.md](questions/q0508.md) | question q508 | «མི་སྟག» and «ས་ཡོས» on p. 16 on the Zhol print and the Taikhang; the wood pig's «ཤིང་བྱ» | narrowed; cites wb.2:p16c |
+| [questions/q0508.md](questions/q0508.md) | question q508 | «མི་སྟག» and «ས་ཡོས» on p. 16 on the Zhol print and the Taikhang; the wood pig's «ཤིང་བྱ» | answered; cites wb.2:p16c, wb.2:p16d |
 | [questions/q0509.md](questions/q0509.md) | question q509 | The stacks of p. 54 ll. 27–28: «བརྗེའི་རོ» under yellow | answered; cites wb.2:p48 |
 | [questions/q0510.md](questions/q0510.md) | question q510 | Which mewa does each class label of p. 70's verse take | narrowed; cites wb.2:p71a |
 | [questions/q0511.md](questions/q0511.md) | question q511 | Is the four executioners' door of p. 53 the great cut-off place's | narrowed; cites wb.2:p50a |
