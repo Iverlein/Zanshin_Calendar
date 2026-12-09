@@ -3533,6 +3533,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1618.md](questions/q1618.md) | question q1618 | RD434 p. 358 line 1: «ཕོ» or «པོ» in «ཕོ་ཆས» | open; cites — |
 | [questions/q1619.md](questions/q1619.md) | question q1619 | RD434 p. 359 line 18: which Taikhang strip carries the hour line | open; cites — |
 | [questions/q1620.md](questions/q1620.md) | question q1620 | RD195 rat chart of p. 147: the top row's cells 3 and 4 and the bottom row's cell 3 | open; cites wb.1:p147r, wb.1:p147t |
+| [questions/q1621.md](questions/q1621.md) | question q1621 | RD202 11th head's cold stack, line 3: the upper right figure, 8 or 6 | open; cites — |
+| [questions/q1622.md](questions/q1622.md) | question q1622 | RD202 10th head's dar brace, img. 181: the third figure, 2 or 3 | open; cites — |
+| [questions/q1623.md](questions/q1623.md) | question q1623 | RD202 10th head's first line, img. 181: the mansion word after the dgun ra rag pa phrase | open; cites — |
 
 <!-- end pool index -->
 
