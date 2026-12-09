@@ -832,6 +832,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/mmk-two-reasons-for-last-watch-not-one-reason-twice.md](claims/mmk-two-reasons-for-last-watch-not-one-reason-twice.md) | claim, note | The Sakya reason (no dream comes) and Tsong kha pa's (not certain) are two reasons; neither uses the humours (RD377) | cites rsk:p459-461, dkb:p163-164, bpp:p236-237, mmk.1:p396-397, mmk.1:p399-400, mmk.1:p400-401; feeds — |
 | [claims/mmk-watch-is-an-eighth-of-day-and-night.md](claims/mmk-watch-is-an-eighth-of-day-and-night.md) | claim, definition | A watch (ཐུན) is one eighth of the day-and-night: four chu tshod or four yud tsam; four watches by day and four by night (RD372) | cites mmk.1:p438-439; feeds — |
 | [claims/mmk-watches-elsewhere-omens-rites-births.md](claims/mmk-watches-elsewhere-omens-rites-births.md) | claim, note | The watches in the other chapters: earthquake omens, rites, births; never tied to a humour (RD372) | cites mmk.1:p430-432, mmk.1:p436-437, mmk.1:p451, mmk.1:p454, mmk.1:p456, mmk.1:p503; feeds — |
+| [claims/mmk1-watch-dream-humours-without-the-reason.md](claims/mmk1-watch-dream-humours-without-the-reason.md) | claim, note | The watch dreams: three humours, the reason of the watches not in the verse | cites mmk.1:p397-399; feeds q1049 |
 | [claims/model-almanac-11th-month-box1-is-mewa-1.md](claims/model-almanac-11th-month-box1-is-mewa-1.md) | claim, rule | The model almanac's 11th month opens on mewa 1: the 12th month's clear 4, 5, 6 and thirty boxes a month fix it | cites wb.1:p154, wb.1:p156, wb.1:p154-166m; feeds — |
 | [claims/model-almanac-two-boxes-against-the-rules-both-prints.md](claims/model-almanac-two-boxes-against-the-rules-both-prints.md) | claim, note | The model almanac's two boxes against the rules: values the rules give, and what the Zhol blocks show | cites wb.1:p154, wb.1:p154-166m; feeds — |
 | [claims/moment-asker-year.md](claims/moment-asker-year.md) | claim, rule | How the asker's year enters the reckoning of the moment | cites wb.2:p165, wb.2:p166, wb.2:p170-171, wb.2:p172-173, wb.2:p169-170; feeds SPEC §5.9.5, block-31 |
@@ -1602,7 +1603,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-p205-rku-phrog-ra-head.md](claims/wb1-p205-rku-phrog-ra-head.md) | claim, note | WB p. 205: the stack in «རྐུ་འཕྲོག» has a ra head | cites wb.1:p205; feeds — |
 | [claims/wb1-p468-rdel-khra-whole-board.md](claims/wb1-p468-rdel-khra-whole-board.md) | claim, note | WB vol. 1, p. 468: «རྡེལ་ཁྲ» is the speckled board, whose rite is the 26th's speckled rite | cites wb.1:p468b, wb.1:p468-469; feeds block-31 |
 | [claims/wb2-ch31-klu-bzlog-dates-in-the-model-almanac.md](claims/wb2-ch31-klu-bzlog-dates-in-the-model-almanac.md) | claim, rule | The almanac's klu bzlog on dates no month head names are ch. 31's nāga turnings | cites wb.2:p234r; feeds q1445 |
+| [claims/wb2-p157-161-hour-entries-carry-no-time-word.md](claims/wb2-p157-161-hour-entries-carry-no-time-word.md) | claim, note | The hour entries name no time of the dream | cites wb.2:p157-161, kd.3:p588-589b; feeds q1082 |
+| [claims/wb2-p185-hal-khyi-pairs-are-110-days-with-no-seats.md](claims/wb2-p185-hal-khyi-pairs-are-110-days-with-no-seats.md) | claim, note | The hal khyi pairs: 110 days, no seats | cites wb.2:p185b, wb.2:p185e; feeds q433 |
 | [claims/wb2-p387-soil-colour-verse-reads-dkar-on-the-reprint.md](claims/wb2-p387-soil-colour-verse-reads-dkar-on-the-reprint.md) | claim, note | p. 387: the soil-colour verse reads «དཀར» on the reprint and the 1996 etext | cites wb.2:p387; feeds q1420 |
+| [claims/wb2-p404-ninth-result-signs-against-the-washing-list.md](claims/wb2-p404-ninth-result-signs-against-the-washing-list.md) | claim, note | The 9th hair result is not a sign that follows its date | cites wb.2:p404; feeds q119 |
 | [claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md](claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md) | claim, note | p. 475's worked table: the cycle of elements does not fix which mark is white | cites wb.2:p475b; feeds q581 |
 | [claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md](claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md) | claim, table | Mipham's p. 513 counts for the twelfth examination: identifications and the pebbles set aside | cites wb.2:p513r; feeds q568 |
 | [claims/wb30-dream-fourth-riding-animal-horse.md](claims/wb30-dream-fourth-riding-animal-horse.md) | claim, list | Ch. 30's good dreams name four riding animals: lion, elephant, buffalo, horse | cites wb.2:p144r, wb.2:p144; feeds — |
@@ -1868,7 +1872,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 63 passages: 33 scan, 21 machine, 9 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 65 passages: 35 scan, 21 machine, 9 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
@@ -3361,7 +3365,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1464.md](questions/q1464.md) | question q1464 | WB p. 369: «བཏུད» or «བདུད» of the grave's sri | open; cites wb.2:p369b |
 | [questions/q1465.md](questions/q1465.md) | question q1465 | WB p. 369: «ཀུང» or «ཀྱང» closing the dhāraṇī clauses | open; cites wb.2:p369b |
 | [questions/q1466.md](questions/q1466.md) | question q1466 | WB p. 367: «སྨྱོན་མའི» or «སྐྱོན་མའི», and «ཟིན» or «ཐིན» | open; cites wb.2:p366-368 |
-| [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | open; cites wb.2:p71 |
+| [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | open; cites wb.2:p119-122 |
 | [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p71 |
 | [questions/q1469.md](questions/q1469.md) | question q1469 | Model almanac: the framed run of extra words on dates 1 and 11 | open; cites wb.1:p154h |
 | [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | open; cites wb.1:p155h |
