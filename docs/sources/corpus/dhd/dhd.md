@@ -121,33 +121,15 @@ are not read).
 
 ### Open
 
-Question: The dates of PT 55 IX disagree: late eighth century in Crescenzi and
-Torricelli 1995 (as summarised), 979 or soon after in Chen Jian 2017. Which has the
-palaeographic ground, and does it matter for the time of the dream?
+Question 1570 ([q1570](../../questions/q1570.md)): The dates of PT 55 IX disagree: late eighth century in Crescenzi and Torricelli 1995 (as summarised), 979 or soon after in Chen Jian 2017. Which has the palaeographic ground, and does it matter for the time of the dream?
 
-Question: Does the 19-line text of PT 55 (Crescenzi and Torricelli 1995, Chen
-2017) give any time of the dream (watch of the night, month, day) or only the
-good/bad division and the three remedies? The abstracts are silent.
+Question 1571 ([q1571](../../questions/q1571.md)): Does the 19-line text of PT 55 (Crescenzi and Torricelli 1995, Chen 2017) give any time of the dream (watch of the night, month, day) or only the good/bad division and the three remedies? The abstracts are silent.
 
-Question: The machine reading of view 3 (dhd:f3) has not been checked by eye on the
-1024 px image: which of its syllables are certain, which are guessed (the first
-line's opening, the sticks' count, the last words of the bad-dream part), and does
-the text give the mugwort ashes that Chen Jian's abstract names as the third
-removal? Gallica's own images of PT 55 would be larger than IDP's 1024 px; the
-Gallica search answers a Cloudflare check to the FR exit, so they were not reached.
+Question 1572 ([q1572](../../questions/q1572.md)): The machine reading of view 3 (dhd:f3) has not been checked by eye on the 1024 px image: which of its syllables are certain, which are guessed (the first line's opening, the sticks' count, the last words of the bad-dream part), and does the text give the mugwort ashes that Chen Jian's abstract names as the third removal? Gallica's own images of PT 55 would be larger than IDP's 1024 px; the Gallica search answers a Cloudflare check to the FR exit, so they were not reached.
 
-Question: The two readers of view 3 agree on the frame of dhd:f3 (a good dream, a bad
-dream, sticks, three turns round the head, clods dissolved in water) but not on most
-syllables; the first crop agrees best, the second and third far less, and the MITRA
-reading of the third crop repeats one clause until it stops. The sticks are seven
-(བདུན) in MITRA's reading of the second crop only; the word after the clods, read as
-མདང་སུམ (mdang sum) by both, is not identified; the first line's opening word
-differs (ཕྱྀ in Yigdzin-1, ཕྱི in MITRA). Which reading the eye of a reader of the
-tradition would give, and the count of the sticks, are not settled.
+Question 1573 ([q1573](../../questions/q1573.md)): The two readers of view 3 agree on the frame of dhd:f3 (a good dream, a bad dream, sticks, three turns round the head, clods dissolved in water) but not on most syllables; the first crop agrees best, the second and third far less, and the MITRA reading of the third crop repeats one clause until it stops. The sticks are seven (བདུན) in MITRA's reading of the second crop only; the word after the clods, read as མདང་སུམ (mdang sum) by both, is not identified; the first line's opening word differs (ཕྱྀ in Yigdzin-1, ཕྱི in MITRA). Which reading the eye of a reader of the tradition would give, and the count of the sticks, are not settled.
 
-Question: The good-dream lines of dhd:f3 have words for sunrise and for washing the
-face: does the text name the time of the dream by them, or the time of the rite
-that follows?
+Question 1574 ([q1574](../../questions/q1574.md)): The good-dream lines of dhd:f3 have words for sunrise and for washing the face: does the text name the time of the dream by them, or the time of the rite that follows?
 
 ### Searched and not found
 

@@ -1853,7 +1853,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 26 passages: 19 scan, 7 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 28 passages: 19 scan, 9 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 22 passages: 17 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3479,6 +3479,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1567.md](questions/q1567.md) | question q1567 | WB vol. 2 ch. 33, pp. 358-369 doubt 2 (RD158, twenty-sixth pass) | open; cites wb.2:p358 |
 | [questions/q1568.md](questions/q1568.md) | question q1568 | WB vol. 2 ch. 33, pp. 358-369 doubt 3 (RD158, twenty-sixth pass) | open; cites wb.2:p369 |
 | [questions/q1569.md](questions/q1569.md) | question q1569 | KP square, cursive numerals of KP img. 78 against the Bhutan print (RD181, eighth run) | open; cites kp:i078 |
+| [questions/q1570.md](questions/q1570.md) | question q1570 | PT 55 IX, dream text question 1 (RD366) | open; cites dhd:f3 |
+| [questions/q1571.md](questions/q1571.md) | question q1571 | PT 55 IX, dream text question 2 (RD366) | open; cites dhd:f3 |
+| [questions/q1572.md](questions/q1572.md) | question q1572 | PT 55 IX, dream text question 3 (RD366) | open; cites dhd:f3 |
+| [questions/q1573.md](questions/q1573.md) | question q1573 | PT 55 IX, dream text question 4 (RD366) | open; cites dhd:f3 |
+| [questions/q1574.md](questions/q1574.md) | question q1574 | PT 55 IX, dream text question 5 (RD366) | open; cites dhd:f3 |
 
 <!-- end pool index -->
 
