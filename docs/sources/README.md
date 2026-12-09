@@ -3519,6 +3519,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1605.md](questions/q1605.md) | question q1605 | RD158 WB vol. 2 p. 366: the stack «རྫིང» in the Three verse, second line | open; cites wb.2:p366-368 |
 | [questions/q1606.md](questions/q1606.md) | question q1606 | RD433 Si tu's «Rest for the Fortunate»: Si tu Pad ma nyin byed or the other Si tu | open; cites — |
 | [questions/q1607.md](questions/q1607.md) | question q1607 | RD433 Toh 543: the Trivandrum manuscript and the manuscripts of the 84000 Sanskrit | open; cites — |
+| [questions/q1608.md](questions/q1608.md) | question q1608 | RD416 Taikhang u-sign control: a tail to set against p. 269's «ལྷུངས» stack | open; cites wb.2:p269 |
 
 <!-- end pool index -->
 
