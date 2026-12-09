@@ -3299,7 +3299,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1435.md](questions/q1435.md) | question q1435 | p. 78: «བརྗེས་འདུར་བ་མི་རུང» on the Taikhang, and its line | answered; cites wb.2:p54-55, wb.2:p77-80 |
 | [questions/q1436.md](questions/q1436.md) | question q1436 | p. 162: the green mewa's caption in the nine-square diagram, «བཞི་ལྗང་བནྡེ་ཀླུ་ནད་ཅན»? | answered; cites wb.2:p157-161, wb.2:p161-162 |
 | [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | narrowed; cites wb.1:p158-165k |
-| [questions/q1438.md](questions/q1438.md) | question q1438 | The 11th month head's closing clause: «དབང་ཕྱུག་བཞེངས་བཞུགས་འགོད» or «འབྲས་བཅས» on the reprint? | open; cites wb.1:p166-171k, wb.1:p154e |
+| [questions/q1438.md](questions/q1438.md) | question q1438 | The 11th month head's closing clause: «དབང་ཕྱུག་བཞེངས་བཞུགས་འགོད» or «འབྲས་བཅས» on the reprint? | answered; cites wb.1:p166-171k, wb.1:p154e, wb.1:p154r |
 | [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | narrowed; cites wb.1:p166-171k |
 | [questions/q1440.md](questions/q1440.md) | question q1440 | p. 16 l. 21: «ལཱ» or «ཝཱ» after «བཟུང»? | narrowed; cites wb.1:p16 |
 | [questions/q1441.md](questions/q1441.md) | question q1441 | p. 18 l. 23: «སྐྲ་གཉིས་པ» or «སྒྲ་གཉིས་པ»? | answered; cites wb.1:p18 |
@@ -3340,6 +3340,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1476.md](questions/q1476.md) | question q1476 | Bhutan month wheels: the old couple's box in the other four months | open; cites — |
 | [questions/q1477.md](questions/q1477.md) | question q1477 | KP's square turns a quarter per seven dates, eight exceptions | open; cites — |
 | [questions/q1478.md](questions/q1478.md) | question q1478 | The manuscript's long cells: the key beside the number | open; cites — |
+| [questions/q1479.md](questions/q1479.md) | question q1479 | 11th head: the stack after the cold, 16 or 36 (reprint img. 161) | open; cites wb.1:p154r |
+| [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | open; cites wb.1:p154r |
 
 <!-- end pool index -->
 
