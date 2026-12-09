@@ -1904,7 +1904,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/zbc/zbc.md](corpus/zbc/zbc.md) | corpus | ZBC, the Zhi byed collection of Ding ri, vol. 5: Phadampa Sangye's life | 4 passages: 3 scan, 1 etext |
 | [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 5 passages: 3 scan, 1 machine, 1 etext |
 | [corpus/zgp/zgp.md](corpus/zgp/zgp.md) | corpus | ZGP | 3 passages: 1 scan, 2 machine |
-| [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 6 passages: 4 scan, 2 etext |
+| [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 7 passages: 4 scan, 3 etext |
 | [corpus/zkt/zkt.md](corpus/zkt/zkt.md) | corpus | ZKT | 1 passages: 1 etext |
 | [questions/q0001.md](questions/q0001.md) | question q1 | WB p. 349, the yoga ranking: how is it counted, and how is «རང་སྐྱེས» read? | answered; cites — |
 | [questions/q0002.md](questions/q0002.md) | question q2 | WB p. 348, the yogas to avoid: are ཡོན་ཏན and མདའ two more yoga names, and if so, which? | answered; cites — |
@@ -3465,6 +3465,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1557.md](questions/q1557.md) | question q1557 | WB vol. 2 ch. 32, bracketed stack question 5 (RD416, tenth run) | open; cites wb.2:p290 |
 | [questions/q1558.md](questions/q1558.md) | question q1558 | WB vol. 2 ch. 32, bracketed stack question 6 (RD416, tenth run) | open; cites wb.2:p294 |
 | [questions/q1559.md](questions/q1559.md) | question q1559 | WB vol. 2 ch. 32, bracketed stack question 7 (RD416, tenth run) | open; cites wb.2:p296 |
+| [questions/q1560.md](questions/q1560.md) | question q1560 | Nyingma and Kadampa sources of the practice-day counts, question 1 (RD420) | open; cites mgz.33:p180 |
+| [questions/q1561.md](questions/q1561.md) | question q1561 | Nyingma and Kadampa sources of the practice-day counts, question 2 (RD420) | open; cites zgt.1:p486-487 |
 
 <!-- end pool index -->
 

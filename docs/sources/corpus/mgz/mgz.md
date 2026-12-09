@@ -195,6 +195,9 @@ Question 1501 ([q1501](../../questions/q1501.md)): Which sūtra is the «གད�
 
 Question 1502 ([q1502](../../questions/q1502.md)): Do the Si tu Paṇ chen's Rest for the Fortunate (Skal ldan ngal gso) pages 224–285 of the collection's etext give the list of inspection days (the first, eighth, fourteenth and so on) from a named sūtra, and which, so that the fourteenth's place among them can be told from the authors' own days?
 
+Question 1560 ([q1560](../../questions/q1560.md)): Which text is Padma gling's Recitations (པད་གླིང་ཁ་ཐུན, pad gling kha thun), from which Mipham cites the count of the full moon, the new moon and the eighth, and does it give that count for the lay fast?
+Question 1561 ([q1561](../../questions/q1561.md)): Does the Sūtra Requested by a God (ལྷས་ཞུས་པའི་མདོ, lhas zhus pa'i mdo), which Zhe chen quotes beside the Avadāna for the verse with the fourteenth, stand in the Derge Lokaprajñapti, whose Śakra verse closes with a line of the same sense?
+
 ### Searched and not found
 
 - Derge Lokaprajñapti (VE23703_1455, etext searched, not read through): the phrase «བསྙེན་གནས་ལན་གཅིག» (one fast-day vow, once) 0 hits; «བརྒྱ་བྱིན་དུ་སྐྱེ» (reborn as Śakra) 0; «ཡར་མར» (waxing and waning) 0; «དཔལ་ལྡན་ལྷ་མོ» (Palden Lhamo) 0; «ཉེར་དྲུག» (twenty-sixth) 0; «ཉེར་བཞི» (twenty-fourth) 0.
