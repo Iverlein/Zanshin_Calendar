@@ -3407,6 +3407,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1506.md](questions/q1506.md) | question q1506 | Model almanac 3rd month: klu bzlog on 18, 20 and 22 against the engine's {8, 15} | open; cites wb.2:p234r |
 | [questions/q1507.md](questions/q1507.md) | question q1507 | p. 319 line 9: the subscript before «བྱུང» on the Gser thang reprint, «ལྷས» or «ལྟས» | open; cites wb.2:p319 |
 | [questions/q1508.md](questions/q1508.md) | question q1508 | p. 319 line 5: «གོལ» or «རྒོལ» after «ཕར» on the Gser thang reprint | open; cites wb.2:p319 |
+| [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | open; cites wb.2:p157-161 |
+| [questions/q1510.md](questions/q1510.md) | question q1510 | WB p. 185: do the nine numerals 17 to 25 stand for the five mothers and five sons, and which pair is unnumbered? | open; cites wb.2:p185b |
 
 <!-- end pool index -->
 
