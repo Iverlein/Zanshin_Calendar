@@ -8571,3 +8571,33 @@ Question 1583 ([q1583](questions/q1583.md)): are the four corner cells of KP's s
 *Searched and not found*
 
 None in this run. The searches of q1211, q1219 and q1224 (2026-11-21 and 2026-11-29, recorded in their question files) stand; none was repeated.
+
+## The Bhutan wheels' old-couple boxes, the mouse box's «ཁ་ནུབ» line, and the Taikhang wheel line under the seal (RD436)
+
+Read 2026-12-09 (RD436), by one reader, the card through `schedule.py slot` (Yigdzin-1 and MITRA as witnesses), no agy turn, no archive.org loan. Pages: the Bhutan collection (I1KG11905) img. 446 (printed p. 436, 5216 × 1152 px), its left wheel (the mouse wheel) and right wheel (the bull wheel) cut out whole and padded; and the Taikhang print (I5878) img. 201, lines 4–6 by `scans.py line` (line 6 cut whole, lines 4 and 5 read in quarters). Every cell of both wheels was cut at 4× and padded; the eye read the boxes at 3–5×.
+
+**Where the cuts stand.** Yigdzin-1 over a single cell at 4× returned «empty page» for most cells, with or without a white margin; the cells that did return text returned a page header or a hallucinated line, and are not used. The whole-wheel reads at native size (Yigdzin-1 and MITRA, each a full run, padded) give the wheel lines, and they agree on the lines below; at 2/3 size Yigdzin-1 degenerates into repetition and is not used. The eye at 5× cannot settle the syllables of the small boxes: the scan's strokes at the cell scale are about the width of the letters, so no box's head word was read by eye with confidence. Each reading below therefore rests on the two whole-wheel cuts, not on the eye, and the eye's check is named as failed where it was tried.
+
+**The mouse wheel (I1KG11905 img. 446, left block).** The first machine line of the wheel's middle row, read by both models, is «ས་རྒྱལ་བཅུ་གཅིག། རྒན་རྒོན།» (the eleven-direction box and the old couple); the line after it is «རྩང་རྩང་མགོ་ཤར། ཁ་ལྷོ། སྨད། སྦོ།» in both models. Yigdzin-1 adds «ནང་ཐག ནང་སྒྱེད་རྦོ། ནལ་སྒྱེད་རྦོ། ཁ་ནུབ། ལྷ་ཆེན། བྲན་ལྷ།» between the two; MITRA reads «ནག་འབུ ནག་ཐག ནལ་སྒྱེད་པའི་ནམ» there instead and gives no «ཁ་ནུབ». The eye, at 3× on the middle-left inner cell, read «བཤུལ» (bshul) in the cell beside the picture, as both models do on their «བཤུལ» line; the cell above it was not read by eye, and the cell below it showed a single large syllable. **No «ཅུང» appears in either model's line of the old-couple box, nor was one seen by eye**, so q1520's «ཅུང་རྩང་» is not confirmed: the box's second line is, on both cuts, «རྩང་རྩང་མགོ་ཤར».
+
+**The mouse box's «ཁ་ནུབ» line (q1519).** On the whole-wheel cuts «ཁ་ནུབ། ལྷ་ཆེན།» stands in the mouse wheel once, after «ནལ་སྒྱེད་རྦོ།», in Yigdzin-1 only; MITRA does not give it. In the bull wheel the same two words stand once more, before «སའི་བྱི་ལམ» and «ལྷ་ཆེན།» in Yigdzin-1's right-wheel line. The eye did not read the bottom inner cells of the mouse wheel (the two lines of the box at the bottom left of the centre) well enough to say which box holds the words; the question stays open.
+
+**The bull wheel's old-couple box (q1518).** The bull wheel's old couple, «རྒན་རྒོན། མགོ།», stands in its multi-line bottom box in both whole-wheel cuts, followed by «ཟླ་རླུངས།» (Yigdzin-1 and MITRA agree on the words, and on the order of the lines). Neither cut gives «བྱང» (north) anywhere in the wheel, and the eye at 5× on the box's second line did not read its head word; the model's line order is the only evidence for the position after the break, and it gives «ཟླ་རླུངས» there. The question is narrowed, not answered: the head word is not «བྱང» on either model's cut, and what stands after the break is not read by eye.
+
+**The Taikhang wheel line under the seal (q1515).** On img. 201, the page's first verse-line carries the seal «ཁོན་གྱི་ཕྱག་རྒྱས་སྟེང་ནས་མནན» and, after «ཕྱུགས་ནག་ཕག་ཐོད་དུ།», the wheel line «ས་བདག་ཁམ་གྱི་ཙཀྲ་བཅུག». The line `scans.py line` numbers 5 holds the second, parallel pair: «ཟོན་གྱི་ཕྱག་རྒྱས་སྟེང་ནས་མནན།» and, after «བཙུན་པ་གླང་གི་ཐོད་པ་རུ།», «ས་བདག་གིན་གྱི་ཙཀྲ་བཅུག» (Yigdzin-1 on the page's text and on the line's quarters agrees). Line 6 holds no wheel line: it runs from «མནན། །བདུད་ཀྱི་ཁོག་པ» on, and its quarters give no «ས་བདག». So the wheel line under the seal is read as «གིན» on line 5 and «ཁམ» on the page's first verse-line, and whether the q1515 "two lines below" line is the line 5 pair or the first is a matter of the scan's line count, not settled here. The eye at 3× on line 5's wheel phrase did not resolve the syllable after «ས་བདག»; q1467's identity with q637's gin seal stays open.
+
+*Open*
+
+Question: on img. 446 (printed p. 436) of I1KG11905, does the mouse wheel's old-couple box's second line begin «ཅུང» before «རྩང་རྩང་མགོ་ཤར», as the question q1520 names, or is it «རྩང་རྩང» alone? Both models give «རྩང་རྩང་མགོ་ཤར» and neither gives «ཅུང»; the box's first syllables were not read by eye at 5×.
+
+Question: on img. 446, the bull wheel's old-couple box «རྒན་རྒོན། མགོ།» (bottom row, multi-line box): what is its head word after the line break, and is it «བྱང»? Both whole-wheel cuts give «ཟླ་རླུངས» after «མགོ།» and no «བྱང» anywhere; the eye did not read the box's second line.
+
+Question: on img. 446, does «ཁ་ནུབ། ལྷ་ཆེན།» belong to the mouse wheel's blue mouse road box «བྱི་ལམ། སྔོ།» or to the box above it? Yigdzin-1 gives it after «ནལ་སྒྱེད་རྦོ།» in the mouse wheel and before «སའི་བྱི་ལམ» in the bull wheel; MITRA gives it in neither.
+
+Question: on img. 201 of I5878 (Taikhang), is the wheel syllable after «ས་བདག» «ཁམ» (as on the page's first verse-line, under the seal «ཁོན») or «གིན» (as on line 5, under the seal «ཟོན»)? Which of the two lines is two lines below the seal line of q1515 depends on the scan's line count, which this reading did not settle.
+
+*Searched and not found*
+
+- «བྱང» (north) as the head word of the bull wheel's old-couple box, in the whole-wheel cuts of img. 446 (Yigdzin-1 and MITRA) and by eye at 5×: not found.
+- «ཅུང» before «རྩང་རྩང་» in the mouse wheel's old-couple box, by both models and by eye at 3–5×: not found.
+- Taikhang img. 201 line 6 for the wheel line under the seal: none (line 6 holds no «ས་བདག» phrase).
