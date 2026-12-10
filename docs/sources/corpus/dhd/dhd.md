@@ -16,8 +16,8 @@ its other views were looked at, not read.
 ### Pelliot tibétain 55, part IX (also numbered part 4 by Chen Jian)
 
 *Read:* the lower text of view 3 by machine only (Yigdzin-1 on three enlarged
-crops, 2026-12-09), set down as dhd:f3 below and not checked by eye; the other
-views not read. The facts from the open abstracts and a footnote are in our own
+crops, 2026-12-09, and on eight crops at 4×, 2026-12-10), set down as dhd:f3
+below and not checked by eye; the other views not read (looked at, 2026-12-10). The facts from the open abstracts and a footnote are in our own
 words, as before. The manuscript's images (13 views, 1024 px at most, IDP record
 idp.bl.uk/collection/8F997A5E41D90F41AD24A4C68ACDE288, Bibliothèque nationale
 de France, "Dunhuang Mogao"; the manifest served through the UK exit) were looked
@@ -109,6 +109,38 @@ then the clods of earth are dissolved in water and the dreamer is pleased with
 the water; the dream is said to be driven off by the sky's ... (the last words
 are not read).
 
+- **Where the dream text sits in the manuscript (Nishida 2021).** Ai Nishida,
+  "A Philological Study of the Dvādaśāṅgapratītyasamutpāda", *Revue d'Études
+  Tibétaines* 60 (August 2021), pp. 220–238, section 4: PT 55 holds a divination
+  by the Twelve Nidānas, the text's main part. Chen Jian (2016, pp. 244–46)
+  takes a further part to be a text of dream interpretation; Nishida judges that
+  dream part a separate text, and takes the part on poisoning and detoxifying by
+  mantras, which Chen also separates, to belong to the Nidāna divination. So the
+  dream text of view 3 is not a section of the Nidāna method, and the sorting of
+  the Nidāna omens does not carry over to it. The article's line 19 of PT 55 is a
+  line of the divination's section 3-ii (the spirit that stays for half a month); it
+  bears on the count of nineteen lines in Chen's abstract (Open, below).
+- **Second pass, 2026-12-10 (RD366, the sixth look).** The IDP record page
+  (idp.bl.uk) answers a Cloudflare challenge through the UK exit and was not
+  worked around. Its IIIF manifest on the data host (data.idp.bl.uk) answered
+  through the same exit, and the thirteen views were taken at their native size
+  (1024 px on the short side). Eight crops of the lower text of view 3, enlarged
+  4×, were read by Yigdzin-1 in one run through the GPU slot. The clauses agree
+  with the 3× reading of 2026-12-09: the opening good-dream clause with dream
+  (རྨི་ལམ, rmi lam) and "good"; sunrise (ཉི་མ་ཤར་པ, nyi ma shar pa) at face-washing
+  (ཁ་ངོ་ཁྲུས, kha ngo khrus); telling the gods, which "is good"; the wooden sticks
+  (ཤིང་བུ, shing bu) burnt after turns round the head; the clods (བོང་པ, bong pa)
+  dissolved in water; and the water that pleases the dreamer. In the 4× run the
+  lines break at the crop edges, and its last crop gives a run of syllables that
+  does not read as Tibetan of the lines above it (Open, below). Looked at by eye
+  at 3×, the cursive is legible in places only; no clause was settled that the
+  earlier pass had not settled.
+- **Time, from the same clauses.** The good-dream opening and the bad-dream
+  opening both name face-washing at sunrise, and the remedy is performed at
+  face-washing. So the one time the text names is the time of the procedure; no
+  time of the dream itself is read. This rests on two machine passes, not on an
+  eye reading, and q1574 stays open.
+
 ### Other Dunhuang Tibetan manuscripts
 
 - No Tibetan translation of the Chinese Duke of Zhou dream book (周公解夢書) was
@@ -130,6 +162,12 @@ Question 1572 ([q1572](../../questions/q1572.md)): The machine reading of view 3
 Question 1573 ([q1573](../../questions/q1573.md)): The two readers of view 3 agree on the frame of dhd:f3 (a good dream, a bad dream, sticks, three turns round the head, clods dissolved in water) but not on most syllables; the first crop agrees best, the second and third far less, and the MITRA reading of the third crop repeats one clause until it stops. The sticks are seven (བདུན) in MITRA's reading of the second crop only; the word after the clods, read as མདང་སུམ (mdang sum) by both, is not identified; the first line's opening word differs (ཕྱྀ in Yigdzin-1, ཕྱི in MITRA). Which reading the eye of a reader of the tradition would give, and the count of the sticks, are not settled.
 
 Question 1574 ([q1574](../../questions/q1574.md)): The good-dream lines of dhd:f3 have words for sunrise and for washing the face: does the text name the time of the dream by them, or the time of the rite that follows?
+
+Question: Nishida (2021) and Chen Jian's abstract both give PT 55 a count of nineteen lines, but Nishida's line 19 is in the divination's section 3-ii, not in the dream part. Does Chen's nineteen count the dream text alone, or the manuscript's lines of the dream part as Chen divides it?
+
+Question: Nishida (2021) says the transliterations of PT 55 are on Old Tibetan Documents Online. On 2026-12-10 the archive lists no PT 55 entry (the detail page answers "no such page"), though it lists the two other Nidāna divinations (ITJ_0474, S_03991). Is PT 55 on the site under another name, or was it withdrawn?
+
+Question: The 4× run of 2026-12-10 gives, at the foot of view 3, a run of syllables that does not read as Tibetan of the lines above it. Is it a mantra, a misreading of the scan's blot, or a line of the manuscript that the 1024 px image cannot resolve? Only a reader of the scan at full size can say.
 
 ### Searched and not found
 
@@ -174,3 +212,22 @@ Question 1574 ([q1574](../../questions/q1574.md)): The good-dream lines of dhd:f
   bibliographic records (The Tibet Journal 20.2, pp. 3-17, with transcription, notes,
   literal translation and commentary) and no Tibetan; the Tibetan of PT 55 IX and
   any Stein or IOL dream manuscript stay unread.
+
+- Sixth attempt 2026-12-10, the IDP record page (idp.bl.uk, UK exit): a Cloudflare
+  challenge that did not clear in the headed scratch browser; not worked around.
+  The IIIF manifest and images on data.idp.bl.uk were taken instead (see the
+  second pass above). Gallica was not asked again (FR exit answered a challenge on
+  2026-12-09).
+- Old Tibetan Documents Online, sixth attempt 2026-12-10 (otdo.aa-ken.jp, JP exit):
+  the archive list serves and has no PT 55 entry; `archives?p=Pt_0055` and
+  `iiifall?title=Pt_0055` answer "no such page"; the list's titles hold no dream
+  entry. Its Nidāna divinations are ITJ_0474 (IOL Tib J 474) and S_03991
+  (Or.8210/S.3991), not dream texts, and are not read here.
+- Web searches, 2026-12-10: "Pelliot tibétain 55" with dream and transcription;
+  Chinese 敦煌古藏文 P.T.55 解梦 with 录文; Stein and IOL dream or omen
+  manuscripts. The results give bibliographic records only (the Tibet Journal
+  article, Lalou's inventory, Biblissima and British Library records of other
+  shelfmarks, PT 56 and IOL Tib J 529, 473, 293, 405 with no dream content).
+  Open-access RET 42 (Apple on PT 1257, a glossary) and RET 60 (Nishida 2021,
+  above) were the two PDFs read; only RET 60 touches PT 55, and gives no Tibetan
+  of its dream text.
