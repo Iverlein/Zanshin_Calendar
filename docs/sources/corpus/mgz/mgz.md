@@ -896,3 +896,68 @@ Question 1593 ([q1593](../../questions/q1593.md)): Is the bru khung of the hour 
 ### Not reached in this pass
 
 q1592 (the Vaidya text and the verse not searched here); q1606 and q1607 (not in this pass's list); the White Beryl scan (the brief has etext only). The claims and passages of this section are not written with `pool.py passage` or `pool.py claim`: the Gser collection, Dil mgo and the Lam rim pa texts have no siglum in `sources.yaml`, and the Heruka and CKG passages would land in those sigla's own corpus files, outside this topic file. They are quoted here, as the second RD433 pass did.
+
+## RD433, eleventh pass (2026-12-10): q1593 from the Gser print's etext, q1592 through the Vaidya volume, q1589–q1591 from the BDRC phrases that answered on a retry
+
+*Read: etext only; no page image; no model run. Etexts: the Gser thang print of the White Beryl, VEIE0OPI3864355D_I3CN5028 (BDRC MW3CN5026, 2 vols; the [pN] markers are the etext's own, not the printed pages; its OCR is machine, not checked on the scan). The Vaidya volume's archive.org record, read through web-page. BDRC phrase searches from a headed Chromium (`bdrc_search.py`, system Python), read as counts, links and snippets. A phrase that answered «Server error, please retry later» is recorded as unanswered, not as an absence. The tool returns only the first twenty links of a phrase, so a larger count is read in part.*
+
+### q1593: the twenty-first entry is the mouth-cut, and the great pit is the entry of the one root, in the wives' verse
+
+The premise does not hold as the question puts it. The verse with «ཉི་ཤུ་བྲེ་ཡི་ཁ་གཅོད་མ» (the twenty-first is the mouth-cut) is not a day table. Its heading at etext [p367] is «བག་མའི་ལོ་སྐྱོན་འདི་ལྟར་ཡིན།» ("the wife's year-faults are thus"), and it runs as numbered entries, each a pair of lines: the number with its name, then its consequence. As the etext gives it:
+
+> ཉི་ཤུ་བྲེ་ཡི་ཁ་གཅོད་མ། །འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི། །བྱ་རུ་བཙུགས་ན་ཉེས་པ་མེད། །རྩ་གཅིག་བྲུབ་ཁུང་ཆེན་མོ་ཡིན། །དེ་ཉིད་རང་ལ་ངན་པ་སྟེ། །
+
+The twenty-first entry is named the mouth-cut (kha gcod ma); the great pit (brub khung chen mo) is named for the entry of the one root (rtsa gcig), which belongs to the verse's own series of roots (rtsa gnyis, rtsa bzhi, rtsa lnga and on, printed further on in the same run). So the great pit is not the twenty-first entry, and the line the question takes for it is a root entry. The heading says year-faults, so the numbers are years or ages of the wife, not days; the word «ཕོད» (phod) in the twenty-first entry is not identified. The same verse stands in the BDRC snippet of Sde srid's *Bod kyi rtsis rig kun 'dus chen mo* (MW28845, Si khron 1998), so two witnesses carry the verse, and the snippet gives the same «rtsa gcig brub khung chen mo».
+
+The question's second part, whether the vol. 1 word is «པོ» or «མོ», is answered for this print: the Gser print's etext and both snippets read «ཆེན་མོ» (mo), not «ཆེན་པོ» (po) as the Pe cin etext has it at vol. 1 [p382], where the syllables are split by spaces.
+
+The hour list's «བྲུབ་ཁུང» (vol. 2 p. 359 of the Pe cin print) is not in the Gser print: «གཞན་ཡང་དུས་ཚོད» has no hit in it. The print's other uses of brub khung are these: «ལི་ནི་བག་མའི་བྲུབ་ཁུང་ཡིན།» ("the li-ni is the wife's brub khung", etext [p363]), and a line on the lower rnga zor of the nine eyes, «མར་གྱི་རྔ་ཟོར་བྲུབ་ཁུང» (etext [p407], garbled in the OCR). In these brub khung is a bad position or condition in a list, and this print does not show it as a time-measure. The time-measure sense stays with the Pe cin hour verse, not reached on the scan.
+
+Question: In the Gser print's verse on the nine-eyed rnga zor (etext [p407]), is «བྲུབ་ཁུང» the name of a position, and what does the lower rnga zor being the brub khung mean? The OCR there is garbled after the word (ང་ན).
+
+Question: Is «ཕོད» (phod) in the twenty-first entry, «འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི།», a word of the table, a term of the wife's faults, or a corruption of the OCR? It is not identified in this pass.
+
+Question: Are the numbers of the wives' year-faults (etext [p367]) years of life, ages, or something else? The heading says «ལོ་སྐྱོན» (year-faults) and does not say which.
+
+### q1592: the Vaidya volume cannot be read as text here; the manuscripts' word is still not reported
+
+The Vaidya volume is on archive.org as tPtl_mahayana-sutra-samgraha-part-2-by-dr.-p.-l.-vaidya-no.-18-buddhist-sanskrit-texts (643 pages, Devanagari; its metadata lists a djvu text, an hOCR file and a search text, licence CC0). Through web-page: the djvu text and the search text answered 404 both at the download address and at the redirected host; the stream reader opens in the headed browser and shows the page images only (the title leaf); the search-inside endpoint answered «No hOCR or Abbyy file present». No verse of the volume was read, so the reading of the word at 15.59 stays open; the scan route would be the archive.org reader's leaves, outside this pass's brief.
+
+### q1589: the Indra phrase has 37 hits, none of the twenty links shown is a Kangyur
+
+«བརྒྱ་བྱིན་དུ་སྐྱེ» (rebirth as Indra) gives 37 hits. The twenty links the tool returns belong to Karma pa Rang byung rdo rje, Co ne Grags pa bshad sgrub, Zhe chen rgyal tshab, Rta tshag, Kun dga' dbang phyug, Rong ston Shes bya kun rig, Sems dpa' chen po Gzhon nu rgyal mchog, Dpa' bo Gtsug lag 'phreng ba, Tshe mchog gling Ye shes rgyal mtshan, Se ra Chos kyi rgyal mtshan and others, none of them a Kangyur (MW22084 is not among the links). The other seventeen are not listed by the tool, so the Kangyur witness is not settled. The variant «བརྒྱ་བྱིན་ཏུ་སྐྱེ» answered «Server error» again and is unanswered.
+
+### q1591: the Ender phrase has 114 hits and no dream in the snippets read; the Guhyasamāja phrases answered Server error
+
+«བགེགས་མཐར་བྱེད་ཀྱི་སྔགས» (the mantra of the Ender of Obstructors) gives 114 hits. The twenty links the tool returns are sādhana and other collections (Rin chen gter mdzod chen mo, Sa skya bka' 'bum, Ngag dbang kun dga' bsod nams, Sgrub thabs kun btus, Chos kyi grags pa, Rgyud sde kun btus, Grags pa bshad sgrub, Sgrub thabs rin po che kun las btus pa, Shes rab rin chen, Ngor chen), and none is titled as a Guhyasamāja text. The snippets the tool returns carry no dream word. The phrases «གསང་འདུས་ཀྱི་རྨི་ལམ» and «རྨི་ལམ་ངན་པ་བགེགས་མཐར» answered Server error, so the dream context is not read through; q1591 stays as the tenth pass left it.
+
+### q1590 and q1588: not reached in this pass
+
+«སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས» answered Server error again, so the zhal gdams of the emanated king is not searched through BDRC here. The Thub bstan byi dor (q1588) was not searched.
+
+### Open
+
+Still open as [q1593](../../questions/q1593.md), narrowed: the twenty-first entry is the mouth-cut, not the great pit; the great pit is the entry of the one root in the wives' verse, and the vol. 1 word is mo in this print and both snippets.
+
+Question: Is the brub khung of the Pe cin hour list (vol. 2 p. 359, «གཞན་ཡང་དུས་ཚོད་བྲུབ་ཁུང་ངམ།») the same word as the brub khung of the wives' verses and of the lower rnga zor in the Gser print (etext [p363], [p407])? Exact phrase search cannot tell the senses apart. (q1593)
+
+Question: In the Gser print's verse on the nine-eyed rnga zor (etext [p407]), is «བྲུབ་ཁུང» the name of a position, and what does the lower rnga zor being the brub khung mean? The OCR there is garbled after the word. (q1593)
+
+Question: Is «ཕོད» (phod) in the twenty-first entry, «འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི།», a word of the table, a term of the wife's faults, or an OCR corruption? (q1593)
+
+Question: Are the numbers of the wives' year-faults (etext [p367]) years of life, ages, or something else? The heading says «ལོ་སྐྱོན» and does not say which. (q1593)
+
+Still open as [q1592](../../questions/q1592.md): the word the manuscripts carry at the verse, and the Vaidya reading. The Vaidya text is not reached (below).
+
+Still open as [q1589](../../questions/q1589.md), narrowed: the Indra phrase is found in 37 BDRC hits, none of the twenty shown is a Kangyur; the other seventeen and the Kangyur search are not read.
+
+Still open as [q1591](../../questions/q1591.md): the dream context of the Ender of Obstructors, not reached through the phrases.
+
+Still open, not reached in this pass: q1587, q1588, q1590, q1606 and q1607 (the sections above hold their state; q1607 was answered in the seventh pass).
+
+### Searched and not found (this pass)
+
+- The Gser print's etext (VEIE0OPI3864355D_I3CN5028): «གཞན་ཡང་དུས་ཚོད» 0 (the Pe cin hour verse of q1593 is not in it).
+- Vaidya, Mahāyānasūtrasaṃgraha II (archive.org): the djvu text and the search text at the download address, and the derivative at the redirected host, answered 404; the search-inside endpoint answered «No hOCR or Abbyy file present». The volume's text was not reached.
+- «བརྒྱ་བྱིན་ཏུ་སྐྱེ», «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས», «གསང་འདུས་ཀྱི་རྨི་ལམ» and «རྨི་ལམ་ངན་པ་བགེགས་མཐར» answered «Server error, please retry later» (not absences).
+- «བགེགས་མཐར་བྱེད་ཀྱི་སྔགས» 114 hits and «བསྙེན་གནས་ཉིན་གཅིག» 6 hits are recorded; the hits were not read through (q1591, q1589, q1590).
