@@ -1870,7 +1870,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 199 passages: 169 scan, 30 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 200 passages: 170 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3555,6 +3555,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1635.md](questions/q1635.md) | question q1635 | Is the snake chart's top-left cell's second group «ཙང» or «བྱ»? | open; cites wb.1:p158v |
 | [questions/q1636.md](questions/q1636.md) | question q1636 | Is «དམག་དཔོན» the printed second line of the snake chart's top-left cell? | open; cites wb.1:p136t |
 | [questions/q1637.md](questions/q1637.md) | question q1637 | Do the 11th month's box 2 and box 3 top lines read as the day-letter rule gives? | open; cites wb.1:p154 |
+| [questions/q1638.md](questions/q1638.md) | question q1638 | Are the 11th head's weekday groups skyod and zhud in the order the pool has, or in reverse? | open; cites wb.1:p154t |
 
 <!-- end pool index -->
 
