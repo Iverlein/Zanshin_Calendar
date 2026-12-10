@@ -8743,21 +8743,21 @@ Question: on img. 446 (printed p. 436), is the word before «ལྷོ» in the 
 
 Question: on img. 443 (printed p. 433), where is the horse wheel's old-couple box that holds «ཁ་རྩང་རྩང་མགོ་ལྷོ།» (one whole-page cut), and do its face and head words stand there (q1476)?
 
-Question: on img. 443 (printed p. 433), in which box of the sheep wheel does «ཤེ་ལེ། རྩང་རྩང་མགོ་བྱ…» stand, and what is the word after «མགོ» (q1484)?
+Question 1484 ([q1484](questions/q1484.md)): on img. 443 (printed p. 433), in which box of the sheep wheel does «ཤེ་ལེ། རྩང་རྩང་མགོ་བྱ…» stand, and what is the word after «མགོ» (q1484)?
 
 Question: on img. 445 (printed p. 435), in which cell of the pig wheel is the old-couple line «འབྲུག་ལྷ་རྒན་རྒོན། གཉན་རྒྱལ་རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།», and does a second cut read it there (q1616)?
 
 Question: are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what are they at 6× or more with a key from img. 426 (q1583, q1477)?
 
-Question: on img. 078 (KP), which panel of the left block holds the «××» and «++» marks of q1497, the «བབ» of q1498, and the summer panels of q1494–q1496?
+Question 1497 ([q1497](questions/q1497.md)): on img. 078 (KP), which panel of the left block holds the «××» and «++» marks of q1497, the «བབ» of q1498, and the summer panels of q1494–q1496?
 
 Question: what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211), and is it the reciting over the sick that the inference of the earlier searches gives?
 
-Question: what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
+Question 1213 ([q1213](questions/q1213.md)): what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
 
-Question: from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
+Question 1219 ([q1219](questions/q1219.md)): from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
 
-Question: why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
+Question 1224 ([q1224](questions/q1224.md)): why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
 
 *Searched and not found*
 
@@ -8791,21 +8791,21 @@ Read 2026-12-10 (RD432, fourth run), by one reader, the card through `schedule.p
 
 *Open*
 
-Question: on img. 446 (printed p. 436), is the mouse middle-left cell's last word «ཁ» (face) or «བ» (q1582), and which line of the mouse box holds the word before «ལྷོ»? A cut at 4–5× of that cell's second line, with a second cut by the same model over a region that includes the box's line, is the next step.
+Question 1582 ([q1582](questions/q1582.md)): on img. 446 (printed p. 436), is the mouse middle-left cell's last word «ཁ» (face) or «བ» (q1582), and which line of the mouse box holds the word before «ལྷོ»? A cut at 4–5× of that cell's second line, with a second cut by the same model over a region that includes the box's line, is the next step.
 
-Question: on img. 443 (printed p. 433), where is the horse wheel's old-couple line «ཁ་རྩང་རྩང་མགོ་ལྷོ།» (one whole-page cut), and does a region cut that includes its cell return «རྩང་རྩང» (q1476)?
+Question 1476 ([q1476](questions/q1476.md)): on img. 443 (printed p. 433), where is the horse wheel's old-couple line «ཁ་རྩང་རྩང་མགོ་ལྷོ།» (one whole-page cut), and does a region cut that includes its cell return «རྩང་རྩང» (q1476)?
 
 Question: on img. 443 (printed p. 433), in which box of the sheep wheel does «ཤེ་ལེ། རྩང་རྩང་མགོ་བྱ…» stand, and what is the word after «མགོ» (q1484)?
 
-Question: on img. 445 (printed p. 435), where is the pig wheel's old-couple line «འབྲུག་ལྷ་རྒན་རྒོན། གཉན་རྒྱལ་རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།», and does a second cut return it (q1616)?
+Question 1616 ([q1616](questions/q1616.md)): on img. 445 (printed p. 435), where is the pig wheel's old-couple line «འབྲུག་ལྷ་རྒན་རྒོན། གཉན་རྒྱལ་རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།», and does a second cut return it (q1616)?
 
-Question: on img. 441 (printed p. 431), is the hare wheel's top-row «བྱི་ལམ་སྔོ» box the blue mouse road of q1476, and what direction does its box name?
+Question 1649 ([q1649](questions/q1649.md)): on img. 441 (printed p. 431), is the hare wheel's top-row «བྱི་ལམ་སྔོ» box the blue mouse road of q1476, and what direction does its box name?
 
-Question: are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what do they read at 6× or more with a key from img. 426 (q1583, q1477)?
+Question 1583 ([q1583](questions/q1583.md)): are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what do they read at 6× or more with a key from img. 426 (q1583, q1477)?
 
 Question: on img. 078 (KP), which panel of the left block holds the «××» and «++» marks of q1497, the «བབ» of q1498, and the summer panels of q1494–q1496?
 
-Question: what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211)?
+Question 1211 ([q1211](questions/q1211.md)): what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211)?
 
 Question: what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
 
