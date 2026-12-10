@@ -64,13 +64,13 @@ A record of one master's own monthly round, not a rule laid on others.
 
 ## <a id="zgt-1-p442-443"></a>zgt.1:p442-443 Maitreya's prophecy: those who kept the one-day vow on the fourteenth, the fifteenth and the eighth and in the half-month of miracles come to his teaching
 
-*Read: etext, 2026-11-16.*
+*Read: etext, 2026-11-16; scan (img. 484–485) by eye for the layout and the printed pages, 2026-12-10; the wording by Yigdzin-1 and MITRA as well as the etext (mgz.md, RD420 close-out).*
 
 > བྱམས་པ་ལུང་བསྟན་པའི་མདོ་ལས། གདུགས་དང་རྒྱལ་མཚན་བ་དན་དང་། ། དྲི་དང་ཕྲེང་བ་བྱུག་པ་ཡིས། ། ཤཱཀྱ་ཐུབ་པ་མཆོད་བྱས་པས། ། ང་ཡི་བསྟན་ལ་ལྷགས་པ་ཡིན། ། གུར་གུམ་ཆུ་ཡིས་གཏོར་བ་དང་། ། ཙནྡན་གྱི་ནི་བྱུག་པ་ཡིས། ། ཤཱཀྱ་ཐུབ་ལ་མཆོད་པ་ནི། ། ཕུལ་བས་ང་ཡི་བསྟན་ལ་ [img. 485] ལྷགས། ། རྟག་ཏུ་སངས་རྒྱས་ཆོས་དང་ནི། ། དགེ་འདུན་ལ་ཡང་སྐྱབས་སོང་ཞིང་། ། དགེ་བའི་ལས་ཀྱང་བྱས་པ་ནི། ། ང་ཡི་བསྟན་ལ་ལྷགས་པ་ཡིན། ། ཤཱཀྱ་སེང་གེའི་བསྟན་པ་ལ། ། བསླབ་གཞི་ཡང་དག་བླངས་ནས་སུ། ། ཇི་ལྟར་གསུངས་བཞིན་བསྒྲུབས་པ་ནི། ། ང་ཡི་བསྟན་ལ་ལྷགས་པ་ཡིན། ། དགེ་འདུན་ལ་ཡང་ཆོས་གོས་དང་། ། ཞལ་ཟས་དང་ནི་བཏུང་བ་དང་།། སྙན་གསོལ་སྣ་ཚོགས་སྦྱིན་པ་རྣམས། ། ཕུལ་བས་ང་ཡི་བསྟན་ལ་ལྷགས། ། ཟླ་ཕྱེད་ཀྱི་ནི་བཅུ་བཞི་དང་། ། བཅོ་ལྔ་དེ་བཞིན་ཚེས་བརྒྱད་དང་། ། ཆོ་འཕྲུལ་གྱི་ནི་ཟླ་ཕྱེད་ལ། ། ཡན་ལག་བརྒྱད་པ་ལེགས་གནས་པའི། ། བསྙེན་གནས་གསོ་སྦྱོང་བྱས་པས་ནི། ། ང་ཡི་བསྟན་ལ་ལྷགས་སོ་གསུངས། ། ཞེས་དང་།
 
 From the fourth part of the discourse, on those who will be in Maitreya's retinue through a good connection with the Three Jewels in this teaching. The Sūtra of Maitreya's Prophecy (བྱམས་པ་ལུང་བསྟན་པའི་མདོ, byams pa lung bstan pa'i mdo), Maitreya speaking: those who honoured Śākyamuni with parasols, banners, perfume, garlands and ointment, with saffron water and sandal, have come to my teaching; those who went for refuge to the Buddha, the Dharma and the Saṅgha and did virtuous deeds; those who took up the bases of training in the teaching of the Lion of the Śākyas and practised as taught; those who gave the Saṅgha robes, food, drink and medicines; and "those who, on the fourteenth of the half-month and the fifteenth, likewise the eighth, and in the half-month of miracles (ཆོ་འཕྲུལ་གྱི་ཟླ་ཕྱེད, cho 'phrul gyi zla phyed), kept the one-day vow, the restoring (བསྙེན་གནས་གསོ་སྦྱོང, bsnyen gnas gso sbyong), abiding well in its eight branches, have come to my teaching, he said."
 
-Etext only (img. 484–485, printed pp. 442–443; the pages not fetched).
+Img. 484–485, printed pp. 442–443: the layout and the page numbers read by eye on the scan; the syllables by the etext and the machine readings, which agree on the verse but not on the last syllable of «ལྷགས་སོ་གསུངས» (Yigdzin-1 «ལྷས», MITRA «ལྷགས»; the etext has «ལྷགས»).
 
 ## <a id="zgt-1-p445-446"></a>zgt.1:p445-446 The householder: the five precepts for good, or the one-day vow on the four great festivals or the full moon, the new moon and the eighth; its benefits; the fourteenth, fifteenth, eighth and new moon
 
