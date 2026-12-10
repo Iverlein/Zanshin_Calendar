@@ -665,3 +665,47 @@ Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's vol. 2
 - The Drikung volume VE22082_007, whole: «ཉ་སྟོང» 0, «གསོ་སྦྱོང» 0; «བསྙེན་གནས» once, in a list of practices at p. 11 that is not the day list.
 - The Gter mdzod volume 22, whole: «ཚེས་བཅུ་བཞིར» 0; «ཉ་སྟོང་བརྒྱད་གསུམ» only in its own verses (pp. 37–38), as a time of practice.
 - The Ma ni bka' 'bum outlines MW1KG10871 and MW3CN800 (zhal gdams titles): no etext available.
+
+## RD433, seventh pass (2026-12-10): q1592 and q1607 from the 84000 text and the Sanskrit, q1606 from a second witness, the rest as the sixth pass left them
+
+*Read: the Sanskrit and the etext only; no page image was read and no model was run. The texts used: the 84000 critical Sanskrit of Toh 543, its TEI file of the Sanskrit appendix (apparatus, list of abbreviations and bibliography), chapter 15, numbered 15.59 there and 15.52 in Śāstrī's edition; GRETIL's plaintext of Śāstrī's edition, whose header names Ganapati Śāstrī 1925 and Vaidya 1964 as its sources; the collected writings of 'Jigs med gling pa, etext VEIE0OPI44484488_I3CN3545, read at etext p. 698 and searched for the phrases below; BDRC's exact-phrase search for «སྐལ་ལྡན་ངལ་གསོ» (18 hits, read in the snippets). The full text of the Vaidya volume was not reached (below).*
+
+### q1607: the five manuscripts and the Trivandrum manuscript
+
+Yes, and the claim rests on the 84000 text itself, not only on the search summary. The appendix's introduction says the Sanskrit "is based on five manuscripts as detailed in the list of abbreviations", and that its default source "was Śāstrī's (Śāstrī 1920–25) published transcript of manuscript T". The list of abbreviations gives four manuscript sigla: A (National Archives, Kathmandu, accession 5/814), B (NAK 3/303), R (NAK 3/645) and T (manuscript accession C-2388, Thiruvananthapuram). The bibliography adds the fifth, Tokyo University Library no. 275 in Matsunami's catalogue, which has no siglum in the list. The translation's introduction says that Śāstrī's text "is a transcript of the Trivandrum manuscript", and the appendix says that "apart from T, all the manuscripts are incomplete, covering among them only about a quarter of the entire text".
+
+At the verse of q1592 the apparatus has one note. Its only siglum is S, Śāstrī's print: the editors emend to «śūnyārtha» "on the authority of the Tib." against S's «śuddhyārtha», and no manuscript is named. Across the whole of chapter 15 the notes cite only S, V (Vaidya) and D (the Degé Kangyur); none cites A, B, R, T or the Tokyo copy, and the word "manuscript" does not occur in the chapter. So the verse rests on Śāstrī's transcript of T, and on no other manuscript reading that the text reports.
+
+### q1592: the word the manuscripts carry, and whether a Vaidya edition exists
+
+The Vaidya edition exists: P. L. Vaidya, ed., *Mahāyānasūtrasaṃgraha*, Part II, Buddhist Sanskrit Texts 18, Darbhanga, Mithila Institute, 1964. The 84000 bibliography and GRETIL's header both name it, and the 84000 apparatus cites it as siglum V in chapter 15, at the chapter's opening: «guhācatvarakeṣu», where V reads against S's «guhā ca varakeṣu».
+
+The word the manuscripts carry is not reported. The printed text, which is Śāstrī's transcript of T, reads «śuddhyārtha» at this verse. GRETIL gives the same line, «atyarthaṃ sevitā hyete svapnā śuddhyārthasambhavā» (mmk_15.52), so it repeats one witness and is not a second. The 84000 apparatus gives no manuscript and no Vaidya reading at 15.59. The readings of A, B, R, the Tokyo copy and V at this verse are therefore not known from the texts read here.
+
+The Vaidya text itself was not read. Its volume is on archive.org (identifier tPtl_mahayana-sutra-samgraha-part-2-by-dr.-p.-l.-vaidya-no.-18-buddhist-sanskrit-texts). Through web-page, the download address of its full text returned 404, and the stream address returned only the record page. The next pass can try the record's own full-text reader through web-page with the headed browser.
+
+### q1606: a second witness for the author
+
+The colophon of the Rest still names only «སི་ཏུ» (Si tu), as the sixth pass has it. A witness outside the colophons names Si tu Paṇ chen. In the collected writings of 'Jigs med gling pa (etext VEIE0OPI44484488_I3CN3545, p. 698), a list of transmissions that the writer received has this entry: «སི་ཏུ་པཎ་ཆེན་གྱིས་མཛད་པའི་ཡན་ལག་བརྒྱད་པའི་གསོ་སྦྱོང་སྨྱུང་གནས་སྒྲུབ་ཐབས་དང་འབྲེལ་བའི་ཕན་ཡོན་མདོར་བསྡུས་སྐལ་ལྡན་ངལ་གསོ་སོགས་ཀྱི་ལུང་།» ("the transmission of the Rest for the Fortunate and of the abridged benefits of the eight-branch restoring and fasting practice, made by Si tu Paṇ chen, and so on"). This is the list's attribution, not the colophon's, and the list does not say where the writer took the attribution from.
+
+BDRC's exact-phrase search for «སྐལ་ལྡན་ངལ་གསོ» gives 18 hits, read in the snippets. The Pad ma nyin byed collected works (MW1KG4280_9FAD9F) carry an author field, "si tu 09 pad+ma nyin byed dbang po"; that is a catalogue attribution, not a reading of the Rest's colophon. Another copy, in the Rgya chen bka' mdzod (MW21808_12440F), has the author field 'jam mgon kong sprul blo gros mtha' yas, which the record does not explain for a text inside a collection. A Gser ljongs snippet (MW1KG13001_8E03BC) introduces a quotation with the words "zhes pa si tus gsungs" (Wylie, as the snippet gives it: "thus said by Si tu") and names no further Si tu. The Lithang copy and the other snippets show no author field.
+
+### The other questions, not advanced in this pass
+
+q1587, q1588, q1590, q1591 and q1593 were not read in this pass, and the sixth pass's readings and doubts stand. One search touched q1589: the word «བརྒྱ་བྱིན» (Indra) occurs once in the 'Jigs med gling pa etext (p. 165), as one item in a torma rite's list of gates of virtue, and not as the rebirth named in the one-day vow.
+
+### Open
+
+Question: Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 at all, and if they do, what do they read at the verse that 84000 numbers 15.59 (Śāstrī's 15.52)? The 84000 apparatus names none of them there.
+
+Question: Which word does Vaidya's 1964 text print at that verse, and which word does the Tokyo copy (Matsunami 275) carry there?
+
+Question: Is the attribution to Si tu Paṇ chen in the 'Jigs med gling pa list taken from a colophon or from a catalogue, and which Si tu does the Rest's own colophon name, given that it names only «སི་ཏུ» (Si tu)?
+
+### Searched and not found (this pass)
+
+- BDRC's exact phrases «ཡན་ལག་བརྒྱད་པའི་གསོ་སྦྱོང» and «སི་ཏུ་པཎ་ཆེན་གྱིས་མཛད» gave a server error, not a count, on 2026-12-10; they are not absences and are not counted as searched.
+- The 84000 chapter 15 notes: the word "manuscript" and the sigla A, B, R and T are absent from the chapter's notes.
+- archive.org's advanced search, title «mahayanasutrasamgraha»: 0 hits; a broader query on the Vaidya series found the record above and no other copy of the Mañjuśrīmūlakalpa.
+- The Vaidya volume's full text: the download and stream addresses did not serve it (not reached; this is not an absence).
+- The 'Jigs med gling pa etext, whole: «ཡར་མར་དུས» 0 hits; «ཐུབ་བསྟན་བྱི་དོར» 0 hits; «བརྒྱ་བྱིན» one hit, the torma-list item at p. 165.
