@@ -3559,6 +3559,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1639.md](questions/q1639.md) | question q1639 | Are the numbers 1–8 on img. 370 and img. 372 one series or two? | open; cites wb.1:p154 |
 | [questions/q1640.md](questions/q1640.md) | question q1640 | Are the bracketed labels of img. 371's mantra cells letters or numerals? | open; cites wb.1:p154 |
 | [questions/q1641.md](questions/q1641.md) | question q1641 | Is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results? | open; cites wb.1:p154 |
+| [questions/q1642.md](questions/q1642.md) | question q1642 | On Taikhang I5877 img. 45, is the line finder's line 1 the top frame bar? | open; cites wb.1:p16 |
 
 <!-- end pool index -->
 
