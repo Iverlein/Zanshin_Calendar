@@ -306,9 +306,9 @@ Question 1614 ([q1614](../../questions/q1614.md)): Which sūtra is the «ཁང�
 
 ### Open
 
-Question: Is the Pavilion Sūtra's killing clause the source of the fasting collection's «ཡན་ལག་བརྒྱད་པ» wording at p. 356 and p. 230, or does another edition of the Kanjur read the eight branches in it? Derge 332 does not (the one passage read at [p527]; the word «ཡན་ལག» is absent from the whole sūtra).
+Question 1645 ([q1645](../../questions/q1645.md)): Is the Pavilion Sūtra's killing clause the source of the fasting collection's «ཡན་ལག་བརྒྱད་པ» wording at p. 356 and p. 230, or does another edition of the Kanjur read the eight branches in it? Derge 332 does not (the one passage read at [p527]; the word «ཡན་ལག» is absent from the whole sūtra).
 
-Question: Who is the Sūtra Requested by a God (ལྷས་ཞུས་པ, *lhas zhus pa*) that the Si tu's text pairs with the Rtogs brjod (p. 229) and that Zhe chen cites with the Avadāna? The 84000 site search for «Devaputrapariprcchā» and for «Kūṭāgāra» gave no matching results, though the site has Toh 332 under its English title; the Toh pages were not searched one by one. The bare phrase on BDRC gives no Kanjur title (see Open of q1577 and q1578).
+Question 1646 ([q1646](../../questions/q1646.md)): Who is the Sūtra Requested by a God (ལྷས་ཞུས་པ, *lhas zhus pa*) that the Si tu's text pairs with the Rtogs brjod (p. 229) and that Zhe chen cites with the Avadāna? The 84000 site search for «Devaputrapariprcchā» and for «Kūṭāgāra» gave no matching results, though the site has Toh 332 under its English title; the Toh pages were not searched one by one. The bare phrase on BDRC gives no Kanjur title (see Open of q1577 and q1578).
 
 ### Searched and not found (2026-12-10)
 

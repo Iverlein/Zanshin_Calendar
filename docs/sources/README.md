@@ -3560,8 +3560,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1640.md](questions/q1640.md) | question q1640 | Are the bracketed labels of img. 371's mantra cells letters or numerals? | open; cites wb.1:p154 |
 | [questions/q1641.md](questions/q1641.md) | question q1641 | Is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results? | open; cites wb.1:p154 |
 | [questions/q1642.md](questions/q1642.md) | question q1642 | On Taikhang I5877 img. 45, is the line finder's line 1 the top frame bar? | open; cites wb.1:p16 |
-| [questions/q1643.md](questions/q1643.md) | question q1643 | Which sūtra sentence gives the hundred-koti multiplier of the four festivals, and does the hundred-million verse rest on it? | open; cites wb.1:p16 |
-| [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | open; cites wb.1:p16 |
+| [questions/q1643.md](questions/q1643.md) | question q1643 | Which sūtra sentence gives the hundred-koti multiplier of the four festivals, and does the hundred-million verse rest on it? | open; cites — |
+| [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | open; cites — |
+| [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | open; cites — |
+| [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
 
 <!-- end pool index -->
 
