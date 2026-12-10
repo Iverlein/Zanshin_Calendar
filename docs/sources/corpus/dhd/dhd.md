@@ -11,7 +11,9 @@ text's order, each under its id, with its `*Read:*` line.
 
 Read 2026-11-10 from published descriptions; 2026-12-09 the lower text of one
 image (view 3) was read by machine, as dhd:f3; 2026-12-10 the continuation of the
-bad-dream text on view 12 was read by machine, as dhd:f12. The one manuscript
+bad-dream text on view 12 was read by machine, as dhd:f12; 2026-12-10 (RD366,
+view 12 third pass) four enlarged crops of its lower text were read by two
+machine readers and by eye, without settling the time words. The one manuscript
 found is below; its other views carry the divination text and other verses,
 looked at and not read as dream text.
 
@@ -164,6 +166,25 @@ The bad dream is to be made not to come again, like the sticks (the first clause
 
 The lines after these (from the fifth line of the view, not settled): both readers have a clause with the words for three days (ཞག་གསུམ, zhag gsum), and the first reader has words for midnight (ནམ་ཕྱེད, nam phyed), for spring (དཔྱིད, dpyid) and for winter (དགུན, dgun) in rows the second reader gives other words for. The end of the view names a word for sleep and waking (ཉལ, nyal; སད, sad) and the word for the la, the life-spirit (བླ, bla), which the readers give as far as the first syllable only. Read this way, the text gives the times of the dream only as a question; the eye has not settled them.
 
+- **Third pass, 2026-12-10 (RD366, view 12 in four crops).** The lower text of view 12
+  was cut from the IDP image (1484 × 1024 px, its largest size on the IIIF server)
+  into four crops at 3×, and Yigdzin-1 and MITRA were each run on the four (MITRA as
+  witness). The remedy clauses hold across the crops as before: the sticks are
+  taken up (བླངས་ཏེ, blangs te, "taken"), and the phrase "struck by the conflict"
+  (འགལ་པས་ཤུགས་ཏེ, 'gal pas shugs te) recurs in both readers, with the word mdang
+  (མདང, unidentified) after it. The time words disagree. In the fourth crop, the
+  word the first reader gave as midnight (ནམ་ཕྱེད, nam phyed) reads sky (ནམ་མཁའ,
+  nam mkha') in Yigdzin-1, and midnight in MITRA; spring (དཔྱིད, dpyid) and winter
+  (དགུན, dgun) stand in the row in the readings that give them, so two of the three
+  readings give midnight and spring. For sleep and waking, MITRA gives mad (མད) for the
+  sad (སད) of the earlier readers, after the same nyal nyal te (ཉལ་ཉལ་ཏེ). The
+  mugwort ashes (sba, སྤ) are not found in these crops: MITRA returns no text for
+  the top crop, and no burning word stands beside the sticks in either reader. The
+  clause of three days (zhag gsum, ཞག་གསུམ) was not met again in the four crops. By
+  eye, at 3× the strokes of the cursive are visible and the syllables are not; at 6×,
+  on the disputed word, the strokes blur and neither reading is settled. Question 1571
+  and Question 1572 stay open, and the row stays open.
+
 ### Other Dunhuang Tibetan manuscripts
 
 - No Tibetan translation of the Chinese Duke of Zhou dream book (周公解夢書) was
@@ -199,6 +220,8 @@ Question 1572 ([q1572](../../questions/q1572.md)): Does view 12 give the third r
 Question 1666 ([q1666](../../questions/q1666.md)): How long does the remedy hold? Both readers have a clause with the words for three days (ཞག་གསུམ, zhag gsum) after the clods, in the lines that begin the fourth row of the view. Does it give the time the dream's harm lasts, the time the rite is kept, or the time of the dream itself?
 
 Question 1657 ([q1657](../../questions/q1657.md)): Where does the dream text end on view 12? The rows after the remedies do not form a clause in either reading (the words for sleeping and waking, ཉལ and སད, and for the la, བླ, appear without a settled sense), and Chen's count of nineteen lines (Question 1657) depends on where the dream part stops.
+
+Question: On the third pass MITRA reads mad (མད) where the earlier readers read sad (སད), both after nyal nyal te (ཉལ་ཉལ་ཏེ). Is the word the one for waking, and does the clause name a time of the dream, or only the dreamer's sleep and waking?
 
 ### Searched and not found
 
@@ -270,3 +293,5 @@ Question 1657 ([q1657](../../questions/q1657.md)): Where does the dream text end
 
 - Eighth attempt 2026-12-10 (RD366): the IDP record page (idp.bl.uk) through the UK exit, by curl and in the headed browser, answers the Cloudflare challenge (HTTP 403), not worked around. The IIIF manifest on data.idp.bl.uk (`iiif/3/manifest/8F997A5E41D90F41AD24A4C68ACDE288`) answered through the same exit (HTTP 200), and the thirteen views were taken at their native size (1024 px on the short side or more): the material read on this look.
 - Gallica, eighth attempt 2026-12-10: the SRU search on "tibétain 55" through the FR exit answers HTTP 403 by Cloudflare; the search in the headed browser through the same exit reads "you have been blocked" (a Cloudflare block, not a challenge). Not worked around; no Gallica image of PT 55 was reached.
+
+- Ninth attempt 2026-12-10 (RD366, third pass): the IIIF manifest and the view 12 image on data.idp.bl.uk served through the UK exit (`proton-proxy --instance rd366 up --country UK`; GB has no server in the cached list), and the view was cut at its largest size, 1484 × 1024 px. The record page idp.bl.uk was not asked again.
