@@ -8766,3 +8766,57 @@ Question: why does KP's last four boxes run fierce, control, pacify, life and we
 - Yigdzin-1 over the 3× crop of img. 443's sheep top box (2026-12-10): no line of the sheep box of q1484.
 - The eye at 3× on img. 446's middle-left cell (2026-12-10): one large syllable, not read with confidence.
 - The eye at 3× on the KP square of img. 078 (2026-12-10): numeral-like clusters, no digit read, no key matched.
+
+## The Bhutan wheels, KP's square and the Lto-'phye labels: the fourth run (RD432, 2026-12-10)
+
+Read 2026-12-10 (RD432, fourth run), by one reader, the card through `schedule.py slot` (Yigdzin-1 only: MITRA was not run, as in the second and third runs), no agy turn, no archive.org loan (none opened by this reading; the KD vol. 3 leaves of q1211 and q1213 were not reached). Pages: the Bhutan collection (I1KG11905) img. 446 (printed p. 436, the mouse and bull wheels), img. 443 (printed p. 433, the horse and sheep wheels), img. 445 (printed p. 435, the pig wheel), img. 441 (printed p. 431, the hare wheel); KP (I4CZ65599) img. 078 (2550 × 679 px), its square and the left block's top panels. Scratch: `~/ai/tibetan-ocr/scratch/rd432/` (the crops in `cut/`, the Yigdzin-1 text in `yig-crop/`).
+
+**The cuts.** Yigdzin-1 over each whole page gave machine text only. For the wheels: region cuts of 2× (a block of about 700 × 280 px of the page) gave Yigdzin-1 text; the tight cell crops at 2×, 3×, 4× and 6× gave «empty page» from the model, so a cell is cut here only as a region with its neighbours. The eye read each cell at 3–7× on the scan. The two cuts of a box are therefore: the region's Yigdzin-1 text, and the eye at the cell's own enlargement. Two machine cuts were made of the mouse middle-left cell (this run's 2× region, and the 2026-12-10 third run's crop), and one machine cut of each other box (this run); no box was read in two machine cuts and the eye together except the mouse middle-left cell.
+
+**The mouse wheel's box before «ལྷོ» (q1582).** The mouse wheel's middle-left cell carries one line, «བཤུལ། ཁ།» (Yigdzin-1, the 2× region), and the same line returned from the earlier 2× crop of this cell; the eye at 6× reads the line's first syllables «བ» «ཤྲུ» «ལ» and a last glyph whose upper counter fits «ཁ» better than «བ», not confirmed. The line «ཁ་ལྷོ» of the mouse box (whole-page cut) is not located on the cell: the cell holds «ཁ» as its last word, and whether it is the word before «ལྷོ» depends on a line not seen. The mouse top-left cell gives on the 2× region «སོག། མཆེ་ གཡོན།» (lungs, tooth, left): body parts, not the old-couple box. The bottom-left cell gives «སྨད།» (lower). q1582 is narrowed to «ཁ» on the middle-left cell's last word and is not settled as the word before «ལྷོ».
+
+**The horse wheel's old-couple box (q1476).** The horse block's 2× region gives «ནམ།», «བ་ཤུལ་», «ཁ།», «མགོ་ལྟོ་གཉའ། སོག་མཆེ», «གཡོན།»: the middle-left cell again carries «བ་ཤུལ་ ཁ།», and the bottom row carries «མགོ་ལྟོ» (head south) on its middle cell's top line. The eye at 3× reads the bottom row as one short cell (bottom-left, one glyph with «།»), a two-line cell whose top line begins «མགོ» (bottom-middle), a cell whose words are not read (bottom-middle-right), and a cell whose second line looks like «ཁ་ཤར» (face east; bottom-right, not confirmed by a second eye). The whole-page line «ཁ་རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་། ཁ་ཤར།» is not returned by any horse cut of this run: «རྩང་རྩང» (rtsang rtsang) appears in no horse cut. q1476's horse box is narrowed to the bottom row, where «མགོ» and «ཁ་ཤར» are seen, and is not settled.
+
+**The sheep wheel's box (q1484).** The sheep block's 2× region gives «ཁ་ཤར། ལྷ་ཆན། བྱ་ལམ་སྔཾ། ཁ།» on its top row, «གསེར་དབང་། … མགོ། ལྟོ་འཕྱེ་གཉ་མགོ།» and «མགོ།»: the bird road and the head words are there; «ཤེ་ལེ» and «རྩང་རྩང» are not returned. The box of q1484 («ཤེ་ལེ། རྩང་རྩང་མགོ་བྱ…») is not located, and the word after «མགོ» is not read. Not settled.
+
+**The pig wheel's old-couple box (q1616).** The pig block's 2× region gives «སོག», «ཚེ་དབང་། བཤུལ་མཆེ་སྨད་ཁ།» and «གཡོན།»: the middle-left cell carries «བཤུལ» again, with «སྨད་ཁ» (lower, face), not the old-couple line. The top-left cell's «འབྲུག་ལྷ་རྒན་རྒོན» of the whole-page cut is not returned by the block's region cut. The old-couple box is not located on either cut; the line of q1616 stands on the whole-page cut only.
+
+**The hare wheel (q1476, img. 441).** The hare block's 2× region gives three rows: «བྱི་ལཾ་སྔོ། རྒྱལ་མོ། བྲན་ལྷ། ཐབ་སེར། མཇུག», «ཟླ་དངོས། གཟིག་སློག །གནམ་གཤེད། ཀུན་བཟང་། མཇེ།» and «ས་ཁྱི། རྔམ་པ། བབ་སྦྲ་ལྷ། ཀུན་བཟང་། མཇལ་བ། ས་རྒྱལ་བ་ཏྲི་». The first row carries the blue mouse road's name («བྱི་ལམ་སྔོ», the mouse road in the hare wheel's top row, machine text, not seen by eye): the phrase is in the hare wheel, not the mouse and bull wheels that q1476 asks of. Its direction words are not returned. Not settled.
+
+**KP's square (q1477, q1583).** The square of img. 078 at 2.5× shows nine cells: the eight outer cells and the centre, with two-line clusters of numeral-like forms, rings and strokes, and a text-like group in the centre. The eye reads no digit with confidence in any of the four corner cells; the centre group is not read. No key from img. 426 was cut in this run. The count of eight exceptions in q1477 was not checked against the cells. Not settled.
+
+**KP's month panels (q1494–q1498).** The left block of img. 078 at 1.6× is three columns of three panels of running text (the top panels read as verses and prose); no «××» or «++» corner mark, no «བབ» second word and no «བསྟན་མ» cell was located in the panels cut. The summer panels of q1494–q1496 were not identified. Not answered.
+
+**The Lto-'phye labels and the older dates (q1211, q1213, q1219, q1224).** Not reached in this run: q1213 needs leaf 762 of bdrc-W28845-2 (printed p. 743), in the restricted loan, which is not this reading's; no new search was made for q1211, q1219 or q1224, and the searches recorded in their question files stand.
+
+*Open*
+
+Question: on img. 446 (printed p. 436), is the mouse middle-left cell's last word «ཁ» (face) or «བ» (q1582), and which line of the mouse box holds the word before «ལྷོ»? A cut at 4–5× of that cell's second line, with a second cut by the same model over a region that includes the box's line, is the next step.
+
+Question: on img. 443 (printed p. 433), where is the horse wheel's old-couple line «ཁ་རྩང་རྩང་མགོ་ལྷོ།» (one whole-page cut), and does a region cut that includes its cell return «རྩང་རྩང» (q1476)?
+
+Question: on img. 443 (printed p. 433), in which box of the sheep wheel does «ཤེ་ལེ། རྩང་རྩང་མགོ་བྱ…» stand, and what is the word after «མགོ» (q1484)?
+
+Question: on img. 445 (printed p. 435), where is the pig wheel's old-couple line «འབྲུག་ལྷ་རྒན་རྒོན། གཉན་རྒྱལ་རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།», and does a second cut return it (q1616)?
+
+Question: on img. 441 (printed p. 431), is the hare wheel's top-row «བྱི་ལམ་སྔོ» box the blue mouse road of q1476, and what direction does its box name?
+
+Question: are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what do they read at 6× or more with a key from img. 426 (q1583, q1477)?
+
+Question: on img. 078 (KP), which panel of the left block holds the «××» and «++» marks of q1497, the «བབ» of q1498, and the summer panels of q1494–q1496?
+
+Question: what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211)?
+
+Question: what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
+
+Question: from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
+
+Question: why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
+
+*Searched and not found*
+
+- Yigdzin-1 over the 2× region of img. 443's horse block (2026-12-10): no «རྩང་རྩང» line; the words read belong to other boxes.
+- Yigdzin-1 over the 2× region of img. 443's sheep block (2026-12-10): no «ཤེ་ལེ» or «རྩང་རྩང» line.
+- Yigdzin-1 over the 2× region of img. 445's pig block (2026-12-10): no «འབྲུག་ལྷ» or «མགོ་ཤར» line.
+- Yigdzin-1 over tight cell crops (2×, 3×, 4×, 6×) of the mouse, horse and bottom rows (2026-12-10): «empty page» for every tight crop; the model needs the region, not the cell.
+- The eye at 2.5× and 7× on the KP square of img. 078 (2026-12-10): numeral-like clusters, no digit read, no key matched.
