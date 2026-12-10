@@ -1897,7 +1897,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 83 passages: 46 scan, 37 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 35 passages: 31 scan, 3 machine, 1 etext |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 36 passages: 32 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3579,6 +3579,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1658.md](questions/q1658.md) | question q1658 | Is PT 55 on Old Tibetan Documents Online under another name, or was it withdrawn? | open; cites — |
 | [questions/q1659.md](questions/q1659.md) | question q1659 | What is the run of syllables at the foot of view 3 of PT 55? | open; cites — |
 | [questions/q1660.md](questions/q1660.md) | question q1660 | Which Taikhang folio carries p. 369 line 1, and is its stack after «དུར་སྲི» བཏུད or བདུད? | open; cites — |
+| [questions/q1661.md](questions/q1661.md) | question q1661 | Which Zhol print images (1119–1122, the Taikhang 501–504) must be read syllable by syllable at 4x before the p. 366–369 doubts can be answered? | open; cites — |
+| [questions/q1662.md](questions/q1662.md) | question q1662 | Is a reader of the tradition needed for the verse order of the Nine block on p. 367? | open; cites — |
 
 <!-- end pool index -->
 
