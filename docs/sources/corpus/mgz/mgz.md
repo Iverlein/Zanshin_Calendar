@@ -760,3 +760,37 @@ Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's vol. 2
 - The Lam rim pa collected works (MW19617, MW1PD137798): not read in this pass; the earlier passes found 0 etext chunks.
 - Vaidya's 1964 Mañjuśrīmūlakalpa text (q1592): not reached in this pass; the archive.org copy is a loan, which is not this reader's, so it is not borrowed here.
 - The White Beryl's vol. 2 p. 359 (q1593): not read; the answer needs the page image, which is outside this pass's etext pages.
+
+## RD433, ninth pass (2026-12-10): the Tengyur treatise under the title 'jig rten gzhag pa checked for the Indra sentence (q1589); the Sanskrit verse searched
+
+*Read: the Derge Tengyur etext VE23703_1455 (456 pages, read by whole-volume search for the phrases below and at its opening and its closing colophon; no page image, no model run). Web-search snippets for the title and the verse (84000, a Leiden dissertation's landing page, an article on the Lokaprajñapti); none of those pages was read in full.*
+
+### The title and the Tengyur text (q1589)
+
+The Rest for the Fortunate cites its source for the Indra sentence as «འཇིག་རྟེན་གདགས་པའི་མདོ» (the sūtra of the designation of the world). The Derge Tengyur volume VE23703_1455 opens with the title line «རྒྱ་གར་སྐད་དུ། ལོ་ཀ་པྲཛྙཱ། བོད་སྐད་དུ། འཇིག་རྟེན་གཞག་པ། བམ་པོ་དང་པོ།» (in Sanskrit Lokaprajñā, in Tibetan 'jig rten gzhag pa, book one). The Tibetan gzhag pa and gdags pa are spelling variants of one title, so the Rest's citation and the Tengyur treatise are the same name. The treatise is an Abhidharma work rather than a sūtra: it is a śāstra in books, and the volume's colophon names Indian scholars (Jinamitra, Dānaśīla, Prajñāvarman) and the Tibetan translator Bande Ye shes sde, and closes with the words «ལས་གདགས་པ་བཤད་པ་སྟེ་གསུམ་པ་རྫོགས་སོ།» (the explanation of the designation of action, the third part, is complete). A web-search snippet of an article on the Lokaprajñapti (not read in full) describes it as the first part of a three-part Prajñaptiśāstra, attributed to Maudgalyāyana, in the Sarvāstivāda Abhidharma, with Sanskrit fragments from the Turfan finds. So the Rest's word «མདོ» (sūtra) does not match the genre of the only text under this title that was found.
+
+### The Indra sentence in the Tengyur text (q1589)
+
+The volume names Indra (བརྒྱ་བྱིན, brgya byin) 27 times, but the sentence the Rest attributes to this title is not in it. Searched across the whole volume: «བསྙེན་གནས་ལན་གཅིག» (a fasting vow once) gives no hit; «བརྒྱ་བྱིན་ཏུ་སྐྱེ» (is reborn as Indra) gives no hit; «བསྙེན་གནས» (fasting vow) gives one hit, in the closing «བསྙེན་གནས་ཞེས་བྱའོ» (is called a fasting vow), with no day and no Indra in the same clause. The premise of q1589 as the question states it holds for this volume. Whether the Rest means this treatise under a loose label, or a different text of the same name, is not settled, and no Kangyur witness of a sūtra of that name was found.
+
+### Sanskrit verse (q1592): a dead end in this pass
+
+A search for the Sanskrit «atyarthaṃ sevitā» with the Mañjuśrīmūlakalpa gave no page with the exact verse. The 84000 Sanskrit appendix to Toh 543 (read for the apparatus in the seventh pass) was not reopened. The Leiden item 4105021, opened by its landing page, is a dissertation on the Svapnanirdeśa, a different sūtra; its full text was not read.
+
+### Open
+
+Question: Does the sūtra of the designation of the world that the Rest cites mean the Tengyur treatise 'jig rten gzhag pa (the Lokaprajñapti of VE23703_1455, which lacks the sentence), or a Kangyur sūtra of that name? If the latter, which Kangyur witness carries the sentence that a fasting vow kept once brings rebirth as Indra? (q1589)
+
+Question: Does the Rest's source for the sentence lie in a text other than the Lokaprajñapti, since the Lokaprajñapti lacks it; and if so, is that text a sūtra that the Rest's «མདོ» names correctly? (q1589)
+
+Question: Which Sanskrit text, if any, carries the verse «atyarthaṃ sevitā hy ete svapnā …», and in which edition is it printed? The Mañjuśrīmūlakalpa's Vaidya text was not reached in this pass. (q1592)
+
+### Searched and not found (this pass)
+
+- Derge Tengyur VE23703_1455, whole volume: «བསྙེན་གནས་ལན་གཅིག» 0 hits; «བརྒྱ་བྱིན་ཏུ་སྐྱེ» 0 hits.
+- Web search for the Tibetan title of the sūtra with Kangyur, Tengyur and Lokaprajñapti terms: no 84000 page for a sūtra of this title. The nearest 84000 hit is the Inquiry of Lokadhara ('phags pa 'jig rten 'dzin gyis yongs su dris pa, Degé Kangyur vol. 60), a different title whose summary mentions no fasting vow.
+- Web search for the verse «atyarthaṃ sevitā» with the Mañjuśrīmūlakalpa: no exact match.
+
+### Not reached in this pass
+
+q1587 (the Gter chos commentary, vol. 28 p. 232), q1588 (the Lam rim pa collected works, MW19617), q1590 (the Drikung volume VE22082_007) and q1591 (the Heruka rite, VE23703_1325, p. 589) were not re-read; their open questions stand as the eighth pass left them. q1593 needs the White Beryl vol. 2 page image, which is outside this pass's etext pages.
