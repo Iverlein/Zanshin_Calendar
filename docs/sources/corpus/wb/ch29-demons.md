@@ -43,6 +43,14 @@ The twelfth examination, the direction the corpse is sent (WB vol. 2, p. 50, fir
 
 The close of the fourteenth examination's list (WB vol. 2, p. 50, l. 26-28; Gser thang reprint I3CN5029 img. 056, lines cut and read at 0.75× and 2.2×; the 1996 etext breaks off at «དཀར་མང་དཀ»). Many white, white; many black, black; if even, the white-black pair. How the order of the rites, large, small, middling, goes, this verdict-reckoning (ཁ་སྨྲང, kha smrang) tells as it is needed. The middle of l. 27 («ནག་མང་ནག་ཡིན») was read at 2.2× only in part; the rest of the two lines is clear.
 
+## <a id="wb-2-p50b"></a>wb.2:p50b The twelfth examination's rows: the leaping row's sum, the corpse-bearer's, the putting-down row
+
+*Read: machine, 2026-12-10.*
+
+> ཟླར་གསུམ་ཁྱད་པར་བ་ལ་བཞི། །ནུ་རུར་སུམ་ཅུ་ཕྱིར་བཅུ་དྲུག །ནང་ལ་ཉེར་གསུམ་ཐོད་རྒལ་དྲུག །གསང་གསུམ་སྤྲུལ་ལྔ་ཕོ་ཉར་དགུ། །ཕྱག་བརྙན་ལ་བཅུ་ཉིན་ཞག་དགུ། །བསྡོམས་པའི་བརྒྱ་དང་སོ་གསུམ་བོར། །སྤར་སོགས་རྡེལ་ཕྲན་ཉེར་གཉིས་དང་། །ངོས་འཛིན་རྡེའུ་བརྒྱ་དོན་བདུན། །བསྡོམས་པས་རྡེའུ་བརྒྱ་གོ་དགུ། །རོ་འཁུར་ངན་གཅིག་དེར་ངོས་འཛིན། །སོ་གཅིག་བསྡོམས་པས་སོ་གཉིས་བོར། །བཞག་སའི་རྡེལ་ཕྲན་བཅུ་གཅིག་ལ། །ངོས་འཛིན་རྡེའུ་རྒྱ་ཉེར་གཅིག
+
+The twelfth examination's identifying counts, the line of each row with its set-aside: the month's and the day's and the hour's lines go before, the Rahu course follows with its 133 "summed and cut" (bsdoms pa'i brgya dang so gsum bor); then the leaping row: "the leaps and the rest, twenty-two small pebbles; identifying pebbles, a hundred and seventy-seven; summed, a hundred and [eighty-]nine (brgya go dgu)"; the bad corpse-bearer: "thirty-one identifying; summed, thirty-two cut"; the putting-down row: "eleven small pebbles; identifying pebbles, a hundred and twenty-one" (no sum, no cut).
+
 ## <a id="wb-2-p58-60"></a>wb.2:p58-60 The third examination by the dead's year animal
 
 *Read: scan, 2026-10-23.*

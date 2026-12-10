@@ -1631,6 +1631,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md](claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md) | claim, note | p. 475's worked table: the cycle of elements does not fix which mark is white | cites wb.2:p475b; feeds q581 |
 | [claims/wb2-p475c-king-pebble-white-or-black-by-explanation.md](claims/wb2-p475c-king-pebble-white-or-black-by-explanation.md) | claim, rule | The sky-year king's pebble after the worked table: white or black by the explanation, and no mark named | cites wb.2:p475c; feeds — |
 | [claims/wb2-p476-after-table-counts-name-no-colour.md](claims/wb2-p476-after-table-counts-name-no-colour.md) | claim, note | p. 476's two opening lines after the worked table give counts and name no colour | cites wb.2:p476a; feeds q581 |
+| [claims/wb2-p50-leaping-row-sum-implies-twelve-set-aside.md](claims/wb2-p50-leaping-row-sum-implies-twelve-set-aside.md) | claim, note | The leaping row's summed line implies twelve set aside, not twenty-two | cites wb.2:p50b, wb.2:p513r; feeds — |
 | [claims/wb2-p504-512-no-ground-for-the-twelfth-counts.md](claims/wb2-p504-512-no-ground-for-the-twelfth-counts.md) | claim, note | Mipham's notes give the ninth to eleventh counts from the root text and no ground for the twelfth's day, hour and Rahu | cites wb.2:p504-512, wb.2:p513r; feeds q568 |
 | [claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md](claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md) | claim, table | Mipham's p. 513 counts for the twelfth examination: identifications and the pebbles set aside | cites wb.2:p513r; feeds q568 |
 | [claims/wb30-dream-fourth-riding-animal-horse.md](claims/wb30-dream-fourth-riding-animal-horse.md) | claim, list | Ch. 30's good dreams name four riding animals: lion, elephant, buffalo, horse | cites wb.2:p144r, wb.2:p144; feeds — |
@@ -1890,7 +1891,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch26.md](corpus/wb/ch26.md) | corpus | WB ch. 26, the thirty starting points | 33 passages: 33 scan |
 | [corpus/wb/ch27.md](corpus/wb/ch27.md) | corpus | WB ch. 27, the thirteen circles and the small reckonings | 56 passages: 52 scan, 3 machine, 1 etext |
 | [corpus/wb/ch28.md](corpus/wb/ch28.md) | corpus | WB ch. 28, the small signs | 22 passages: 22 scan |
-| [corpus/wb/ch29-demons.md](corpus/wb/ch29-demons.md) | corpus | WB ch. 29, the third examination: which demon carried it off | 12 passages: 11 scan, 1 machine |
+| [corpus/wb/ch29-demons.md](corpus/wb/ch29-demons.md) | corpus | WB ch. 29, the third examination: which demon carried it off | 13 passages: 11 scan, 2 machine |
 | [corpus/wb/ch29-funeral.md](corpus/wb/ch29-funeral.md) | corpus | WB ch. 29, examinations 4–8: the funeral share, rebirth, virtue, the corpse, the graves | 6 passages: 6 scan |
 | [corpus/wb/ch29-grave.md](corpus/wb/ch29-grave.md) | corpus | WB ch. 29, the fifteenth examination: the grave | 10 passages: 10 scan |
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
