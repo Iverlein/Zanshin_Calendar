@@ -554,11 +554,11 @@ Two further BDRC exact-phrase searches, 2026-12-10, found nothing: «བྲུ�
 
 ### Open
 
-Question: Does the Zhe chen text's list of good times (vol. 1, p. 63) mean the tenths of the waxing and the waning as the days of the vajra restoring rite, or only as one example among the days of the restoring vow? (q1587, q1499.)
+Question 1587 ([q1587](../../questions/q1587.md)): Does the Zhe chen text's list of good times (vol. 1, p. 63) mean the tenths of the waxing and the waning as the days of the vajra restoring rite, or only as one example among the days of the restoring vow? (q1587, q1499.)
 
-Question: Who is Lam ming ba Ngag dbang phun tshogs, and is he the lam rim pa ngag dbang phun tshogs of the 1984 commentary and the autobiography (BDRC P5957)? (q1588, q1500.)
+Question 1588 ([q1588](../../questions/q1588.md)): Who is Lam ming ba Ngag dbang phun tshogs, and is he the lam rim pa ngag dbang phun tshogs of the 1984 commentary and the autobiography (BDRC P5957)? (q1588, q1500.)
 
-Question: Which sūtra, if any, is the list of the nine days of Si tu's text (pp. 236–237) drawn from, beyond the general «མདོ་སྡེ» of p. 239? (q1590, q1502.)
+Question 1590 ([q1590](../../questions/q1590.md)): Which sūtra, if any, is the list of the nine days of Si tu's text (pp. 236–237) drawn from, beyond the general «མདོ་སྡེ» of p. 239? (q1590, q1502.)
 
 ### Searched and not found
 
