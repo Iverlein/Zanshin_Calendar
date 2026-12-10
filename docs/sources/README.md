@@ -1576,6 +1576,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-month-heads-7th-to-10th.md](claims/wb1-ch13-month-heads-7th-to-10th.md) | claim, note | The 7th to 10th month heads follow the fixed run; the twelve-link words 9 to 12 | cites wb.1:p166-167, wb.1:p168, wb.1:p170, wb.1:p171; feeds — |
 | [claims/wb1-ch13-month-heads-8th-9th-11th-by-eye.md](claims/wb1-ch13-month-heads-8th-9th-11th-by-eye.md) | claim, note | The 8th, 9th and 11th heads by eye: words and weekday lines agree with the machine text and RD2 | cites wb.1:p168b, wb.1:p170b, wb.1:p154d; feeds — |
 | [claims/wb1-ch13-month-heads-8th-to-10th-by-eye.md](claims/wb1-ch13-month-heads-8th-to-10th-by-eye.md) | claim, note | The 8th to 10th heads read by eye agree with the machine; two corrections | cites wb.1:p168c, wb.1:p170c, wb.1:p171c; feeds — |
+| [claims/wb1-ch13-month-heads-against-rd2-2026-12-10.md](claims/wb1-ch13-month-heads-against-rd2-2026-12-10.md) | claim, note | The twelve model-almanac heads agree with RD2 in sign, lord, bum stong and the five and nine gods; six differences named | cites wb.1:p171c; feeds — |
 | [claims/wb1-ch13-month-heads-day-night-stacks-by-table.md](claims/wb1-ch13-month-heads-day-night-stacks-by-table.md) | claim, table | The month heads' day and night stacks are the table of the day's length by house | cites wb.1:p166t, wb.1:p51; feeds — |
 | [claims/wb1-ch13-month-heads-festivals-beyond-rd2.md](claims/wb1-ch13-month-heads-festivals-beyond-rd2.md) | claim, note | The 3rd to 6th heads' festivals beyond RD2's table | cites wb.1:p160, wb.1:p162, wb.1:p165b, wb.1:p158-159, wb.1:p163; feeds — |
 | [claims/wb1-ch13-month-heads-fixed-run.md](claims/wb1-ch13-month-heads-fixed-run.md) | claim, note | The model almanac's month head is one fixed run of phrases (12th and 1st heads read line by line) | cites wb.1:p155, wb.1:p157; feeds — |
@@ -1888,7 +1889,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 68 passages: 37 scan, 21 machine, 10 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 69 passages: 38 scan, 21 machine, 10 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
