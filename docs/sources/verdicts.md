@@ -8533,9 +8533,9 @@ WB's course for the old couple (p. 203, year-month-earth-lords.md §21, «དཔ
 - Question 1610 ([q1610](questions/q1610.md)): on I1LT0800 img. 383, line 5 (the closing rule's line), is the word after «རྡེའུ་དཀར་ན་ཟློས་» «ཆུ» or «ཆུང»? The final ང is not told apart at 2.5×; a crop of that word alone at 5–6× is the next thing to read.
 
 
-- Question: the numbers 1–8 stand on img. 370 and again on img. 372: are these two runs of one series, or two series that share their numbers, and which series do the dense cells of 370–371 belong to?
-- Question: on img. 371 the bracketed labels of the mantra-headed cells («ར», «ཁ», «སོད», «ཨོ», «༣») are they letters or numerals, and do they belong to the numbered series above the cells?
-- Question: on I1KG12897 img. 048 and img. 160 the blank box is enclosed by printed lines: is it a designed space for the colophon's results or for one child's data, and does the print say which?
+- Question 1639 ([q1639](questions/q1639.md)): the numbers 1–8 stand on img. 370 and again on img. 372: are these two runs of one series, or two series that share their numbers, and which series do the dense cells of 370–371 belong to?
+- Question 1640 ([q1640](questions/q1640.md)): on img. 371 the bracketed labels of the mantra-headed cells («ར», «ཁ», «སོད», «ཨོ», «༣») are they letters or numerals, and do they belong to the numbered series above the cells?
+- Question 1641 ([q1641](questions/q1641.md)): on I1KG12897 img. 048 and img. 160 the blank box is enclosed by printed lines: is it a designed space for the colophon's results or for one child's data, and does the print say which?
 
 ### Searched and not found
 

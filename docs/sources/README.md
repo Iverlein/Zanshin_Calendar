@@ -3556,6 +3556,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1636.md](questions/q1636.md) | question q1636 | Is «དམག་དཔོན» the printed second line of the snake chart's top-left cell? | open; cites wb.1:p136t |
 | [questions/q1637.md](questions/q1637.md) | question q1637 | Do the 11th month's box 2 and box 3 top lines read as the day-letter rule gives? | open; cites wb.1:p154 |
 | [questions/q1638.md](questions/q1638.md) | question q1638 | Are the 11th head's weekday groups skyod and zhud in the order the pool has, or in reverse? | open; cites wb.1:p154t |
+| [questions/q1639.md](questions/q1639.md) | question q1639 | Are the numbers 1–8 on img. 370 and img. 372 one series or two? | open; cites wb.1:p154 |
+| [questions/q1640.md](questions/q1640.md) | question q1640 | Are the bracketed labels of img. 371's mantra cells letters or numerals? | open; cites wb.1:p154 |
+| [questions/q1641.md](questions/q1641.md) | question q1641 | Is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results? | open; cites wb.1:p154 |
 
 <!-- end pool index -->
 
