@@ -3582,6 +3582,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1661.md](questions/q1661.md) | question q1661 | Which Zhol print images (1119–1122, the Taikhang 501–504) must be read syllable by syllable at 4x before the p. 366–369 doubts can be answered? | open; cites — |
 | [questions/q1662.md](questions/q1662.md) | question q1662 | Is a reader of the tradition needed for the verse order of the Nine block on p. 367? | open; cites — |
 | [questions/q1663.md](questions/q1663.md) | question q1663 | Does the stack before «བཅད» at the end of img. 160 line 3 carry a subjoined ར? | open; cites — |
+| [questions/q1664.md](questions/q1664.md) | question q1664 | Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 of Toh 543? | open; cites — |
 
 <!-- end pool index -->
 

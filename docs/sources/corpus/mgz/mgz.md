@@ -696,11 +696,11 @@ q1587, q1588, q1590, q1591 and q1593 were not read in this pass, and the sixth p
 
 ### Open
 
-Question: Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 at all, and if they do, what do they read at the verse that 84000 numbers 15.59 (Śāstrī's 15.52)? The 84000 apparatus names none of them there.
+Question 1664 ([q1664](../../questions/q1664.md)): Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 at all, and if they do, what do they read at the verse that 84000 numbers 15.59 (Śāstrī's 15.52)? The 84000 apparatus names none of them there.
 
-Question: Which word does Vaidya's 1964 text print at that verse, and which word does the Tokyo copy (Matsunami 275) carry there?
+Question 1592 ([q1592](../../questions/q1592.md)): Which word does Vaidya's 1964 text print at that verse, and which word does the Tokyo copy (Matsunami 275) carry there?
 
-Question: Is the attribution to Si tu Paṇ chen in the 'Jigs med gling pa list taken from a colophon or from a catalogue, and which Si tu does the Rest's own colophon name, given that it names only «སི་ཏུ» (Si tu)?
+Question 1606 ([q1606](../../questions/q1606.md)): Is the attribution to Si tu Paṇ chen in the 'Jigs med gling pa list taken from a colophon or from a catalogue, and which Si tu does the Rest's own colophon name, given that it names only «སི་ཏུ» (Si tu)?
 
 ### Searched and not found (this pass)
 
