@@ -913,11 +913,11 @@ The question's second part, whether the vol. 1 word is «པོ» or «མོ»,
 
 The hour list's «བྲུབ་ཁུང» (vol. 2 p. 359 of the Pe cin print) is not in the Gser print: «གཞན་ཡང་དུས་ཚོད» has no hit in it. The print's other uses of brub khung are these: «ལི་ནི་བག་མའི་བྲུབ་ཁུང་ཡིན།» ("the li-ni is the wife's brub khung", etext [p363]), and a line on the lower rnga zor of the nine eyes, «མར་གྱི་རྔ་ཟོར་བྲུབ་ཁུང» (etext [p407], garbled in the OCR). In these brub khung is a bad position or condition in a list, and this print does not show it as a time-measure. The time-measure sense stays with the Pe cin hour verse, not reached on the scan.
 
-Question: In the Gser print's verse on the nine-eyed rnga zor (etext [p407]), is «བྲུབ་ཁུང» the name of a position, and what does the lower rnga zor being the brub khung mean? The OCR there is garbled after the word (ང་ན).
+Question 1673 ([q1673](../../questions/q1673.md)): In the Gser print's verse on the nine-eyed rnga zor (etext [p407]), is «བྲུབ་ཁུང» the name of a position, and what does the lower rnga zor being the brub khung mean? The OCR there is garbled after the word (ང་ན).
 
-Question: Is «ཕོད» (phod) in the twenty-first entry, «འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི།», a word of the table, a term of the wife's faults, or a corruption of the OCR? It is not identified in this pass.
+Question 1674 ([q1674](../../questions/q1674.md)): Is «ཕོད» (phod) in the twenty-first entry, «འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི།», a word of the table, a term of the wife's faults, or a corruption of the OCR? It is not identified in this pass.
 
-Question: Are the numbers of the wives' year-faults (etext [p367]) years of life, ages, or something else? The heading says «ལོ་སྐྱོན» (year-faults) and does not say which.
+Question 1675 ([q1675](../../questions/q1675.md)): Are the numbers of the wives' year-faults (etext [p367]) years of life, ages, or something else? The heading says «ལོ་སྐྱོན» (year-faults) and does not say which.
 
 ### q1592: the Vaidya volume cannot be read as text here; the manuscripts' word is still not reported
 
@@ -939,13 +939,13 @@ The Vaidya volume is on archive.org as tPtl_mahayana-sutra-samgraha-part-2-by-dr
 
 Still open as [q1593](../../questions/q1593.md), narrowed: the twenty-first entry is the mouth-cut, not the great pit; the great pit is the entry of the one root in the wives' verse, and the vol. 1 word is mo in this print and both snippets.
 
-Question: Is the brub khung of the Pe cin hour list (vol. 2 p. 359, «གཞན་ཡང་དུས་ཚོད་བྲུབ་ཁུང་ངམ།») the same word as the brub khung of the wives' verses and of the lower rnga zor in the Gser print (etext [p363], [p407])? Exact phrase search cannot tell the senses apart. (q1593)
+Question 1593 ([q1593](../../questions/q1593.md)): Is the brub khung of the Pe cin hour list (vol. 2 p. 359, «གཞན་ཡང་དུས་ཚོད་བྲུབ་ཁུང་ངམ།») the same word as the brub khung of the wives' verses and of the lower rnga zor in the Gser print (etext [p363], [p407])? Exact phrase search cannot tell the senses apart. (q1593)
 
-Question: In the Gser print's verse on the nine-eyed rnga zor (etext [p407]), is «བྲུབ་ཁུང» the name of a position, and what does the lower rnga zor being the brub khung mean? The OCR there is garbled after the word. (q1593)
+Question 1673 ([q1673](../../questions/q1673.md)): In the Gser print's verse on the nine-eyed rnga zor (etext [p407]), is «བྲུབ་ཁུང» the name of a position, and what does the lower rnga zor being the brub khung mean? The OCR there is garbled after the word. (q1593)
 
-Question: Is «ཕོད» (phod) in the twenty-first entry, «འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི།», a word of the table, a term of the wife's faults, or an OCR corruption? (q1593)
+Question 1674 ([q1674](../../questions/q1674.md)): Is «ཕོད» (phod) in the twenty-first entry, «འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི།», a word of the table, a term of the wife's faults, or an OCR corruption? (q1593)
 
-Question: Are the numbers of the wives' year-faults (etext [p367]) years of life, ages, or something else? The heading says «ལོ་སྐྱོན» and does not say which. (q1593)
+Question 1675 ([q1675](../../questions/q1675.md)): Are the numbers of the wives' year-faults (etext [p367]) years of life, ages, or something else? The heading says «ལོ་སྐྱོན» and does not say which. (q1593)
 
 Still open as [q1592](../../questions/q1592.md): the word the manuscripts carry at the verse, and the Vaidya reading. The Vaidya text is not reached (below).
 

@@ -1779,7 +1779,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/mdp/mdp.md](corpus/mdp/mdp.md) | corpus | MDP | 5 passages: 4 scan, 1 etext |
 | [corpus/mdz/mdz.md](corpus/mdz/mdz.md) | corpus | MDZ | 36 passages: 28 scan, 8 machine |
 | [corpus/mgs/mgs.md](corpus/mgs/mgs.md) | corpus | MGS | 1 passages: 1 etext |
-| [corpus/mgz/mgz.md](corpus/mgz/mgz.md) | corpus | MGZ, Mi pham gsung 'bum las gzhung 'grel skor | 12 passages: 12 scan |
+| [corpus/mgz/mgz.md](corpus/mgz/mgz.md) | corpus | MGZ, Mi pham gsung 'bum las gzhung 'grel skor | 13 passages: 13 scan |
 | [corpus/mlc/mlc.md](corpus/mlc/mlc.md) | corpus | MLC | 1 passages: 1 etext |
 | [corpus/mmb/mmb.md](corpus/mmb/mmb.md) | corpus | MMB | 2 passages: 2 etext |
 | [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 49 passages: 9 scan, 3 machine, 37 etext |
@@ -3595,6 +3595,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1670.md](questions/q1670.md) | question q1670 | Do the rows of view 12 after the remedies name the time of the dream? | open; cites — |
 | [questions/q1671.md](questions/q1671.md) | question q1671 | Does view 12 give the third removal of Chen Jian's abstract, the ashes of mugwort (sba)? | open; cites — |
 | [questions/q1672.md](questions/q1672.md) | question q1672 | Where does the dream text end on view 12? | open; cites — |
+| [questions/q1673.md](questions/q1673.md) | question q1673 | Is «བྲུབ་ཁུང» the name of a position in the nine-eyed rnga zor verse, and what does the lower rnga zor being the brub khung mean? | open; cites — |
+| [questions/q1674.md](questions/q1674.md) | question q1674 | Is «ཕོད» in the twenty-first entry a word of the table, a term of the wife's faults, or an OCR corruption? | open; cites — |
+| [questions/q1675.md](questions/q1675.md) | question q1675 | Are the numbers of the wives' year-faults years of life, ages, or something else? | open; cites — |
 
 <!-- end pool index -->
 
