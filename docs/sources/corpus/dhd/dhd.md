@@ -223,6 +223,11 @@ Question 1659 ([q1659](../../questions/q1659.md)): The 4× run of 2026-12-10 giv
   `iiifall?title=Pt_0055` answer "no such page"; the list's titles hold no dream
   entry. Its Nidāna divinations are ITJ_0474 (IOL Tib J 474) and S_03991
   (Or.8210/S.3991), not dream texts, and are not read here.
+- Seventh attempt 2026-12-10, the IDP record page through the UK exit
+  (`web-page --country GB --browser`, headed): the same Cloudflare challenge
+  ("Just a moment...", HTTP 403) as the sixth attempt; not worked around.
+  The record's metadata and the PT 55 entry's description stay unread; the
+  manifest and view 3 of the second pass are the only IDP material read.
 - Web searches, 2026-12-10: "Pelliot tibétain 55" with dream and transcription;
   Chinese 敦煌古藏文 P.T.55 解梦 with 录文; Stein and IOL dream or omen
   manuscripts. The results give bibliographic records only (the Tibet Journal
