@@ -1892,7 +1892,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 70 passages: 39 scan, 21 machine, 10 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 73 passages: 40 scan, 23 machine, 10 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
@@ -3581,6 +3581,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1660.md](questions/q1660.md) | question q1660 | Which Taikhang folio carries p. 369 line 1, and is its stack after «དུར་སྲི» བཏུད or བདུད? | open; cites — |
 | [questions/q1661.md](questions/q1661.md) | question q1661 | Which Zhol print images (1119–1122, the Taikhang 501–504) must be read syllable by syllable at 4x before the p. 366–369 doubts can be answered? | open; cites — |
 | [questions/q1662.md](questions/q1662.md) | question q1662 | Is a reader of the tradition needed for the verse order of the Nine block on p. 367? | open; cites — |
+| [questions/q1663.md](questions/q1663.md) | question q1663 | Does the stack before «བཅད» at the end of img. 160 line 3 carry a subjoined ར? | open; cites — |
 
 <!-- end pool index -->
 
