@@ -10,14 +10,19 @@ text's order, each under its id, with its `*Read:*` line.
 ## The Dunhuang Tibetan dream texts (RD366)
 
 Read 2026-11-10 from published descriptions; 2026-12-09 the lower text of one
-image (view 3) was read by machine, as dhd:f3. The one manuscript found is below;
-its other views were looked at, not read.
+image (view 3) was read by machine, as dhd:f3; 2026-12-10 the continuation of the
+bad-dream text on view 12 was read by machine, as dhd:f12. The one manuscript
+found is below; its other views carry the divination text and other verses,
+looked at and not read as dream text.
 
 ### Pelliot tibétain 55, part IX (also numbered part 4 by Chen Jian)
 
 *Read:* the lower text of view 3 by machine only (Yigdzin-1 on three enlarged
 crops, 2026-12-09, and on eight crops at 4×, 2026-12-10), set down as dhd:f3
-below and not checked by eye; the other views not read (looked at, 2026-12-10). The facts from the open abstracts and a footnote are in our own
+below and not checked by eye; the continuation on view 12 by machine only
+(Yigdzin-1 on the whole view, MITRA as witness, 2026-12-10), set down as dhd:f12
+below and not checked by eye; the other views not read as dream text (looked at,
+2026-12-10). The facts from the open abstracts and a footnote are in our own
 words, as before. The manuscript's images (13 views, 1024 px at most, IDP record
 idp.bl.uk/collection/8F997A5E41D90F41AD24A4C68ACDE288, Bibliothèque nationale
 de France, "Dunhuang Mogao"; the manifest served through the UK exit) were looked
@@ -141,6 +146,24 @@ are not read).
   time of the dream itself is read. This rests on two machine passes, not on an
   eye reading, and q1574 stays open.
 
+## <a id="dhd-f12"></a>dhd:f12 Pelliot tibétain 55 IX, IDP view 12 (canvas labelled 11): the continuation of the bad-dream text, the remedies again
+
+*Read: machine, 2026-12-10.*
+
+> མྱ་ལམ་ངན་པ་ཤྀང་བུ་འདྀ་བཞིན་མྱེད་པར་ཤོག། ཤག་ཤག་ཅེས་བྱས་ཏེ། ཤིང་བུ་མྱེས་ཚིག་པར་སྲེག་ཤིག
+> བླངས་ཏེ། བདགི་མགོ་ལ་རེས་གསུམ་བསྐོར་ཏེ། བོང་པ་ཆུར་མཉེས་ལ་། དང་སུམ་རྨི་ལམ
+> ང་ལ་མྱི་སྡིགོ་ཞེས་གྱྀས་ཤིག། ནང་པར་མཁལ་མའི་འགལ་པས་ཤུགས་ཏེ། མདང་གྀ་མྱི
+> ཞག་གསུམ་ལོན་གྱྀ་བར་དུ་ནང་ནུབ་དུ་མགལ་པས་ཤུགས་ལ་འོར་ཆིག། ས་གཙང་མ་ལག
+> གསུང་ཐུབ་པར་གྱིས་ཤིག། སྲོད་ལ་མྱི་ན་རྣོ་། ནམ་ཕྱེད་དང་དཔྱིད་རྨྱི་ན་མྱི་ནོ་། དགུན་སྟོད་དང
+> ཐོ་རས་རྨྱིས་ན་རྣོ། ཉལ་ཉལ་ཏེ་སད་དང་བླ་ཟ་འོག་མ་འགྱུར་པར་བསམས་དང་རྫྀ་རྨྱིསོ་ཆོག
+> བསྔགངས་ན་ནི་ལྷས་བསྔས་ཀྱང་སྡིགོ། ནོད་ན་ནྀ་འདྲེས་ནོན་ཀྱང་བླའོ
+
+Provisional English of the machine reading (not checked by eye; at 1024 px the cursive is not certain, and the wording of each clause is a guess at its sense). View 12 is the continuation of the bad-dream text of dhd:f3, and its first lines say the same remedy in other words.
+
+The bad dream is to be made not to come again, like the sticks (the first clause, as read). The sticks are burnt in the fire until they are charred, with a sound the reader does not settle. The dreamer takes them and turns them three times round his own head. The clods are dissolved in water and the water pleases the dreamer; this is the second remedy of dhd:f3. The word read as mdang sum (མདང་སུམ) recurs in both readers and is not identified.
+
+The lines after these (from the fifth line of the view, not settled): both readers have a clause with the words for three days (ཞག་གསུམ, zhag gsum), and the first reader has words for midnight (ནམ་ཕྱེད, nam phyed), for spring (དཔྱིད, dpyid) and for winter (དགུན, dgun) in rows the second reader gives other words for. The end of the view names a word for sleep and waking (ཉལ, nyal; སད, sad) and the word for the la, the life-spirit (བླ, bla), which the readers give as far as the first syllable only. Read this way, the text gives the times of the dream only as a question; the eye has not settled them.
+
 ### Other Dunhuang Tibetan manuscripts
 
 - No Tibetan translation of the Chinese Duke of Zhou dream book (周公解夢書) was
@@ -168,6 +191,14 @@ Question 1657 ([q1657](../../questions/q1657.md)): Nishida (2021) and Chen Jian'
 Question 1658 ([q1658](../../questions/q1658.md)): Nishida (2021) says the transliterations of PT 55 are on Old Tibetan Documents Online. On 2026-12-10 the archive lists no PT 55 entry (the detail page answers "no such page"), though it lists the two other Nidāna divinations (ITJ_0474, S_03991). Is PT 55 on the site under another name, or was it withdrawn?
 
 Question 1659 ([q1659](../../questions/q1659.md)): The 4× run of 2026-12-10 gives, at the foot of view 3, a run of syllables that does not read as Tibetan of the lines above it. Is it a mantra, a misreading of the scan's blot, or a line of the manuscript that the 1024 px image cannot resolve? Only a reader of the scan at full size can say.
+
+Question: Do the rows of view 12 after the remedies name the time of the dream? The first reader gives midnight (ནམ་ཕྱེད, nam phyed), spring (དཔྱིད, dpyid) and winter (དགུན, dgun) in them; the second reader gives other words for the same rows, and at 1024 px the eye could not settle either. A reader of the scan at full size, or the printed transcription of Crescenzi and Torricelli 1995, can say; this bears on Question 1571 and Question 1574.
+
+Question: Does view 12 give the third removal of Chen Jian's abstract, the ashes of mugwort (sba, སྤ)? The first reader gives སྤ་བོར་པ (sba bor pa) in a crop of the rows below the sticks, the second reader སྤང་དེ་བོར (spang de bor) in the whole view; neither is certain, and no verb of burning stands beside it as it does for the sticks. Question 1572 stays open until the scan is read at full size.
+
+Question: How long does the remedy hold? Both readers have a clause with the words for three days (ཞག་གསུམ, zhag gsum) after the clods, in the lines that begin the fourth row of the view. Does it give the time the dream's harm lasts, the time the rite is kept, or the time of the dream itself?
+
+Question: Where does the dream text end on view 12? The rows after the remedies do not form a clause in either reading (the words for sleeping and waking, ཉལ and སད, and for the la, བླ, appear without a settled sense), and Chen's count of nineteen lines (Question 1657) depends on where the dream part stops.
 
 ### Searched and not found
 
@@ -236,3 +267,6 @@ Question 1659 ([q1659](../../questions/q1659.md)): The 4× run of 2026-12-10 giv
   Open-access RET 42 (Apple on PT 1257, a glossary) and RET 60 (Nishida 2021,
   above) were the two PDFs read; only RET 60 touches PT 55, and gives no Tibetan
   of its dream text.
+
+- Eighth attempt 2026-12-10 (RD366): the IDP record page (idp.bl.uk) through the UK exit, by curl and in the headed browser, answers the Cloudflare challenge (HTTP 403), not worked around. The IIIF manifest on data.idp.bl.uk (`iiif/3/manifest/8F997A5E41D90F41AD24A4C68ACDE288`) answered through the same exit (HTTP 200), and the thirteen views were taken at their native size (1024 px on the short side or more): the material read on this look.
+- Gallica, eighth attempt 2026-12-10: the SRU search on "tibétain 55" through the FR exit answers HTTP 403 by Cloudflare; the search in the headed browser through the same exit reads "you have been blocked" (a Cloudflare block, not a challenge). Not worked around; no Gallica image of PT 55 was reached.
