@@ -3592,6 +3592,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1667.md](questions/q1667.md) | question q1667 | Is the word after nyal nyal te in view 12 the one for waking, sad or mad? | open; cites — |
 | [questions/q1668.md](questions/q1668.md) | question q1668 | Are the stacks of line 2 of the Six verse on p. 367 as the passage has them? | open; cites — |
 | [questions/q1669.md](questions/q1669.md) | question q1669 | Is the head syllable of line 1 of the Eight verse on p. 367 as the passage has it? | open; cites — |
+| [questions/q1670.md](questions/q1670.md) | question q1670 | Do the rows of view 12 after the remedies name the time of the dream? | open; cites — |
+| [questions/q1671.md](questions/q1671.md) | question q1671 | Does view 12 give the third removal of Chen Jian's abstract, the ashes of mugwort (sba)? | open; cites — |
+| [questions/q1672.md](questions/q1672.md) | question q1672 | Where does the dream text end on view 12? | open; cites — |
 
 <!-- end pool index -->
 
