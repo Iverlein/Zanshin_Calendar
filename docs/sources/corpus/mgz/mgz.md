@@ -503,3 +503,19 @@ Still open, not reached in this pass: q1587, q1588, q1589, q1590, q1591, q1606 (
 
 - 84000 apparatus for Toh 543 at verse 15.59: no manuscript siglum cited (only S and the emendation).
 - Vaidya 1964's reading of the verse: not read; no digital copy in the machine's files (earlier passes, q1189).
+
+## RD433, fourth pass (2026-12-10): q1503 (= q1591) on the Heruka rite
+
+*Read: the pool's own quoted passage hmv:p588-589 (corpus/hmv/hmv.md, etext of the Derge Bstan 'gyur's Heruka mandala rite, read 2026-12-09) and claim file hmv-ender-of-obstructors-for-a-bad-dream-in-a-heruka-rite.md; no etext was reopened in this pass. No model was run.*
+
+### The Heruka rite as a witness for the Ender of Obstructors (q1503)
+
+The question asks whether a commentary or a rite says the Ender of Obstructors («bgegs mthar byed») in a bad dream is taken from the Heruka rite hmv:p588-589 or from another work. The pool's passage gives the rite's dawn sentence for a non-virtuous dream, «gang mi dge ba mthong ba de lta na ni bgegs mthar byed kyi sngags bzlas par bya», so the Ender of Obstructors as the remedy of a bad dream does stand in a rite of the Tengyur, in the same family of dream practice that Mar me mdzad bzang po's line in the Sngags rim chen mo describes.
+
+Settled: the Ender is named for a non-virtuous dream in the Heruka rite (as quoted in the pool, and recorded in the claim file of q1059, RD426).
+
+Leans, not settled: that Tsong kha pa's line («མར་མེ་མཛད་བཟང་པོས་ཀྱང་བགེགས་མཐར་བྱེད་ཀྱིས་གཞོམ་པར་བཤད») takes the Ender from this rite. The rite's text does not name Mar me mdzad bzang po, and no commentary found in the pool says Tsong kha pa read the All-Doer as the Ender or that his source is the Heruka rite. The earlier passes' witnesses (Pad ma rdo rje's book on dream and sleep, the Gangs ljongs «sngags rim blo sbyong») are later quoters of the same line, not earlier sources, so they do not decide it.
+
+### Open
+
+Question 1591 (= q1503) stays open as sharpened above: whose rite or commentary is Tsong kha pa's line taken from, and does the Heruka rite's author or any Guhyasamāja commentary name Mar me mdzad bzang po beside the Ender of Obstructors?
