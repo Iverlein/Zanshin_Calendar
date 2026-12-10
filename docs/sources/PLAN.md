@@ -2585,3 +2585,4 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD430, 2026-12-10**: the 2nd month's box 4 in the Taikhang reproduction (I5877 img. 169) is the dragon chart folio, with no almanac box; the 1996 print at 4× shows the mark the Gser thang blot covers.
 - **RD430, 2026-12-10**: the 3rd month's box 18 klu line: neither machine gave a usable klu line in its cut at 3×, and MITRA reads «ཉལ་སྲོད་འཁོར་བཟློག» on line 4 without klu. Not found in the box as cut.
 - **RD430, 2026-12-10**: the gdod of the 12th month's boxes 9 and 19 in both machines: not read (the 19th's lines garbled in both; the 9th's readings «ཉེ་ བྱེད་» and «ཉེ་ རྩེད་» do not settle it).
+- **RD436, fourth run, 2026-12-10**: Yigdzin-1 at 5× on each padded single line of the mouse old-couple box returned an empty page; the cut must keep more of the frame or use MITRA at 3× for that box.
