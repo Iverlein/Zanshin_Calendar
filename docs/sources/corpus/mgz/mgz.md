@@ -805,7 +805,7 @@ The Dil mgo treatise on the generation stage has the word «ཡར་མར» (y
 
 The BDRC OCR of the Gter chos (MW4CZ42297, offset 449023) has the phrase «ཡར་མར་དུས་ཀྱི» once; its etext is not available to this pass (the search page says so), so that hit stays unread.
 
-Question: What does the BDRC OCR copy of the Gter chos (MW4CZ42297, offset 449023), with «yar mar dus kyi mchod pa'i skabs», say about the day, and is it the closing line's cycle? (q1587)
+Question 1587 ([q1587](../../questions/q1587.md)): What does the BDRC OCR copy of the Gter chos (MW4CZ42297, offset 449023), with «yar mar dus kyi mchod pa'i skabs», say about the day, and is it the closing line's cycle? (q1587)
 
 ### q1588: a Lam rim pa of the right name is on BDRC, the identity is not settled
 
@@ -813,9 +813,9 @@ BDRC's person search for «ལམ་རིམ་པ་ངག་དབང་ཕ�
 
 The Gser text's Lam ming ba is named only in its colophon at [p306] as the one who set the restoring-vow text down in notes (ཟིན་བྲིས་སུ་བཏབ་པའོ), so the BDRC name match does not settle the identity. The Thub bstan byi dor, which the Lam ming ba text quotes at [p305], gives 218 hits in the phrase search; none was read.
 
-Question: Is the Lam ming ba who set down the Gser collection's restoring-vow text (colophon at [p306]) the Lam rim pa Ngag dbang phun tshogs of BDRC P5957, or another man of that name? (q1588)
+Question 1588 ([q1588](../../questions/q1588.md)): Is the Lam ming ba who set down the Gser collection's restoring-vow text (colophon at [p306]) the Lam rim pa Ngag dbang phun tshogs of BDRC P5957, or another man of that name? (q1588)
 
-Question: Which work is the Thub bstan byi dor quoted at [p305], and is it a Nyingma work? (q1588)
+Question 1588 ([q1588](../../questions/q1588.md)): Which work is the Thub bstan byi dor quoted at [p305], and is it a Nyingma work? (q1588)
 
 ### q1589: the Indra sentence is the Si tu text's own, under the sūtra of designation
 
@@ -823,7 +823,7 @@ The Gser text states at [p228]: «གདགས་པའི་མདོར་བ�
 
 BDRC's phrase «བརྒྱ་བྱིན་ཏུ་སྐྱེ» and its variant «བརྒྱ་བྱིན་དུ་སྐྱེ» answered «Server error» twice, so the Kangyur and Tengyur witnesses are not yet searched; «བསྙེན་གནས་ལན་གཅིག» gives 32 hits, not read through.
 
-Question: Which Kangyur witness of the sūtra of designation (gdags pa'i mdo) carries the sentence that one fasting vow kept once brings rebirth as Indra, since the Si tu text is the only witness of the sentence read so far? (q1589)
+Question 1589 ([q1589](../../questions/q1589.md)): Which Kangyur witness of the sūtra of designation (gdags pa'i mdo) carries the sentence that one fasting vow kept once brings rebirth as Indra, since the Si tu text is the only witness of the sentence read so far? (q1589)
 
 ### q1590: the zhal gdams is a named body of the king's instructions; the day list is not in CKG's volume
 
@@ -833,7 +833,7 @@ The phrase «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ�
 
 So the list on pp. 236–237 is not in CKG vol. 7, and the zhal gdams it cites is a collection whose extent the Chung tshang text describes only as a count.
 
-Question: Which text is the zhal gdams of the emanated king from which Si tu takes the order of practice (Gser, [p239]), and is the list of inspection days on [p236]–[p237] taken from it? (q1590)
+Question 1590 ([q1590](../../questions/q1590.md)): Which text is the zhal gdams of the emanated king from which Si tu takes the order of practice (Gser, [p239]), and is the list of inspection days on [p236]–[p237] taken from it? (q1590)
 
 ### q1591: the Ender of Obstructors as a dream remedy: one witness in four etexts, in a Heruka rite; the premise names Guhyasamāja
 
@@ -841,13 +841,13 @@ The Heruka rite at [p573] is the Abhyudaya mandala of Heruka («དཔལ་ཧ�
 
 BDRC's phrase «བགེགས་མཐར་བྱེད་ཀྱི་སྔགས» answered «Server error» twice, so no full-text answer is recorded for the other witnesses. Tsong kha pa's line on Mar me mdzad bzang po was not re-read in this pass.
 
-Question: Does a Guhyasamāja rite name the Ender of Obstructors as the remedy of a bad dream, as the question assumes, when the Heruka rite that names it is a Heruka mandala and the word Guhyasamāja is absent from its volume? (q1591)
+Question 1591 ([q1591](../../questions/q1591.md)): Does a Guhyasamāja rite name the Ender of Obstructors as the remedy of a bad dream, as the question assumes, when the Heruka rite that names it is a Heruka mandala and the word Guhyasamāja is absent from its volume? (q1591)
 
 ### q1592: not reached in this pass
 
 Not searched in this pass: the Vaidya edition of the Mañjuśrīmūlakalpa and the verse «atyarthaṃ sevitā hy ete svapnā …». The ninth pass recorded the exact-phrase search as no match.
 
-Question: Which Sanskrit word do the manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text? (q1592)
+Question 1592 ([q1592](../../questions/q1592.md)): Which Sanskrit word do the manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text? (q1592)
 
 ### q1593: the great pit is a time-measure at p. 359 of vol. 2; the twenty-first-day entry is not in the etext
 
@@ -859,9 +859,9 @@ The White Beryl etext has «བྲུབ་ཁུང་ཆེན་མོ» nowh
 
 So the twenty-first-day entry the question names is not located in the Pe cin etext, and the verse of the rtsa gcig is the wives' verse, not a day entry.
 
-Question: Does the White Beryl's own day-table name the great pit for the twenty-first day, as the question assumes, and is the twenty-first-day entry the one that the Gser print's «nyi shu bre yi kha gcod ma» introduces? (q1593)
+Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's own day-table name the great pit for the twenty-first day, as the question assumes, and is the twenty-first-day entry the one that the Gser print's «nyi shu bre yi kha gcod ma» introduces? (q1593)
 
-Question: Is the bru khung of the hour list at vol. 2 p. 359 the same word as the great pit of the verse at vol. 1 p. 382, and is the vol. 1 reading «པོ» or «མོ»? That needs the scan of vol. 1 image 392. (q1593)
+Question 1593 ([q1593](../../questions/q1593.md)): Is the bru khung of the hour list at vol. 2 p. 359 the same word as the great pit of the verse at vol. 1 p. 382, and is the vol. 1 reading «པོ» or «མོ»? That needs the scan of vol. 1 image 392. (q1593)
 
 ### Searched and not found (this pass)
 
@@ -875,23 +875,23 @@ Question: Is the bru khung of the hour list at vol. 2 p. 359 the same word as th
 
 ### Open
 
-Question: What does the BDRC OCR copy of the Gter chos (MW4CZ42297, offset 449023), with «yar mar dus kyi mchod pa'i skabs», say about the day, and is it the closing line's cycle? (q1587)
+Question 1587 ([q1587](../../questions/q1587.md)): What does the BDRC OCR copy of the Gter chos (MW4CZ42297, offset 449023), with «yar mar dus kyi mchod pa'i skabs», say about the day, and is it the closing line's cycle? (q1587)
 
-Question: Is the Lam ming ba who set down the Gser collection's restoring-vow text (colophon at [p306]) the Lam rim pa Ngag dbang phun tshogs of BDRC P5957, or another man of that name? (q1588)
+Question 1588 ([q1588](../../questions/q1588.md)): Is the Lam ming ba who set down the Gser collection's restoring-vow text (colophon at [p306]) the Lam rim pa Ngag dbang phun tshogs of BDRC P5957, or another man of that name? (q1588)
 
-Question: Which work is the Thub bstan byi dor quoted at [p305], and is it a Nyingma work? (q1588)
+Question 1588 ([q1588](../../questions/q1588.md)): Which work is the Thub bstan byi dor quoted at [p305], and is it a Nyingma work? (q1588)
 
-Question: Which Kangyur witness of the sūtra of designation (gdags pa'i mdo) carries the sentence that one fasting vow kept once brings rebirth as Indra, since the Si tu text is the only witness of the sentence read so far? (q1589)
+Question 1589 ([q1589](../../questions/q1589.md)): Which Kangyur witness of the sūtra of designation (gdags pa'i mdo) carries the sentence that one fasting vow kept once brings rebirth as Indra, since the Si tu text is the only witness of the sentence read so far? (q1589)
 
-Question: Which text is the zhal gdams of the emanated king from which Si tu takes the order of practice (Gser, [p239]), and is the list of inspection days on [p236]–[p237] taken from it? (q1590)
+Question 1590 ([q1590](../../questions/q1590.md)): Which text is the zhal gdams of the emanated king from which Si tu takes the order of practice (Gser, [p239]), and is the list of inspection days on [p236]–[p237] taken from it? (q1590)
 
-Question: Does a Guhyasamāja rite name the Ender of Obstructors as the remedy of a bad dream, as the question assumes, when the Heruka rite that names it is a Heruka mandala and the word Guhyasamāja is absent from its volume? (q1591)
+Question 1591 ([q1591](../../questions/q1591.md)): Does a Guhyasamāja rite name the Ender of Obstructors as the remedy of a bad dream, as the question assumes, when the Heruka rite that names it is a Heruka mandala and the word Guhyasamāja is absent from its volume? (q1591)
 
-Question: Which Sanskrit word do the manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text? (q1592)
+Question 1592 ([q1592](../../questions/q1592.md)): Which Sanskrit word do the manuscripts of the Mañjuśrīmūlakalpa carry at the verse «atyarthaṃ sevitā hy ete svapnā …», and is there a Vaidya edition of this text? (q1592)
 
-Question: Does the White Beryl's own day-table name the great pit for the twenty-first day, as the question assumes, and is the twenty-first-day entry the one that the Gser print's «nyi shu bre yi kha gcod ma» introduces? (q1593)
+Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's own day-table name the great pit for the twenty-first day, as the question assumes, and is the twenty-first-day entry the one that the Gser print's «nyi shu bre yi kha gcod ma» introduces? (q1593)
 
-Question: Is the bru khung of the hour list at vol. 2 p. 359 the same word as the great pit of the verse at vol. 1 p. 382, and is the vol. 1 reading «པོ» or «མོ»? That needs the scan of vol. 1 image 392. (q1593)
+Question 1593 ([q1593](../../questions/q1593.md)): Is the bru khung of the hour list at vol. 2 p. 359 the same word as the great pit of the verse at vol. 1 p. 382, and is the vol. 1 reading «པོ» or «མོ»? That needs the scan of vol. 1 image 392. (q1593)
 
 ### Not reached in this pass
 
