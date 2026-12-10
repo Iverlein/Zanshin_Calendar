@@ -519,3 +519,50 @@ Leans, not settled: that Tsong kha pa's line («མར་མེ་མཛད་�
 ### Open
 
 Question 1591 (= q1503) stays open as sharpened above: whose rite or commentary is Tsong kha pa's line taken from, and does the Heruka rite's author or any Guhyasamāja commentary name Mar me mdzad bzang po beside the Ender of Obstructors?
+
+## RD433, fifth pass (2026-12-10): the fasting collection's own texts for q1587, q1588, q1590 and q1593
+
+*Read: etext only. Gser thang fasting collection, VEIE0OPI258FAEAA_I3CN4920 (MW3CN4918), etext pages by its [pN] markers (printed page = etext page − 11 at the Si tu and the Lam ming ba texts, as its contents at pp. 10–11 give 213 and 287). Gter chos vol. 28 (VEIE0OPI46409446_I1PD108816) at p. 232, and Zhe chen rgyal tshab vol. 1 (VEIE0OPIDB78C0F0_I4PD2441) at p. 63, read again for the phrases below. No page image was read and no model was run. Passages not on the scan; BDRC snippets as the search returns them.*
+
+### The word yar mar in the fasting collection (q1587)
+
+The word «ཡར་མར» (yar mar) does not occur anywhere in the etext of the Gser thang fasting collection (locate.py find, whole etext, 395 pages). The collection's own days (the fasting days of Si tu's text and of the Lam ming ba text) are named by «ཉ་སྟོང་བརྒྱད་གསུམ» and «ཚེས» numbers, not by yar mar. So the collection does not settle the tenths or the monastic days for the verse of Pad rgyal gling pa; it is silent on the word.
+
+Zhe chen rgyal tshab's text (vol. 1, p. 63, already cited in the RD420 section) is the only witness of the phrase in a restoring context read so far, and in it the phrase is a category of good times, not a gloss of the verse:
+
+> «དུས་ཆེན་བཞི་དང་ཉ་སྟོང་བརྒྱད་གསུམ་ཡར་མར་གྱི་ཚེས་བཅུ་ལྟ་བུའི་དུས་བཟང་ངམ»
+
+"Are good times such as the four great times and the nya stong brgyad gsum and the tenths of the waxing and the waning?" The tenths are one example in a list. This narrows q1587 toward the tenths as one of the days the rite may use; it does not say that the verse's yar mar dus means the tenths.
+
+### The Thub bstan byi dor and the one-sitting vow for a year (q1588, q1500)
+
+The Lam ming ba text (etext pp. 298–306, the «ཐེག་ཆེན་གསོ་སྦྱོང་གི་སྡོམ་པའི་ཕན་ཡོན་བཞུགས་སོ།» of p. 298) quotes the Thub bstan byi dor (ཐུབ་བསྟན་བྱི་དོར་ལས, p. 305) for the rule that the fast, kept unbroken through the half-month of the great miracles (ཆོ་འཕྲུལ་ཆེན་པོ་ལྟ་བུ), may be taken at one time, and that a one-day vow may be repeated up to fifteen times (p. 305, «ཉིན་ཞག་གཅིག་པའི་སྡོམ་པ་ལན་བཅོ་ལྔའི་བར་དུ་བཟླས་ཏེ་བླངས་པ་ཡིན་པས»). The quotation is not located by its title in BDRC's search (the earlier passes' 0 hits stand); it is located in this etext by its quoted words.
+
+For the whole year the text is explicit and is its own ruling, not a quotation: even if one wishes to take the vow at once for all the nya stong brgyad gsum of a year, one must take it with the wording changed so that it runs from this time to the end of that year's days (p. 305, «དུས་འདི་ནས་བཟུང་སྟེ་ཇི་སྲིད་ལོ་གཅིག་གི་ཉ་སྟོང་ཚེས་བརྒྱད་གསུམ་བྱུང་ངོ་ཅོག་ལ་ཞེས་པ་ལྟ་བུས་ཁ་བསྒྱུར་ནས་ལེན་དགོས་པར་བཞེད»). The subject of «བཞེད» (held) is not named in the lines read. So the text answers the one-sitting question for a year in the affirmative, with a changed wording; it does not say whether a Nyingma lay practice does so.
+
+The identity of Lam ming ba Ngag dbang phun tshogs remains as the second pass narrowed it (q1588): the text's colophon (p. 306) says he set it down as notes (ཟིན་བྲིས་སུ་བཏབ་པའོ), and the contents credit the name at printed p. 287. No biography was found in the two BDRC hits for the name, both collection prints (MW1KG13001, MW3CN4918).
+
+### The day list of Si tu's text and its sources (q1590)
+
+Si tu's Rest for the Fortunate (etext pp. 224–285) gives its days of practice in a list at pp. 236–237. The days named there, with the deity or Buddha-name recited on each, are the first (the name of the Buddha King of Concentration, ཏིང་ངེ་འཛིན་རྒྱལ་པོ, ting nge 'dzin rgyal po, recited with refuge and mantra), the eighth (Prince Be con), the fourteenth (the lord of Yama's retinue, Dbang po 'char byed), the fifteenth (Tshangs pa Kun rig), the eighteenth, the twenty-third, the twenty-fourth, the twenty-eighth, the twenty-ninth and the thirtieth. So the list has nine days after the first, not only the eighth, the fourteenth and the fifteenth of the inspection days. The text names its source of the list only in general terms: «ཚེས་གཉན་སོ་སོའི་ངེས་པ་སོགས་མདོ་སྡེ་ལས་འབྱུང» ("the fixed days of each tithe and so on come from the sūtra collections", p. 239), and the order of practice from the Nirmāṇa king's instruction (p. 239, already quoted in the RD433 second pass). The one sūtra named on the way is the «གནས་འཇོག་གི་མདོ» of p. 227 (the Vasiṣṭha sūtra, identified in RD420) for the benefits of the one-day vow, and the «གདགས་པའི་མདོ» of p. 228 for its sentence on rebirth as Indra (q1501, still not identified).
+
+So for q1502 the list of inspection days is not tied to a single named sūtra in Si tu's text; the fourteenth's place among the nine days is set by the list itself and by the Nirmāṇa king's instruction, which the text does not reproduce.
+
+### The hour and the day table (q1593)
+
+Two further BDRC exact-phrase searches, 2026-12-10, found nothing: «བྲུབ་ཁུང་གི་ཚེ» (the brub khung's time), 0 hits; «བདུད་བཞིའི་འགྲོ་ལྡོག» (the four maras' moving), 0 hits. A third, «བྲུབ་ཁུང» alone, gave 732 hits, too many to read through for a commentary's gloss. So the phrase that would link the hour of p. 359 to a gloss has not been found in BDRC's full-text search; the word's sense in the hour is not settled by these searches.
+
+### Open
+
+Question: Does the Zhe chen text's list of good times (vol. 1, p. 63) mean the tenths of the waxing and the waning as the days of the vajra restoring rite, or only as one example among the days of the restoring vow? (q1587, q1499.)
+
+Question: Who is Lam ming ba Ngag dbang phun tshogs, and is he the lam rim pa ngag dbang phun tshogs of the 1984 commentary and the autobiography (BDRC P5957)? (q1588, q1500.)
+
+Question: Which sūtra, if any, is the list of the nine days of Si tu's text (pp. 236–237) drawn from, beyond the general «མདོ་སྡེ» of p. 239? (q1590, q1502.)
+
+### Searched and not found
+
+- «ཡར་མར» in the whole etext of the Gser thang fasting collection (VEIE0OPI258FAEAA_I3CN4920): 0 hits.
+- «སྔགས་རིམ་ཆེན་མོའི་མཆན» (a commentary on the Sngags rim chen mo, the title's genitive form), BDRC exact phrase: 0 hits (q1591, q1503).
+- «བྲུབ་ཁུང་གི་ཚེ» and «བདུད་བཞིའི་འགྲོ་ལྡོག» (q1593): 0 hits each.
+- «ཡར་མར་གྱི་ཚེས་བཅུ» and «བགེགས་མཐར་བྱེད» on BDRC: the search returned «Server error, please retry later» on several tries; no result, not counted as an absence.
