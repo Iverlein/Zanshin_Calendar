@@ -3548,6 +3548,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1629.md](questions/q1629.md) | question q1629 | Is the element of Punarvasu «ཟས་འཁུར་རླུང་ཁམས» རླུང or ཆུང? | open; cites wb.2:p316b |
 | [questions/q1630.md](questions/q1630.md) | question q1630 | Is the clan of Pūrvaphalgunī spelled «རྩི» or «ཙི»? | open; cites wb.2:p319 |
 | [questions/q1631.md](questions/q1631.md) | question q1631 | At 5× on the reprint (img. 320), do the half-lines of p. 314 read as the stored text has them? | open; cites wb.2:p314 |
+| [questions/q1632.md](questions/q1632.md) | question q1632 | Which label stands before each group of the eleventh head's braces (0 6, 2 4, 1 3, 5)? | open; cites wb.1:p154 |
+| [questions/q1633.md](questions/q1633.md) | question q1633 | Does the Zhol print carry the second head's weekday five? | open; cites wb.1:p155 |
 
 <!-- end pool index -->
 
