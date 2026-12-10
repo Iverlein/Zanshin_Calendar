@@ -184,6 +184,21 @@ The lines after these (from the fifth line of the view, not settled): both reade
   eye, at 3× the strokes of the cursive are visible and the syllables are not; at 6×,
   on the disputed word, the strokes blur and neither reading is settled. Question 1571
   and Question 1572 stay open, and the row stays open.
+- **Fifth pass, 2026-12-10 (RD366, view 12 at 4×, eight crops).** The IDP
+  manifest and the view-12 image (1484 × 1024 px) were taken again through the
+  UK exit. The lower text, cut into eight crops and enlarged 4×, was read by
+  Yigdzin-1 and by MITRA (both through the GPU slot). The remedy clauses agree
+  with the earlier passes: the sticks are taken up and burnt, the head is turned
+  round three times, the clods are dissolved in water, and the dreamer is pleased
+  with the water. The clauses that follow name a bla-eater (བླ་ཟ, bla za) that is
+  not to come again, and a time clause in which the two readers give the words for
+  midnight (ནམ་ཕྱེད, nam phyed) and spring (དཔྱིད, dpyid) together, MITRA
+  writing dbyed for dpyid; winter (དགུན, dgun) is read in the clause after. The
+  third crop of the Yigdzin-1 run runs into a repeated syllable string and is not
+  used. By eye at 4×, the strokes show and the syllables of the time clauses do not
+  settle. So the time of the dream stays unsettled, as Question 1670 says; the
+  agreement of the two readers on midnight and spring rests on machine output and
+  is not a reading.
 
 ### Other Dunhuang Tibetan manuscripts
 
