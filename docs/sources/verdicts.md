@@ -8822,3 +8822,39 @@ Question: why does KP's last four boxes run fierce, control, pacify, life and we
 - Yigdzin-1 over the 2× region of img. 445's pig block (2026-12-10): no «འབྲུག་ལྷ» or «མགོ་ཤར» line.
 - Yigdzin-1 over tight cell crops (2×, 3×, 4×, 6×) of the mouse, horse and bottom rows (2026-12-10): «empty page» for every tight crop; the model needs the region, not the cell.
 - The eye at 2.5× and 7× on the KP square of img. 078 (2026-12-10): numeral-like clusters, no digit read, no key matched.
+
+## The mouse box's second line by the padded single lines, and the bull and Taikhang lines not cut (RD436, fourth reading)
+
+Read 2026-12-10 (RD436, fourth reading), by one reader, the card through `schedule.py slot`: Yigdzin-1 and MITRA, one run each, each after a wait for a free slot; no agy turn (agy was measured weak on woodblock tables, 2026-10-03); no archive.org loan. Pages: the Bhutan collection (I1KG11905) img. 446 (printed p. 436), the mouse wheel's old-couple box in the middle-left of the left wheel, cut at 4× with its frame (1800 × 640 px), and each of its two lines cut alone with a white margin, at 5× for Yigdzin-1 (2450 × 510 px) and at 3× for MITRA (1550 × 386 px). Scratch: `~/ai/tibetan-ocr/scratch/rd436/` (`in/`, `yig/`, `mitra/`).
+
+**The padded single lines.** Yigdzin-1 at 5× returned «empty page» for both lines, as the single cells did in the earlier runs; nothing is read from it. MITRA at 3× returned line 1 «ས་རྒྱལ་བཅུ་གཅིག །» ("the eleven earth-kings"), which stops before the old couple's word, so it is no witness for «རྒན་རྒོན» or «ནན་ནོ»; and line 2 «ཅུང་ཅུང་མགོ་ཤར། ཁ་ལྷོ།» ("[…] head east, face south"), the same doubled shape MITRA gave in the ninth run's crop of the box. The eye at 5× on line 2 sees two stacks at its start and a round lower stroke of the kind that ང takes in the box's other words; it does not tie the stacks to letters with confidence, so the eye's check failed on the first two syllables and they are not raised to a reading.
+
+**The second line's first syllables (q1520, q1598).** Counted by cut, not by model, the cuts that reach the line give: «ཅུང» as the first syllable in three (MITRA at 3× alone, this run; MITRA on the ninth run's crop L10; Yigdzin-1 on the 4× padded box of the second reading, «ཅུང་ཟད»); «རྩང་རྩང» in the two whole-wheel cuts (Yigdzin-1 and MITRA, RD181 and the second reading of RD432); «ཙྩ་ཙྩ» in one (MITRA on the 4× padded box); and nothing in the Yigdzin-1 single line. The leans are therefore «ཅུང» at the line's start and «ཅུང་ཅུང» (the doubled shape) in the line-alone cut, against «ཅུང་རྩང་རྩང» in the whole-wheel cuts. The line-alone MITRA cut carries no «རྩང» at all, so the question as posed in q1598 (a «ཅུང» before «རྩང་རྩང») is not confirmed: the second line's remainder is not settled. This is a lean counted over cuts, never a confirmation; the eye's check failed.
+
+**The first line's last group (q1581).** The line-alone cut stops at «གཅིག །»: the old-couple word after it is not in MITRA's line-alone output, and Yigdzin-1's single line is empty. q1581 is unchanged.
+
+**The bull wheel's box (q1518, q1599).** Not cut in this run: the bottom box of the right wheel was not re-cut, so the head word after «མགོ།» stands as the second reading and the third reading left it (the whole-wheel cuts give «ཟླ་རླུངས», the 4× padded cut of the second reading «ཟླ་དངོས», and «བྱང» on one cut only, Yigdzin-1 on the third reading's 4× cut of the bottom-middle box, where MITRA gave «རྐྱང» on the next line). Not answered here; the bull wheel is not read beyond what the earlier cuts give.
+
+**The blue mouse road's box (q1519, q1600).** Not cut in this run: the bottom row of the mouse wheel was not re-cut, so whether «ཁ་ནུབ། ལྷ་ཆེན།» belongs to the blue road's box or the box above stands as the second and ninth runs left it.
+
+**The Taikhang wheel line (q1515, q1601).** No model was run on I5878 img. 201 in this reading. The eye at native size on a 1500 px window of line 5 (at 0.36 of its width) read no syllable of the «ས་བདག» phrase with confidence; the strokes are too dense at that size. Line 5's pair («ཟོན» seal, «གིན» wheel, in two models) and line 6's lack of a wheel line stand as the third reading left them. Which line is two lines below the seal («ཁོན» or «ཟོན») is not settled; the line count of the earlier runs was not re-checked.
+
+*Open*
+
+Still open as [q1598](questions/q1598.md), narrowed: on img. 446, the mouse box's second line is «ཅུང་ཅུང་མགོ་ཤར» on the line-alone MITRA cut and «ཅུང་རྩང་རྩང་མགོ་ཤར» on the whole-wheel cuts; neither the eye nor Yigdzin-1 on single lines settles which.
+
+Still open as [q1520](questions/q1520.md), narrowed by the count of cuts above (ཅུང in three, རྩང in two whole-wheel cuts); the eye's check of the stacks is the missing step.
+
+Still open as [q1581](questions/q1581.md): the first line's last group of the mouse old-couple box, «རྒན་རྒོན» or «ནན་ནོ», after «ས་རྒྱལ་བཅུ་གཅིག།».
+
+Still open as [q1518](questions/q1518.md) and [q1599](questions/q1599.md): the bull box's head word after «མགོ།», not re-cut in this reading.
+
+Still open as [q1519](questions/q1519.md) and [q1600](questions/q1600.md): the box of «ཁ་ནུབ། ལྷ་ཆེན།», not re-cut in this reading.
+
+Still open as [q1515](questions/q1515.md) and [q1601](questions/q1601.md): the wheel syllable on I5878 img. 201 under the seal, and which line is two lines below it; no model cut this run.
+
+*Searched and not found*
+
+- 2026-12-10, fourth reading, Yigdzin-1 over each line of the mouse old-couple box alone at 5× with a white margin: «empty page» on both lines.
+- 2026-12-10, fourth reading, the eye at 5× on the mouse box's second line for the first two syllables: no syllable read with confidence.
+- 2026-12-10, fourth reading, the eye at native size on a 1500 px window of I5878 img. 201 line 5 for the «ས་བདག» phrase's wheel syllable: not read.
