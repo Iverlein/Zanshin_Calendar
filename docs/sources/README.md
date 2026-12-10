@@ -1869,7 +1869,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 198 passages: 168 scan, 30 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 199 passages: 169 scan, 30 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3550,6 +3550,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1631.md](questions/q1631.md) | question q1631 | At 5× on the reprint (img. 320), do the half-lines of p. 314 read as the stored text has them? | open; cites wb.2:p314 |
 | [questions/q1632.md](questions/q1632.md) | question q1632 | Which label stands before each group of the eleventh head's braces (0 6, 2 4, 1 3, 5)? | open; cites wb.1:p154 |
 | [questions/q1633.md](questions/q1633.md) | question q1633 | Does the Zhol print carry the second head's weekday five? | open; cites wb.1:p155 |
+| [questions/q1634.md](questions/q1634.md) | question q1634 | Is the dragon chart's top-middle cell a list of names, and is «ཧལ་ཁྱི» its heading? | open; cites wb.1:p136t |
+| [questions/q1635.md](questions/q1635.md) | question q1635 | Is the snake chart's top-left cell's second group «ཙང» or «བྱ»? | open; cites wb.1:p158v |
+| [questions/q1636.md](questions/q1636.md) | question q1636 | Is «དམག་དཔོན» the printed second line of the snake chart's top-left cell? | open; cites wb.1:p136t |
 
 <!-- end pool index -->
 
