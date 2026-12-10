@@ -1896,7 +1896,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 80 passages: 43 scan, 37 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 81 passages: 44 scan, 37 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 34 passages: 30 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3569,6 +3569,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | open; cites — |
 | [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | open; cites — |
 | [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | open; cites — |
+| [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | open; cites — |
+| [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | open; cites — |
+| [questions/q1653.md](questions/q1653.md) | question q1653 | What is the klu line of the 3rd month's box 18, if one is written? | open; cites — |
+| [questions/q1654.md](questions/q1654.md) | question q1654 | Is the 4th month's box 25 framed word kin, and is the sprel of the cycle misprinted? | open; cites — |
+| [questions/q1655.md](questions/q1655.md) | question q1655 | Which box holds the 5th month's longest entry, if box 10 has no zhebs word? | open; cites — |
 
 <!-- end pool index -->
 
