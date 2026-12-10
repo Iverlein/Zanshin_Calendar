@@ -640,21 +640,21 @@ No new reading in this pass. The third pass's readings stand: the 84000 apparatu
 
 ### Open
 
-Question: Which Si tu wrote the Rest for the Fortunate, Si tu Paṇ chen as the Gser thang credits, or Si tu Pad ma nyin byed dbang po, whose collected works carry it as their first text? The colophon of both copies says only «སི་ཏུ» (Si tu), so the question is for the catalogue or an earlier edition that names the author (q1606).
+Question 1606 ([q1606](../../questions/q1606.md)): Which Si tu wrote the Rest for the Fortunate, Si tu Paṇ chen as the Gser thang credits, or Si tu Pad ma nyin byed dbang po, whose collected works carry it as their first text? The colophon of both copies says only «སི་ཏུ» (Si tu), so the question is for the catalogue or an earlier edition that names the author (q1606).
 
-Question: Is the Lam ming ba of the Gser thang and Gser ljongs collections the Lam rim pa Ngag dbang phun tshogs of the 1984 commentary and of the Lam rim pa collected works (BDRC MW19617), given the same title «theg chen gso sbyong gi sdom pa'i phan yon» and the commentary's «su 'bod pas» snippet, and what school does his text belong to? (q1588.)
+Question 1588 ([q1588](../../questions/q1588.md)): Is the Lam ming ba of the Gser thang and Gser ljongs collections the Lam rim pa Ngag dbang phun tshogs of the 1984 commentary and of the Lam rim pa collected works (BDRC MW19617), given the same title «theg chen gso sbyong gi sdom pa'i phan yon» and the commentary's «su 'bod pas» snippet, and what school does his text belong to? (q1588.)
 
-Question: Which Thub bstan byi dor is quoted at Gser thang p. 305 for the one-sitting vow, and is it a Nyingma or another school's work? (q1588.)
+Question 1588 ([q1588](../../questions/q1588.md)): Which Thub bstan byi dor is quoted at Gser thang p. 305 for the one-sitting vow, and is it a Nyingma or another school's work? (q1588.)
 
-Question: Does the sentence that the one-branch fast brings rebirth as Indra occur in any Kangyur copy of the 'Jig rten gdags pa'i mdo outside BDRC's index, or is it Si tu's own gloss on a sūtra collection (Gser thang p. 239 says only «མདོ་སྡེ»)? (q1589.)
+Question 1589 ([q1589](../../questions/q1589.md)): Does the sentence that the one-branch fast brings rebirth as Indra occur in any Kangyur copy of the 'Jig rten gdags pa'i mdo outside BDRC's index, or is it Si tu's own gloss on a sūtra collection (Gser thang p. 239 says only «མདོ་སྡེ»)? (q1589.)
 
-Question: Is the Nirmāṇa king's instruction from which Si tu takes the order of practice the one the Drikung volume calls «ཆེ་ཚོ» and «ཆུང་ཚོ» (VE22082_007 pp. 13–14), or another text, and does any readable text give the day list? (q1590.)
+Question 1590 ([q1590](../../questions/q1590.md)): Is the Nirmāṇa king's instruction from which Si tu takes the order of practice the one the Drikung volume calls «ཆེ་ཚོ» and «ཆུང་ཚོ» (VE22082_007 pp. 13–14), or another text, and does any readable text give the day list? (q1590.)
 
-Question: Does Tsong kha pa's line on Mar me mdzad bzang po depend on the Heruka rite's dream passage (VE23703_1325 p. 589), since that rite is a Heruka mandala rite and not a Guhyasamāja rite? (q1591.)
+Question 1591 ([q1591](../../questions/q1591.md)): Does Tsong kha pa's line on Mar me mdzad bzang po depend on the Heruka rite's dream passage (VE23703_1325 p. 589), since that rite is a Heruka mandala rite and not a Guhyasamāja rite? (q1591.)
 
-Question: Does any commentary on the vajra restoring rite (Gter chos vol. 28, p. 232) gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, the monastic full and new moon, or the upward and downward course that the dying sequence calls «ཡར་མར» in the Dil mgo summary (q1587)?
+Question 1587 ([q1587](../../questions/q1587.md)): Does any commentary on the vajra restoring rite (Gter chos vol. 28, p. 232) gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, the monastic full and new moon, or the upward and downward course that the dying sequence calls «ཡར་མར» in the Dil mgo summary (q1587)?
 
-Question: Does the White Beryl's vol. 2 p. 359 word read «བྲུབ་ཁུང» or «བྲུས་ཁུང» (q1593, q1596); and the 84000 and Vaidya readings of Toh 543 at the Ender verse stand as the third pass has them (q1592, q1607).
+Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's vol. 2 p. 359 word read «བྲུབ་ཁུང» or «བྲུས་ཁུང» (q1593, q1596); and the 84000 and Vaidya readings of Toh 543 at the Ender verse stand as the third pass has them (q1592, q1607).
 
 ### Searched and not found (this pass)
 
