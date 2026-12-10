@@ -779,11 +779,11 @@ A search for the Sanskrit «atyarthaṃ sevitā» with the Mañjuśrīmūlakalpa
 
 ### Open
 
-Question: Does the sūtra of the designation of the world that the Rest cites mean the Tengyur treatise 'jig rten gzhag pa (the Lokaprajñapti of VE23703_1455, which lacks the sentence), or a Kangyur sūtra of that name? If the latter, which Kangyur witness carries the sentence that a fasting vow kept once brings rebirth as Indra? (q1589)
+Question 1589 ([q1589](../../questions/q1589.md)): Does the sūtra of the designation of the world that the Rest cites mean the Tengyur treatise 'jig rten gzhag pa (the Lokaprajñapti of VE23703_1455, which lacks the sentence), or a Kangyur sūtra of that name? If the latter, which Kangyur witness carries the sentence that a fasting vow kept once brings rebirth as Indra? (q1589)
 
-Question: Does the Rest's source for the sentence lie in a text other than the Lokaprajñapti, since the Lokaprajñapti lacks it; and if so, is that text a sūtra that the Rest's «མདོ» names correctly? (q1589)
+Question 1589 ([q1589](../../questions/q1589.md)): Does the Rest's source for the sentence lie in a text other than the Lokaprajñapti, since the Lokaprajñapti lacks it; and if so, is that text a sūtra that the Rest's «མདོ» names correctly? (q1589)
 
-Question: Which Sanskrit text, if any, carries the verse «atyarthaṃ sevitā hy ete svapnā …», and in which edition is it printed? The Mañjuśrīmūlakalpa's Vaidya text was not reached in this pass. (q1592)
+Question 1592 ([q1592](../../questions/q1592.md)): Which Sanskrit text, if any, carries the verse «atyarthaṃ sevitā hy ete svapnā …», and in which edition is it printed? The Mañjuśrīmūlakalpa's Vaidya text was not reached in this pass. (q1592)
 
 ### Searched and not found (this pass)
 
