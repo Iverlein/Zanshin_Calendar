@@ -457,3 +457,38 @@ Still open as [q1593](../../questions/q1593.md), sharpened: Is the word on p. 35
 - Ma ni bka' 'bum print (VEIE0OPI4C8E34EC_I4CZ46034), whole: «ཚེས་བཅུ་བཞིར་གཤིན» 0, «གསོ་སྦྱོང» 0; the Ma ni's own eight-branch vow at pp. 267, 402, 426–427 only.
 - 84000 translation of Toh 543, the appendix and chapter 15 pages in the headed browser: no Sanskrit of verse 15.59 and no apparatus line in the page as served.
 - Kangyur title of the «'Jig rten gdags pa'i mdo» (the Lokaprajñapti sūtra): no Kangyur volume found under it.
+
+## RD433, third pass (2026-12-10): q1592 and q1607 from the 84000 apparatus; q1593 on the scan
+
+*Read: 84000's TEI file for Toh 543 (the appendix's Sanskrit apparatus, abbreviations and bibliography; facts only, no text copied, licence non-commercial); the WB vol. 2 scan I3CN5029 img. 365 (p. 359, line 16) enlarged 4× and looked at by eye, once. No model was run. Not reached in this pass: q1587, q1588, q1589, q1590, q1591, q1606 (see *Open*).*
+
+### The 84000 apparatus for the verse (q1592, q1607)
+
+The verse is Sanskrit verse 15.59 of the 84000 numbering, the dream verse «atyarthaṃ sevitā hy ete svapnā …» (the same verse as mmk.2:p150b, 15.52 in Śāstrī's). Its apparatus gives one reading for the word at issue: the editors' emendation «śūnyārtha» on the authority of the Tibetan, against «śuddhyārtha» as the Śāstrī edition has it (siglum S). No manuscript siglum is cited at this verse, so the appendix does not report what the manuscripts read here. The bibliography lists Vaidya's 1964 edition (Buddhist Sanskrit Texts 18), so the Vaidya edition the question assumes exists; its reading at this verse is not cited by 84000 either (the siglum V is in the abbreviations and not used at 15.59).
+
+The manuscript list (the appendix's abbreviations): A (National Archives, Kathmandu, accession 5/814), B (Kathmandu, 3/303), R (Kathmandu, 3/645), T (Oriental Research Institute, Thiruvananthapuram, C-2388). The bibliography adds a fifth Sanskrit manuscript, Tokyo University Library no. 275 (Matsunami's catalogue), which has no siglum in the abbreviations. The Delhey transcript of A is cited as M. The introduction says Śāstrī's text is a transcript of the Trivandrum manuscript. Taking Trivandrum to be Thiruvananthapuram, that manuscript is T (C-2388), so the 84000 editors' manuscripts include it; the identity is an inference from the place name and is not stated outright.
+
+So: q1607 is answered in the affirmative with that inference; the "five manuscripts" of the search summary matches the bibliography's five entries, not the four sigla of the apparatus. q1592 is narrowed: the manuscripts' word at this verse is not reported by the one edition that would show it, and Vaidya's reading is not read (no digital copy of Vaidya 1964 was found by the earlier passes, q1189).
+
+### The print's letter (q1592, a doubt)
+
+The page image read earlier (mmk.2:p150, leaf n155) gives «śuddhārtha-»; GRETIL's keying and the 84000 apparatus's S give «śuddhyārtha-». The two disagree on the letter y. The page was not re-read in this pass (the archive.org leaf is not fetched here), so the print's letter stays a doubt: Question: Does the print of Śāstrī's edition at vol. 2 p. 150, line 7, carry the y of «śuddhyārtha-», as GRETIL and 84000 say, or is the y lost on the scan, as the 2026-11-29 read has it?
+
+### The hour on p. 359 (q1593)
+
+The word after «གཞན་ཡང་དུས་ཚོད» ("moreover the hour is") on p. 359 (WB vol. 2, img. 365, line 16) was enlarged 4× and looked at by eye. The stack before the ཁུང does not separate at this size: the letter under the vowel mark could be the ba of «བྲུབ» or the s of «བྲུས», and the crop does not settle it. The reading stays open as q1596 (not this pass's question), so the day table's sense cannot yet be compared with the hour's.
+
+What the etexts read in this pass do show is that the day table's usage is not the hour's: in the marriage verses cited at marriage.md, the phrase «རྩ་གཅིག་བྲུབ་ཁུང་ཆེན་མོ» names one entry (the bride's "one root", the great brub khung), and the year-of-life verses use «བྲུབ་ཁུང་ངན» for a bad point of the lower ja zor. These are the same word in other tables, not evidence for the hour. Whether they share the hour's sense is not settled.
+
+### Open
+
+Question: Does the print of Śāstrī's edition at vol. 2 p. 150, line 7, carry the y of «śuddhyārtha-» as GRETIL and 84000 read, or does the scan lose it (the 2026-11-29 read)?
+
+Question: Is the word on p. 359 line 16 of the White Beryl's vol. 2 «བྲུབ་ཁུང» (brub khung, the pit), «བྲུས་ཁུང», or another word? Still open as q1596 and q1593.
+
+Still open, not reached in this pass: q1587, q1588, q1589, q1590, q1591, q1606 (the sections above hold their state).
+
+### Searched and not found
+
+- 84000 apparatus for Toh 543 at verse 15.59: no manuscript siglum cited (only S and the emendation).
+- Vaidya 1964's reading of the verse: not read; no digital copy in the machine's files (earlier passes, q1189).
