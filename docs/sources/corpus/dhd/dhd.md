@@ -163,11 +163,11 @@ Question 1573 ([q1573](../../questions/q1573.md)): The two readers of view 3 agr
 
 Question 1574 ([q1574](../../questions/q1574.md)): The good-dream lines of dhd:f3 have words for sunrise and for washing the face: does the text name the time of the dream by them, or the time of the rite that follows?
 
-Question: Nishida (2021) and Chen Jian's abstract both give PT 55 a count of nineteen lines, but Nishida's line 19 is in the divination's section 3-ii, not in the dream part. Does Chen's nineteen count the dream text alone, or the manuscript's lines of the dream part as Chen divides it?
+Question 1657 ([q1657](../../questions/q1657.md)): Nishida (2021) and Chen Jian's abstract both give PT 55 a count of nineteen lines, but Nishida's line 19 is in the divination's section 3-ii, not in the dream part. Does Chen's nineteen count the dream text alone, or the manuscript's lines of the dream part as Chen divides it?
 
-Question: Nishida (2021) says the transliterations of PT 55 are on Old Tibetan Documents Online. On 2026-12-10 the archive lists no PT 55 entry (the detail page answers "no such page"), though it lists the two other Nidāna divinations (ITJ_0474, S_03991). Is PT 55 on the site under another name, or was it withdrawn?
+Question 1658 ([q1658](../../questions/q1658.md)): Nishida (2021) says the transliterations of PT 55 are on Old Tibetan Documents Online. On 2026-12-10 the archive lists no PT 55 entry (the detail page answers "no such page"), though it lists the two other Nidāna divinations (ITJ_0474, S_03991). Is PT 55 on the site under another name, or was it withdrawn?
 
-Question: The 4× run of 2026-12-10 gives, at the foot of view 3, a run of syllables that does not read as Tibetan of the lines above it. Is it a mantra, a misreading of the scan's blot, or a line of the manuscript that the 1024 px image cannot resolve? Only a reader of the scan at full size can say.
+Question 1659 ([q1659](../../questions/q1659.md)): The 4× run of 2026-12-10 gives, at the foot of view 3, a run of syllables that does not read as Tibetan of the lines above it. Is it a mantra, a misreading of the scan's blot, or a line of the manuscript that the 1024 px image cannot resolve? Only a reader of the scan at full size can say.
 
 ### Searched and not found
 

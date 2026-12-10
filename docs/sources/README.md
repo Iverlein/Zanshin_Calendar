@@ -1897,7 +1897,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 82 passages: 45 scan, 37 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 34 passages: 30 scan, 3 machine, 1 etext |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 35 passages: 31 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3575,6 +3575,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1654.md](questions/q1654.md) | question q1654 | Is the 4th month's box 25 framed word kin, and is the sprel of the cycle misprinted? | open; cites — |
 | [questions/q1655.md](questions/q1655.md) | question q1655 | Which box holds the 5th month's longest entry, if box 10 has no zhebs word? | open; cites — |
 | [questions/q1656.md](questions/q1656.md) | question q1656 | Which syllable of the stored verse of p. 314 begins line 3 on the reprint? | open; cites — |
+| [questions/q1657.md](questions/q1657.md) | question q1657 | Does Chen Jian's nineteen-line count of PT 55 cover the dream text alone? | open; cites — |
+| [questions/q1658.md](questions/q1658.md) | question q1658 | Is PT 55 on Old Tibetan Documents Online under another name, or was it withdrawn? | open; cites — |
+| [questions/q1659.md](questions/q1659.md) | question q1659 | What is the run of syllables at the foot of view 3 of PT 55? | open; cites — |
 
 <!-- end pool index -->
 
