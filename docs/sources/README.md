@@ -1627,6 +1627,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb2-p387-soil-colours-against-the-weekday-castes.md](claims/wb2-p387-soil-colours-against-the-weekday-castes.md) | claim, note | p. 387's soil colours set against the weekdays' castes and colours | cites wb.2:p387, wb.2:p308-312; feeds q1420 |
 | [claims/wb2-p404-ninth-result-signs-against-the-washing-list.md](claims/wb2-p404-ninth-result-signs-against-the-washing-list.md) | claim, note | The 9th hair result is not a sign that follows its date | cites wb.2:p404; feeds q119 |
 | [claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md](claims/wb2-p475-worked-table-marks-not-fixed-by-the-element-cycle.md) | claim, note | p. 475's worked table: the cycle of elements does not fix which mark is white | cites wb.2:p475b; feeds q581 |
+| [claims/wb2-p475c-king-pebble-white-or-black-by-explanation.md](claims/wb2-p475c-king-pebble-white-or-black-by-explanation.md) | claim, rule | The sky-year king's pebble after the worked table: white or black by the explanation, and no mark named | cites wb.2:p475c; feeds — |
 | [claims/wb2-p504-512-no-ground-for-the-twelfth-counts.md](claims/wb2-p504-512-no-ground-for-the-twelfth-counts.md) | claim, note | Mipham's notes give the ninth to eleventh counts from the root text and no ground for the twelfth's day, hour and Rahu | cites wb.2:p504-512, wb.2:p513r; feeds q568 |
 | [claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md](claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md) | claim, table | Mipham's p. 513 counts for the twelfth examination: identifications and the pebbles set aside | cites wb.2:p513r; feeds q568 |
 | [claims/wb30-dream-fourth-riding-animal-horse.md](claims/wb30-dream-fourth-riding-animal-horse.md) | claim, list | Ch. 30's good dreams name four riding animals: lion, elephant, buffalo, horse | cites wb.2:p144r, wb.2:p144; feeds — |
@@ -1898,7 +1899,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 83 passages: 46 scan, 37 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 36 passages: 32 scan, 3 machine, 1 etext |
-| [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
+| [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 31 passages: 27 scan, 1 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
 | [corpus/wb/notes-3.md](corpus/wb/notes-3.md) | corpus | Mipham's notes on WB, section 3: illness | 7 passages: 3 scan, 3 machine, 1 etext |
