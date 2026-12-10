@@ -1894,7 +1894,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 79 passages: 43 scan, 36 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 80 passages: 43 scan, 37 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 34 passages: 30 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 30 passages: 27 scan, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3541,6 +3541,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1622.md](questions/q1622.md) | question q1622 | RD202 10th head's dar brace, img. 181: the third figure, 2 or 3 | open; cites — |
 | [questions/q1623.md](questions/q1623.md) | question q1623 | RD202 10th head's first line, img. 181: the mansion word after the dgun ra rag pa phrase | open; cites — |
 | [questions/q1624.md](questions/q1624.md) | question q1624 | Do the leaping row's 22 small pebbles and the putting-down row's 11 places count as pebbles set aside? | open; cites wb.2:p513r |
+| [questions/q1625.md](questions/q1625.md) | question q1625 | On the Zhol print, is the last letter of «ཕུང་རྒྱབ་ཅན» a བ or ང? | open; cites wb.2:p314 |
+| [questions/q1626.md](questions/q1626.md) | question q1626 | Is there a vowel over the ཅ of «རིན་ཅེན་བཟོ» (Kṛttikā's good list)? | open; cites wb.2:p314b |
+| [questions/q1627.md](questions/q1627.md) | question q1627 | Is the stack in «ཚེ་གཡང་སྐྱོབ» (Rohiṇī's good list) the «སྐྱོབ» that Yigdzin-1 reads? | open; cites wb.2:p315 |
+| [questions/q1628.md](questions/q1628.md) | question q1628 | Is the first syllable of «ཕྱ་ཐེར» ཕྱ with a high vowel or ཕྱུ with a low one? | open; cites wb.2:p315 |
+| [questions/q1629.md](questions/q1629.md) | question q1629 | Is the element of Punarvasu «ཟས་འཁུར་རླུང་ཁམས» རླུང or ཆུང? | open; cites wb.2:p316b |
+| [questions/q1630.md](questions/q1630.md) | question q1630 | Is the clan of Pūrvaphalgunī spelled «རྩི» or «ཙི»? | open; cites wb.2:p319 |
+| [questions/q1631.md](questions/q1631.md) | question q1631 | At 5× on the reprint (img. 320), do the half-lines of p. 314 read as the stored text has them? | open; cites wb.2:p314 |
 
 <!-- end pool index -->
 
