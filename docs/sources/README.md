@@ -3553,6 +3553,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1634.md](questions/q1634.md) | question q1634 | Is the dragon chart's top-middle cell a list of names, and is «ཧལ་ཁྱི» its heading? | open; cites wb.1:p136t |
 | [questions/q1635.md](questions/q1635.md) | question q1635 | Is the snake chart's top-left cell's second group «ཙང» or «བྱ»? | open; cites wb.1:p158v |
 | [questions/q1636.md](questions/q1636.md) | question q1636 | Is «དམག་དཔོན» the printed second line of the snake chart's top-left cell? | open; cites wb.1:p136t |
+| [questions/q1637.md](questions/q1637.md) | question q1637 | Do the 11th month's box 2 and box 3 top lines read as the day-letter rule gives? | open; cites wb.1:p154 |
 
 <!-- end pool index -->
 
