@@ -3565,6 +3565,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | open; cites — |
 | [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
 | [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
+| [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | open; cites — |
 
 <!-- end pool index -->
 
