@@ -736,21 +736,21 @@ In the Sngags rim chen mo, at p. 370, the dream remedies are set out (the chapte
 
 ### Open
 
-Question: Does the sentence that the fasting vow kept once brings rebirth as Indra, which the Rest attributes to the sūtra of the designation of the world, occur in any Kangyur or Tengyur text of that sūtra? The sentence is witnessed only by copies of the Rest in BDRC's index, and the sūtra's own text was not read. (q1589)
+Question 1589 ([q1589](../../questions/q1589.md)): Does the sentence that the fasting vow kept once brings rebirth as Indra, which the Rest attributes to the sūtra of the designation of the world, occur in any Kangyur or Tengyur text of that sūtra? The sentence is witnessed only by copies of the Rest in BDRC's index, and the sūtra's own text was not read. (q1589)
 
-Question: Was the Paṇ chen attribution in the contents of the Gser thang and of the Gser ljongs reprint taken from a colophon of an older print, or from a catalogue of the collections? No colophon read so far names Paṇ chen; all name only Si tu. (q1606)
+Question 1606 ([q1606](../../questions/q1606.md)): Was the Paṇ chen attribution in the contents of the Gser thang and of the Gser ljongs reprint taken from a colophon of an older print, or from a catalogue of the collections? No colophon read so far names Paṇ chen; all name only Si tu. (q1606)
 
-Question: Is Lam ming ba Ngag dbang phun tshogs, who wrote the verse down as a note in the benefits section (Gser ljongs etext p. 313), the same monk as the Lam rim pa Ngag dbang phun tshogs of the Lam rim pa collected works (BDRC MW19617), given the same section title? Which school does the Thub bstan byi dor quoted at p. 312 belong to, and who composed the commentary at pp. 314–336, whose colophon names only the scribe? (q1588)
+Question 1588 ([q1588](../../questions/q1588.md)): Is Lam ming ba Ngag dbang phun tshogs, who wrote the verse down as a note in the benefits section (Gser ljongs etext p. 313), the same monk as the Lam rim pa Ngag dbang phun tshogs of the Lam rim pa collected works (BDRC MW19617), given the same section title? Which school does the Thub bstan byi dor quoted at p. 312 belong to, and who composed the commentary at pp. 314–336, whose colophon names only the scribe? (q1588)
 
-Question: Which Nirmāṇa king's instruction is the one the Drikung volume calls «great and small» (VE22082_007, pp. 13–14), and does any readable text give the day list of the Rest with its source? The Rest names the sūtra collection for the days and the instruction only for the order of practice. (q1590)
+Question 1590 ([q1590](../../questions/q1590.md)): Which Nirmāṇa king's instruction is the one the Drikung volume calls «great and small» (VE22082_007, pp. 13–14), and does any readable text give the day list of the Rest with its source? The Rest names the sūtra collection for the days and the instruction only for the order of practice. (q1590)
 
-Question: Which text is Mar me mdzad bzang po's source for the Ender of Obstructors as a remedy of bad dreams (Sngags rim chen mo, VE1ALS05281E, p. 370), and does Tsong kha pa's line depend on the Heruka rite's dream passage (VE23703_1325, p. 589)? (q1591)
+Question 1591 ([q1591](../../questions/q1591.md)): Which text is Mar me mdzad bzang po's source for the Ender of Obstructors as a remedy of bad dreams (Sngags rim chen mo, VE1ALS05281E, p. 370), and does Tsong kha pa's line depend on the Heruka rite's dream passage (VE23703_1325, p. 589)? (q1591)
 
-Question: Does any commentary on the vajra restoring rite (Gter chos vol. 28, p. 232) gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, as the monastic days of the full and new moon, or as the upward and downward course? The Gser ljongs reprint has no yar mar at all, and the commentary was not read in this pass. (q1587)
+Question 1587 ([q1587](../../questions/q1587.md)): Does any commentary on the vajra restoring rite (Gter chos vol. 28, p. 232) gloss «ཡར་མར་དུས» as the tenths of the waxing and the waning, as the monastic days of the full and new moon, or as the upward and downward course? The Gser ljongs reprint has no yar mar at all, and the commentary was not read in this pass. (q1587)
 
-Question: Which word does Vaidya's 1964 text print at the verse «atyarthaṃ sevitā hy ete svapnā …» (Mañjuśrīmūlakalpa, chapter 15), and which word does the Tokyo manuscript carry there? The Vaidya text was not reached in this pass, and the 84000 apparatus names no manuscript at that verse. (q1592)
+Question 1592 ([q1592](../../questions/q1592.md)): Which word does Vaidya's 1964 text print at the verse «atyarthaṃ sevitā hy ete svapnā …» (Mañjuśrīmūlakalpa, chapter 15), and which word does the Tokyo manuscript carry there? The Vaidya text was not reached in this pass, and the 84000 apparatus names no manuscript at that verse. (q1592)
 
-Question: Does the White Beryl's vol. 2 p. 359 read «བྲུབ་ཁུང» or «བྲུས་ཁུང» in the hour list, and does the day-table entry use the same word in the same sense? Answering it needs the page image, which this pass did not read. (q1593)
+Question 1593 ([q1593](../../questions/q1593.md)): Does the White Beryl's vol. 2 p. 359 read «བྲུབ་ཁུང» or «བྲུས་ཁུང» in the hour list, and does the day-table entry use the same word in the same sense? Answering it needs the page image, which this pass did not read. (q1593)
 
 ### Searched and not found (this pass)
 
