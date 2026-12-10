@@ -3564,6 +3564,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | open; cites — |
 | [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | open; cites — |
 | [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
+| [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
 
 <!-- end pool index -->
 
