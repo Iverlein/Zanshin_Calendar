@@ -2474,9 +2474,9 @@ Both manuals give the multiplier as a hundred koṭi (བྱེ་བ་ཕྲ�
 
 *Open*
 
-Question: In the sūtra collection, which sentence has the Blessed One say that good done on the four festivals of the descent from the gods (and on the Buddha's awakening, the turning of the wheel and the great miracle) multiplies into a hundred koṭi, and does the hundred-million verse («ས་ཡ་ཕྲག་བརྒྱ») rest on the same sentence, or on the Sakya Vinaya commentary alone?
+Question 1643 ([q1643](../../questions/q1643.md)): In the sūtra collection, which sentence has the Blessed One say that good done on the four festivals of the descent from the gods (and on the Buddha's awakening, the turning of the wheel and the great miracle) multiplies into a hundred koṭi, and does the hundred-million verse («ས་ཡ་ཕྲག་བརྒྱ») rest on the same sentence, or on the Sakya Vinaya commentary alone?
 
-Question: For q935, the Sbas-yul print (I1LT3208 img. 150, a five-line cursive hand, 4000 × 802 px) must be read at the yogin's line («རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ» by machine, the line of the middling yogin, which the earlier pass placed on img. 148 and 150). At 1.4× half-page crops and at 3× on a window of the page, I could not tell which line that is, nor read its stacks; the question stays with the Palri img. 544 read by eye and with a line crop of Sbas-yul once a line is located. The Palri image (I01CT0067 img. 544, 4350 × 975 px) was fetched and not yet read this pass.
+Question 1644 ([q1644](../../questions/q1644.md)): For q935, the Sbas-yul print (I1LT3208 img. 150, a five-line cursive hand, 4000 × 802 px) must be read at the yogin's line («རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ» by machine, the line of the middling yogin, which the earlier pass placed on img. 148 and 150). At 1.4× half-page crops and at 3× on a window of the page, I could not tell which line that is, nor read its stacks; the question stays with the Palri img. 544 read by eye and with a line crop of Sbas-yul once a line is located. The Palri image (I01CT0067 img. 544, 4350 × 975 px) was fetched and not yet read this pass.
 
 *Searched and not found*
 
