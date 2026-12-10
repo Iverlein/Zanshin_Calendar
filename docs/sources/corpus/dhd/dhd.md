@@ -221,7 +221,7 @@ Question 1666 ([q1666](../../questions/q1666.md)): How long does the remedy hold
 
 Question 1657 ([q1657](../../questions/q1657.md)): Where does the dream text end on view 12? The rows after the remedies do not form a clause in either reading (the words for sleeping and waking, ཉལ and སད, and for the la, བླ, appear without a settled sense), and Chen's count of nineteen lines (Question 1657) depends on where the dream part stops.
 
-Question: On the third pass MITRA reads mad (མད) where the earlier readers read sad (སད), both after nyal nyal te (ཉལ་ཉལ་ཏེ). Is the word the one for waking, and does the clause name a time of the dream, or only the dreamer's sleep and waking?
+Question 1667 ([q1667](../../questions/q1667.md)): On the third pass MITRA reads mad (མད) where the earlier readers read sad (སད), both after nyal nyal te (ཉལ་ཉལ་ཏེ). Is the word the one for waking, and does the clause name a time of the dream, or only the dreamer's sleep and waking?
 
 ### Searched and not found
 
