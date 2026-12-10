@@ -2457,3 +2457,28 @@ Read by RD422 (2026-12-10, launch 14): BDRC exact-phrase searches (`bdrc_search.
 
 - q1259 (festival multiplier, the koṭi and the hundred million), narrowed. Question: which sūtra, under which title, is the statement that virtue on the four great festivals (dus chen bzhi, དུས་ཆེན་བཞི) becomes a hundred koṭi (bye ba phrag brgya, བྱེ་བ་ཕྲག་བརྒྱ) cited for, in the texts that cite it as «the sūtras» (VE1ALS00243M p. 30, VE1ALS00108M p. 9, VE1ALS00505E p. 183, VEIE0OPI88654E45_I1PD95783 p. 391), and does the Mahāparinirvāṇa (myang 'das) or the Vinaya's Sil bu (lung phran tshegs, ལུང་ཕྲན་ཚེགས) state it, as VEIE0OPI1C1BBFCB_I3CN4428 p. 482 says?
 - q1259, the same question for the hundred million (sa ya phrag brgya, ས་ཡ་ཕྲག་བརྒྱ): Question: is the Śākyaśrī verse that gives koṭi in Rin chen gter mdzod vol. 40 p. 14 (VE1KG14_040) the same verse as the one that gives the hundred million in the earlier sections, and which of his works holds it?
+
+## RD422 (2026-12-10): the four festivals' multiplier in two festival manuals, and the Lama Gongdü's yogin line by eye (q1259, q935)
+
+*Read: etext, 2026-12-10 (no scan, no model run) for q1259; scan by eye for q935, not settled.*
+
+> Lcang skya 02 Ngag dbang blo bzang chos ldan, *Dus chen gyi bshad pa ngo mtshar dga' skyed*, etext VE1ALS00108M (MW1ALS00108M, ACIP collection), etext p. 9:
+> ... དགེ་འདུན་ལ་བསྙེན་བཀུར་སོགས་དགེ་བ་གང་བྱས་བྱེ་བ་ཕྲག་བརྒྱར་འགྱུར་བར་མདོ་ལས་བཤད།
+
+> Khri byang 03 Blo bzang ye shes bstan 'dzin rgya mtsho, *Bod gzhung dril bsgrags ...* (the festival commentaries compiled), etext VE1ALS00243M (MW1ALS00243M, ACIP collection), etext p. 30:
+> ... ལྷ་ལས་བབ་པའི་དུས་ཆེན་བཞི་ལ་དགེ་བ་གང་བྱས་བྱེ་བ་ཕྲག་བརྒྱར་འགྱུར་པ་བཅོམ་ལྡན་འདས་ཉིད་ཀྱིས་མདོ་སྡེ་ལས་གསུངས་ཤིང་།
+
+Both manuals give the multiplier as a hundred koṭi (བྱེ་བ་ཕྲག་བརྒྱ) for good done on the four festivals of the descent from the gods and the others of the Buddha's life, and both attribute it to the sūtras without naming one: Lcang skya ("as set out in the sūtra", མདོ་ལས་བཤད), Khri byang ("said by the Blessed One himself in the sūtra collection", མདོ་སྡེ་ལས་གསུངས). Lcang skya then gives an example of the fruit of a gift that counts in the same run of numbers as the hundred-million verse of the earlier pass (the sum «ཁལ་བརྒྱད་འབུམ་སུམ་ཁྲི» and so on), which he says is "shown by such examples" (སོགས་ཀྱིས་མཚོན་ཏེ་ཤེས་པར་བྱ). Khri byang's next sentence (the verse «ཟླ་བ་སྐར་མར་བཅས་པ་ས་ལ་ལྷུངས་ཀྱང་སྲིད») is the Kṣudrakavastu's verse on the Buddha's truth and is cited as "lung phran tshegs" for that point, not for the multiplier. No sūtra title stands before the multiplier in either text.
+
+**Searches, BDRC full-text, exact phrases (2026-12-10):** «ལྷ་ལས་བབ་པའི་དུས་ཆེན་བཞི» 2 hits (the two texts above, at offsets 9800 in ALS00108M and 27799 in ALS00243M); «དུས་ཆེན་བཞི་ལ་དགེ་བ» 1 hit (ALS00243M); «བྱེ་བ་ཕྲག་བརྒྱ་འགྱུར» 15 hits, the snippets read (Taranatha's collected works, Tsele Natsok Rangdrol, Tsem Chokling's Lamrim biographies and others: merit and hells, none a festival); «དུས་ཆེན་རྣམ་བཞི» 39 hits, the first eight listed, not opened.
+
+*Open*
+
+Question: In the sūtra collection, which sentence has the Blessed One say that good done on the four festivals of the descent from the gods (and on the Buddha's awakening, the turning of the wheel and the great miracle) multiplies into a hundred koṭi, and does the hundred-million verse («ས་ཡ་ཕྲག་བརྒྱ») rest on the same sentence, or on the Sakya Vinaya commentary alone?
+
+Question: For q935, the Sbas-yul print (I1LT3208 img. 150, a five-line cursive hand, 4000 × 802 px) must be read at the yogin's line («རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ» by machine, the line of the middling yogin, which the earlier pass placed on img. 148 and 150). At 1.4× half-page crops and at 3× on a window of the page, I could not tell which line that is, nor read its stacks; the question stays with the Palri img. 544 read by eye and with a line crop of Sbas-yul once a line is located. The Palri image (I01CT0067 img. 544, 4350 × 975 px) was fetched and not yet read this pass.
+
+*Searched and not found*
+
+- «ས་ཡ་ཕྲག་བརྒྱ», «དུས་ཆེན་རྣམ་བཞི་ལ», «དུས་ཆེན་བཞི་ལ་བྱེ་བ», «ས་ཡ་ཕྲག་བརྒྱ་འགྱུར», «ས་ཡ་ཕྲག་བརྒྱའི་འགྱུར», «ཆོ་འཕྲུལ་ཆེན་པོ་ལྷ་ལས་བབ», «དུས་ཆེན་བཞི་ལ་བྱེ་བ་ཕྲག» — BDRC returned "Server error, please retry later" on the first and second runs; no count was obtained, so these are not results and must be re-run.
+- «བྱེ་བ་ཕྲག་བརྒྱ་འགྱུར» and «དུས་ཆེན་བཞི་ལ་དགེ་བ» gave the hits listed above and no sūtra title in any snippet read.
