@@ -1894,7 +1894,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 73 passages: 40 scan, 23 machine, 10 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 75 passages: 41 scan, 24 machine, 10 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
@@ -3585,6 +3585,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1662.md](questions/q1662.md) | question q1662 | Is a reader of the tradition needed for the verse order of the Nine block on p. 367? | open; cites — |
 | [questions/q1663.md](questions/q1663.md) | question q1663 | Does the stack before «བཅད» at the end of img. 160 line 3 carry a subjoined ར? | open; cites — |
 | [questions/q1664.md](questions/q1664.md) | question q1664 | Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 of Toh 543? | open; cites — |
+| [questions/q1665.md](questions/q1665.md) | question q1665 | Does the seventh name's first syllable on the Zhol print carry a vowel mark, ཕན or བན? | open; cites — |
 
 <!-- end pool index -->
 
