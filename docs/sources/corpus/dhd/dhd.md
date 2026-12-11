@@ -238,6 +238,8 @@ Question 1672 ([q1672](../../questions/q1672.md)): Where does the dream text end
 
 Question 1667 ([q1667](../../questions/q1667.md)): On the third pass MITRA reads mad (མད) where the earlier readers read sad (སད), both after nyal nyal te (ཉལ་ཉལ་ཏེ). Is the word the one for waking, and does the clause name a time of the dream, or only the dreamer's sleep and waking?
 
+Question: Does the lower band of view 12 (crops 3 and 4 of the enhanced run of 2026-12-11, after the remedy clauses) hold a clause that names where the remedy is taught, as "as taught in the monastery" would? The machine's Tibetan for those crops is fluent but matches no earlier pass; it may be the reader's own output, not the scan's text, and the eye at 3× has not checked it.
+
 ### Searched and not found
 
 - Third attempt 2026-11-24: otdo.aa.tufs.ac.jp (browser: connection aborted) and
@@ -331,3 +333,20 @@ Question 1667 ([q1667](../../questions/q1667.md)): On the third pass MITRA reads
   on PT 55 is summarised above, on a cloudfront address that was not fetched). Nothing was
   fetched from it and no reading was made. Question 1657 (the nineteen-line count) and
   Question 1571 stay open.
+
+- Thirteenth attempt 2026-12-11 (RD366, view 12 with contrast enhanced): the IIIF manifest
+  and the views 3 and 12 at full/max served through the UK exit (proton-proxy, instance
+  rd366, port 1085, HTTP 200); the view-12 image is 1484 × 1024 px, as before. The lower band
+  (y 200–545) was cut into six crops, each half of the view, autocontrast-stretched, unsharp-
+  masked and enlarged 3×, and read by Yigdzin-1 through the GPU slot. The output is not
+  usable: crops 2 and 5 degenerate into repeated syllables and unmapped glyphs, crops 1 and 6
+  give a few syllables or an empty page; crops 3 and 4 give fluent Tibetan that matches none
+  of the earlier passes' clauses (Question below). No MITRA run, as no clause is to be
+  quoted. The enhancement did not help the time words, the mugwort word or the three-day
+  clause: nothing was read as text from these crops.
+- Thirteenth attempt 2026-12-11, the source of van Schaik's article in RET 64: a web search
+  for the Digital Himalaya record of RET 64 (Revue d'Études Tibétaines, van Schaik, Or.8210 and
+  S.6878) found no such PDF; the two guessed paths
+  `journals/ret/pdf/RET_64.pdf` on the cloudfront host and on himalaya.socanth.cam.ac.uk gave no
+  connection through the UK exit, while the same exit serves the known EBHR PDFs. The footnote
+  on PT 55 stays as summarised above, unread in full.
