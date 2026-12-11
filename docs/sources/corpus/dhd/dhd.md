@@ -364,3 +364,18 @@ Question 1755 ([q1755](../../questions/q1755.md)): Does the lower band of view 1
   search gave no full text of Chen Jian's article, and returned other Dunhuang dream books
   (P.3105, a database entry whose text is marked as machine-generated; not used). No model
   run was made in this attempt, and the IDP views were not downloaded again.
+
+- Fifteenth attempt 2026-12-11 (RD366): the IDP manifest through the UK exit (proton-proxy,
+  instance rd366, UK#760) served again (HTTP 200) with the same thirteen canvases and the
+  pressmark as its only metadata; the IDP record page answered the Cloudflare challenge
+  (HTTP 403), not worked around. The Groningen eLDoc record, fetched through the Netherlands
+  exit (NL#568, instance rd366) this time, served (HTTP 200): it is a different article, Antonella
+  Crescenzi and Fabrizio Torricelli, "Tibetan literature on dreams: materials for a
+  bibliography", *The Tibet Journal* 22 no. 1 (1977), pp. 58–82, marked "Full text not
+  available from this repository"; it gives no Tibetan and names no PT 55 entry. A web search
+  for that 1977 bibliography's full text found the same record and nothing more (the Leiden
+  repository record repeats it). Before this, one request to the eLDoc URL went through the UK
+  exit by mistake (it returned a redirect only; no content was read). The 1995 article's full
+  text, the Academia.edu PDF and the Gallica images were not reached again. No model run was
+  made, and no new IDP view was read. Questions 1570, 1571, 1572, 1574, 1657, 1659, 1670, 1671
+  and 1672 stay open, and the row stays open.
