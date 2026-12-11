@@ -1880,7 +1880,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 214 passages: 174 scan, 40 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 216 passages: 176 scan, 40 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -1901,7 +1901,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 77 passages: 42 scan, 24 machine, 11 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 78 passages: 43 scan, 24 machine, 11 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
@@ -3672,6 +3672,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | open; cites wb.1:p16 |
 | [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | open; cites wb.1:p10 |
 | [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | open; cites wb.1:p10 |
+| [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | open; cites wb.1:p163q |
+| [questions/q1746.md](questions/q1746.md) | question q1746 | Box 25 of the 4th month, the framed word of line 3 (RD430) | open; cites wb.1:p163q |
+| [questions/q1747.md](questions/q1747.md) | question q1747 | Box 25 of the 4th month: the second word of line 3, pho nya or byi (RD430) | open; cites wb.1:p163q |
 
 <!-- end pool index -->
 
