@@ -9010,3 +9010,23 @@ Question 1726 ([q1726](questions/q1726.md)): on I5878 img. 201, the seal and the
 
 - 2026-12-11, sixth run, the old-couple box of the mouse wheel by position (the middle-left box at 4× with its frame): not found; Yigdzin-1 an empty page, MITRA a garbled line.
 - 2026-12-11, sixth run, a second «བྱང» or «ཟླ་རླུངས» reading on the bull box's line 2 at 5× (Yigdzin-1): not found; Yigdzin-1 returned an empty page for line 2 alone.
+
+## The KP square's cells and numerals: the sixth run (RD432, 2026-12-11)
+
+Read 2026-12-11 (RD432, sixth run), by one reader, through `schedule.py slot`: Yigdzin-1 and MITRA as witnesses on the square of KP (I4CZ65599) img. 78 cut whole at 2.5× (x 1780–2190, y 135–515 of the 2550 px scan), and Yigdzin-1 on its nine cells cut at 4× and on the top-left cell at 6×. No agy turn, no archive.org loan. The Bhutan wheels were not reached. Scratch: `~/ai/tibetan-ocr/scratch/rd432/` (the cut square, the cells, `yig-kp/`, `yig-cells/`, `mitra-kp/`).
+
+The two machines do not agree on the square. Yigdzin-1 at 2.5× gave Tibetan numerals in seven lines, beginning «༣༧ ༡༣༩ ༤༤», and MITRA at 2.5× gave numerals and a few words in six lines, beginning «༄༅། ༡༣། ༣ ༤» with «སྡེ་བརྒྱད་» and «ཚེ་ཐེབས་» among them. The cells at 4× gave Yigdzin-1 text that does not fit the cell: the middle-left cell returned a colophon line («འབུམ་ཁ་པ་བཞུགས་སོ»), so the machine output on a single cell is not taken. By eye at 2.5× and 4× the glyphs are letter-shaped and do not resolve as numerals; the centre cell's top line is a stack that the eye does not read, and «སྡེ་བརྒྱད་» on the centre cell's first line is a machine reading only. The top-left cell at 6× gave an empty page from Yigdzin-1 and the eye sees two lines of glyphs with a ring-shaped sign at their ends, not read.
+
+The pig wheel's left column, third row (q1616, img. 445, x 3255–3440, y 600–735 of the scan, the box below the one that holds the old couple's neighbour): by eye at 2× it is one line, not two; Yigdzin-1 at 4× gave an empty page, so the second line the question names is not found on the scan. The pig wheel's middle-left cell (x 3255–3440, y 470–600) gave an empty page at 4× as well, not read by eye.
+
+So q1497 (the marks «××» and «++») and q1498 (the second word «བབ») are not settled, and q1583 (numerals or panel corners, the square's count) is not decided: the numerals the machines give are not the same, and the eye does not confirm them.
+
+**Open**
+
+Question: is the square's numeral content (the machines' «༣༧ ༡༣༩ ༤༤» and «༡༣། ༣ ༤») the printed numbers of the cells, or the corners' panel marks, when the two witnesses disagree on every line?
+
+**Searched and not found**
+
+- the top-left corner cell of img. 78 at 6×, Yigdzin-1: an empty page.
+- the centre cell of img. 78 at 4×, Yigdzin-1: three lines, the first «སྡེ་བརྒྱད་», not confirmed by the eye.
+- the pig wheel's bottom-left and middle-left cells of img. 445 at 4×, Yigdzin-1: empty pages.
