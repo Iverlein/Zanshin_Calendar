@@ -3679,6 +3679,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1749.md](questions/q1749.md) | question q1749 | Bull wheel, img. 446: the head word after མགོ in the bull box (RD436) | open; cites — |
 | [questions/q1750.md](questions/q1750.md) | question q1750 | Left wheel, img. 446: which box is the old-couple box (RD436) | open; cites — |
 | [questions/q1751.md](questions/q1751.md) | question q1751 | Zhol img. 1072: does the print carry p. 319 with its nine lines (RD434) | open; cites wb.2:p319 |
+| [questions/q1752.md](questions/q1752.md) | question q1752 | KP square, img. 78: are the numerals printed numbers or panel marks (RD432) | open; cites — |
 
 <!-- end pool index -->
 

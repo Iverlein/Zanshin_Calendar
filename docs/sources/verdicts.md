@@ -9023,7 +9023,7 @@ So q1497 (the marks «××» and «++») and q1498 (the second word «བབ») 
 
 **Open**
 
-Question: is the square's numeral content (the machines' «༣༧ ༡༣༩ ༤༤» and «༡༣། ༣ ༤») the printed numbers of the cells, or the corners' panel marks, when the two witnesses disagree on every line?
+- Question 1752 ([q1752](questions/q1752.md)): is the square's numeral content (the machines' «༣༧ ༡༣༩ ༤༤» and «༡༣། ༣ ༤») the printed numbers of the cells, or the corners' panel marks, when the two witnesses disagree on every line?
 
 **Searched and not found**
 
