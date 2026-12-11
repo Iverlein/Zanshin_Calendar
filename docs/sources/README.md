@@ -1875,7 +1875,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 33 passages: 24 scan, 9 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 34 passages: 25 scan, 9 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 24 passages: 19 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3705,6 +3705,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1771.md](questions/q1771.md) | question q1771 | Bottom-right cell's line ནོར་སྲུངས, monkey chart (RD199, ninth pass) | open; cites — |
 | [questions/q1772.md](questions/q1772.md) | question q1772 | Striped woodcut of the monkey chart, img. 153 (RD199, ninth pass) | open; cites — |
 | [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | open; cites wb.2:p27 |
+| [questions/q1774.md](questions/q1774.md) | question q1774 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 1) | open; cites — |
+| [questions/q1775.md](questions/q1775.md) | question q1775 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 2) | open; cites — |
 
 <!-- end pool index -->
 
