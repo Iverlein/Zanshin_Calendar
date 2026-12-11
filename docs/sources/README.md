@@ -3614,6 +3614,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1687.md](questions/q1687.md) | question q1687 | RD202 thirteenth pass: the 11th head's line 4 vowel and the gyi of the line (reprint img. 161) | open; cites wb.1:p154 |
 | [questions/q1688.md](questions/q1688.md) | question q1688 | RD202 thirteenth pass: the 11th head's line 7 opening, Yigdzin-1's ee-dzom (reprint img. 161) | open; cites wb.1:p154 |
 | [questions/q1689.md](questions/q1689.md) | question q1689 | RD202 thirteenth pass: the 7th head's stack after the dog's great and small (reprint img. 173, line 2) | open; cites wb.1:p154 |
+| [questions/q1690.md](questions/q1690.md) | question q1690 | RD195 eighteenth pass: the first header line of p. 136's upper ring chart, gser dbang or gnyer dbang | open; cites wb.1:p136 |
 
 <!-- end pool index -->
 
