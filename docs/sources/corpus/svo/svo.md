@@ -2503,3 +2503,20 @@ Read by RD422 (2026-12-11, launch 15): BDRC exact-phrase searches (`bdrc_search.
 - BDRC exact phrases, 2026-12-11, valid: «སྲོང་བཙན་སྒམ་པོ་དང་ཕེབས་པའི་ལོ» 0; «སྲིད་དུ་ཕེབས་པའི་ལོ», «པད་དཀར་ཞལ་ལུང», «གངས་ཅན་མགོན་གཅིག་སྲོང་བཙན་རྗེ་», «ལོ་བཏབ་པ་ཆེན་པོ» returned «Server error» and are not counted.
 - The Dehradun print's OCR for the verse's words (see q732): not found in the etext.
 - Web search, 2026-12-11, Ācāramayūkha with Nīlakaṇṭha, Rāmanātha, Benares 1876 and Svapnādhyāya: no edition.
+
+## RD422, launch 16 (2026-12-11): the Tengyur contents page, the Dehradun print's images 17–36, the Palri page of the yogin's line
+
+Read by RD422 (2026-12-11): I1PD95846 img. 22 (printed p. 10, the last contents page of vol. 1) by eye and by Yigdzin-1 (`hf_read.py`, through `schedule.py slot`); its foot block at the right, four lines, cut at 3× (`scans.py crop`). I1KG12739 img. 17–36 (the Dehradun 1978 print), Yigdzin-1 over each page through the slot. I01CT0067 img. 544 (the Palri print, printed p. 536) by eye, and its top lines cut at 2×. No MITRA run, no agy, no new etext.
+
+- **q1692, not settled.** The contents page (img. 22) holds the works' titles and page numbers and no statement of the sigla; the Yigdzin-1 reading of the page gives the works only. The four-line block at its foot right is a note whose words neither the model nor the eye at 3× settled. Images 23 on are not served by BDRC (`bdrc.py scans` returned nothing for 23–30), and img. 21 is a zero-byte fetch: the front matter between the contents and the first work is not on the open scans.
+- **q732, narrowed.** Yigdzin-1 over I1KG12739 img. 17–36 found no «སྲིད་དུ» nor «ཕེབས», and no «གངས་ཅན» nor «སྲོང་བཙན» on any of the twenty pages: the verse is not on them. The print's other images (586–590, cached) and I1KG12740 are not read here.
+- **q935 and q1644, not settled.** The Palri page (img. 544, printed p. 536) has five text lines in a block print with the margin mark 536; by eye at native size and at 2× on the top lines, the line of the middling yogin was not told from its neighbours, and no stack of it was read. The Palri page is therefore no witness yet for either «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» or «རང་གཞན་ལ་ཉེ་བརྟགས».
+
+Question: is the four-line block at the foot right of printed p. 10 (img. 22) the explanation of the sigla, and what do its lines say? (q1692)
+Question: on which image of I1KG12739 (586–590) or I1KG12740 does the verse «མི་ཡི་སྲིད་དུ་ཕེབས་པའི་ལོ» stand, and do its brackets carry 1048 and the 2587, 1058 or 2567 of the chain? (q732, q1691)
+Question: on which line of the Palri page (I01CT0067 img. 544, printed p. 536) is the middling yogin's line, and does it read «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» or «རང་གཞན་ལ་ཉེ་བརྟགས»? (q935, q1644)
+
+### Searched and not found (RD422, launch 16)
+
+- BDRC exact phrases, 2026-12-11: «ས་ཡ་ཕྲག་བརྒྱ», «བྱེ་བ་ཕྲག་བརྒྱ་འགྱུར», «དུས་ཆེན་བཞི་ལ་བྱེ་བ», «ཆོ་འཕྲུལ་ཆེན་པོ་ལྷ་ལས་བབ», «དུས་ཆེན་བཞི་ལ་དགེ་བ», «ལྷ་ལས་བབ་པའི་དུས་ཆེན», «དུས་ཆེན་རྣམ་བཞི» (q1643): every one answered «Server error, please retry later» on two runs, and is therefore not counted as a zero; the festival multiplier was not searched in BDRC on this date.
+- Dehradun 1978 print, I1KG12739 img. 17–36 (Yigdzin-1 read of each page): no «སྲིད་དུ», «ཕེབས», «གངས་ཅན» or «སྲོང་བཙན» (q732).
