@@ -8805,15 +8805,15 @@ Question 1649 ([q1649](questions/q1649.md)): on img. 441 (printed p. 431), is th
 
 Question 1583 ([q1583](questions/q1583.md)): are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what do they read at 6× or more with a key from img. 426 (q1583, q1477)?
 
-Question: on img. 078 (KP), which panel of the left block holds the «××» and «++» marks of q1497, the «བབ» of q1498, and the summer panels of q1494–q1496?
+Question 1497 ([q1497](questions/q1497.md)): on img. 078 (KP), which panel of the left block holds the «××» and «++» marks of q1497, the «བབ» of q1498, and the summer panels of q1494–q1496?
 
 Question 1211 ([q1211](questions/q1211.md)): what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211)?
 
-Question: what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
+Question 1213 ([q1213](questions/q1213.md)): what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
 
-Question: from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
+Question 1219 ([q1219](questions/q1219.md)): from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
 
-Question: why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
+Question 1224 ([q1224](questions/q1224.md)): why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
 
 *Searched and not found*
 
@@ -8909,7 +8909,7 @@ Question 1616 ([q1616](questions/q1616.md)): on img. 445 (printed p. 435), where
 
 Question 1649 ([q1649](questions/q1649.md)): on img. 441 (printed p. 431), is the blue road's phrase «བྱི་ལ་སྔོ» in the tiger wheel (img. 441, left) the box that q1476 asks of, and does the box name «ཁ» (face) by an eye check at 3×?
 
-Question: on img. 441 (printed p. 431), does the hare wheel's «རྒན་རྒོན། མགོ་ནུབ།» box, read by one whole-wheel cut, come out so by a region cut and the eye at 3×, and is it the old couple's box of q1476?
+Question 1707 ([q1707](questions/q1707.md)): on img. 441 (printed p. 431), does the hare wheel's «རྒན་རྒོན། མགོ་ནུབ།» box, read by one whole-wheel cut, come out so by a region cut and the eye at 3×, and is it the old couple's box of q1476?
 
 Question 1583 ([q1583](questions/q1583.md)): are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what do the top-left and bottom-right corners read at 6× with a key from img. 426 (q1583, q1477)?
 
@@ -8917,11 +8917,11 @@ Question 1497 ([q1497](questions/q1497.md)): on img. 078 (KP), which panel of th
 
 Question 1211 ([q1211](questions/q1211.md)): what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211)?
 
-Question: what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
+Question 1213 ([q1213](questions/q1213.md)): what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
 
-Question: from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
+Question 1219 ([q1219](questions/q1219.md)): from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
 
-Question: why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
+Question 1224 ([q1224](questions/q1224.md)): why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
 
 *Searched and not found*
 

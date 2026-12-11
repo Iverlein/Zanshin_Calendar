@@ -1783,7 +1783,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/mdp/mdp.md](corpus/mdp/mdp.md) | corpus | MDP | 5 passages: 4 scan, 1 etext |
 | [corpus/mdz/mdz.md](corpus/mdz/mdz.md) | corpus | MDZ | 36 passages: 28 scan, 8 machine |
 | [corpus/mgs/mgs.md](corpus/mgs/mgs.md) | corpus | MGS | 1 passages: 1 etext |
-| [corpus/mgz/mgz.md](corpus/mgz/mgz.md) | corpus | MGZ, Mi pham gsung 'bum las gzhung 'grel skor | 13 passages: 13 scan |
+| [corpus/mgz/mgz.md](corpus/mgz/mgz.md) | corpus | MGZ, Mi pham gsung 'bum las gzhung 'grel skor | 15 passages: 13 scan, 2 etext |
 | [corpus/mlc/mlc.md](corpus/mlc/mlc.md) | corpus | MLC | 1 passages: 1 etext |
 | [corpus/mmb/mmb.md](corpus/mmb/mmb.md) | corpus | MMB | 2 passages: 2 etext |
 | [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 49 passages: 9 scan, 3 machine, 37 etext |
@@ -3633,6 +3633,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1704.md](questions/q1704.md) | question q1704 | RD434 fourth pass: ཤིས or ཤེས in the stacks of img. 365 bands 13 and 19 (p. 359) | open; cites — |
 | [questions/q1705.md](questions/q1705.md) | question q1705 | RD434 fourth pass: ཕོ or པོ in ཕོ་ཆས on img. 364 band 1 (p. 358 line 1) | open; cites — |
 | [questions/q1706.md](questions/q1706.md) | question q1706 | RD434 fourth pass: which of the 21 and 16 flagged bands the reprint or Taikhang settles at 4x (pp. 359, 358) | open; cites — |
+| [questions/q1707.md](questions/q1707.md) | question q1707 | RD432 fifth run: the hare wheel's old-couple box, one whole-wheel cut (img. 441, p. 431) | open; cites — |
+| [questions/q1708.md](questions/q1708.md) | question q1708 | RD420 third pass: are the ང་ཉིད and བདག་ལ་གསོལ་བཏབ lines the Guru's own words or the practitioner's prayers (q1268) | open; cites — |
+| [questions/q1709.md](questions/q1709.md) | question q1709 | RD420 third pass: which BDRC etext chunks cover pp. 256–370 of the Gser thang fasting collection | open; cites — |
 
 <!-- end pool index -->
 

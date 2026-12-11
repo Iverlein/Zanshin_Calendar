@@ -972,7 +972,7 @@ The verse on the day's course stands at tsl.27 [p221]–[p222] of the refetched 
 
 On the first half of the question: each line beginning «ང་ཉིད» or «བདག་ལ་གསོལ་བཏབ» is a practitioner's statement or prayer, and the line that follows it gives its result (for example, «བདག་ལ་གསོལ་བཏབ་རིགས་དྲུག་འཁྲུལ་རྒྱུན་ཆོད», pray to me and the stream of delusion in the six realms is cut). No line is marked in the text as a promise by the Guru; the reading of them as promises is the question's own. Narrowed; the wording in tsl.md (*Read*: scan, earlier pass) agrees with the etext.
 
-Question: Are the «ང་ཉིད» and «བདག་ལ་གསོལ་བཏབ» lines the Guru's own words, or the practitioner's prayers that the verse records? The text does not say which, and the editor's prose at tsl.27:i225 is the only comment on them.
+Question 1708 ([q1708](../../questions/q1708.md)): Are the «ང་ཉིད» and «བདག་ལ་གསོལ་བཏབ» lines the Guru's own words, or the practitioner's prayers that the verse records? The text does not say which, and the editor's prose at tsl.27:i225 is the only comment on them.
 
 ### q1614 and q1645: the Pavilion Sūtra, and the Si tu's p. 230
 
@@ -1003,9 +1003,9 @@ q1560 (Pad gling kha thun): BDRC exact phrases 2026-12-11 «པད་གླི�
 
 ### Open
 
-Question: Which BDRC etext chunks cover pages 256–370 of the Gser thang fasting collection (the Ladder's colophon and day list, and the Pavilion quotation at p. 356)? Two runs retrieved pp. 3–255 and the BDRC service answered 429 on the rest; the earlier close-out had read them, so the etext's later part may need another retrieval.
+Question 1709 ([q1709](../../questions/q1709.md)): Which BDRC etext chunks cover pages 256–370 of the Gser thang fasting collection (the Ladder's colophon and day list, and the Pavilion quotation at p. 356)? Two runs retrieved pp. 3–255 and the BDRC service answered 429 on the rest; the earlier close-out had read them, so the etext's later part may need another retrieval.
 
-Question: Is the Pavilion Sūtra's clause in any other Kanjur print with the eight-branch wording, or is the Si tu's «ཡན་ལག་བརྒྱད་པ» a gloss? (q1645, unchanged; the search index holds only the Derge print.)
+Question 1645 ([q1645](../../questions/q1645.md)): Is the Pavilion Sūtra's clause in any other Kanjur print with the eight-branch wording, or is the Si tu's «ཡན་ལག་བརྒྱད་པ» a gloss? (q1645, unchanged; the search index holds only the Derge print.)
 
 ### Searched and not found (2026-12-11)
 
