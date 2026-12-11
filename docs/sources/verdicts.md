@@ -9000,11 +9000,11 @@ Question 1726 ([q1726](questions/q1726.md)): on I5878 img. 201, the seal and the
 
 *Open*
 
-Question: on img. 446, does the bull box's first line read «རྒན་རྒོན» (Yigdzin-1, two cuts) or «ནུབ་རྒོན» (MITRA, two cuts) as its old-couple word? The eye at 3× does not decide; the missing check is an 8× cut of the second syllable of that word alone, read by both models.
+- Question 1748 ([q1748](questions/q1748.md)): on img. 446, does the bull box's first line read «རྒན་རྒོན» (Yigdzin-1, two cuts) or «ནུབ་རྒོན» (MITRA, two cuts) as its old-couple word? The eye at 3× does not decide; the missing check is an 8× cut of the second syllable of that word alone, read by both models.
 
-Question: on img. 446, is the head word after «མགོ།» in the bull box «བྱང» (north, Yigdzin-1 at 3× and 4×, and the lean) or «བྱུང» (MITRA, line alone at 5×), «རྔུབ» (MITRA at 3×) or «རྒྱུང» (MITRA, fifth run)? The vowel stroke under the first letter is the open point, and the eye at 8× cannot read it.
+- Question 1749 ([q1749](questions/q1749.md)): on img. 446, is the head word after «མགོ།» in the bull box «བྱང» (north, Yigdzin-1 at 3× and 4×, and the lean) or «བྱུང» (MITRA, line alone at 5×), «རྔུབ» (MITRA at 3×) or «རྒྱུང» (MITRA, fifth run)? The vowel stroke under the first letter is the open point, and the eye at 8× cannot read it.
 
-Question: on img. 446, which box of the left wheel is the old-couple box the fifth run cut at 4×? The middle-left box is not it; its position in the wheel is needed to cut q1723's line 2 alone.
+- Question 1750 ([q1750](questions/q1750.md)): on img. 446, which box of the left wheel is the old-couple box the fifth run cut at 4×? The middle-left box is not it; its position in the wheel is needed to cut q1723's line 2 alone.
 
 *Searched and not found*
 

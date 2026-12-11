@@ -3675,6 +3675,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | open; cites wb.1:p163q |
 | [questions/q1746.md](questions/q1746.md) | question q1746 | Box 25 of the 4th month, the framed word of line 3 (RD430) | open; cites wb.1:p163q |
 | [questions/q1747.md](questions/q1747.md) | question q1747 | Box 25 of the 4th month: the second word of line 3, pho nya or byi (RD430) | open; cites wb.1:p163q |
+| [questions/q1748.md](questions/q1748.md) | question q1748 | Bull wheel, img. 446: the old-couple word of the bull box's first line (RD436) | open; cites — |
+| [questions/q1749.md](questions/q1749.md) | question q1749 | Bull wheel, img. 446: the head word after མགོ in the bull box (RD436) | open; cites — |
+| [questions/q1750.md](questions/q1750.md) | question q1750 | Left wheel, img. 446: which box is the old-couple box (RD436) | open; cites — |
 
 <!-- end pool index -->
 
