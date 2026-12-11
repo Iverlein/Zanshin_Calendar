@@ -350,3 +350,17 @@ Question 1755 ([q1755](../../questions/q1755.md)): Does the lower band of view 1
   `journals/ret/pdf/RET_64.pdf` on the cloudfront host and on himalaya.socanth.cam.ac.uk gave no
   connection through the UK exit, while the same exit serves the known EBHR PDFs. The footnote
   on PT 55 stays as summarised above, unread in full.
+- Fourteenth attempt 2026-12-11 (RD366, open full text of the 1995 and 2017 studies): three
+  searches, the English one for the Crescenzi and Torricelli article with "transcription" and
+  "pdf", the Chinese one for Chen Jian's title with 全文 and pdf, and a search that returned
+  the Groningen eLDoc record of the article (indianmedicine.eldoc.ub.rug.nl/38412). The
+  searches gave bibliographic records only. The NTU Buddhist Studies index's contents list
+  for the Tibet Journal issue (vol. 20 no. 2), read in a search snippet and not opened,
+  places "Text of PT 55 - IX" at article p. 8, the philological notes at p. 9 and the
+  literal translation at p. 12; no PDF and no Tibetan was reached. The eLDoc record was
+  fetched through the Netherlands exit (proton-proxy, instance rd366, NL#770, the country
+  of the repository): the TLS handshake failed on two tries (curl), so no page and no PDF
+  link were read; not worked around. The exit was brought down afterwards. The Chinese
+  search gave no full text of Chen Jian's article, and returned other Dunhuang dream books
+  (P.3105, a database entry whose text is marked as machine-generated; not used). No model
+  run was made in this attempt, and the IDP views were not downloaded again.
