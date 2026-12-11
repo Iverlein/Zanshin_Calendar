@@ -3669,6 +3669,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1739.md](questions/q1739.md) | question q1739 | Taikhang leaf I5877 img. 190, weekday caps: numerals and labels in order (RD200) | open; cites wb.1:p154w |
 | [questions/q1740.md](questions/q1740.md) | question q1740 | Taikhang img. 503, p. 369: margin label and the line of the phrase (RD441) | open; cites wb.2:p369 |
 | [questions/q1741.md](questions/q1741.md) | question q1741 | Zhol vol. 2: the image of the Rohiṇī verse of p. 315 (RD159) | open; cites wb.2:p315 |
+| [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | open; cites wb.1:p16 |
 
 <!-- end pool index -->
 
