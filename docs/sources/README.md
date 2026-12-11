@@ -1882,7 +1882,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 217 passages: 177 scan, 40 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 218 passages: 177 scan, 41 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3697,6 +3697,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1765.md](questions/q1765.md) | question q1765 | Dead's date verses and time words of the short cells (RD181, eighteenth run) | open; cites — |
 | [questions/q1766.md](questions/q1766.md) | question q1766 | A second square of the same course (RD181, eighteenth run) | open; cites — |
 | [questions/q1767.md](questions/q1767.md) | question q1767 | The harms of WB pp. 96–97 on the scan (RD181, eighteenth run) | open; cites — |
+| [questions/q1768.md](questions/q1768.md) | question q1768 | Top-right cell's army-leader line, monkey chart, Zhol img. 153 (RD199, ninth pass) | open; cites — |
+| [questions/q1769.md](questions/q1769.md) | question q1769 | Right column's upper cell, monkey chart, Zhol img. 153 (RD199, ninth pass) | open; cites — |
+| [questions/q1770.md](questions/q1770.md) | question q1770 | Right column's lower cell, bla mkhyen gsung (RD199, ninth pass) | open; cites — |
+| [questions/q1771.md](questions/q1771.md) | question q1771 | Bottom-right cell's line ནོར་སྲུངས, monkey chart (RD199, ninth pass) | open; cites — |
+| [questions/q1772.md](questions/q1772.md) | question q1772 | Striped woodcut of the monkey chart, img. 153 (RD199, ninth pass) | open; cites — |
 
 <!-- end pool index -->
 
