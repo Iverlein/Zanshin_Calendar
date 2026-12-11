@@ -1868,7 +1868,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 30 passages: 21 scan, 9 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 31 passages: 22 scan, 9 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 23 passages: 18 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3611,6 +3611,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1684.md](questions/q1684.md) | question q1684 | RD428 fourteenth pass: go in the sums as the dialect's 80 (q1624) | open; cites wb.2:p50 |
 | [questions/q1685.md](questions/q1685.md) | question q1685 | RD199 seventh pass: the monkey chart top-row run on Zhol img. 153 and the dragon chart on img. 152 (q1634) | open; cites wb.1:p136 |
 | [questions/q1686.md](questions/q1686.md) | question q1686 | RD201 pass: the 4th head's line 3 stack on the Zhol leaf (I1KG1710 img. 183, folio 190) | open; cites — |
+| [questions/q1687.md](questions/q1687.md) | question q1687 | RD202 thirteenth pass: the 11th head's line 4 vowel and the gyi of the line (reprint img. 161) | open; cites wb.1:p154 |
+| [questions/q1688.md](questions/q1688.md) | question q1688 | RD202 thirteenth pass: the 11th head's line 7 opening, Yigdzin-1's ee-dzom (reprint img. 161) | open; cites wb.1:p154 |
+| [questions/q1689.md](questions/q1689.md) | question q1689 | RD202 thirteenth pass: the 7th head's stack after the dog's great and small (reprint img. 173, line 2) | open; cites wb.1:p154 |
 
 <!-- end pool index -->
 
