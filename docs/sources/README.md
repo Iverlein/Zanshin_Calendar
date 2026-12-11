@@ -1873,7 +1873,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 32 passages: 23 scan, 9 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 33 passages: 24 scan, 9 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 24 passages: 19 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3692,6 +3692,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1760.md](questions/q1760.md) | question q1760 | The four syllables of p. 161's box 6 oval (RD196) | open; cites — |
 | [questions/q1761.md](questions/q1761.md) | question q1761 | The framed ka-shaped glyph and the unframed fort word, box 6 (RD196) | open; cites — |
 | [questions/q1762.md](questions/q1762.md) | question q1762 | The 5-over-4 stack between words of box 6's third line (RD196) | open; cites — |
+| [questions/q1763.md](questions/q1763.md) | question q1763 | Four deciding pebbles' rule in WB's notes and the manuscript's closing line (RD181, eighteenth run) | open; cites — |
+| [questions/q1764.md](questions/q1764.md) | question q1764 | Closing word of img. 383 and WB's small repetition (RD181, eighteenth run) | open; cites — |
+| [questions/q1765.md](questions/q1765.md) | question q1765 | Dead's date verses and time words of the short cells (RD181, eighteenth run) | open; cites — |
+| [questions/q1766.md](questions/q1766.md) | question q1766 | A second square of the same course (RD181, eighteenth run) | open; cites — |
+| [questions/q1767.md](questions/q1767.md) | question q1767 | The harms of WB pp. 96–97 on the scan (RD181, eighteenth run) | open; cites — |
 
 <!-- end pool index -->
 
