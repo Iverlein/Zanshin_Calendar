@@ -3709,6 +3709,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | open; cites wb.2:p27 |
 | [questions/q1774.md](questions/q1774.md) | question q1774 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 1) | open; cites — |
 | [questions/q1775.md](questions/q1775.md) | question q1775 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 2) | open; cites — |
+| [questions/q1776.md](questions/q1776.md) | question q1776 | Zhol img. 151 rat and ox top cells (RD431, sixth run), question 1 | open; cites — |
+| [questions/q1777.md](questions/q1777.md) | question q1777 | Zhol img. 151 rat and ox top cells (RD431, sixth run), question 2 | open; cites — |
+| [questions/q1778.md](questions/q1778.md) | question q1778 | Zhol img. 151 rat and ox top cells (RD431, sixth run), question 3 | open; cites — |
+| [questions/q1779.md](questions/q1779.md) | question q1779 | Zhol img. 151 rat and ox top cells (RD431, sixth run), question 4 | open; cites — |
 
 <!-- end pool index -->
 
