@@ -3615,6 +3615,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1688.md](questions/q1688.md) | question q1688 | RD202 thirteenth pass: the 11th head's line 7 opening, Yigdzin-1's ee-dzom (reprint img. 161) | open; cites wb.1:p154 |
 | [questions/q1689.md](questions/q1689.md) | question q1689 | RD202 thirteenth pass: the 7th head's stack after the dog's great and small (reprint img. 173, line 2) | open; cites wb.1:p154 |
 | [questions/q1690.md](questions/q1690.md) | question q1690 | RD195 eighteenth pass: the first header line of p. 136's upper ring chart, gser dbang or gnyer dbang | open; cites wb.1:p136 |
+| [questions/q1691.md](questions/q1691.md) | question q1691 | RD422 launch 15: the page of the Dehradun 1978 print that carries the verse 'mi yi srid du phebs pa'i lo' (narrows q732) | open; cites — |
+| [questions/q1692.md](questions/q1692.md) | question q1692 | RD422 launch 15: does the front matter of the Tengyur series' vol. 1 explain the sigla past the contents (narrows q952) | open; cites — |
 
 <!-- end pool index -->
 
