@@ -312,3 +312,14 @@ Question 1667 ([q1667](../../questions/q1667.md)): On the third pass MITRA reads
 - Ninth attempt 2026-12-10 (RD366, third pass): the IIIF manifest and the view 12 image on data.idp.bl.uk served through the UK exit (`proton-proxy --instance rd366 up --country UK`; GB has no server in the cached list), and the view was cut at its largest size, 1484 × 1024 px. The record page idp.bl.uk was not asked again.
 
 - Tenth attempt 2026-12-10 (RD366, view 12 by eye): the IIIF manifest on data.idp.bl.uk (UK exit, proton-proxy instance rd366 on port 1091) serves the thirteen canvases and their image service, but no catalogue metadata beyond the pressmark (Pelliot tibétain 55), the attribution and the canvas labels, so the record's description stays unread. View 12 at its full 1484 x 1024 px, cut into eight crops at 3x, was looked at by eye: the strokes of the cursive show, the syllables do not settle; the time words, the mugwort word and the three-day clause stay as in the third pass. Web searches for the Crescenzi and Torricelli 1995 text ("Tun-huang Text on Dreams", "P.T. 55" with transcription, open access) gave only the Tibet Journal's record (vol. 20 no. 2, pp. 3-17, the LTWA's journal, no PDF), the NTU Buddhist Studies index of contents, and no Tibetan of the text. Question 1572 and Question 1571 stay open; the row stays open.
+
+- Eleventh attempt 2026-12-11 (RD366, view 12 at its largest size): the IIIF
+  manifest on data.idp.bl.uk (UK exit, proton-proxy instance rd366) served again
+  (HTTP 200); the image service's info.json for the view gives 1484 × 1024 px as
+  its native size and a sizes list that stops at native, so no larger derivative
+  of the IDP image exists to cut from. The view was fetched at full/max and cut
+  into four crops at 3× (the time clauses, the lower half), looked at by eye: the
+  strokes show, the syllables of the time words do not settle, and no reading of
+  the words for midnight, spring, winter, sky or mad was confirmed. No model run was made on these
+  crops, the 4× machine passes of 2026-12-10 having been made on the same pixels.
+  The IDP record page was not asked again. Questions 1670, 1571 and 1572 stay open.
