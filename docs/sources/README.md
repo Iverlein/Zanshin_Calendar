@@ -1904,7 +1904,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 86 passages: 49 scan, 37 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 87 passages: 49 scan, 38 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 37 passages: 33 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3627,6 +3627,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | open; cites — |
 | [questions/q1699.md](questions/q1699.md) | question q1699 | RD431 fifth run: the 1996 rat chart's left top cell and the bold caption's lines 3–4 (img. 157; q1491) | open; cites wb.1:p147c |
 | [questions/q1700.md](questions/q1700.md) | question q1700 | RD431 fifth run: the dragon-god cell's second line, rgyal mo or skul so (img. 147, p. 140) | open; cites — |
+| [questions/q1701.md](questions/q1701.md) | question q1701 | RD434 fourth pass: the syllable before ལྟས་བྱུང on img. 325 band 15 (ལྟས or ལྷས; p. 319) | open; cites — |
+| [questions/q1702.md](questions/q1702.md) | question q1702 | RD434 fourth pass: the syllables after དམག in ཕར་རྒོལ་དམག་ on img. 326 band 14 (p. 320) | open; cites — |
+| [questions/q1703.md](questions/q1703.md) | question q1703 | RD434 fourth pass: the hour word བྲུབ or ཐུབ on img. 365 band 18 (p. 359 line 18) | open; cites — |
+| [questions/q1704.md](questions/q1704.md) | question q1704 | RD434 fourth pass: ཤིས or ཤེས in the stacks of img. 365 bands 13 and 19 (p. 359) | open; cites — |
+| [questions/q1705.md](questions/q1705.md) | question q1705 | RD434 fourth pass: ཕོ or པོ in ཕོ་ཆས on img. 364 band 1 (p. 358 line 1) | open; cites — |
+| [questions/q1706.md](questions/q1706.md) | question q1706 | RD434 fourth pass: which of the 21 and 16 flagged bands the reprint or Taikhang settles at 4x (pp. 359, 358) | open; cites — |
 
 <!-- end pool index -->
 
