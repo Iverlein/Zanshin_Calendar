@@ -8858,3 +8858,19 @@ Still open as [q1515](questions/q1515.md) and [q1601](questions/q1601.md): the w
 - 2026-12-10, fourth reading, Yigdzin-1 over each line of the mouse old-couple box alone at 5× with a white margin: «empty page» on both lines.
 - 2026-12-10, fourth reading, the eye at 5× on the mouse box's second line for the first two syllables: no syllable read with confidence.
 - 2026-12-10, fourth reading, the eye at native size on a 1500 px window of I5878 img. 201 line 5 for the «ས་བདག» phrase's wheel syllable: not read.
+
+*Fifteenth run (RD181, 2026-12-11), by eye only: no model, no archive.org loan, no agy turn.* img. 370, 371, 372 and 373 stacked at about 0.4× and the header strips of img. 370 and 372 cut at 0.5×; cell 1 of img. 370 and of img. 372 side by side at 1.2×; the numeral strips of img. 371 and 373 (top row) and of img. 373 (bottom row) at 0.8×.
+
+**q1639, the numbers 1–8 on img. 370 and img. 372:** both leaves carry the same layout, four cells over four, numbered 1–4 on the top row and 5–8 on the bottom row. The cell 1 of img. 372 has a numeral of the same curl shape as img. 370's «༡», but its text is two short lines of a few words, where img. 370's cell 1 is a dense block of about five lines. The text is not a copy, so the repeated 1–8 is not one series written twice: img. 372's numbering restarts and its cells are a second run. Whether img. 370 continues into img. 371 and img. 373 is not settled: img. 371's top-left cell and img. 373's top-left cell each carry a curl numeral read as «༩» only as a likely form, and img. 373's top row gave 9–12 by eye at half size in the thirteenth run, so img. 371's 9 and img. 373's 9 may be the same number twice. **q1639: answered in part, on the eye: img. 372 is a second series (its 1–8 restart, its text differs from img. 370's cell 1). The join of img. 370, 371 and 373 is open: the two curl numerals of 9 need a larger crop than 0.8× to tell.** Question: are the curl numerals at the head of img. 371's and img. 373's top-left cells the same numeral 9, and does img. 373's top row begin at 9 or continue from img. 371?
+
+**q1640 (the bracketed labels of img. 371's mantra cells):** not read again in this run; the thirteenth run's reading («ར», «ཁ», «སོད», «ཨོ», «༣») stands as a reading by eye at half size, not confirmed letter by letter. Question: are the bracketed labels of img. 371's mantra-headed cells letters or numerals?
+
+**q1641 (the blank boxes of I1KG12897 img. 048 and img. 160):** not looked at in this run; the thirteenth run's finding that both boxes are enclosed by printed frames stands. Question: is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results or for one child's data, and does the print say which?
+
+**q254, q255, q256, q257, q525, q552, q553, q558, q570:** not run in this fifteenth pass. Their state is as the fourteenth run and the questions files leave them: q552 and q553 scan-bound at the lent scan's 1002 px, the loan not reopened; q558 and q570 as narrowed. Nothing here changes the answer to q255 or q525.
+
+### Open (fifteenth run)
+
+- Question: are the curl numerals at the head of img. 371's top-left cell and img. 373's top-left cell the same numeral 9, and does img. 373's top row begin at 9 or continue from img. 371?
+- Question: are the bracketed labels of img. 371's mantra-headed cells («ར», «ཁ», «སོད», «ཨོ», «༣») letters or numerals?
+- Question: is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results or for one child's data, and does the print say which?
