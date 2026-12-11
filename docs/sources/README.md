@@ -3623,6 +3623,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1694.md](questions/q1694.md) | question q1694 | RD430 fourth pass: the 12th month's box 9 line 3 word, gnod or other (p. 156) | open; cites wb.1:p156q |
 | [questions/q1695.md](questions/q1695.md) | question q1695 | RD430 fourth pass: the framed foot words of the 12th month's boxes 9 and 19 (p. 156) | open; cites wb.1:p156q |
 | [questions/q1696.md](questions/q1696.md) | question q1696 | RD430 fourth pass: the Taikhang stack under the 3rd month's head line 2, 0;26 or 0;36 (q1443) | open; cites — |
+| [questions/q1697.md](questions/q1697.md) | question q1697 | RD431 fifth run: the narrow cells' first lines, gnya' sten and spang mche, and the mtshe (img. 146, p. 139) | open; cites wb.1:p139n |
+| [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | open; cites — |
+| [questions/q1699.md](questions/q1699.md) | question q1699 | RD431 fifth run: the 1996 rat chart's left top cell and the bold caption's lines 3–4 (img. 157; q1491) | open; cites wb.1:p147c |
+| [questions/q1700.md](questions/q1700.md) | question q1700 | RD431 fifth run: the dragon-god cell's second line, rgyal mo or skul so (img. 147, p. 140) | open; cites — |
 
 <!-- end pool index -->
 
