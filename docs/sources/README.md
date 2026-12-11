@@ -1905,8 +1905,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 94 passages: 54 scan, 40 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 38 passages: 34 scan, 3 machine, 1 etext |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 95 passages: 54 scan, 41 machine |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 39 passages: 35 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3685,6 +3685,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1755.md](questions/q1755.md) | question q1755 | Does view 12's lower band name where the remedy is taught (RD366) | open; cites — |
 | [questions/q1756.md](questions/q1756.md) | question q1756 | The top row of p. 368 as line 1 (RD158, thirty-fifth pass) | open; cites — |
 | [questions/q1757.md](questions/q1757.md) | question q1757 | The minor star «ལྷམ་བུ» on p. 320, line 4 (RD159, twenty-fifth part) | open; cites — |
+| [questions/q1758.md](questions/q1758.md) | question q1758 | Which scan group carries the 1996 edition's images 374–377 (RD158, thirty-seventh pass) | open; cites — |
+| [questions/q1759.md](questions/q1759.md) | question q1759 | The first syllables of p. 368's top row on a sharper copy (RD158, thirty-seventh pass) | open; cites — |
 
 <!-- end pool index -->
 
