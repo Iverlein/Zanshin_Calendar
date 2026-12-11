@@ -1871,7 +1871,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
 | [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 31 passages: 22 scan, 9 machine |
-| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 23 passages: 18 scan, 2 machine, 3 etext |
+| [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 24 passages: 19 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
 | [corpus/wb/ch07.md](corpus/wb/ch07.md) | corpus | WB ch. 7 | 7 passages: 7 scan |
@@ -3657,6 +3657,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1728.md](questions/q1728.md) | question q1728 | RD437 fifth: figure 2's place 19, 7 or 9 (number-words and 1996 typeset) | open; cites — |
 | [questions/q1729.md](questions/q1729.md) | question q1729 | RD437 fifth: figure 2's place 6, 2 by eye on the reprint against 3 in the number-words | open; cites — |
 | [questions/q1730.md](questions/q1730.md) | question q1730 | RD437 fifth: where the closing seven digits of figure 2 stand on the reprint | open; cites — |
+| [questions/q1731.md](questions/q1731.md) | question q1731 | RD438 fourth: a sure ཝ or ལ beside the middle letter of p. 16 line 21 (Taikhang img. 045 row 5; q1543) | open; cites — |
+| [questions/q1732.md](questions/q1732.md) | question q1732 | RD438 fourth: which clotted Sanskrit stacks of p. 16 lines 23–28 are ཀ, ཁ, ག, གྷ, ཁླ, ཀྵ (Taikhang img. 045 row 6, img. 046 rows 1–2; q1545) | open; cites — |
 
 <!-- end pool index -->
 
