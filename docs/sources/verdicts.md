@@ -9182,3 +9182,48 @@ Question 1211 ([q1211](questions/q1211.md)), 1213 ([q1213](questions/q1213.md)),
 - Yigdzin-1 at 4× over the top-left corner of img. 078 (x 1790–1925, y 144–264), 2026-12-11: a prose line of the Rāhu day text, not the corner's numerals.
 - Yigdzin-1 and MITRA at 4× over the bottom-right corner of img. 078 (x 2045–2175, y 392–504), 2026-12-11: empty pages.
 - Yigdzin-1 and MITRA over the pig's region of img. 445 for a first line «རྒན་རྒོན» (x 2790–3290, y 470–720), 2026-12-11: none.
+
+## The mouse wheel's sixteen outer boxes, each read by both models: the old-couple box and the box of «ཁ་ནུབ» (RD436, eighth run, 2026-12-11)
+
+Read 2026-12-11 (RD436, eighth run), by one reader, the card through `schedule.py slot`: Yigdzin-1, then MITRA, one run each over the same sixteen crops; `gpu.py` clean at the end. No agy turn; no archive.org loan. Page: I1KG11905 img. 446 (printed p. 436). The left wheel, the one with a mouse in its centre, was cut whole at 0.9× for the layout, and its sixteen outer boxes were cut each at 3× with 4 px of padding. The count is sixteen where the seventh run counted fourteen: the four corner boxes and the right column's top box are counted here. Names used below: the top row A (leftmost), B, C, D; the right column R1 (top) to R5 (bottom); the left column L1 (top) to L4 (bottom); the bottom row L4, B5, B6, B7, and R5 as its right end. The centre picture and its frame are not cut. Scratch: `~/ai/tibetan-ocr/scratch/rd436/` (`boxes/`, `yig16/`, `mitra16/`, and the eye crops `L2_line1_5x.png`, `L2_line2_5x.png`).
+
+**The old-couple box is L2, the middle box of the left column (q1750, answered in part).** Both models read its first line as «ས་རྒྱལ་བཅུ་གཅིག།» (the phrase the question names): Yigdzin-1 «ས་རྒྱལ་བ་བཅུ་གཅིག།» (one extra «བ»), MITRA «ས་རྒྱལ་བཅུ་གཅིག། ནན་ནོ། །». The eye at 5× on the first line sees glyph shapes consistent with «ས་རྒྱལ་བ», the rest not told apart, and the crop's top edge clips the line. The second line in MITRA is «རྩ་རྩ་མགོ་ཤར། ཁ་ལྷོ།»; Yigdzin-1 gives no second line. The eye at 5× on the second line does not tell its first syllables apart.
+
+**The word after the numeral in L2 (q1581, narrowed).** In this run MITRA gives «ནན་ནོ» there and Yigdzin-1 gives nothing after the numeral. The earlier runs' «རྒན་རྒོན» ("the old couple") is not reproduced by either model in these cuts. «ནན་ནོ» is close to «རྒན་རྒོན» in its shape, but it is one model's word in one cut, not a second witness, and the eye does not settle it.
+
+**The second line of L2 (q1520, q1598).** MITRA gives «རྩ་རྩ་མགོ་ཤར» with no «ཅུང» before it; Yigdzin-1 gives no line. So the «ཅུང» of q1520 is not carried by either model in this cut (q1598 unsupported again). The eye does not settle the first syllables at 5×.
+
+**The phrase «ཁ་ནུབ། ལྷ་ཆེན།» lies in R3, the box above the blue mouse road (q1519, q1600, narrowed).** R3 is a single line. MITRA gives «ཁ་ནུབ་ལྷ་ཆེན། ཐན་ལྷ།» there (face west; the great god), and in R4 it gives «བྱི་ལམ། སྔོ།» (the blue mouse road) first. Yigdzin-1 gives «ཁ་ནུས།» on R3 only, so the second model carries only the first word. The eye at 3× reads the single line as a run of glyphs consistent with «ཁ་ནུབ་ལྷ་ཆེན།», with the vowel and the last syllables not told apart. The earlier runs' finding that MITRA gives the phrase in neither box is not reproduced: it gives it in R3 in this cut.
+
+**Other boxes, both models in this cut (no box re-read by eye beyond the above).**
+- A (top left): both give «འཕར་བ།» ("it rises") and «ནམ་མཛོད» / «གནམ་མཛོད» (the sky's store); the second word differs by a «ག» only.
+- B (top, second): Yigdzin-1 «དང་པོ། དཀའ་བ་ཁྱི།» ("first, the hard dog"), MITRA «ཧང་བུ།ཧལ་ཁྱི།»; the dog «ཁྱི» agrees, the rest does not.
+- C (top, third): Yigdzin-1 «མ་རིག་འཇོག», MITRA «མགོ་ལྷོ།» (head, south); no agreement beyond the shape.
+- D (top, fourth): both give «པི་ལིང་།» ("the pi ling") and «ཚེ་དབང་» / «ཚོ་དབང་» (life-power); MITRA then repeats one syllable pair without end, so the rest is not read.
+- R1 (top right): both give «སའི་བྱི་ལམ» / «ས་རི་བྱི་ལམ» ("the earth's mouse road"), so the mouse road is in R1 by both; the second line differs.
+- R2: both give «རྔ་ཟོར།» ("the drum's noise"); the rest differs.
+- R4: MITRA gives «བྱི་ལམ། སྔོ། སྔོམ་ཁྱི། ཙང་ཀུན་» ("the blue mouse road; the dog; the ..."); Yigdzin-1 gives a page of one repeated mark after its first words, so the box is read on MITRA's first line only, and that is the blue mouse road the question names.
+- R5 (bottom right): both give «ས་» and «བསྟན» ("teaching") and «བྱ» ("bird"); the rest differs.
+- L1 (top left of the column): both give «སྲིད་» ("existence"); the rest differs.
+- L3: MITRA «ཟླ་རྡུངས། སྟག་དཀར། བབ།» (the moon, the tiger, white); Yigdzin-1 gives an unusable page. One reading only.
+- L4 (bottom left): Yigdzin-1 «ཐེག་སེང་གྲུབ་པ་དང་། དམ་པ་ཐོབ་པ།»; MITRA repeats one syllable pair without end, so only its first pair is usable and it is not the same as Yigdzin-1's.
+- B5: both give «ས་ཁྱི།» (earth dog), «གསེར་དབང་» (gold power) and «གཟིག» ("the gzig"); the rest differs.
+- B6: both give «འབྲུག་ལྷ།» (the dragon god) and «གཉན།»; the rest differs.
+- B7: Yigdzin-1 «ཆུ་ཚ་བ།», MITRA «ཚུལ་ཁྲིམས་བབ།» ("conduct, falls"); no agreement.
+
+**Read by the eye only, nothing new.** The eye at 0.9× on the whole left wheel and at 3× on L2 and R3 was the only check beyond the two models; no other box was checked by eye for the numeral phrase in this run. The bull wheel was not cut in this run, so q1748, q1749, q1518 and q1599 are not re-read here, and the Taikhang line of q1515 and q1601 was not cut either (see *Searched and not found*).
+
+*Open*
+
+- Question: which box did the sixth run rule out as the old-couple box, when it named the middle-left box of the left wheel? The box both models read «ས་རྒྱལ་བཅུ་གཅིག» on line 1 in this run is L2, the middle box of the left column; if the sixth run's box is the same, its ruling is contradicted by these two cuts and should be checked again against the scan.
+- Question: after «ས་རྒྱལ་བཅུ་གཅིག།» in L2, is the word «ནན་ནོ» (MITRA in this cut) or «རྒན་རྒོན» (the old couple; Yigdzin-1 and the eye in earlier runs)? Yigdzin-1 gives no word there in this cut, so a second cut of that one word by both models is what is missing.
+- Question: does the second line of L2 begin «ཅུང» (q1520, as the earlier runs read it) or «རྩ་རྩ» (MITRA in this cut)? Neither model carries «ཅུང» here, and the eye at 5× does not decide the first syllables.
+- Question: is «ཁ་ནུབ། ལྷ་ཆེན།» the whole of R3's single line on the scan? MITRA gives it in full there and Yigdzin-1 gives only «ཁ་ནུས།»; a second cut of R3 alone by both models would settle the last syllables and the answer to q1519 and q1600 (the box above the blue mouse road, R3).
+- Question: the bull box's head word and old-couple word (q1748, q1749) and the Taikhang wheel line (q1515, q1601) were not re-read in this run; the next run should take the bull box first, then the Taikhang line, each at 3× by both models.
+
+*Searched and not found*
+
+- 2026-12-11, eighth run, the sixteen outer boxes of the left wheel at 3× with padding, by both models: MITRA repeats one syllable pair without end on box D and on box L4, so those boxes are read to their first pair only; Yigdzin-1 gives an unusable page on R4 beyond its first words and on L3.
+- 2026-12-11, eighth run, «ནན་ནོ» and «རྒན་རྒོན» on L2 line 1, by both models at 3× and by the eye at 5×: MITRA gives «ནན་ནོ», Yigdzin-1 gives no word after the numeral; the eye does not decide between them.
+- 2026-12-11, eighth run, «ཅུང» at the start of L2 line 2, by both models at 3× and by the eye at 5×: not carried by either model; the eye does not settle the first syllables.
+- 2026-12-11, eighth run, the Taikhang img. 201 wheel line of q1515 and q1601 and the bull box's lines of q1748, q1749: not cut in this run (time, and the bull wheel not re-read beyond the earlier cuts).
