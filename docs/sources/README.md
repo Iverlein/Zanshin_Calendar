@@ -3715,6 +3715,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | open; cites — |
 | [questions/q1778.md](questions/q1778.md) | question q1778 | The ox chart's top cell 1, line 2 first word (RD431) | open; cites — |
 | [questions/q1779.md](questions/q1779.md) | question q1779 | The rat chart's top cell 4 against cells 1 and 2 (RD431) | open; cites — |
+| [questions/q1780.md](questions/q1780.md) | question q1780 | 2nd month of the model almanac, box 1 (RD430, sixth pass) | open; cites — |
+| [questions/q1781.md](questions/q1781.md) | question q1781 | 2nd month of the model almanac, box 2 (RD430, sixth pass) | open; cites — |
+| [questions/q1782.md](questions/q1782.md) | question q1782 | 2nd month of the model almanac, box 3 (RD430, sixth pass) | open; cites — |
+| [questions/q1783.md](questions/q1783.md) | question q1783 | 2nd month of the model almanac, box 4 (RD430, sixth pass) | open; cites — |
+| [questions/q1784.md](questions/q1784.md) | question q1784 | 2nd month of the model almanac, box 5 (RD430, sixth pass) | open; cites — |
 
 <!-- end pool index -->
 
