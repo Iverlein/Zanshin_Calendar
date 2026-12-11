@@ -1014,3 +1014,9 @@ Question 1645 ([q1645](../../questions/q1645.md)): Is the Pavilion Sūtra's clau
 - BDRC exact phrases for the lay 29th's fulfilment, four forms: 0 each.
 - BDRC exact phrases for Padma gling's Recitations, four forms: 0 each.
 - BDRC exact phrase for the killing clause: 1 hit (the Derge print only).
+
+## RD420, fourth pass (2026-12-11): stopped at the etext; no page read
+
+*Read: nothing new. Four retrievals of the Gser thang fasting collection's etext (VEIE0OPI258FAEAA_I3CN4920) were made, each into its own scratch folder. The first two gave pp. 3–22 and pp. 3–94 with gaps (the BDRC chunk service answered 429 on the rest); the third gave pp. 3–51 and 66–80; the fourth gave no chunks at all. The Ladder's colophon and day list (pp. 347–366), the Pavilion quotation at p. 356 and the Si tu's p. 230 are therefore not in any retrieval of this pass, and the answers of the third pass stand. No model was run and no scan was fetched.*
+
+The row stays open. The retrieval of the Gser thang etext is the blocker (question 1709); the other etexts the row names (the Zhe chen vol. 1, the treasure vol. 27, the Derge Lokaprajñapti) were not retried in this pass.
