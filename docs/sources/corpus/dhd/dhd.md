@@ -323,3 +323,11 @@ Question 1667 ([q1667](../../questions/q1667.md)): On the third pass MITRA reads
   the words for midnight, spring, winter, sky or mad was confirmed. No model run was made on these
   crops, the 4× machine passes of 2026-12-10 having been made on the same pixels.
   The IDP record page was not asked again. Questions 1670, 1571 and 1572 stay open.
+
+- Twelfth attempt 2026-12-11 (RD366, web search for a transliteration): a web search for
+  Chen Jian's 2016 treatment of PT 55 with the Nidāna divination and a Tibetan transliteration
+  found no Tibetan of the dream text. It returned RET 60 (Nishida 2021, read before, no Tibetan
+  of the dream part) and a Digital Himalaya PDF of RET 64 (van Schaik's article, whose footnote
+  on PT 55 is summarised above, on a cloudfront address that was not fetched). Nothing was
+  fetched from it and no reading was made. Question 1657 (the nineteen-line count) and
+  Question 1571 stay open.
