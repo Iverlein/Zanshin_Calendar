@@ -3610,6 +3610,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1683.md](questions/q1683.md) | question q1683 | RD428 fourteenth pass: the leaping row's sum of 189 and its 12 (q1624) | open; cites wb.2:p50 |
 | [questions/q1684.md](questions/q1684.md) | question q1684 | RD428 fourteenth pass: go in the sums as the dialect's 80 (q1624) | open; cites wb.2:p50 |
 | [questions/q1685.md](questions/q1685.md) | question q1685 | RD199 seventh pass: the monkey chart top-row run on Zhol img. 153 and the dragon chart on img. 152 (q1634) | open; cites wb.1:p136 |
+| [questions/q1686.md](questions/q1686.md) | question q1686 | RD201 pass: the 4th head's line 3 stack on the Zhol leaf (I1KG1710 img. 183, folio 190) | open; cites — |
 
 <!-- end pool index -->
 
