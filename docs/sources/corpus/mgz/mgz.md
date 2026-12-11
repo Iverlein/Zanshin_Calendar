@@ -961,3 +961,56 @@ Still open, not reached in this pass: q1587, q1588, q1590, q1606 and q1607 (the 
 - Vaidya, Mahāyānasūtrasaṃgraha II (archive.org): the djvu text and the search text at the download address, and the derivative at the redirected host, answered 404; the search-inside endpoint answered «No hOCR or Abbyy file present». The volume's text was not reached.
 - «བརྒྱ་བྱིན་ཏུ་སྐྱེ», «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས», «གསང་འདུས་ཀྱི་རྨི་ལམ» and «རྨི་ལམ་ངན་པ་བགེགས་མཐར» answered «Server error, please retry later» (not absences).
 - «བགེགས་མཐར་བྱེད་ཀྱི་སྔགས» 114 hits and «བསྙེན་གནས་ཉིན་གཅིག» 6 hits are recorded; the hits were not read through (q1591, q1589, q1590).
+
+## RD420, third pass (2026-12-11): the row's open questions against the etexts; the Si tu's p. 230 and the Pavilion Sūtra's clause
+
+*Read: etext only, 2026-12-11; no page image and no model run. The Gser thang fasting collection (VEIE0OPI258FAEAA_I3CN4920) was retrieved for pp. 3–255 only (two runs; the BDRC chunk service answered 429 and the retry returned the same range), so the Ladder's colophon and day list (pp. 347–366) and the Pavilion quotation at p. 356 were not re-read in this pass. The treasure vol. 27 (VEIE0OPI46409446_I1PD108815) was retrieved for 293 of about 320 pages (the verse of q1268 is complete). The Zhe chen vol. 1 etext was not retrieved (429).*
+
+### q1268: the day's verse, read whole in the vol. 27 etext
+
+The verse on the day's course stands at tsl.27 [p221]–[p222] of the refetched etext, as the entry tsl.27:i221-222 has it. Its noon stanza runs «ཉིན་ཕྱེད་སྤྱོད་ལམ་རྣམ་བཞིས་རྗེས་ཐོབ་སྲེས» (the noon line, the four postures gained after-attainment) and then, in the same run, «དངོས་སུ་ལུང་བསྟན་ཚེས་བཅུར་དག་སྣང་མཇལ» (actual prophecy; pure vision and meeting at the tenth). So the tenth line is in the noon stanza's run, not in a separate hour. The editor's own gloss on it (tsl.27:i225) gives «ཚེས་བཅུ་སོགས་སུ» (the tenth and the like) as the special days, which bears out the earlier reading that the tenth is one example among several.
+
+On the first half of the question: each line beginning «ང་ཉིད» or «བདག་ལ་གསོལ་བཏབ» is a practitioner's statement or prayer, and the line that follows it gives its result (for example, «བདག་ལ་གསོལ་བཏབ་རིགས་དྲུག་འཁྲུལ་རྒྱུན་ཆོད», pray to me and the stream of delusion in the six realms is cut). No line is marked in the text as a promise by the Guru; the reading of them as promises is the question's own. Narrowed; the wording in tsl.md (*Read*: scan, earlier pass) agrees with the etext.
+
+Question: Are the «ང་ཉིད» and «བདག་ལ་གསོལ་བཏབ» lines the Guru's own words, or the practitioner's prayers that the verse records? The text does not say which, and the editor's prose at tsl.27:i225 is the only comment on them.
+
+### q1614 and q1645: the Pavilion Sūtra, and the Si tu's p. 230
+
+The Si tu's *Rest for the Fortunate* at p. 230 (fasting etext, [p230]) gives the fruit of the Pavilion Sūtra for a single day:
+
+> གནས་སྐབས་ཀྱི་འབྲས་བུའང་ཁང་བུ་བརྩེགས་པའི་མདོར། ཡན་ལག་བརྒྱད་པའི་ཚུལ་ཁྲིམས་ཉིན་ཞག་གཅིག སྲུང་ན་མཚོན་གྱི་བསྐལ་པ་ལས་ཐར།
+
+(The occasion's fruit is given in the Pavilion Sūtra: keeping the eight-branch discipline for one day releases one from the aeon of weapons. Then one ārua offered to a monk releases one from the aeon of disease, and a sesame-sized measure of food offered to the assembly releases one from the aeon of famine.) This is the quotation of the Pavilion Sūtra in the fasting collection that q1614 asks about.
+
+Read against the Derge text (D332, vol. 72, [p527], read in the earlier pass): the same three fruits in the same order, with the one-day clause, but the clause there is abstention from killing for one day («ཉི་མ་གཅིག་ཅིག་སྲོག་གཅོད་པ་སྤོང»), and the words «ཡན་ལག་བརྒྱད་པ» are absent from the sūtra. The title «ཁང་བུ་བརྩེགས་པའི་མདོ» is the Derge title and the 84000 Toh 332 title (The Pavilion Sūtra). **q1614 is answered as to identity**: the sūtra is D332. **q1645 is narrowed**: the eight-branch wording is the Si tu's (and the fasting collection's) gloss on the Pavilion Sūtra's clause, not the sūtra's own word. BDRC's exact-phrase search for the killing clause (2026-12-11) gives one hit, the Derge print VE4CZ5369_I1KG9198 at character 784418; the search index holds no other Kanjur print with the clause, and search-only prints are not indexed, so no other edition was read. Stays open for another edition.
+
+### q1577, q1578, q1561, q1646: the Sūtra Requested by a God
+
+The Si tu's p. 229 pairs it with the Rtogs brjod (fasting etext, as the earlier close-out read it); not re-read in this pass beyond the page's marker. Searches made this pass: 84000 site search for «Devaputra» (headed browser, 2026-12-11): «No matching results». BDRC exact phrases (bdrc_search, 2026-12-11), six title forms: «ལྷས་ཞུས་པ་ཞེས་བྱ་བ», «ལྷས་ཞུས་པ་ཞེས་བྱ་བའི་མདོ», «ལྷ་ཡིས་ཞུས་པ་ཞེས་བྱ་བ», «ལྷའི་བུས་ཞུས་པ་ཞེས་བྱ་བ», «ལྷ་སྲས་ཞུས་པ་ཞེས་བྱ་བ», «ལྷ་ཡི་བུས་ཞུས་པ་ཞེས་བྱ་བ»: 0 each. The earlier notes say zero hits on multi-syllable phrases are not reliable on this tokenization, so these zeros are not an absence. The sūtra is not identified; the Derge Lokaprajñapti was not re-read, so q1561 is not advanced.
+
+### q1282, q1560: searches only
+
+q1282 (the 29th's fulfilment for laity): new BDRC phrases 2026-12-11 «ཁྱིམ་པའི་ཉེར་དགུ་བསྐང་གསོ», «ཉེར་དགུའི་བསྐང་གསོ་ཁྱིམ་པ», «ཉེར་དགུ་ལ་བསྐང་གསོ་བྱ», «ཉེར་དགུའི་སྨྱུང་གནས་ཀྱི་ཆོ་ག»: 0 each. No text prescribing it for laity; the attestations already cited are monastic or a master's round. Stays open.
+
+q1560 (Pad gling kha thun): BDRC exact phrases 2026-12-11 «པད་གླིང་ཁ་ཐུན་གྱི», «ཁ་ཐུན་གྱི་ཉ་སྟོང་བརྒྱད་གསུམ», «པད་གླིང་ཁ་ཐུན་ལས», «ཁ་ཐུན་པད་གླིང་ལས»: 0 each. Only Mipham's citation is found (earlier pass); the text itself is not in the pool. Dead end stands.
+
+### q1613, q1612, q1298, q1340: not advanced in this pass
+
+- q1613 (the Ladder's author and colophon lineage): the colophon read in the earlier close-out at p. 354 stands (the versifier only, no lineage); the Ladder's pages past 282 were not retrieved, so nothing new was read.
+- q1612 (the day list, pp. 363–366): not reached, for the same reason.
+- q1298 (the householder's 8th and 14th, both halves or the waxing half): mgz.27 etext not re-read; the earlier answer (no half named in the rule) stands.
+- q1340 (Karma chags med's line for Palden Lhamo): the Derge Lokaprajñapti (ljz) etext was not fetched, so the question whether its run of days comes from the Sūtra's teaching on the world (as the retreat manual says) was not tested in ljz this pass. Not reached.
+
+### Open
+
+Question: Which BDRC etext chunks cover pages 256–370 of the Gser thang fasting collection (the Ladder's colophon and day list, and the Pavilion quotation at p. 356)? Two runs retrieved pp. 3–255 and the BDRC service answered 429 on the rest; the earlier close-out had read them, so the etext's later part may need another retrieval.
+
+Question: Is the Pavilion Sūtra's clause in any other Kanjur print with the eight-branch wording, or is the Si tu's «ཡན་ལག་བརྒྱད་པ» a gloss? (q1645, unchanged; the search index holds only the Derge print.)
+
+### Searched and not found (2026-12-11)
+
+- 84000 site search, «Devaputra»: «No matching results» (headed browser).
+- BDRC exact phrases for the Sūtra Requested by a God, six title forms: 0 each (see above; not reliable zeros).
+- BDRC exact phrases for the lay 29th's fulfilment, four forms: 0 each.
+- BDRC exact phrases for Padma gling's Recitations, four forms: 0 each.
+- BDRC exact phrase for the killing clause: 1 hit (the Derge print only).
