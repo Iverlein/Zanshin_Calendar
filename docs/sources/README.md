@@ -1549,6 +1549,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-first-head-ice-clause-chag.md](claims/wb1-ch13-first-head-ice-clause-chag.md) | claim, note | The 1st head's ice clause ends in chag, not chags | cites wb.1:p157w; feeds — |
 | [claims/wb1-ch13-heading-rows-black-destroyer.md](claims/wb1-ch13-heading-rows-black-destroyer.md) | claim, note | Ch. 13, pp. 142-143: the heading rows are the black earth-destroyer's dates by time of day, 28 of 30 dates settled by the verse | cites wb.1:p142h; feeds — |
 | [claims/wb1-ch13-model-almanac-11th-zhing-phung.md](claims/wb1-ch13-model-almanac-11th-zhing-phung.md) | claim, table | The 11th month's zhing phung stands on 1, 13, 19 and 25 | cites wb.1:p154h, wb.1:p155h; feeds — |
+| [claims/wb1-ch13-model-almanac-2nd-month-box15-lines.md](claims/wb1-ch13-model-almanac-2nd-month-box15-lines.md) | claim, list | WB ch. 13: the 2nd month's box 15 lines below the oval (p. 159), as the machines read them | cites wb.1:p159r, wb.1:p159q; feeds — |
+| [claims/wb1-ch13-model-almanac-2nd-month-box4-blot.md](claims/wb1-ch13-model-almanac-2nd-month-box4-blot.md) | claim, note | WB ch. 13: the 2nd month's box 4, the blot where the mewa numeral stands (p. 159) | cites wb.1:p159t; feeds — |
 | [claims/wb1-ch13-model-almanac-box-endings.md](claims/wb1-ch13-model-almanac-box-endings.md) | claim, note | The model almanac's day boxes: the oval's element and object follow the date's place; the framed words follow nothing found | cites wb.1:p154, wb.1:p155d, wb.1:p156d, wb.1:p157d, wb.1:p166d, wb.1:p158d, wb.1:p159d, wb.1:p160d, wb.1:p161d, wb.1:p162d, wb.1:p163d, wb.1:p164d, wb.1:p167-171l; feeds — |
 | [claims/wb1-ch13-model-almanac-box.md](claims/wb1-ch13-model-almanac-box.md) | claim, note | What a day box of the model almanac holds, and what was read | cites wb.1:p154, wb.1:p154c, wb.1:p165, wb.1:p154l, wb.1:p156-166l, wb.1:p167-171l; feeds — |
 | [claims/wb1-ch13-model-almanac-btsan-in-every-third-month.md](claims/wb1-ch13-model-almanac-btsan-in-every-third-month.md) | claim, note | The model almanac's btsan stands on the 6th, 16th and 26th in the 12th, 3rd, 6th and 9th months | cites wb.1:p156f, wb.1:p161f, wb.1:p165h, wb.1:p166j, wb.1:p171h, wb.1:p171j, wb.1:p169j; feeds — |
@@ -1886,7 +1888,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 223 passages: 180 scan, 43 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 226 passages: 181 scan, 45 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
