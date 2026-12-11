@@ -1545,8 +1545,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch12-wheels.md](claims/wb1-ch12-wheels.md) | claim, list | The wheels of WB ch. 12 in order: turtle, lion throne, parasol, great mutual, Brahma, the mansions' syllables | cites wb.1:p91, wb.1:p92, wb.1:p93, wb.1:p94, wb.1:p95, wb.1:p96, wb.1:p103; feeds — |
 | [claims/wb1-ch13-1996-rat-caption-sunrise-to-midday.md](claims/wb1-ch13-1996-rat-caption-sunrise-to-midday.md) | claim, note | The 1996 rat chart's bold caption runs from sunrise to midday | cites wb.1:p147c; feeds — |
 | [claims/wb1-ch13-1996-strip-chart-cells.md](claims/wb1-ch13-1996-strip-chart-cells.md) | claim, note | Ch. 13: the 1996 print's twelve strip charts by eye at 4x, their plan, stock of names and captions | cites wb.1:p142k, wb.1:p142m, wb.1:p143m, wb.1:p144m, wb.1:p145m, wb.1:p146m, wb.1:p147m, wb.1:p147x; feeds — |
+| [claims/wb1-ch13-3rd-month-klu-18-20-22.md](claims/wb1-ch13-3rd-month-klu-18-20-22.md) | claim, note | The 3rd month's klu on boxes 18, 20 and 22: zhebs-shaped word after klu on 20 and 22, no klu on 18 (two machines, RD430 seventh pass) | cites wb.1:p161u, wb.1:p161v, wb.1:p161w; feeds — |
 | [claims/wb1-ch13-charts-reprint-eye-read.md](claims/wb1-ch13-charts-reprint-eye-read.md) | claim, note | Ch. 13 charts pp. 136-147: what the reprint gives by eye beyond the etext | cites wb.1:p136b, wb.1:p136-147; feeds — |
 | [claims/wb1-ch13-first-head-ice-clause-chag.md](claims/wb1-ch13-first-head-ice-clause-chag.md) | claim, note | The 1st head's ice clause ends in chag, not chags | cites wb.1:p157w; feeds — |
+| [claims/wb1-ch13-framed-ka-box11.md](claims/wb1-ch13-framed-ka-box11.md) | claim, note | The framed letter on the 3rd month's box 11 is the single letter ka after dbul (three readings, RD430 seventh pass) | cites wb.1:p161x; feeds — |
 | [claims/wb1-ch13-heading-rows-black-destroyer.md](claims/wb1-ch13-heading-rows-black-destroyer.md) | claim, note | Ch. 13, pp. 142-143: the heading rows are the black earth-destroyer's dates by time of day, 28 of 30 dates settled by the verse | cites wb.1:p142h; feeds — |
 | [claims/wb1-ch13-model-almanac-11th-zhing-phung.md](claims/wb1-ch13-model-almanac-11th-zhing-phung.md) | claim, table | The 11th month's zhing phung stands on 1, 13, 19 and 25 | cites wb.1:p154h, wb.1:p155h; feeds — |
 | [claims/wb1-ch13-model-almanac-2nd-month-box15-lines.md](claims/wb1-ch13-model-almanac-2nd-month-box15-lines.md) | claim, list | WB ch. 13: the 2nd month's box 15 lines below the oval (p. 159), as the machines read them | cites wb.1:p159r, wb.1:p159q; feeds — |
@@ -1890,7 +1892,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 228 passages: 182 scan, 46 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 233 passages: 184 scan, 49 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
