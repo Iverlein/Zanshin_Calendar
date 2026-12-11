@@ -1879,7 +1879,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 208 passages: 171 scan, 37 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 212 passages: 172 scan, 40 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3636,6 +3636,19 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1707.md](questions/q1707.md) | question q1707 | RD432 fifth run: the hare wheel's old-couple box, one whole-wheel cut (img. 441, p. 431) | open; cites — |
 | [questions/q1708.md](questions/q1708.md) | question q1708 | RD420 third pass: are the ང་ཉིད and བདག་ལ་གསོལ་བཏབ lines the Guru's own words or the practitioner's prayers (q1268) | open; cites — |
 | [questions/q1709.md](questions/q1709.md) | question q1709 | RD420 third pass: which BDRC etext chunks cover pp. 256–370 of the Gser thang fasting collection | open; cites — |
+| [questions/q1710.md](questions/q1710.md) | question q1710 | RD435 second run: on the 1996 print's p. 136 (img. 146), can the first stack of upper T4 be told as ཊ («སྟག» | open; cites — |
+| [questions/q1711.md](questions/q1711.md) | question q1711 | RD435 second run: for upper L b's second line (p. 136), is the last syllable «སྔོ» or «སྤྲོ», when the top s | open; cites — |
+| [questions/q1712.md](questions/q1712.md) | question q1712 | RD435 second run: for the lower T2 cell's second word (p. 136), which letter stands first in the stack, ཟ, ས | open; cites — |
+| [questions/q1713.md](questions/q1713.md) | question q1713 | RD435 second run: for the rat and ox cells of p. 147 (q1528, q1529), no eye check was made in this pass. Is | open; cites — |
+| [questions/q1714.md](questions/q1714.md) | question q1714 | RD435 second run: is the 11th head's third-line breath stack «16 over 36» (the sgang runs ask for it), and w | open; cites — |
+| [questions/q1715.md](questions/q1715.md) | question q1715 | RD435 second run: on the Zhol print of p. 162 (not read in this pass), does the line 3 word read «ཙི་ཙི» as | open; cites — |
+| [questions/q1716.md](questions/q1716.md) | question q1716 | RD435 second run: are the 4th head's day and night stacks on p. 162 (img. 169, the end of line 3 and the sta | open; cites — |
+| [questions/q1717.md](questions/q1717.md) | question q1717 | RD435 second run: is the letter in the gap of the 6th head's sun-arrival line (p. 165, img. 172, line 5, «ག[ | open; cites — |
+| [questions/q1718.md](questions/q1718.md) | question q1718 | RD435 second run: is the 12th head's breath stack 19 over 43 (q1537)? The reprint's one cut gives 19, the ey | open; cites — |
+| [questions/q1719.md](questions/q1719.md) | question q1719 | RD435 second run: the 1st head's sgang and link stacks (q1540) differ across the three prints (sgang 22, 23 | open; cites — |
+| [questions/q1720.md](questions/q1720.md) | question q1720 | RD435 second run: for the 1st head's fourth line (q1541), is the clause's last syllable «ཆག» or «ཆགས», when | open; cites — |
+| [questions/q1721.md](questions/q1721.md) | question q1721 | RD435 second run: the Taikhang line of p. 16 line 21 (img. 45 line 5), is the middle letter of «ལཱ་?ཱ་རཱ» a | open; cites — |
+| [questions/q1722.md](questions/q1722.md) | question q1722 | RD435 second run: the Taikhang line of p. 17 line 16 (img. 47 line 1), is the letter under the ས of «ཉི་མྱུར | open; cites — |
 
 <!-- end pool index -->
 
