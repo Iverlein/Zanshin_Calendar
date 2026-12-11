@@ -3653,6 +3653,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1724.md](questions/q1724.md) | question q1724 | RD436 fifth run: on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལ | open; cites — |
 | [questions/q1725.md](questions/q1725.md) | question q1725 | RD436 fifth run: on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་ | open; cites — |
 | [questions/q1726.md](questions/q1726.md) | question q1726 | RD436 fifth run: on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal | open; cites — |
+| [questions/q1727.md](questions/q1727.md) | question q1727 | RD437 fifth: figure 2's places 9, 12, 17, 18, 21, 22 (9s) and 10, 24, 25 (1s), against the number-words | open; cites — |
+| [questions/q1728.md](questions/q1728.md) | question q1728 | RD437 fifth: figure 2's place 19, 7 or 9 (number-words and 1996 typeset) | open; cites — |
+| [questions/q1729.md](questions/q1729.md) | question q1729 | RD437 fifth: figure 2's place 6, 2 by eye on the reprint against 3 in the number-words | open; cites — |
+| [questions/q1730.md](questions/q1730.md) | question q1730 | RD437 fifth: where the closing seven digits of figure 2 stand on the reprint | open; cites — |
 
 <!-- end pool index -->
 
