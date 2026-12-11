@@ -1880,7 +1880,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 216 passages: 176 scan, 40 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 217 passages: 177 scan, 40 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3687,6 +3687,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1757.md](questions/q1757.md) | question q1757 | The minor star «ལྷམ་བུ» on p. 320, line 4 (RD159, twenty-fifth part) | open; cites — |
 | [questions/q1758.md](questions/q1758.md) | question q1758 | Which scan group carries the 1996 edition's images 374–377 (RD158, thirty-seventh pass) | open; cites — |
 | [questions/q1759.md](questions/q1759.md) | question q1759 | The first syllables of p. 368's top row on a sharper copy (RD158, thirty-seventh pass) | open; cites — |
+| [questions/q1760.md](questions/q1760.md) | question q1760 | Box 6 of p. 161, the third month (RD196, twentieth run), question 1 | open; cites — |
+| [questions/q1761.md](questions/q1761.md) | question q1761 | Box 6 of p. 161, the third month (RD196, twentieth run), question 2 | open; cites — |
+| [questions/q1762.md](questions/q1762.md) | question q1762 | Box 6 of p. 161, the third month (RD196, twentieth run), question 3 | open; cites — |
 
 <!-- end pool index -->
 
