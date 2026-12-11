@@ -8874,3 +8874,65 @@ Still open as [q1515](questions/q1515.md) and [q1601](questions/q1601.md): the w
 - Question 1678 ([q1678](questions/q1678.md)): are the curl numerals at the head of img. 371's top-left cell and img. 373's top-left cell the same numeral 9, and does img. 373's top row begin at 9 or continue from img. 371?
 - Question 1679 ([q1679](questions/q1679.md)): are the bracketed labels of img. 371's mantra-headed cells («ར», «ཁ», «སོད», «ཨོ», «༣») letters or numerals?
 - Question 1680 ([q1680](questions/q1680.md)): is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results or for one child's data, and does the print say which?
+
+## The Bhutan wheels, KP's square and the Lto-'phye labels: the fifth run (RD432, 2026-12-11)
+
+Read 2026-12-11 (RD432, fifth run), by one reader, the card through `schedule.py slot` (Yigdzin-1 on most cuts, MITRA on the boxes where it did not loop), no agy turn, no archive.org loan (none opened by this reading; the KD vol. 3 leaves of q1211, q1213, q1219 and q1224 were not reached). Pages: the Bhutan collection (I1KG11905) img. 446 (printed p. 436, the mouse and bull wheels), img. 443 (printed p. 433, the horse wheel on the left and the sheep wheel on the right), img. 445 (printed p. 435, the wheel with the human figure on the left and the pig on the right), img. 441 (printed p. 431, the tiger wheel on the left and the hare wheel on the right); KP (I4CZ65599) img. 078 (2550 × 679 px), its square cut whole at 2.5× and its top-left and bottom-right corner cells at 6×. Not reached: img. 426 (the reset square with its key), the left block of img. 078 (q1497). Scratch: `~/ai/tibetan-ocr/scratch/rd432/` (crops in `cut/`, Yigdzin-1 text in `yig-crop/`, MITRA text in `mitra-crop/`). The scans were already on disk; nothing was fetched.
+
+**Coordinates, since the earlier runs' cell names do not match.** The wheels are cut by the page's own pixels (the scan is 5216 × 1152). On img. 446 the left wheel's left column, third row (the box that carries «ས་རྒྱལ་བཅུ་གཅིག།» and «རྩང་རྩང་མགོ་ཤར།») lies at about x 1185–1500, y 495–625. The cell the earlier runs called the mouse's middle-left, at about x 1644–1856, y 419–569, holds one line only, «བཤུལ། ཁ།» (read by eye at 3×, lines of the same cell not seen). The two cells are different cells of the same wheel; the earlier note that the old couple's box is the middle-left cell with «བཤུལ། ཁ།» is therefore not the two-line box that q1582 names.
+
+**The mouse wheel's old-couple box (q1582, img. 446, the left column's third row).** Two machine cuts of the same box: Yigdzin-1 at 2× over x 1170–1560, y 470–650 gave «ས་རྒྱལ་བཅུ་གཅིག།རྒན» and «ཅུང་རྩད་མགོ་ཤར།ཁ་ཊྭཱ» (the line's end garbled); MITRA at 3× over the same region gave «ས་རྒྱལ་བཅུ་གཅིག། ན་ན་» and «རྩ་ང་རྩ་ང་མགོ་ཤར། ཁ་ལྷ་»; Yigdzin-1 at 1.6× over the whole left column gave «ས་རྒྱལ་བཅུ་གཅིག།རྒན་རྒོན།» and «རྩང་རྩང་མགོ་ཤར། ཁ་ལྷོ།». The eye at 5× (x 1185–1500, y 495–625) reads the first line's opening «ས་རྒྱལ་བཅུ་གཅིག།» and the second line's start «རྩང་རྩང་» with less confidence; the glyph before the «ལྷ» at the end of the second line is a ka-shaped stack with a top bar, which the eye takes for «ཁ» rather than «བ». The word before «ལྷོ» is therefore «ཁ» (face south, «ཁ་ལྷོ») on all three machine cuts and the eye's lean. q1582 is narrowed to «ཁ», not confirmed by the eye alone; the first line's last word «རྒན་རྒོན» is read on the 1.6× and whole-wheel cuts, and the question of «རྒ་རྒན་རྒོན» is not decided by them.
+
+**The horse wheel's old-couple box (q1476, img. 443, left wheel).** The whole-wheel cut (1× by Yigdzin-1) gave the fourth line «ནལ་བུ་ཀ་གནག་དྲུག། སྨད། ཁ་རྩང་རྩང་མགོ་ལྷོ། ཁ་བྱང་།». The same left column's third-row region that holds the mouse's box (x 1170–1560, y 470–650 on this page) is not the horse's: its 2× cut gave «ལྷ་ཆེན། བྲན་ལྷ། ཁ་བཤར» (the blue road's neighbourhood). The bottom row, cut at 3× for the eye and at 2× for Yigdzin-1, has three cells read by eye: the bottom-left (x about 1830–1970, y 737–823) with a two-line box whose top line begins «མགོ» (not fully read); the bottom-middle (x about 1970–2110) with one line not read; and the bottom-right (x 2118–2317, y 737–823) with the top line «ཤེ་ལེ» and «མགོ» in its second line, not confirmed. Yigdzin-1 at 2× over the bottom row gave three lines, «སྲད་ག», «མགོ་ལྟོ་གཉའ། སོག་མཆེ་བས་» and «འཕྱེ་མགོ།། གཡོན།», not assigned to cells. The horse's «ཁ་རྩང་རྩང་མགོ་ལྷོ» line is found on the whole-wheel cut only, and no cut of its cell returned «རྩང་རྩང». q1476 is narrowed to the horse wheel's bottom row; not settled.
+
+**The sheep wheel's box (q1484, img. 443, right wheel, right column's third row).** Two machine cuts of the same region, x 3900–4390, y 470–810 at 2×: Yigdzin-1 and MITRA both gave «ཐེ་སེ། རྩང་རྩང་མགོ་ནུབ་ཁ་བྱང།», and the whole-wheel Yigdzin-1 cut gave the same line. The eye at 3× (x 3920–4380, y 530–690) reads one line, «ཐེ་སེ། རྩང་རྩང་མགོ་ནུབ་ཁ་བྱང་།»: the word after «མགོ» is a «ནུབ» (west) by its shape, a «ན» with a loop under it; the last word is read as «བྱང» (north) with less confidence. The box's first word is «ཐེ་སེ», not the «ཤེ་ལེ» that q1484 gives. q1484 is narrowed: the word after «མགོ» is «ནུབ» (west), not «བྱང» (north), on two machine cuts and the eye's lean. The lone bottom-row box «མགོ་བྱང་» is not examined in this run.
+
+**The pig wheel's old-couple box (q1616, img. 445, right wheel, left column's third row).** Two models on the same region, x 2800–3270, y 480–700 at 2×: Yigdzin-1 and MITRA both gave «རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།» and nothing above it. A wider region, x 2800–3280, y 360–600 at 2×, gave with both models two lines: the upper «ཧང་བུ། བབ།» (the cell above) and «རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།». The eye at 3.5× on the third row's cell sees one line only, the second, with the cell's upper part blank. So the first line «རྒན་རྒོན» is not in this box on any cut; the box as the scan carries it reads one line, «རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།». The eye's check of «ཁ་ལྷོ» is a lean: the stack and the loop of the last syllables are seen, and the «ཁ» is not separated from the stack. q1616 is narrowed: the second line is read by two models on one region and by the eye; the first line «རྒན་རྒོན» is not located, and the human-figure wheel of img. 445 (left) carries «འབྲུག་ལྷ་རྒན་རྒོན» on another box, by one machine cut.
+
+**The hare wheel (q1476, q1649, img. 441, right wheel).** The hare wheel's top row, the 2× region x 3200–4390, y 190–370: Yigdzin-1 gave «ཟླ་རླུངས་རྔ་ཟོར། རྩང་རྩང་མགོ་ལྷོ། སྲིད་གཤེད། གསེར། རྣམ་ཐོས། བྱ་མ།» and «འཕར་གབབ་འཕར་ཁ་ནུབ། བྲན་ལྷ། དབང་།»; MITRA looped on the same region (the word «བྱ་མ» repeated to the end of its output) and is no witness. The phrase «བྱི་ལམ་སྔོ» is not in the hare's top row on either cut. The hare's old-couple box is read by Yigdzin-1 on the whole wheel only, at its centre and right: «གཟིག་མཇུག ནང་ལྷ་དབུས། ནག་དྲུག གཉའ། རྒན་རྒོན། མགོ་ནུབ།» (one cut, eye not yet put to it). The blue road's phrase «བྱི་ལ་སྔོ» appears by Yigdzin-1 on the whole of the other wheel of img. 441 (the tiger wheel, left) in «བྱི་ལ་སྔོ། རྒྱལ་མོ། བྲན་ལྷ། ཐབ་སེར། མཇུག ཁ།», with «ཁ» (face) at its end. q1649: the premise that the blue road's box is the hare's top row is not borne out; the box is in the tiger wheel's row by one machine cut; not settled whether it is the box q1476 asks of.
+
+**KP's square (q1583, img. 078).** The square cut whole at 2.5× (x 1780–2190, y 130–520) shows nine cells: eight outer cells with numeral-like two-line clusters and a centre cell with a text-like group that is not read. Yigdzin-1 gave seven lines for the square, not cell by cell: «༣༧ ༡༣༩ ༤༤», «༡༥༢༠ ༢༦ ༤༤», «༡༦ ༡༦», «༡༦ ༡༨», «༢༦ ༢༦», «༢༦ ༢༧ ༢༧», «༨ ༣༩» (the numerals as the model wrote them; a machine's reading, not a count). The top-left corner cell at 6× (x 1790–1925, y 144–264) has two lines: the top line of two curl-headed glyphs, not read; the second line of four glyphs, two of them round forms (zeros), which the eye takes as «༡༥༢༠» (1520), a lean that matches the second of Yigdzin-1's lines. The bottom-right corner at 6× (x 2045–2175, y 392–504) has two lines of numeral-like glyphs, three over two, with no digit read with confidence. q1583 is narrowed: the corners are two-line numeral-like clusters, and the top-left's second line has zeros; the square's count (RD181's eighth run) is not checked against them; not settled.
+
+**KP's month panels (q1497, img. 078, left block).** Not reached in this run: no cut of the left block was made, and the «××» and «++» marks of q1497 were not located in the cuts above.
+
+**The Lto-'phye labels and the older dates (q1211, q1213, q1219, q1224).** Not reached: q1213 needs leaf 762 of bdrc-W28845-2 (printed p. 743), in the restricted loan, which this reading did not open; no new search was made for q1211, q1219 or q1224, and the searches recorded in their question files stand.
+
+*Open*
+
+Question 1582 ([q1582](questions/q1582.md)): on img. 446 (printed p. 436), is the glyph before «ལྷ» in the second line of the left column's third-row box «ཁ» (face) or «བ», by a 6× cut of that glyph alone with its neighbours, and does the first line end «རྒན་རྒོན» (q1582)?
+
+Question 1476 ([q1476](questions/q1476.md)): on img. 443 (printed p. 433), does a region cut of the horse wheel's bottom-middle cell return the second line «རྩང་རྩང་» (q1476), and what is the horse's old-couple box, if it is the bottom-right cell with «ཤེ་ལེ» and «མགོ» (by the eye at 3×, not confirmed)?
+
+Question 1484 ([q1484](questions/q1484.md)): on img. 443 (printed p. 433), is the sheep box's first word «ཐེ་སེ» or «ཤེ་ལེ», is its last word «བྱང» (north) or another, and does the lone bottom-row box «མགོ་བྱང་» belong to the old couple?
+
+Question 1616 ([q1616](questions/q1616.md)): on img. 445 (printed p. 435), where is the first line «རྒན་རྒོན» of the pig's old-couple box, which the third-row cell of the right wheel carries as one line only «རྩང་རྩང་། མགོ་ཤར། ཁ་ལྷོ།» (q1616)?
+
+Question 1649 ([q1649](questions/q1649.md)): on img. 441 (printed p. 431), is the blue road's phrase «བྱི་ལ་སྔོ» in the tiger wheel (img. 441, left) the box that q1476 asks of, and does the box name «ཁ» (face) by an eye check at 3×?
+
+Question: on img. 441 (printed p. 431), does the hare wheel's «རྒན་རྒོན། མགོ་ནུབ།» box, read by one whole-wheel cut, come out so by a region cut and the eye at 3×, and is it the old couple's box of q1476?
+
+Question 1583 ([q1583](questions/q1583.md)): are the eight outer cells and the four corner cells of KP's square (img. 078) numerals of the square's own count, and what do the top-left and bottom-right corners read at 6× with a key from img. 426 (q1583, q1477)?
+
+Question 1497 ([q1497](questions/q1497.md)): on img. 078 (KP), which panel of the left block holds the «××» and «++» marks, and what do they count?
+
+Question 1211 ([q1211](questions/q1211.md)): what does «thog 'don» mean in the trigram khen's bad list (KD vol. 3 p. 738; q1211)?
+
+Question: what does the leaf 762 (printed p. 743) label on the east edge read, once a sharper image than the reader's 1002 px view is had (q1213)?
+
+Question: from which of the old or new Chinese reckonings do the Phugpa almanac's trigram, mewa and earth-lord pages derive (q1219)?
+
+Question: why does KP's last four boxes run fierce, control, pacify, life and wealth, where WB runs life and wealth, control, destructive, pacifying (q1224)?
+
+*Searched and not found*
+
+- Yigdzin-1 at 2× over the hare's top row, img. 441 right (2026-12-11): no «བྱི་ལམ་སྔོ» in the top row; the words read are «ཟླ་རླུངས་» and «རྩང་རྩང་མགོ་ལྷོ».
+- MITRA at 2× over the same hare region (2026-12-11): a repetition loop, no reading.
+- Yigdzin-1 and MITRA at 2× over the pig's row-2 cell, img. 445 right (2026-12-11): «ཧང་བུ། བབ།» only; no «རྒན་རྒོན» and no first line of the old couple.
+- Yigdzin-1 at 2× over img. 443 left's region x 1170–1560, y 470–650 (2026-12-11): the blue road's neighbourhood («ལྷ་ཆེན། བྲན་ལྷ། ཁ་བཤར»), not the horse's old-couple line.
+- Yigdzin-1 at 2× over img. 443 left's left column (x 1150–1800, y 330–800, 2026-12-11): a repetition loop, no reading.
+- The eye at 3× on the cell of img. 446 (x 1640–1856, y 419–569) for a second line (2026-12-11): none; the cell holds one line.
+- The eye at 2.5× and 6× on KP's square, the top-left and bottom-right corners (2026-12-11): numeral-like forms, no digit read with confidence in the centre or the other outer cells.
+
+## What this run did not reach
+
+Second cuts were made for the mouse box, the sheep box and the pig box. The hare's top row and the horse's bottom row had one usable machine cut each. Not made: the horse's old-couple box as a box of its own, the blue road's box in the tiger wheel, the KP square's other outer cells, and img. 426. No box of the Bhutan month wheels is settled by a second cut alone; each is narrowed as written above.
