@@ -1901,7 +1901,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 84 passages: 47 scan, 37 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 86 passages: 49 scan, 37 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 37 passages: 33 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
@@ -3599,6 +3599,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1673.md](questions/q1673.md) | question q1673 | Is «བྲུབ་ཁུང» the name of a position in the nine-eyed rnga zor verse, and what does the lower rnga zor being the brub khung mean? | open; cites — |
 | [questions/q1674.md](questions/q1674.md) | question q1674 | Is «ཕོད» in the twenty-first entry a word of the table, a term of the wife's faults, or an OCR corruption? | open; cites — |
 | [questions/q1675.md](questions/q1675.md) | question q1675 | Are the numbers of the wives' year-faults years of life, ages, or something else? | open; cites — |
+| [questions/q1676.md](questions/q1676.md) | question q1676 | RD159: p. 314 line 1, the stack after the shad of the second half-verse, on the reprint | open; cites wb.2:p314 |
+| [questions/q1677.md](questions/q1677.md) | question q1677 | RD159: p. 314 line 2, where it begins and which syllables the 4× cut holds | open; cites wb.2:p314 |
 
 <!-- end pool index -->
 
