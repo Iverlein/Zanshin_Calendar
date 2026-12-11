@@ -2595,3 +2595,5 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD414, ninth pass, 2026-12-11**: p. 10 figure 2's first twenty digits on Taikhang img. 36 at 8× (two strips) and at 6× (one strip), by eye: the hooks and loops join at their tails; nothing told.
 - **RD414, ninth pass, 2026-12-11**: agy on the 6× crop of the same twenty places: no answer, «invalid model selection» for «Gemini 3.8 Flash (Medium)» (agy_read.py and agy_choose.py name that model; agy now lists the Gemini 4 models).
 - **RD416, fourteenth run, 2026-12-11**: p. 269's «ལྷུངས[ལྟུངས?]» (Taikhang img. 386, line 3) at 3× and 5×: the stack's head and the u sign's loop are clear, the tail that tells ha from ta is joined under the loop and not separated; the sure ha of line 6 cut at 5× but not set beside the stack.
+- **RD196, eighteenth run, 2026-12-11**: the band above the rule of boxes 2–5 on the Taikhang leaf (img. 161) at 3× holds only numerals and rules; the top lines are not there.
+- **RD196, eighteenth run, 2026-12-11**: agy_read.py on box 1's top line: «invalid model selection» for «Gemini 3.8 Flash (Medium)», which agy no longer lists (a tool failure, not a reading result).
