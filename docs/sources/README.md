@@ -3689,9 +3689,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1757.md](questions/q1757.md) | question q1757 | The minor star «ལྷམ་བུ» on p. 320, line 4 (RD159, twenty-fifth part) | open; cites — |
 | [questions/q1758.md](questions/q1758.md) | question q1758 | Which scan group carries the 1996 edition's images 374–377 (RD158, thirty-seventh pass) | open; cites — |
 | [questions/q1759.md](questions/q1759.md) | question q1759 | The first syllables of p. 368's top row on a sharper copy (RD158, thirty-seventh pass) | open; cites — |
-| [questions/q1760.md](questions/q1760.md) | question q1760 | Box 6 of p. 161, the third month (RD196, twentieth run), question 1 | open; cites — |
-| [questions/q1761.md](questions/q1761.md) | question q1761 | Box 6 of p. 161, the third month (RD196, twentieth run), question 2 | open; cites — |
-| [questions/q1762.md](questions/q1762.md) | question q1762 | Box 6 of p. 161, the third month (RD196, twentieth run), question 3 | open; cites — |
+| [questions/q1760.md](questions/q1760.md) | question q1760 | The four syllables of p. 161's box 6 oval (RD196) | open; cites — |
+| [questions/q1761.md](questions/q1761.md) | question q1761 | The framed ka-shaped glyph and the unframed fort word, box 6 (RD196) | open; cites — |
+| [questions/q1762.md](questions/q1762.md) | question q1762 | The 5-over-4 stack between words of box 6's third line (RD196) | open; cites — |
 
 <!-- end pool index -->
 
