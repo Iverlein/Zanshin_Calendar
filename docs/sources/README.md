@@ -1877,7 +1877,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 202 passages: 170 scan, 32 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 203 passages: 170 scan, 33 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3609,6 +3609,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1682.md](questions/q1682.md) | question q1682 | RD428 fourteenth pass: the day and hour sums cut with bor (q568) | open; cites wb.2:p50 |
 | [questions/q1683.md](questions/q1683.md) | question q1683 | RD428 fourteenth pass: the leaping row's sum of 189 and its 12 (q1624) | open; cites wb.2:p50 |
 | [questions/q1684.md](questions/q1684.md) | question q1684 | RD428 fourteenth pass: go in the sums as the dialect's 80 (q1624) | open; cites wb.2:p50 |
+| [questions/q1685.md](questions/q1685.md) | question q1685 | RD199 seventh pass: the monkey chart top-row run on Zhol img. 153 and the dragon chart on img. 152 (q1634) | open; cites wb.1:p136 |
 
 <!-- end pool index -->
 
