@@ -8989,3 +8989,24 @@ Question 1726 ([q1726](questions/q1726.md)): on I5878 img. 201, the seal and the
 - 2026-12-11, fifth run, «བྱང» in the bull wheel's whole-wheel cuts (both models): not found; the bull wheel's whole cuts degenerated.
 - 2026-12-11, fifth run, the «ས་བདག» phrase in I5878 img. 201 line 6 (both models at 3× padded): not found.
 - 2026-12-11, fifth run, the «ས་བདག» phrase in I5878 img. 201 line 5 by eye at 4× (window at 0.80 of the line's width): not read.
+
+*Sixth run (RD436, 2026-12-11), by one reader, the card through `schedule.py slot` (one slot at a time, `gpu.py` clean at the end); no agy turn; no archive.org loan.* Pages: I1KG11905 img. 446 (printed p. 436). The bull wheel's bottom-middle box (the box whose first line ends «མགོ།») cut at 3× with its frame (1026 × 468 px) and read by Yigdzin-1 and MITRA; its second line alone cut at 5× with the frame (1710 × 220 px), read by MITRA (Yigdzin-1 returned an empty page) and by eye at 5× and 8×. The mouse wheel's middle-left box (cut at 4× with its frame, 896 × 384 px) read by both models: Yigdzin-1 an empty page, MITRA a garbled line; this box is not the old-couple box. The bottom-left box of the bull wheel and the bull wheel whole were not read again.
+
+**The bull box's first line (q1599's neighbour, the old-couple word).** Both cuts give «འབྲུག་ལྷ། … མགོ།» ("the dragon god, … head"), but the old-couple word differs by model: Yigdzin-1 «རྒན་རྒོན།» ("the old couple"), MITRA «ནུབ་རྒོན།» (with «ནུབ», "west", where the other reading has «རྒན»). The eye at 3× reads the box's first line as a run of stacked letters and does not tell the first syllable of the old-couple word apart. So the old-couple word on this box is not settled; the models split on it.
+
+**The head word after «མགོ།» (q1518, q1599, q1725).** Line 2 of the box begins with a two-glyph syllable and ends in «ང» and a shad. Yigdzin-1 at 3× gives «བྱང་།» ("north"), and MITRA at 3× gives «རྔུབ།» ("west"); MITRA on line 2 alone at 5× gives «བྱུང་།» ("byung", the vowel the other way). Yigdzin-1 on line 2 alone at 5× returned an empty page, as the mouse lines did in the fifth run. The eye at 5× sees a «བ»-like head, a subjoined stroke below it and an «ང» with a shad; at 8× the vowel stroke under the first letter is not told from a subjoined «ྱ», so the vowel is not settled by eye. Lean: «བྱང» (north): Yigdzin-1's reading and MITRA's line-alone reading share the shape «བྱ…ང», and the phrase «མགོ་བྱང» ("head north") is what the monkey and bird wheels' machine text gives in earlier runs (not read by eye here). **The head word is narrowed to «བྱ…ང» (north, the lean); not settled as «བྱང» against «བྱུང».**
+
+**The mouse old-couple box (q1723).** Not located in this run. The middle-left box of the left wheel, cut at 4× with its frame, gave no line in either model, so the box the fifth run cut at 4× is not identified by position here. q1723 (the first syllable of line 2) is not checked; no cut of that line was made.
+
+*Open*
+
+Question: on img. 446, does the bull box's first line read «རྒན་རྒོན» (Yigdzin-1, two cuts) or «ནུབ་རྒོན» (MITRA, two cuts) as its old-couple word? The eye at 3× does not decide; the missing check is an 8× cut of the second syllable of that word alone, read by both models.
+
+Question: on img. 446, is the head word after «མགོ།» in the bull box «བྱང» (north, Yigdzin-1 at 3× and 4×, and the lean) or «བྱུང» (MITRA, line alone at 5×), «རྔུབ» (MITRA at 3×) or «རྒྱུང» (MITRA, fifth run)? The vowel stroke under the first letter is the open point, and the eye at 8× cannot read it.
+
+Question: on img. 446, which box of the left wheel is the old-couple box the fifth run cut at 4×? The middle-left box is not it; its position in the wheel is needed to cut q1723's line 2 alone.
+
+*Searched and not found*
+
+- 2026-12-11, sixth run, the old-couple box of the mouse wheel by position (the middle-left box at 4× with its frame): not found; Yigdzin-1 an empty page, MITRA a garbled line.
+- 2026-12-11, sixth run, a second «བྱང» or «ཟླ་རླུངས» reading on the bull box's line 2 at 5× (Yigdzin-1): not found; Yigdzin-1 returned an empty page for line 2 alone.
