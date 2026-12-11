@@ -9069,3 +9069,31 @@ Question: on I1LT0800 img. 383, line 5, is the word after «རྡེའུ་�
 ### Searched and not found
 
 none in this run.
+
+## The reset square of img. 426, the horse wheel's bottom row, and KP's left block: the seventh run (RD432, 2026-12-11)
+
+Read 2026-12-11 (RD432, seventh run), by one reader, the card through `schedule.py slot` (Yigdzin-1 and MITRA as witnesses, one slot at a time), no agy turn, no archive.org loan. Pages: the Bhutan collection (I1KG11905) img. 426 (printed p. 416, the reset print's square of nine cells on the right of the leaf, cut at 3× whole and at 4× in halves), img. 443 (printed p. 433, the horse wheel's bottom row, the two cells on each side cut at 5×), and KP (I4CZ65599) img. 078 (its left block, the nine text boxes, cut at 2× and read by Yigdzin-1 only). The scans were on disk; nothing was fetched. Scratch: `~/ai/tibetan-ocr/scratch/rd432/` (crops `p426-*`, `p443-*`, `kp078-left-x2.png`; machine text in `yig7/`, `yig7b/`, `mitra7/`).
+
+**The reset square of img. 426 (q1583, q1477).** The square is a three-by-three grid of cells, each carrying two or three short numerals in its corners and the centre cell carrying a printed two-line text. By eye at 3× and 4× the numerals are the figures a reader can count, and the machines agree with the eye on few of them. The top-right cell's lower line is «༢༢» by the eye and on both machines in the halves cut at 4×, so that one cell is read in three ways. The lower line of the top-left group, «༡༥༢༠༣༠», is the same string on Yigdzin-1 and on MITRA, and the eye leans to it without confirming each digit. The top-left cell's upper numeral disagrees: Yigdzin-1 gives «༣༧», MITRA «༣༩», and the eye sees a three and a curl that does not separate the two. The centre cell's upper line is «སྡེ་བརྒྱད» on Yigdzin-1 at 4× and by the eye, read as printed; its lower line is «ཆོས་ཐེབས» on Yigdzin-1 at 4× and «ཚེ་ཐེབས» on the earlier KP cut at 2.5× (MITRA), so only «ཐེབས» agrees across the two cuts. The machines' numeral lines for the other cells agree only in part, so q1583 is not settled by this run: the square's count is still not checked against the corners, and the two readings of the top-left numeral are not decided.
+
+**The horse wheel's bottom row (q1476, img. 443, left wheel).** The bottom row has three cells on the left wheel, and the two outer ones were cut at 5×. The bottom-left cell's upper line begins «མགོ» on the eye and on MITRA, and MITRA then loops on the one syllable's repetitions, so its later lines are not a reading. Yigdzin-1 at 3× gave the same row as «མགོ་ལྟོ་གཉའ། སོག་མཆེ་བས་» and the 5× cut of this cell gave an empty page; the eye reads «ལྟོ» after «མགོ» with less confidence. The bottom-right cell's lower line ends «གཡོན།» on MITRA at 5× and on Yigdzin-1 at 3× (its line «འཕྱེ་མགོ།། གཡོན།»), so two cuts agree on that line's last word; its upper line is «སོག་མཆོ» on MITRA, whose last syllable the eye takes for «མཆོ» with less confidence, and Yigdzin-1 at 5× gave an empty page. No cut of either cell gives «རྩང་རྩང་», so neither bottom-row cell is shown to be the horse's old-couple box that q1476 asks of. q1476 is narrowed to these two cells' readings and is not settled.
+
+**KP's left block (q1497, img. 078).** Yigdzin-1 at 2× over the left block (x 160–1740, y 120–640 of the 2550 px scan) gave continuous prose of the Rāhu day text, not box labels, and ends in a repetition of «ལྷ་ནུབ་» that is not taken. The eye at 2× sees no «××» and no «++» in any of the nine boxes of the block; the marks that q1497 names after the corner cells are therefore not located on this block at this size. q1497 is not settled.
+
+**Open**
+
+Question: on img. 426 (printed p. 416), is the top-left cell's upper numeral «༣༧» (Yigdzin-1) or «༣༩» (MITRA), and does the cell's lower line read «༡༥༢༠༣༠» on a cut of that cell alone at 6×?
+
+Question: on img. 426, is the centre cell's lower line «ཆོས་ཐེབས» (Yigdzin-1, 4×) or «ཚེ་ཐེབས» (MITRA, 2.5× on KP's cut), and is the square's centre text the reset print's own text or a line of the KP block?
+
+Question: on img. 443 (printed p. 433), does the horse's bottom-left cell's second line begin «སོག་མཆེ་བས» (Yigdzin-1 at 3×) by a cut of that line alone at 6×, and is the bottom-right cell's upper line «སོག་མཆོ» or «མགོ» by the eye at 6×?
+
+Question: on img. 078 (KP, left block), at what scale do the «××» and «++» marks of q1497 become visible, and are they outside the nine boxes of the block, in the margin or in the square's frame?
+
+**Searched and not found**
+
+- Yigdzin-1 at 5× over the horse's bottom-left cell and bottom-right cell (img. 443, 2026-12-11): empty pages both.
+- MITRA at 5× over the horse's bottom-left cell (2026-12-11): the first line «མགོ» and then a repetition loop; no reading past it.
+- Yigdzin-1 and MITRA over the horse's bottom row for «རྩང་རྩང» (2026-12-11): not found in either cell.
+- Yigdzin-1 at 2× over the left block of KP img. 078 for «××» or «++» (2026-12-11): none; the output is prose.
+- The eye at 2× over the nine boxes of KP img. 078's left block for the same marks (2026-12-11): none seen.
