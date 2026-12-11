@@ -1879,7 +1879,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 212 passages: 172 scan, 40 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 213 passages: 173 scan, 40 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3660,6 +3660,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1731.md](questions/q1731.md) | question q1731 | RD438 fourth: a sure ཝ or ལ beside the middle letter of p. 16 line 21 (Taikhang img. 045 row 5; q1543) | open; cites — |
 | [questions/q1732.md](questions/q1732.md) | question q1732 | RD438 fourth: which clotted Sanskrit stacks of p. 16 lines 23–28 are ཀ, ཁ, ག, གྷ, ཁླ, ཀྵ (Taikhang img. 045 row 6, img. 046 rows 1–2; q1545) | open; cites — |
 | [questions/q1733.md](questions/q1733.md) | question q1733 | RD159 twenty-second part: the stack of སློབ before གཉེར and the final of སྐྱོབ at p. 315 line 3 (reprint img. 321) | open; cites — |
+| [questions/q1734.md](questions/q1734.md) | question q1734 | Monkey chart on Zhol img. 153, top-middle cell (RD199) | open; cites wb.1:p143 |
+| [questions/q1735.md](questions/q1735.md) | question q1735 | Monkey chart on Zhol img. 153, bottom-right cell (RD199) | open; cites wb.1:p143 |
+| [questions/q1736.md](questions/q1736.md) | question q1736 | Monkey chart on Zhol img. 153, left-middle cell (RD199) | open; cites wb.1:p143 |
+| [questions/q1737.md](questions/q1737.md) | question q1737 | Monkey chart on Zhol img. 153, top-right and bottom-left names (RD199) | open; cites wb.1:p143 |
+| [questions/q1738.md](questions/q1738.md) | question q1738 | Monkey chart on Zhol img. 153, top-left cell's first words (RD199) | open; cites wb.1:p143 |
 
 <!-- end pool index -->
 
