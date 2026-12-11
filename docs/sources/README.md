@@ -3666,6 +3666,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1736.md](questions/q1736.md) | question q1736 | Monkey chart on Zhol img. 153, left-middle cell (RD199) | open; cites wb.1:p143 |
 | [questions/q1737.md](questions/q1737.md) | question q1737 | Monkey chart on Zhol img. 153, top-right and bottom-left names (RD199) | open; cites wb.1:p143 |
 | [questions/q1738.md](questions/q1738.md) | question q1738 | Monkey chart on Zhol img. 153, top-left cell's first words (RD199) | open; cites wb.1:p143 |
+| [questions/q1739.md](questions/q1739.md) | question q1739 | Taikhang leaf I5877 img. 190, weekday caps: numerals and labels in order (RD200) | open; cites wb.1:p154w |
 
 <!-- end pool index -->
 
