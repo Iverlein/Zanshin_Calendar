@@ -279,11 +279,16 @@ not for bulk reading.
 
 The model `agy_read.py` and `agy_choose.py` name follows what agy offers:
 Gemini 3.1 Pro (High) until 2026-10-22, Gemini 3.8 Flash (Medium) until
-agy dropped it on 2026-12-10, Gemini 4 Hydrogen (Medium) since 2026-12-11.
-Hydrogen on the top four lines of p. 357 (39 s): 3 of 91 syllables wrong
-(པུ for པ, འཛོམས for འཇོམས, བཙན for the print's བཙོན, the last the BDRC
-models' error too), and the line cut by the crop marked […] rather than
-filled in.
+agy dropped it (first refused 2026-12-11), Gemini 4 Neon (Medium) since
+2026-12-11. Its successors on the top four lines of p. 357, against the
+page's ground truth, 91 syllables, and the half line the crop cuts off:
+
+- Neon (Medium), 96 s: 1 wrong (ཚོ for ཚེ); the print's བཙོན read right,
+  which Yigdzin-1 and MITRA read as བཙན; the cut line all […].
+- Hydrogen (Medium), 39 s: 3 wrong (པུ for པ, འཛོམས for འཇོམས, བཙན); the
+  cut line part […], part guessed (གཙོར་སྟོན་ཞིང for གསོན་སྟོན་བྱེད).
+- Hydrogen (Low), 12 s: 4 wrong (པུ, འཐུས for འབྲས, འཁིལ for འཕེལ, བཙན);
+  the cut line filled in whole with invented text.
 
 ### The services themselves
 

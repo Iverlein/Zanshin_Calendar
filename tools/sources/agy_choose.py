@@ -24,7 +24,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-MODEL = "Gemini 4 Hydrogen (Medium)"  # --model works only before -p; the owner, 2026-12-11: the successor of 2026-10-23's Gemini 3.8 Flash (Medium), medium effort enough for pictures
+MODEL = "Gemini 4 Neon (Medium)"  # --model works only before -p; the owner, 2026-12-11: read p. 357 best of Hydrogen Low/Medium and Neon Medium (docs/sources/PLAN.md)
 FRAME = (
     "These are pages of a public-domain Tibetan treatise of 1685 (Sde srid Sangs rgyas rgya mtsho, White Beryl, "
     "chapter on astrology), in the typeset Beijing edition of 1996. Two OCR programs read them and disagree at the "
