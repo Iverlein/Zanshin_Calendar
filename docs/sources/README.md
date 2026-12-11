@@ -1871,7 +1871,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
-| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 31 passages: 22 scan, 9 machine |
+| [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 32 passages: 23 scan, 9 machine |
 | [corpus/wb/ch02.md](corpus/wb/ch02.md) | corpus | WB ch. 2 | 24 passages: 19 scan, 2 machine, 3 etext |
 | [corpus/wb/ch03.md](corpus/wb/ch03.md) | corpus | Ch03 | 16 passages: 16 scan |
 | [corpus/wb/ch06.md](corpus/wb/ch06.md) | corpus | WB ch. 6 | 5 passages: 5 scan |
@@ -3670,6 +3670,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1740.md](questions/q1740.md) | question q1740 | Taikhang img. 503, p. 369: margin label and the line of the phrase (RD441) | open; cites wb.2:p369 |
 | [questions/q1741.md](questions/q1741.md) | question q1741 | Zhol vol. 2: the image of the Rohiṇī verse of p. 315 (RD159) | open; cites wb.2:p315 |
 | [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | open; cites wb.1:p16 |
+| [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | open; cites wb.1:p10 |
+| [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | open; cites wb.1:p10 |
 
 <!-- end pool index -->
 
