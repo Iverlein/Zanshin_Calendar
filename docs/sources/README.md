@@ -1570,6 +1570,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-month-heads-11th-day-night-8x.md](claims/wb1-ch13-month-heads-11th-day-night-8x.md) | claim, note | The 11th head's day and night stacks by eye at 8x (reprint): 26;30;0 and 33;30;0 | cites wb.1:p154t; feeds RD202 |
 | [claims/wb1-ch13-month-heads-11th-lines-4-7-and-stacks.md](claims/wb1-ch13-month-heads-11th-lines-4-7-and-stacks.md) | claim, note | The 11th head's lines 4-7 and stacked figures, and the 7th head's end, read again by eye | cites wb.1:p154f, wb.1:p167d; feeds — |
 | [claims/wb1-ch13-month-heads-11th-reprint-sixth-pass.md](claims/wb1-ch13-month-heads-11th-reprint-sixth-pass.md) | claim, note | The 11th month head on the reprint: braces legible, the closing clause, lines 1-2, the stack after the cold | cites wb.1:p154r; feeds — |
+| [claims/wb1-ch13-month-heads-11th-weekday-labels-order.md](claims/wb1-ch13-month-heads-11th-weekday-labels-order.md) | claim, note | The eleventh head's weekday labels: which label stands before which group (eleventh pass) | cites wb.1:p154w, wb.1:p154r, wb.1:p154h; feeds — |
 | [claims/wb1-ch13-month-heads-12th-1st-stacks-by-eye.md](claims/wb1-ch13-month-heads-12th-1st-stacks-by-eye.md) | claim, table | The 12th and 1st month heads' stacks read by eye on the reprint, against the runs and the day's-length table (2026-12-09) | cites wb.1:p155v, wb.1:p157w, wb.1:p155, wb.1:p157; feeds — |
 | [claims/wb1-ch13-month-heads-12th-1st-word-by-word.md](claims/wb1-ch13-month-heads-12th-1st-word-by-word.md) | claim, note | The 12th and 1st month heads, word by word on the reprint: the corrections, and what they add to RD2 (2026-12-09) | cites wb.1:p155v, wb.1:p157w, wb.1:p155, wb.1:p157; feeds — |
 | [claims/wb1-ch13-month-heads-1996-etext-check.md](claims/wb1-ch13-month-heads-1996-etext-check.md) | claim, note | The 1996 etext's typed month heads agree with the pool; the 10th head names Jamgon Lobzang Drakpa, not mchims | cites wb.1:p160c, wb.1:p162c, wb.1:p163c, wb.1:p165d, wb.1:p168c, wb.1:p170c, wb.1:p171c, wb.1:p158-159; feeds — |
@@ -1879,7 +1880,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 213 passages: 173 scan, 40 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 214 passages: 174 scan, 40 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
