@@ -9057,3 +9057,15 @@ So q1497 (the marks «××» and «++») and q1498 (the second word «བབ») 
 ## The closing word of the manuscript's rule on img. 383 (q1610, RD181 twentieth run)
 
 *Twentieth run (RD181, 2026-12-11), by eye only: no model, no archive.org loan, no agy turn.* The leaf (I1LT0800 img. 383, 3929 × 1272 px) has eight lines of text, the rule on its fifth. `scans.py line` picked a strip of paper for line 5 at the default split, so the line index is not reliable on this leaf; the rule was cut by its band instead, y 630–770, x 1200–3300 at 3×. The word after «རྡེའུ་དཀར་ན་ཟློས་» («ཆུ» or «ཆུང», q1610) is in that band; at 3× its last letter's stroke is not told apart by eye from the vowel sign of the word before it, so neither «ཆུ» nor «ཆུང» is read. **q1610 stays open**: a crop of that one word alone at 5–6× is still the next thing to read, and a reader of the cursive is needed for the rest of the rule. q254 and q1764 are not decided by this: the closing word's reading is what would give the rule a WB term.
+
+## The word after the rule's «ཟློས» on img. 383 at 5× (q1610, RD181 twenty-first run)
+
+*Twenty-first run (RD181, 2026-12-11), by eye only: no model run, no archive.org loan, no agy turn.* The word after «རྡེའུ་དཀར་ན་ཟློས་» was cut from I1LT0800 img. 383 at 5× (x 1300–1750, y 630–770, `scans.py crop`), the rule's band being read first at 1.5× (x 1200–3300, y 620–790). At 5× the word is a stacked form: a curved head over a second curved stroke, a vertical stroke with a hooked foot to its right. The letter that would decide «ཆུ» (no final ང, "water") from «ཆུང» (with final ང, "small") is not told apart from the vowel stroke beside it, and the crop ends at x 1750, so the word's right edge may lie outside the crop. Neither reading is written. A crop at x 1700–2100 and y 630–770 at 5× is the next thing to read.
+
+### Open
+
+Question: on I1LT0800 img. 383, line 5, is the word after «རྡེའུ་དཀར་ན་ཟློས་» «ཆུ» or «ཆུང» ("small")? Not settled at 5× (the final letter and the word's right edge); the wider crop at x 1700–2100 is the next read. Not renumbered: the doubt is q1610.
+
+### Searched and not found
+
+none in this run.
