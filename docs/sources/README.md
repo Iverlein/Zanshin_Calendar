@@ -3606,6 +3606,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1679.md](questions/q1679.md) | question q1679 | RD181 fifteenth run: question 2 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
 | [questions/q1680.md](questions/q1680.md) | question q1680 | RD181 fifteenth run: question 3 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
 | [questions/q1681.md](questions/q1681.md) | question q1681 | RD196 seventeenth run: the Taikhang tables pp. 154–171 and the ten-box month heads on folios 180–196, one almanac or two | open; cites wb.1:p154 |
+| [questions/q1682.md](questions/q1682.md) | question q1682 | RD428 fourteenth pass: the day and hour sums cut with bor (q568) | open; cites wb.2:p50 |
+| [questions/q1683.md](questions/q1683.md) | question q1683 | RD428 fourteenth pass: the leaping row's sum of 189 and its 12 (q1624) | open; cites wb.2:p50 |
+| [questions/q1684.md](questions/q1684.md) | question q1684 | RD428 fourteenth pass: go in the sums as the dialect's 80 (q1624) | open; cites wb.2:p50 |
 
 <!-- end pool index -->
 
