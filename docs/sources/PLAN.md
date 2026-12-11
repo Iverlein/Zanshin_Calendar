@@ -2598,3 +2598,4 @@ Scan investigations, 2026-11-14 (scan-e, WB vol. 2 pp. 240–545):
 - **RD196, eighteenth run, 2026-12-11**: the band above the rule of boxes 2–5 on the Taikhang leaf (img. 161) at 3× holds only numerals and rules; the top lines are not there.
 - **RD196, eighteenth run, 2026-12-11**: agy_read.py on box 1's top line: «invalid model selection» for «Gemini 3.8 Flash (Medium)», which agy no longer lists (a tool failure, not a reading result).
 - **RD199, eighth pass, 2026-12-11**: the first word of line 1 of the dragon's top-middle cell on Zhol img. 152, by eye at 4× beside the monkey's cell: not settled. Any syllable of the monkey's top-left cell on img. 153 by eye at 4×: none settled; the +4/+3 padded cut returned only the mark ྾. A caption line under the monkey chart on img. 153: not searched.
+- **RD202, fourteenth pass, 2026-12-11**: the syllable of «གཅན་གཟན་གྱི་ལེགས» after «གཟན» on img. 161 line 4 at 6×: not in the cut; no reading.
