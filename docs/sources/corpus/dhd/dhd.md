@@ -238,7 +238,7 @@ Question 1672 ([q1672](../../questions/q1672.md)): Where does the dream text end
 
 Question 1667 ([q1667](../../questions/q1667.md)): On the third pass MITRA reads mad (མད) where the earlier readers read sad (སད), both after nyal nyal te (ཉལ་ཉལ་ཏེ). Is the word the one for waking, and does the clause name a time of the dream, or only the dreamer's sleep and waking?
 
-Question: Does the lower band of view 12 (crops 3 and 4 of the enhanced run of 2026-12-11, after the remedy clauses) hold a clause that names where the remedy is taught, as "as taught in the monastery" would? The machine's Tibetan for those crops is fluent but matches no earlier pass; it may be the reader's own output, not the scan's text, and the eye at 3× has not checked it.
+Question 1755 ([q1755](../../questions/q1755.md)): Does the lower band of view 12 (crops 3 and 4 of the enhanced run of 2026-12-11, after the remedy clauses) hold a clause that names where the remedy is taught, as "as taught in the monastery" would? The machine's Tibetan for those crops is fluent but matches no earlier pass; it may be the reader's own output, not the scan's text, and the eye at 3× has not checked it.
 
 ### Searched and not found
 

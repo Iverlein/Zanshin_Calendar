@@ -1906,7 +1906,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
 | [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 92 passages: 52 scan, 40 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 37 passages: 33 scan, 3 machine, 1 etext |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 38 passages: 34 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3682,6 +3682,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1752.md](questions/q1752.md) | question q1752 | KP square, img. 78: are the numerals printed numbers or panel marks (RD432) | open; cites — |
 | [questions/q1753.md](questions/q1753.md) | question q1753 | The Punarvasu verse's fourth syllable, «རླུང» or «ཆུང» (p. 316, RD159) | open; cites wb.2:p316b |
 | [questions/q1754.md](questions/q1754.md) | question q1754 | The foot line of p. 367's Nine block, in a sharper copy (RD158) | open; cites wb.2:p367 |
+| [questions/q1755.md](questions/q1755.md) | question q1755 | Does view 12's lower band name where the remedy is taught (RD366) | open; cites — |
 
 <!-- end pool index -->
 
