@@ -9053,3 +9053,7 @@ So q1497 (the marks «××» and «++») and q1498 (the second word «བབ») 
 - the top-left corner cell of img. 78 at 6×, Yigdzin-1: an empty page.
 - the centre cell of img. 78 at 4×, Yigdzin-1: three lines, the first «སྡེ་བརྒྱད་», not confirmed by the eye.
 - the pig wheel's bottom-left and middle-left cells of img. 445 at 4×, Yigdzin-1: empty pages.
+
+## The closing word of the manuscript's rule on img. 383 (q1610, RD181 twentieth run)
+
+*Twentieth run (RD181, 2026-12-11), by eye only: no model, no archive.org loan, no agy turn.* The leaf (I1LT0800 img. 383, 3929 × 1272 px) has eight lines of text, the rule on its fifth. `scans.py line` picked a strip of paper for line 5 at the default split, so the line index is not reliable on this leaf; the rule was cut by its band instead, y 630–770, x 1200–3300 at 3×. The word after «རྡེའུ་དཀར་ན་ཟློས་» («ཆུ» or «ཆུང», q1610) is in that band; at 3× its last letter's stroke is not told apart by eye from the vowel sign of the word before it, so neither «ཆུ» nor «ཆུང» is read. **q1610 stays open**: a crop of that one word alone at 5–6× is still the next thing to read, and a reader of the cursive is needed for the rest of the rule. q254 and q1764 are not decided by this: the closing word's reading is what would give the rule a WB term.
