@@ -1877,7 +1877,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 203 passages: 170 scan, 33 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 206 passages: 171 scan, 35 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -3617,6 +3617,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1690.md](questions/q1690.md) | question q1690 | RD195 eighteenth pass: the first header line of p. 136's upper ring chart, gser dbang or gnyer dbang | open; cites wb.1:p136 |
 | [questions/q1691.md](questions/q1691.md) | question q1691 | RD422 launch 15: the page of the Dehradun 1978 print that carries the verse 'mi yi srid du phebs pa'i lo' (narrows q732) | open; cites — |
 | [questions/q1692.md](questions/q1692.md) | question q1692 | RD422 launch 15: does the front matter of the Tengyur series' vol. 1 explain the sigla past the contents (narrows q952) | open; cites — |
+| [questions/q1693.md](questions/q1693.md) | question q1693 | RD430 fourth pass: the 5th month's box 10 line 5 klu bzlog word (p. 164) | open; cites wb.1:p164q |
+| [questions/q1694.md](questions/q1694.md) | question q1694 | RD430 fourth pass: the 12th month's box 9 line 3 word, gnod or other (p. 156) | open; cites wb.1:p156q |
+| [questions/q1695.md](questions/q1695.md) | question q1695 | RD430 fourth pass: the framed foot words of the 12th month's boxes 9 and 19 (p. 156) | open; cites wb.1:p156q |
+| [questions/q1696.md](questions/q1696.md) | question q1696 | RD430 fourth pass: the Taikhang stack under the 3rd month's head line 2, 0;26 or 0;36 (q1443) | open; cites — |
 
 <!-- end pool index -->
 
