@@ -3601,6 +3601,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1675.md](questions/q1675.md) | question q1675 | Are the numbers of the wives' year-faults years of life, ages, or something else? | open; cites — |
 | [questions/q1676.md](questions/q1676.md) | question q1676 | RD159: p. 314 line 1, the stack after the shad of the second half-verse, on the reprint | open; cites wb.2:p314 |
 | [questions/q1677.md](questions/q1677.md) | question q1677 | RD159: p. 314 line 2, where it begins and which syllables the 4× cut holds | open; cites wb.2:p314 |
+| [questions/q1678.md](questions/q1678.md) | question q1678 | RD181 fifteenth run: question 1 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
+| [questions/q1679.md](questions/q1679.md) | question q1679 | RD181 fifteenth run: question 2 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
+| [questions/q1680.md](questions/q1680.md) | question q1680 | RD181 fifteenth run: question 3 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
 
 <!-- end pool index -->
 

@@ -8871,6 +8871,6 @@ Still open as [q1515](questions/q1515.md) and [q1601](questions/q1601.md): the w
 
 ### Open (fifteenth run)
 
-- Question: are the curl numerals at the head of img. 371's top-left cell and img. 373's top-left cell the same numeral 9, and does img. 373's top row begin at 9 or continue from img. 371?
-- Question: are the bracketed labels of img. 371's mantra-headed cells («ར», «ཁ», «སོད», «ཨོ», «༣») letters or numerals?
-- Question: is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results or for one child's data, and does the print say which?
+- Question 1678 ([q1678](../questions/q1678.md)): are the curl numerals at the head of img. 371's top-left cell and img. 373's top-left cell the same numeral 9, and does img. 373's top row begin at 9 or continue from img. 371?
+- Question 1679 ([q1679](../questions/q1679.md)): are the bracketed labels of img. 371's mantra-headed cells («ར», «ཁ», «སོད», «ཨོ», «༣») letters or numerals?
+- Question 1680 ([q1680](../questions/q1680.md)): is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results or for one child's data, and does the print say which?
