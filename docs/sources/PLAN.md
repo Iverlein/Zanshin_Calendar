@@ -277,6 +277,14 @@ order of the 27 mansions instead of the print, and on box headings it got
 about half right and invented box numbers. Use it for single hard crops,
 not for bulk reading.
 
+The model `agy_read.py` and `agy_choose.py` name follows what agy offers:
+Gemini 3.1 Pro (High) until 2026-10-22, Gemini 3.8 Flash (Medium) until
+agy dropped it on 2026-12-10, Gemini 4 Hydrogen (Medium) since 2026-12-11.
+Hydrogen on the top four lines of p. 357 (39 s): 3 of 91 syllables wrong
+(པུ for པ, འཛོམས for འཇོམས, བཙན for the print's བཙོན, the last the BDRC
+models' error too), and the line cut by the crop marked […] rather than
+filled in.
+
 ### The services themselves
 
 **BDRC etexts**, no browser needed:
