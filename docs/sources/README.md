@@ -1617,6 +1617,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-strip-charts-ro-dgu-by-month.md](claims/wb1-ch13-strip-charts-ro-dgu-by-month.md) | claim, table | Ch. 13 strip charts: each chart's nine-corpses cell gives the month's date and time of vol. 2 p. 216, 12 of 12 | cites wb.2:p216-217, wb.1:p142, wb.1:p143, wb.1:p144, wb.1:p145, wb.1:p146, wb.1:p147; feeds — |
 | [claims/wb1-ch13-strip-charts-zhol-order.md](claims/wb1-ch13-strip-charts-zhol-order.md) | claim, note | The twelve strip charts of WB vol. 1 ch. 13: order on the Zhol print and the 1996 print | cites wb.1:p142, wb.1:p147; feeds — |
 | [claims/wb1-ch13-taikhang-img178-figure-charts.md](claims/wb1-ch13-taikhang-img178-figure-charts.md) | claim, note | Ch. 13: the Taikhang's last two charts (img. 178) are strip charts with human figures in ovals, in the cursive hand | cites wb.1:p168i, wb.1:p161t; feeds — |
+| [claims/wb1-ch13-taikhang-leaf-154-sixty-years-31-on.md](claims/wb1-ch13-taikhang-leaf-154-sixty-years-31-on.md) | claim, table | WB ch. 13: the Taikhang leaf printed 154 carries the sixty years in columns from year 31, not the almanac's boxes | cites wb.1:p154y; feeds — |
 | [claims/wb1-ch13-taikhang-leaves-and-legibility.md](claims/wb1-ch13-taikhang-leaves-and-legibility.md) | claim, note | Ch. 13: the Taikhang leaves of the strip and oval charts, and how far they can be read | cites wb.1:p147t; feeds — |
 | [claims/wb1-ch13-yogini-dates.md](claims/wb1-ch13-yogini-dates.md) | claim, list | The eight yoginīs by tithi and direction (WB vol. 1, p. 134) | cites wb.1:p134-135; feeds — |
 | [claims/wb1-ch13-zhol-cells-4x.md](claims/wb1-ch13-zhol-cells-4x.md) | claim, note | Ch. 13: the Zhol strip charts' cells at 4x, rat, ox and part of tiger, and the 1996 print's tiger chart | cites wb.1:p147u, wb.1:p147v, wb.1:p147w, wb.1:p142k; feeds — |
@@ -1889,7 +1890,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 227 passages: 182 scan, 45 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 228 passages: 182 scan, 46 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -1910,12 +1911,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch29-provisions.md](corpus/wb/ch29-provisions.md) | corpus | WB ch. 29, examinations 9–11: provisions, repetition, the death's eye | 12 passages: 9 scan, 3 etext |
 | [corpus/wb/ch29-remains.md](corpus/wb/ch29-remains.md) | corpus | WB ch. 29, the twelfth and fourteenth examinations: sending the remains, the funeral assembly | 8 passages: 7 scan, 1 machine |
 | [corpus/wb/ch29-rites.md](corpus/wb/ch29-rites.md) | corpus | WB ch. 29, the thirteenth examination: cutting off the run of deaths | 19 passages: 19 scan |
-| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 78 passages: 43 scan, 24 machine, 11 etext |
+| [corpus/wb/ch29.md](corpus/wb/ch29.md) | corpus | WB ch. 29, the copper vessel: the reckoning for the dead | 80 passages: 44 scan, 25 machine, 11 etext |
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 96 passages: 55 scan, 41 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 40 passages: 36 scan, 3 machine, 1 etext |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 97 passages: 56 scan, 41 machine |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 41 passages: 37 scan, 3 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
