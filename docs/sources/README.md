@@ -3704,6 +3704,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1770.md](questions/q1770.md) | question q1770 | Right column's lower cell, bla mkhyen gsung (RD199, ninth pass) | open; cites — |
 | [questions/q1771.md](questions/q1771.md) | question q1771 | Bottom-right cell's line ནོར་སྲུངས, monkey chart (RD199, ninth pass) | open; cites — |
 | [questions/q1772.md](questions/q1772.md) | question q1772 | Striped woodcut of the monkey chart, img. 153 (RD199, ninth pass) | open; cites — |
+| [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | open; cites wb.2:p27 |
 
 <!-- end pool index -->
 
