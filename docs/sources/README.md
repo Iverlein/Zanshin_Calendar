@@ -1650,6 +1650,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb2-p50-day-and-hour-sums-are-cut-as-well-as-identified.md](claims/wb2-p50-day-and-hour-sums-are-cut-as-well-as-identified.md) | claim, note | The verse of p. 50 gives the day and hour sums as cut, the results set aside by their own term | cites wb.2:p50b; feeds q568 |
 | [claims/wb2-p50-gya-and-go-one-numeral-not-checked.md](claims/wb2-p50-gya-and-go-one-numeral-not-checked.md) | claim, note | The dialect's gya and go as 80: spelled alike in the sums, not checked by a row total | cites wb.2:p50b, wb.2:p513r; feeds — |
 | [claims/wb2-p50-leaping-row-sum-implies-twelve-set-aside.md](claims/wb2-p50-leaping-row-sum-implies-twelve-set-aside.md) | claim, note | The leaping row's summed line implies twelve set aside, not twenty-two | cites wb.2:p50b, wb.2:p513r; feeds — |
+| [claims/wb2-p50-leaping-sum-go-dgu-199-in-the-moonbeams.md](claims/wb2-p50-leaping-sum-go-dgu-199-in-the-moonbeams.md) | claim, note | The leaping row's sum «བརྒྱ་གོ་དགུ»: 189 with go as 80, or 199 as the Moonbeams' phrase reads | cites wb.2:p50b, dz:i057-061; feeds q1683, q1684 |
 | [claims/wb2-p504-512-no-ground-for-the-twelfth-counts.md](claims/wb2-p504-512-no-ground-for-the-twelfth-counts.md) | claim, note | Mipham's notes give the ninth to eleventh counts from the root text and no ground for the twelfth's day, hour and Rahu | cites wb.2:p504-512, wb.2:p513r; feeds q568 |
 | [claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md](claims/wb2-p513-mipham-counts-identifications-and-pebbles-set-aside.md) | claim, table | Mipham's p. 513 counts for the twelfth examination: identifications and the pebbles set aside | cites wb.2:p513r; feeds q568 |
 | [claims/wb2-p513-rahu-row-twelve-set-aside-before-the-leaps.md](claims/wb2-p513-rahu-row-twelve-set-aside-before-the-leaps.md) | claim, note | Mipham's twelve set aside sit on the Rahu row, before the leaping row | cites wb.2:p513r; feeds — |
@@ -1920,7 +1921,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 104 passages: 63 scan, 41 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 106 passages: 65 scan, 41 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 43 passages: 38 scan, 4 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
