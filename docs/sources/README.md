@@ -3649,6 +3649,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1720.md](questions/q1720.md) | question q1720 | RD435 second run: for the 1st head's fourth line (q1541), is the clause's last syllable «ཆག» or «ཆགས», when | open; cites — |
 | [questions/q1721.md](questions/q1721.md) | question q1721 | RD435 second run: the Taikhang line of p. 16 line 21 (img. 45 line 5), is the middle letter of «ལཱ་?ཱ་རཱ» a | open; cites — |
 | [questions/q1722.md](questions/q1722.md) | question q1722 | RD435 second run: the Taikhang line of p. 17 line 16 (img. 47 line 1), is the letter under the ས of «ཉི་མྱུར | open; cites — |
+| [questions/q1723.md](questions/q1723.md) | question q1723 | RD436 fifth run: on img. 446, does the old-couple box's second line begin with the syllable «ཅུ» (the eye's | open; cites — |
+| [questions/q1724.md](questions/q1724.md) | question q1724 | RD436 fifth run: on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལ | open; cites — |
+| [questions/q1725.md](questions/q1725.md) | question q1725 | RD436 fifth run: on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་ | open; cites — |
+| [questions/q1726.md](questions/q1726.md) | question q1726 | RD436 fifth run: on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal | open; cites — |
 
 <!-- end pool index -->
 

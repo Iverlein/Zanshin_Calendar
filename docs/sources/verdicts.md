@@ -8969,13 +8969,13 @@ Still open as [q1519](questions/q1519.md) and [q1600](questions/q1600.md): the w
 
 Still open as [q1515](questions/q1515.md) and [q1601](questions/q1601.md): on I5878 img. 201 line 5, the seal «ཟོན» and the wheel «གིན» share one line in both models, and line 6 has no wheel line; the wheel syllable under the seal is «གིན» in both models on line 5, and the first verse-line's «ཁམ» is not re-cut.
 
-Question: on img. 446, does the old-couple box's second line begin with the syllable «ཅུ» (the eye's one vowel-carrying glyph at 7×) or with «རྩ» as the whole-wheel cuts give? A cut of that line alone with its frame and its left neighbour, read by both models and by eye at 6×, is the missing check.
+Question 1723 ([q1723](questions/q1723.md)): on img. 446, does the old-couple box's second line begin with the syllable «ཅུ» (the eye's one vowel-carrying glyph at 7×) or with «རྩ» as the whole-wheel cuts give? A cut of that line alone with its frame and its left neighbour, read by both models and by eye at 6×, is the missing check.
 
-Question: on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལྷ་ཆེན།» and by MITRA's 4× cut of that row as the old-couple wording; which box does the row cut hold, and does the frame above it match the box Yigdzin-1's whole-wheel line comes from? The missing check is a cut of the row with the frame of the box above and of the blue mouse road's box, read by both models.
+Question 1724 ([q1724](questions/q1724.md)): on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལྷ་ཆེན།» and by MITRA's 4× cut of that row as the old-couple wording; which box does the row cut hold, and does the frame above it match the box Yigdzin-1's whole-wheel line comes from? The missing check is a cut of the row with the frame of the box above and of the blue mouse road's box, read by both models.
 
-Question: on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་» (MITRA at 3×): is the head word after «མགོ།» a «ང»-final north word, and which two glyphs begin it? A cut of line 2 alone with its frame, read by MITRA and by eye at 6×, is the missing check.
+Question 1725 ([q1725](questions/q1725.md)): on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་» (MITRA at 3×): is the head word after «མགོ།» a «ང»-final north word, and which two glyphs begin it? A cut of line 2 alone with its frame, read by MITRA and by eye at 6×, is the missing check.
 
-Question: on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal of q1515 that the wheel line lies two lines below is not on line 5. Which line holds the seal the question means, and does the scan's line count (7 lines by `scans.py line`) agree with the verse-line numbering the earlier runs used?
+Question 1726 ([q1726](questions/q1726.md)): on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal of q1515 that the wheel line lies two lines below is not on line 5. Which line holds the seal the question means, and does the scan's line count (7 lines by `scans.py line`) agree with the verse-line numbering the earlier runs used?
 
 *Searched and not found*
 
