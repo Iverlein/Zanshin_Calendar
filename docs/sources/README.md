@@ -3604,6 +3604,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1678.md](questions/q1678.md) | question q1678 | RD181 fifteenth run: question 1 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
 | [questions/q1679.md](questions/q1679.md) | question q1679 | RD181 fifteenth run: question 2 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
 | [questions/q1680.md](questions/q1680.md) | question q1680 | RD181 fifteenth run: question 3 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
+| [questions/q1681.md](questions/q1681.md) | question q1681 | RD196 seventeenth run: the Taikhang tables pp. 154–171 and the ten-box month heads on folios 180–196, one almanac or two | open; cites wb.1:p154 |
 
 <!-- end pool index -->
 
