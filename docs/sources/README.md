@@ -1546,6 +1546,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wb1-ch13-1996-rat-caption-sunrise-to-midday.md](claims/wb1-ch13-1996-rat-caption-sunrise-to-midday.md) | claim, note | The 1996 rat chart's bold caption runs from sunrise to midday | cites wb.1:p147c; feeds — |
 | [claims/wb1-ch13-1996-strip-chart-cells.md](claims/wb1-ch13-1996-strip-chart-cells.md) | claim, note | Ch. 13: the 1996 print's twelve strip charts by eye at 4x, their plan, stock of names and captions | cites wb.1:p142k, wb.1:p142m, wb.1:p143m, wb.1:p144m, wb.1:p145m, wb.1:p146m, wb.1:p147m, wb.1:p147x; feeds — |
 | [claims/wb1-ch13-3rd-month-klu-18-20-22.md](claims/wb1-ch13-3rd-month-klu-18-20-22.md) | claim, note | The 3rd month's klu on boxes 18, 20 and 22: zhebs-shaped word after klu on 20 and 22, no klu on 18 (two machines, RD430 seventh pass) | cites wb.1:p161u, wb.1:p161v, wb.1:p161w; feeds — |
+| [claims/wb1-ch13-btsan-foot-is-fort-by-date.md](claims/wb1-ch13-btsan-foot-is-fort-by-date.md) | claim, note | The foot word of the btsan boxes is the fort, the date's sky door for 6, 16 and 26 | cites wb.1:p156s, wb.1:p156t, wb.1:p157b, wb.1:p161y, wb.1:p161z, wb.1:p161r, wb.1:p165k, wb.1:p166k, wb.1:p166m, wb.1:p171k, wb.1:p171n; feeds — |
+| [claims/wb1-ch13-btsan-sunrise-fort-boxes.md](claims/wb1-ch13-btsan-sunrise-fort-boxes.md) | claim, list | The model almanac's btsan with sunrise and the fort: boxes 6, 16 and 26 of the 12th, 3rd, 6th and 9th months | cites wb.1:p156s, wb.1:p156t, wb.1:p157b, wb.1:p161y, wb.1:p161z, wb.1:p161r, wb.1:p165k, wb.1:p166k, wb.1:p166m, wb.1:p171k, wb.1:p171n; feeds — |
 | [claims/wb1-ch13-charts-reprint-eye-read.md](claims/wb1-ch13-charts-reprint-eye-read.md) | claim, note | Ch. 13 charts pp. 136-147: what the reprint gives by eye beyond the etext | cites wb.1:p136b, wb.1:p136-147; feeds — |
 | [claims/wb1-ch13-first-head-ice-clause-chag.md](claims/wb1-ch13-first-head-ice-clause-chag.md) | claim, note | The 1st head's ice clause ends in chag, not chags | cites wb.1:p157w; feeds — |
 | [claims/wb1-ch13-framed-ka-box11.md](claims/wb1-ch13-framed-ka-box11.md) | claim, note | The framed letter on the 3rd month's box 11 is the single letter ka after dbul (three readings, RD430 seventh pass) | cites wb.1:p161x; feeds — |
@@ -1893,7 +1895,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch09.md](corpus/wb/ch09.md) | corpus | WB ch. 9 | 14 passages: 14 scan |
 | [corpus/wb/ch10.md](corpus/wb/ch10.md) | corpus | Ch10 | 9 passages: 9 scan |
 | [corpus/wb/ch12.md](corpus/wb/ch12.md) | corpus | Ch12 | 21 passages: 21 scan |
-| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 238 passages: 189 scan, 49 machine |
+| [corpus/wb/ch13.md](corpus/wb/ch13.md) | corpus | Ch13 | 250 passages: 189 scan, 61 machine |
 | [corpus/wb/ch14.md](corpus/wb/ch14.md) | corpus | WB ch. 14 | 1 passages: 1 scan |
 | [corpus/wb/ch15.md](corpus/wb/ch15.md) | corpus | WB ch. 15 | 1 passages: 1 scan |
 | [corpus/wb/ch16.md](corpus/wb/ch16.md) | corpus | Ch16 | 6 passages: 6 scan |
@@ -1918,7 +1920,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 100 passages: 59 scan, 41 machine |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 104 passages: 63 scan, 41 machine |
 | [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 43 passages: 38 scan, 4 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
