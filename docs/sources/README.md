@@ -2245,7 +2245,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0269.md](questions/q0269.md) | question q269 | The four executioners' pebble door among the la places | parked; cites wb.2:p52-54 |
 | [questions/q0270.md](questions/q0270.md) | question q270 | The upper, lower and middle pebbles of the la board | parked; cites wb.2:p51-52, wb.2:p52-54 |
 | [questions/q0271.md](questions/q0271.md) | question q271 | «དགྲ་དར» or «དགྲ་ལོ» in the special verdict | answered; cites wb.2:p52-54 |
-| [questions/q0272.md](questions/q0272.md) | question q272 | Which mewa the second examination reads | narrowed; cites wb.2:p57-58, wb.2:p503 |
+| [questions/q0272.md](questions/q0272.md) | question q272 | Which mewa the second examination reads | undecidable; cites wb.2:p57-58, wb.2:p503 |
 | [questions/q0273.md](questions/q0273.md) | question q273 | «སྐྱུར», «ལྷོག་པ» and «ཁྲ་བོ་བློ་ཐུབ» | parked; cites wb.2:p57-58, wb.2:p55, wb.2:p54-55 |
 | [questions/q0274.md](questions/q0274.md) | question q274 | The stack «བརྫེ» on p. 54 and the other doubtful syllables of pp. 53–55 | parked; cites wb.2:p54-55, wb.2:p52-54, wb.2:p55 |
 | [questions/q0275.md](questions/q0275.md) | question q275 | «སེར་གསུམ» in the rebirth by the mewa | parked; cites wb.2:p70-72, wb.2:p500-501 |
@@ -2256,7 +2256,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0280.md](questions/q0280.md) | question q280 | The auspicious thing taken at death, p. 71 | answered; cites wb.2:p70-72 |
 | [questions/q0281.md](questions/q0281.md) | question q281 | The thirteen kinds of blade | answered; cites wb.2:p72-74, wb.2:p503-504 |
 | [questions/q0282.md](questions/q0282.md) | question q282 | How the death day's planet's state is found | parked; cites wb.2:p63-65 |
-| [questions/q0283.md](questions/q0283.md) | question q283 | «ཤི་ལོའི་སྤར་སྨེ»: the year's own, or the dead's descended | narrowed; cites wb.2:p503b |
+| [questions/q0283.md](questions/q0283.md) | question q283 | «ཤི་ལོའི་སྤར་སྨེ»: the year's own, or the dead's descended | undecidable; cites wb.2:p503b |
 | [questions/q0284.md](questions/q0284.md) | question q284 | «སྤྲོ» for U. Phalgunī among the mansions | answered; cites wb.2:p65-66 |
 | [questions/q0285.md](questions/q0285.md) | question q285 | The months of the day's-animal entries | parked; cites wb.2:p63 |
 | [questions/q0286.md](questions/q0286.md) | question q286 | «གཡང་[ཤེན]་གཅིག» and «ཚགས་བྱ» in U. Phalgunī's entry | answered; cites wb.2:p65-66, wbz:i720 |
@@ -2303,7 +2303,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0327.md](questions/q0327.md) | question q327 | The fifty water-hours and the fourth system, p. 37 | parked; cites wb.2:p37 |
 | [questions/q0328.md](questions/q0328.md) | question q328 | The black small feet's months, links and times | parked; cites wb.2:p38-39, wbz:i680 |
 | [questions/q0329.md](questions/q0329.md) | question q329 | Whether a black small foot needs year, month and hour together | answered; cites wb.2:p38-39 |
-| [questions/q0330.md](questions/q0330.md) | question q330 | The doors of sky and earth and the black days, p. 42 | narrowed; cites wb.2:p42 |
+| [questions/q0330.md](questions/q0330.md) | question q330 | The doors of sky and earth and the black days, p. 42 | answered; cites wb.2:p42, zg:p271-272 |
 | [questions/q0331.md](questions/q0331.md) | question q331 | The 360's fifth and sixth years and «ཕྱི་རྩིས» | parked; cites wb.2:p42-43, wbz:i686 |
 | [questions/q0332.md](questions/q0332.md) | question q332 | The trigrams and «བོན་བཞི» of ordination, p. 39 | parked; cites wb.2:p39b |
 | [questions/q0333.md](questions/q0333.md) | question q333 | «ཤི་སྐབ» or «ཤི་སྒབ» throughout the thirteenth | answered; cites wb.2:p104-105, wb.2:p105-106, wb.2:p106-107, wb.2:p107-108, wbz:i778, wbz:i784 |
@@ -2336,7 +2336,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0360.md](questions/q0360.md) | question q360 | The day's animal or the birth's in the twelve, pp. 428–429 | answered; cites wb.1:p428-429 |
 | [questions/q0361.md](questions/q0361.md) | question q361 | The sky year of p. 426's table | answered; cites wb.1:p425-426, wb.1:p426-427 |
 | [questions/q0362.md](questions/q0362.md) | question q362 | The time «མྱུར་སྨད» of sending the ransoms | answered; cites wb.1:p431-433, wb.1:p443-444 |
-| [questions/q0363.md](questions/q0363.md) | question q363 | The la's wandering of the snake and horse, the rat and pig | narrowed; cites wb.2:p16 |
+| [questions/q0363.md](questions/q0363.md) | question q363 | The la's wandering of the snake and horse, the rat and pig | undecidable; cites wb.2:p16 |
 | [questions/q0364.md](questions/q0364.md) | question q364 | The golden turtle's wood sheep and how a year becomes an element | answered; cites wb.2:p20 |
 | [questions/q0365.md](questions/q0365.md) | question q365 | For whom the four reckonings of «བརྗེ» are | parked; cites wb.2:p23-25 |
 | [questions/q0366.md](questions/q0366.md) | question q366 | «ཚད་ཟླ་མག་སྐུད», «ན་ཟླ་སྟོན་མོ», «ཞུར/འུར་ཞོགས», «ལྕོང་མོའི་ཛ་མས» | answered; cites wb.2:p9, wb.2:p17 |
@@ -2363,7 +2363,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0387.md](questions/q0387.md) | question q387 | «སྟོངས», an empty aspect, in reply 148 | answered; cites ys:i506-508 |
 | [questions/q0388.md](questions/q0388.md) | question q388 | Reply 111's verdict pebble and «ངན་ཐ་ཆད» | answered; cites ys:i467-468 |
 | [questions/q0389.md](questions/q0389.md) | question q389 | The illness's first four pebbles: the regent's trigram elements or the notes' life force | answered; cites ys:i491, wb.2:p497, wb.1:p435 |
-| [questions/q0390.md](questions/q0390.md) | question q390 | The Vaiḍūrya line on the moment's trigram: year or month, and the later dates | narrowed; cites ys.2:i016-017 |
+| [questions/q0390.md](questions/q0390.md) | question q390 | The Vaiḍūrya line on the moment's trigram: year or month, and the later dates | undecidable; cites ys.2:i016-017 |
 | [questions/q0391.md](questions/q0391.md) | question q391 | The meaning of «རྟ་ཞག་སྔོན་པོ» and «ཐེ་ཁྱིམ་བཙུན་མོ» | parked; cites wb.1:p460, wb.1:p462 |
 | [questions/q0392.md](questions/q0392.md) | question q392 | Does a middling life reckoning bar the match | narrowed; cites ys:i467-468, wb.1:p349 |
 | [questions/q0393.md](questions/q0393.md) | question q393 | «སྲོག་མ་མ་གུད་པ» in the five doors of bad luck | answered; cites wb.2:p483 |
@@ -2452,7 +2452,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0476.md](questions/q0476.md) | question q476 | Do the Four Tantras' chapter counts on p. 442 join the next page's first line | answered; cites wb.2:p442, wb.2:p443 |
 | [questions/q0477.md](questions/q0477.md) | question q477 | Is the feat of the body on p. 440 «ཟོར་ཚུགས» or «ཐོར་ཚུགས» | answered; cites wb.2:p440 |
 | [questions/q0478.md](questions/q0478.md) | question q478 | Is «པདྨ་ཀ་ར» on p. 443 Padmasambhava | answered; cites wb.2:p443, wb.2:p442 |
-| [questions/q0479.md](questions/q0479.md) | question q479 | Is the bare «ཁམས» of the circles and of p. 17 the power's element throughout | narrowed; cites wb.2:p3, wb.2:p17 |
+| [questions/q0479.md](questions/q0479.md) | question q479 | Is the bare «ཁམས» of the circles and of p. 17 the power's element throughout | undecidable; cites wb.2:p3, wb.2:p17 |
 | [questions/q0480.md](questions/q0480.md) | question q480 | Is «ཚད་ཟླ» on p. 9 a word of its own or a slip for «ཚང་ཟླ» | answered; cites wb.2:p9 |
 | [questions/q0481.md](questions/q0481.md) | question q481 | Who or what is «ཇི་ནོང» glossed beside Mañjuśrī on p. 3 | answered; cites wb.2:p3, wb.2:p150-151 |
 | [questions/q0482.md](questions/q0482.md) | question q482 | Is «ལྟོ་འཕྱེ་གནས་པའི་དགུ་ཆའི་སར» on p. 282 one small part or the great part of nine | answered; cites wb.2:p282 |

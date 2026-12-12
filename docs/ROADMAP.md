@@ -184,10 +184,9 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd446"></a>[RD446](sources/readings/rd446.md) | Open points of chs. 27–29 (q479, q363, q330, q272, q283, q390): the bare element of the circles, the la's … | open | SPEC §5.9.9, block-31 | 6 to settle | 0 |
 | <a id="rd448"></a>[RD448](sources/readings/rd448.md) | The household round and the match (q318, q355, q392) and the Kazi print's letter (q934) | open | SPEC §5.9.11, block-58 | 4 to settle | 0 |
 
-423 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
+424 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 
@@ -1544,6 +1543,7 @@ verdict, and the owner's decisions of 2026-10-10:
   than the app; each topic file says what changes, and none is built:
   - **KP's tents and awnings** ([RD443](sources/readings/rd443.md), [word-hunts.md](sources/word-hunts.md), q544) — found 2026-12-12: «ཕྱ་ཐེར» is «ཕྱར་ཐེར», a pitched awning of woven cloth, not felt; `wording.sewing_tents_and_felt` ("sewing tents and felt", Russian «шитьё шатров и войлока») becomes sewing tents and awnings, in every language.
   - **Daikoku's 子祭** ([RD442](sources/readings/rd442.md), [deity-days.md](sources/deity-days.md), q1386, q1397) — found 2026-12-12, **a decision for the owner**: the 華実年浪草, the 日次紀事 and the 日蓮上人一代図会 put the 子祭 on the eleventh month's (first) 子 day every year, a rite apart from the 甲子祭, while the app (`Kyureki.festivalOf`, the owner's rule of 2026-11-24) shows the 子祭 only in a month without a 甲子. Whether to show both days when the month has a 甲子 is the owner's choice; the 甲子祭's text may keep calling the eleventh month's 甲子 the foremost as the 日次紀事's Kyoto custom, not as today's practice.
+  - **The building rule's doors** ([RD446](sources/readings/rd446.md), [ch28.md](sources/corpus/wb/ch28.md), q330) — found 2026-12-12, **a decision for the owner**: p. 42's «མ» and «བུ» are the mother and son of the person's life-force element (Zhechen Gyaltsab, zg:p271-272), not the thunder and wind trigrams, so no thunder or wind rows are added; beside the general doors (khen the sky, khon the earth) the trigram falling as the life force's mother is a sky door and its son an earth door. Whether the house rows gain that person's layer is the owner's choice.
   - **Ch. 33's mansion verses** ([RD159](sources/readings/rd159.md), `corpus/wb/ch33.md`) — checked 2026-11-06: Anurādhā's good list gained rites for long life («ཚེ་སྒྲུབ», the machine's «ཚེ་སྣུབ»); Jyeṣṭhā's «ཆུ་ཀ་ལེན» stays drawing water channels, the sense RD176 gives it (q649); «རྗོན» (q630) is a dead end and the list stands.
   - **KP's activity table** ([O1](sources/readings/o1.md)): the links and sme ba of boxes
     5, 7, 20, 48, 50, 53, 55, 59 and 60 as
