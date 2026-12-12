@@ -479,3 +479,74 @@ BDRC's full-text search for «rgyud bzhi lcags par» (15 hits) shows the phrase 
 - Web search for 《西藏天文历算总汇》 (Bing, 2026-11-06): no page with the title but calendar sites; Baidu Baike has 《藏传历算学大全》 and no 总汇 title.
 - Publishers' pages and Google Books for q62: no preview, no contents list for *Tibetan Healing Massage*; Google Books' API answered 429.
 - The root of the Clear Lamp as an etext: none (the two records are scans of manuscripts); a read by eye of its dbu med at 1400 px: not legible.
+
+## «ཕྱ་ཐེར», the Chub day, SKP's «སོ་ནི་འབུད» and the grave provisions, by other spellings, the commentaries and the almanac guides (BDRC search, Steinert's dictionaries, etext; no card) (RD443)
+
+Read 2026-12-12: BDRC's full-text search (`bdrc_search.py`, exact phrases, the snippets read as search results, and the etext window around a hit where the etext API answers), Steinert's 64 dictionaries (`locate.py dict` on a sparse clone of the public sets), the 1996 WB vol. 2 etext (I1KG12907) and the Bhutan collection's etext (*Dkar rtsis dang nag rtsis kyi gzhung*, MW26041, I1KG11905). No page image was read in this pass; WB's own lines are quoted as the earlier passages read them on the scan.
+
+### q544: «ཕྱ་ཐེར» is «ཕྱར་ཐེར», a pitched roof of woven covering cloth (answered)
+
+The other spelling had not been searched: «ཕྱར་ཐེར» (phyar ther) has 4 hits, «ཕྱར་ཐེར་ཕུབ» 2, and every one is a thing pitched as a roof or shelter.
+
+The same sentence of Byang chub rgyal mtshan's testament stands in two editions with the two spellings. The *Ta si byang chub rgyal mtshan gyi bka' chems* (I1KG5778, etext, read by RD171) has «གྱང་ར་གྲུ་བཞིའི་སྟོད་ལ་ཕྱ་ཐེར་ཕུབ་ནས། བླ་དཔོན་གྱི་བཞུགས་གདན་གུང་ལ་བྱས།»; the *Rlangs kyi po ti bse ru rgyas pa* (MW18579, Lhasa 1986, I5505, etext window read):
+
+> གྱང་ར་གྲུ་བཞིའི་གུང་སྟོད་ལ་ཕྱར་ཐེར་ཕུབ་ནས་བླ་དཔོན་གྱི་བཞུགས་གདན་གུང་ལ་བྱས།
+
+(Over the middle and top of the four-cornered wall a *phyar ther* was pitched, and the seat of the lama and the lord was made in the middle.) So «ཕྱ་ཐེར» and «ཕྱར་ཐེར» are one word, written with and without the final ra. The same book, a little earlier (I5505, etext window read): «ལྕང་ར་གྲུ་བཞིར་གུར་ཕྱར་ཐེར་ཕུབ་ཟླ་བ་ཕྱེད་བསྡད» (in a square willow grove they pitched the tent (གུར, gur) and the *phyar ther* and stayed half a month).
+
+A Ngor lama's dream in the supplement to the E waṃ collection (*E waM bka' 'bum kha skong*, MW1AC308, I4PD3946, etext window read):
+
+> དགོན་པའི་མདུན་དང་གཡག་ར་བཅས་ན་ས་གཞིར་མི་ཤོང་བ་ལྟ་བུའི་གུར་གཡབ་དང་ཤིན་ཏུ་ཐ་མས་ཕྱར་ཐེར་ཕུབ་པ་སེར་གཟུགས་ཅན་དང་...
+
+(Before the monastery and in the yak pen, as if the ground could not hold them, tents and awnings (གུར་གཡབ, gur g.yab) and, the very poorest, *phyar ther* pitched, people in yellow ...) The life of the 'Brug chen Padma dkar po (MW10736, I1243, etext window read): «གུར་ཕྱར་ཐེར་ཡོལ་བའི་བཀོད་པས» (with an array of tents, *phyar ther* and curtains (ཡོལ་བ, yol ba)).
+
+The nearest to a gloss is in a ritual manual of Zhu chen Tshul khrims rin chen's collected works (MW00EGS1016703, VE00EGS1016703_172; search-only, the snippet in Wylie), on the place for a maṇḍala: «... rang dbang yod par bla khab dang ldan pa ste/ med na'ang phyar ther la sogs pa'i thog phub can du dgos pa ...» (... one's own, with a roof over it; and if there is none, it must be under a pitched roof (ཐོག་ཕུབ་ཅན, thog phub can) such as a *phyar ther*). So a *phyar ther* is a kind of pitched roof.
+
+The first part of the word is the dictionaries' «ཕྱར་བ» (phyar ba), a covering sheet or tarpaulin (Ives Waldo: "covering implement, tarpaulin, ground sheet"; *Tshig mdzod chen mo*: «spu rtsid ko ras sogs las bzos shing / 'bru 'bras sogs 'grems stan dang / khebs g.yog byed pa'i yo byad cig», made of hair, hide or cloth, a thing spread under grain and used to cover; *Dag tshig gsar bsgrigs*: «bal dang rtsid pa sogs kyis btags pa'i thags dngos gru bzhi ma'i ming», a square woven fabric of wool and yak hair). «ཐེར་མ» (ther ma) is a thin woollen cloth (Rangjung Yeshe, Valby, *Tshig mdzod chen mo* «bal las btags pa'i gos rgyu srab mo zhig»); that the second syllable is this word is not stated by any text.
+
+So the *phya ther* of «སྦྲ་དང་ཕྱ་ཐེར་འཚེམ་པ» is a pitched roof or awning of woven covering cloth, put up beside the yak-hair tent (སྦྲ, sbra) or over a wall; it is not felt. The manuals' pair «སྦྲ་ཕྱར» (sbra phyar) and «སྦྲ་ཕྱ་ཐེར» name the same two things, the tent and the awning.
+
+### q943: «ཁ་ནས་སོ་ནི་འབུད་གྱུར་ན» is teeth driven out of the mouth (answered)
+
+The line as read on the scan (SKP p. 50, line 1, [skp:p50h](corpus/skp/skp.md#skp-p50h)): «ཁ་ནས་སོ་ནི་འབུད་གྱུར་ན། །བདག་ནས་དང་ནི་བྲལ་བ་དང། །རྐུན་མའི་ནོར་ཁྱེར་རྨིས་པ་ན། །རང་གི་དཔལ་འབྱོར་ཉམས་པར་བཤད།» (if teeth are driven out of the mouth, if one is parted from one's barley, if one dreams that a thief carries off one's wealth, one's fortune is said to decline).
+
+The dictionaries' «འབུད་པ» ('bud pa), searched again 2026-12-12: *Tshig mdzod chen mo* and *Bod yig tshig gter rgya mtsho* «mthar skrod pa dang / 'byin pa'am / 'don pa / khang pa'i nang nas sbrang bu phyir 'bud pa» (to drive out, to take or put out: to drive a bee out of the house), and the second verb of the same form, to blow (a conch, a fire); Jim Valby "pluck, push, take off, fall out, drive out, cast out, ... expel, uproot"; Ives Waldo "drive out, expel, ... take off, remove"; Rangjung Yeshe "to set free, to blow, push, to strip"; Richard Barron "to do away with, leave behind, cast off". None gives vomiting; vomiting is «སྐྱུག་པ» (skyug pa), «zhe mer langs te zas sogs kha nas 'byin pa» (*Tshig mdzod chen mo*: to bring food and the like out of the mouth in nausea), and the line does not have it.
+
+The phrase «སོ་འབུད་པ» (so 'bud pa) has 4 hits on BDRC, all of teeth lost or taken out, none of vomiting: a medical compendium (*Gso rig gces btus rin chen phreng ba*, De'u dmar Bstan 'dzin phun tshogs, I4198, search snippet in Wylie), on poisoning: «de ltar ma byas na nad sos kyang so 'bud pa dang mig 'grib tu 'gro'o» (if that is not done, even when the illness heals, the teeth fall out and the sight dims); a Chinese-Tibetan glossary (*Rgya bod shan sbyar nyer mkho'i tha snyad*, I3CN3361) with «so 'bud pa» beside «so bkog po»; a manual of X-ray diagnosis (I1KG21763) listing «so 'bud pa» among foreign things swallowed; a Sa skya debate text, «rtsod pas sgyed so 'bud pa» (teeth knocked out in disputation). A folk tale of Chab mdo (I3CN5608, search-only) has «khyed kyi kha'i so rnams 'bud» (the teeth of your mouth ... driven out), the snippet ending there. The *Abhidharmasamuccaya* commentary (I1KG5883) counts «kha nas so lhung ba» (teeth fallen from the mouth) among the plain signs of age.
+
+So the line means teeth driven out of the mouth, and its image is WB's teeth failing, «སོ་གོག» (so gog; «གོག་པོ», gog po, decrepit, fallen to ruin, in the dictionaries): a match of sense, as no other text carries SKP's wording.
+
+### q612: «ཆུབ» of the Chub day: no text glosses it (undecidable on these witnesses)
+
+New witnesses this pass, besides those of RD177 and the searches of 2026-11-14 and 2026-11-16:
+
+- Tshul khrims rgyal mtshan's guide to the almanac, *Bod kyi lo tho'i 'phel rim dang nang don ngo sprod mdor bsdus* (I4715, etext window read), explaining an almanac day cell: «གཞན་ཟུང་སྦྱོར་བདུན། བདུད་རྒྱལ་བདུན། གྲུབ་ཉི་བདུན། བཀྲ་ཤིས་ཉི་མ་བདུན། འཕེལ་ཉི་བདུན། ཆུབ་ཉི་བདུན། མི་མཐུན་ཉི་མ་བདུན། སྦྱོར་ཉི་བདུན། བདུད་ཉི་བདུན། མི་འཕྲོད་ཉི་མ་བདུན། འཇིག་ཉི་བདུན་རྣམས་ནི་ནག་རྩིས་སོགས་ཀྱི་གཞུང་ནས་བཤད་པའི་འཕྲོད་ཡིན་པར་གསུངས།» (the other seven Paired, seven Mara-and-Victor, seven Accomplished, seven Auspicious, seven Increasing, seven Chub, seven Disagreeing, seven Joining, seven Mara, seven Unfit and seven Destroying days are said to be combinations taught in the black reckoning's (ནག་རྩིས, nag rtsis) texts and others). The name is listed, not explained. The same list stands in his *Bod kyi lo tho'i rgyu mtshan dang tshes rtsis 'grel bshad* (I1KG10407, two hits, search-only snippets).
+- A search-only text, *Sde tshan bco lnga pa* (I1KG2753), snippet: «chub nyi bdun 'di'i khrums stod las/ zung sbyor dgon pa zhes bya ba'i bar thag gi tshad bco lnga/ de yang / dang mtshungs»: the snippet runs WB's verse together with other words; no gloss can be read from it.
+- The Bhutan digest's line, read in the collection's etext (I1KG11905): «ཆུབ་ཉི་བདུན་འདིའི་ཁྲུམས་སྟོད་ལས། །ཟུང་སྦྱོར་དང་མཚུངས་བཟང་ལས་དགེ» (of these seven Chub days, from Pūrvabhādrapadā, the same as the Paired, good for good works), as RD177 found it.
+- WB's own verse, «ཟུང་སྦྱོར་དང་མཚུངས་ཆུབ་ཉི་ཞེས། །བཟང་ལས་ཕལ་ཆེར་ཐམས་ཅད་བཟང༌།», is in three etexts only (the 1996 print, the Gser thang print I3CN5029 and the *Vaiḍūrya dkar po* I1KG81102: search «ཟུང་སྦྱོར་དང་མཚུངས», 3 hits).
+- The dictionaries: «ཆུབ་པ» (chub pa) accomplished, perfected, complete (Rangjung Yeshe, Valby, Ives Waldo, Barron "to be brought to fullness, to be complete"; Mahāvyutpatti paripūrṇa); «ཆུབ» (chub) to comprehend, to be perfected (Verbinator); Laine's list of abbreviations has «chubi» and «chub+nyi» for «chub nyi» only.
+
+Every witness the reading names has been read: WB's verse and table, the Bhutan digest, the almanac guides, BDRC's phrase search under every form tried, and the dictionaries. None says what «ཆུབ» means in the name. The dictionaries' "complete, brought to fullness" fits a day on which nearly every good work succeeds, but no text joins the sense to the day. What would decide it: a gloss in a named commentary on the black reckoning's combinations, such as the *nag rtsis* texts the almanac guide names as their source, Sde srid's replies (*G.ya' sel*) if one of them treats the Chub day, or the Lhasa Mentsikhang's own manual of the almanac's day cells; or a reckoner trained in the Mentsikhang's almanac.
+
+### q312: the provisions; «ཚ་རགས» of the old still without a gloss (undecidable on these witnesses)
+
+- **The belt of the parallel is WB's own.** The 1996 etext of p. 76 has, for *zin* (ཟིན): «ཟིན་ལ་སྟག་ཤིང་བྱ་ནེ་ཙོ། །སོ་བ་སོར་ལ་སྟག་ལྤགས་བོང་། །སྒྱུར་རྩིབ་སྐ་རགས་རྫོངས་གདབ་བོ།» (to *zin*: the birch, the parrot, the coarse barley, *sor la*, tiger skin, donkey, the rib and the belt (སྐ་རགས, ska rags) are put in the grave). The Bhutan collection's «སྐ་རགས» (etext p. 552) is this belt of *zin*, item for item, and the belt also stands under *zin* in the collection's avoidances (etext p. 51: «བོང་བུ་སྐ་རགས་བྱ་རིའི་ཤ», donkey, belt, the flesh of the *bya ri* bird; the same line in five other manuals, search «བོང་བུ་སྐ་རགས», 6 hits). So the parallel list says nothing about «ཚ་རགས» of p. 77, which is the garment of another passage, the old one of blessing (བཀྲ་བྱིན, bkra byin), dead at 71 or 72.
+- **«ཚ་རགས» in its witnesses.** The 1996 print on the scan (wb.2:p77-80): «གོས་སུ་ཚ་རགས་སྣ་རེ་སྣམ»; the Gser thang print (I3CN5029, search «ཚ་རགས་པ་རེ», 1 hit): «gos mu tsha rags pa re rnam»; the *Vaiḍūrya dkar po* (I1KG81102): «གོས་སུ་ཚ་རགས་སྣ་རེ་སྙམ»; the Zhol print «ཚརགས». BDRC's other hits of «ཚ་རགས་པ» (5) are a person's name, «tsha rags pa rgyal po dpal» (the collected works of A mes zhabs), a line of Mkhas grub rje's Kālacakra commentary, «sku'i tsha rags pa gcig» (search-only, unclear), and an Old Tibetan text, «bud myed bkra shis ma bu tsha rags pa», where the words part as «bu tsha» (children and grandchildren) and «rags pa»; none is the garment. The dictionaries have no «tsha rags» (Valby's «tsha rag» refers to «tsha drag», urgent); «རགས་པ» (rags pa) is coarse.
+- **«སོག་པ».** The dictionaries give «སོག་པ» (sog pa) as the shoulder blade (Rangjung Yeshe, Ives Waldo, *Tshig mdzod chen mo* «phrag pa'i tshigs mtshams nas rgyab ngos su byes pa'i rus pa», *Dag tshig gsar bsgrigs* «mi phyugs kyi dpung ba'i rus pa ... sog rus»); in the *khon* (ཁོན) list «སོག་པ། སྲང» it would stand where the other lists end in a rib or a joint of flesh. No text says so.
+- **«ཚར་ཤིང»**: «ཚར་ཤིང་དང» has one hit, the Bhutan collection's *dwa* (དྭ) line itself; the dictionaries' «ཚར་བ» (tshar ba) is only "finished, complete". «སོར་ལེ», «ཕུག» as a grain: nothing new.
+
+Every witness the reading names has been read: WB pp. 75–77 as earlier passes read them on the scan, the Gser thang and Zhol prints and the *Vaiḍūrya dkar po* by their etexts, the Bhutan collection pp. 551–552, BDRC's phrase search and the dictionaries. «ཚ་རགས» is not glossed; the only reading of it as a belt rested on the parallel, which carries WB's own belt of *zin*. What would decide it: a gloss in a commentary on WB's reckoning for the dead (Sde srid's *G.ya' sel* if a reply treats the old ones' garments; the Clear Lamp's commentaries), or another print of the passage with a different spelling.
+
+### Open
+
+- Doubt: Zhu chen Tshul khrims rin chen's «phyar ther la sogs pa'i thog phub can» is read from a search snippet only (the etext answers 403); the sentences around it were not seen.
+- Doubt: «ཐེར» in «ཕྱར་ཐེར» may be the thin woollen cloth «ཐེར་མ» of the dictionaries; no text says so.
+- Doubt: «སོག་པ» in the *khon* provisions may be the shoulder blade of the dictionaries; no text says which joint or flesh is meant.
+- Doubt: the Chab mdo folk tale's «khyed kyi kha'i so rnams 'bud» ends with the snippet; its verb's tense and the rest of the sentence were not seen.
+
+### Searched and not found
+
+- BDRC full-text search, 2026-12-12, 0 hits: «ཕྱ་ཐེར་ཆུང་ངུ», «ཕྱ་ཐེར་ཡིན», «ཕྱ་ཐེར་དང», «ཆུབ་ཉི་ཟེར», «ཆུབ་ཉི་མ», «སོ་ནི་འབུད», «ཁ་ནས་སོ་འབུད», «སོ་ལྷུང་རྨིས», «སོ་ཕྱུང་རྨིས», «ཚ་རགས» (as a phrase alone), «ཚ་རགས་བཅས», «ཚ་རགས་ཀྱི», «སྐ་རགས་བཅས་དུར».
+- BDRC full-text search, 2026-12-12, hits without a gloss: «ཆུབ་ཉིན» 23 (all «byang chub nyin» but one line of a WB edition, the *dpyod ldan snying nor*, in another passage); «ཆུབ་ཉི་བདུན» 4 (Tshul khrims rgyal mtshan's two guides, three hits, and the search-only *Sde tshan bco lnga pa*); «ཆུབ་སྦྱོར» 100 (not opened: the first snippets are «byang chub sbyor»); «ཁ་ནས་སོ» 62 (not opened beyond «ཁ་ནས་སོ་ལྷུང», 1 hit, the *Abhidharmasamuccaya* commentary); «ཕྱ་ཐེར་གྱི» 1 and «ཕྱ་ཐེར་ཕུབ» 1 (the Sakya Lamdre and the testament, as RD171 read them).
+- Steinert's 64 dictionaries, 2026-12-12, no headword: «phyar ther», «phya ther», «sbra phyar», «gur phyar», «chub nyin», «chub ni», «so gog», «so 'bud», «so 'bud pa», «so bkog», «tsha rags», «tshar shing», «sor le».
+- BDRC etext API, 2026-12-12, 403 (search-only): I1KG2753, I1KG10407, I4206, I3CN5608, VE00EGS1016703_172.
