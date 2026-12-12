@@ -37,6 +37,20 @@ The answer: what comes from the *General Tantra* and the like is a pure tantra; 
 
 The reading is by the scan (a running hand): lines 1–4 of img. 17 were read in quarters at native size against Yigdzin-1 and agree with it in every clause quoted; Yigdzin-1 prints «སྦར་ཁ» for «སྤར་ཁ» in the *Vaiḍūrya* line, and the scan's first letter there is not told from either at this size; the opening, «བརྒྱ་ང་བདུན་པ» at the foot of img. 16, was not read on the scan (Yigdzin-1 gives «བརྒྱ་ད་»), and the reply's first clause about the *General Tantra*, «ཁོ་ན་སོགས», is taken as Yigdzin-1 has it.
 
+## <a id="ys-2-i017"></a>ys.2:i017 Reply 158: the moment's mewa against the General Tantra, and the former way kept for the fighting enemies
+
+*Read: scan, 2026-12-12.*
+
+> ༧ བརྒྱ་ང་བརྒྱད་པ་སྨེ་བ་ཡང་སྤྱི་རྒྱུད་ལས། ལོ་ཟླ་ཞག་དུས་བཞི་གའི་སྨེ་བ་སོ་སོའི་ལུས་སྨེ་ལ་ངོས་འཛིན་འབྱུང་བ་དང་། བསྟན་བཅོས་འདིར་དུས་སྨེ་ཁྱད་པར་མི་མཐུན་པ་བྱུང་བ་སྤྱི་རྒྱུད་འགལ་བ་ལྟ་བུ་འམ། ཡང་ན་དེ་བས་འདི་ཁྱད་དུ་འཕགས་པའི་དོགས་ལན་ནི་གོང་གི་ཕྱག་ལེན་ཉིད་ལས་རྟོགས་ཤིང་མང་དུ་མི་བརྗོད་ལ། དེ་ཡང་སྐབས་འདིའི་དུས་སྨེ་ཉིང[?]་ཁུ[?]་ཤོག་ཁྲ་ལྟར་དང་དུས་ཚོད་ཚེ[?]་རྩིས་ལས་དམིགས་ཀྱིས་བསལ་བའི་སྒྲོར[?]་བ་དང་། ཡང་འཐབ་དགྲ་སོགས་ལ་ལུགས་གོང་མ་ཡང་འབྱུང་བས་དོགས་པ་འདི་སྐྱེ་བ་ལེགས་པར་[?]་པས་ཚོམ་པ་[?]་མི་འཚལ་ལོ།།
+
+The answer to the hundred and fifty-eighth (vol. 2, I5876 img. 17, l. 4 from the section mark to the end of l. 5; the image 8160 px wide), read by eye on the scan, the line cut at native size and the doubtful stretches at 2–3×, against BDRC's etext of the volume (VEIE0OPIF790A4DF_I5876, p. 17, a noisy OCR: «ཡབའཐབ་དགྲ་བགས་ལ་ལུགས་གོངམ་ཡང་ཆུང་བས» for the scan's clause on the fighting enemies). Four places stay doubtful on the scan: the two syllables before «ཤོག་ཁྲ» look like «ཉིད་ཞུ» but stand where reply 157 names the same book «ཉིང་ཁུ་ཤོག་ཁྲ», the Essence, the *Speckled Sheet*; the syllable after «དུས་ཚོད» («ཚེ» or «ཆོ»); the stack before «བ་དང་» («སྒྲོར» or «སྒོར»); and the closing words between «ལེགས་པར» and «མི་འཚལ་ལོ», which do not change the sense of the reply's close (no need to doubt).
+
+The question: the *General Tantra* (སྤྱི་རྒྱུད, spyi rgyud) identifies the mewa (སྨེ་བ, sme ba) of each of the four, year, month, day and time, by its own body-mewa (ལུས་སྨེ, lus sme); in this treatise the moment's mewa (དུས་སྨེ, dus sme) comes out specially different: is that as if against the *General Tantra*, or is this the better of the two?
+
+The answer: that this one is the better is understood from the practice told above, and is not spelt out at length; moreover the moment's mewa here follows the *Speckled Sheet* and is set apart on purpose from the reckoning of the moment's life (?) («དུས་ཚོད་ཚེ[?]་རྩིས»); and for the fighting enemies (འཐབ་དགྲ, 'thab dgra) and the rest the former way («ལུགས་གོང་མ») also occurs; so the doubt, though well raised, need not be held.
+
+So the regent says of WB's fighting enemies (vol. 2, p. 172) only that the "former way" is used there too. In the reply the first way named is the *General Tantra*'s, each of year, month, day and time with its own body-mewa, so the likelier reading is that the fighting enemies reckon the moment's year, month, day and time as the *General Tantra* does; "the former" could also be the chapters above, which WB's own line on the fighting enemies names («གོང་གི་ལེའུ། ཉེར་བདུན»). Whose life force, body, power and luck fight the landed year, the asker's or the moment's, the reply does not say.
+
 ## <a id="ys-2-i026"></a>ys.2:i026 Reply 170: Lto-'phye's shrouding wood, and the Rahu on the elephant's head
 
 *Read: machine, 2026-11-01.*
