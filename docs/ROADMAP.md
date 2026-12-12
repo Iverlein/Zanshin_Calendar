@@ -184,11 +184,8 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd442"></a>[RD442](sources/readings/rd442.md) | The first dream's night and Daikoku's days (q917, q1002, q1386, q1397): the Edo source for the 初夢 on 2 … | open | S3, text:reading.Festival.子祭, text:reading.Festival.甲子祭 | 4 to settle | 0 |
-| <a id="rd443"></a>[RD443](sources/readings/rd443.md) | Words no dictionary glosses (q544, q612, q943, q312): «ཕྱ་ཐེར», the Chub day, SKP's «སོ་ནི་འབུད», the … | open | SPEC §5.9.11, block-31, text:reading.CombinationDay.CHUB_NYI, text:wording.sewing_tents_and_felt | 4 to settle | 0 |
-| <a id="rd444"></a>[RD444](sources/readings/rd444.md) | The grave provisions' trigrams and seals (q260, q261, q637): the dead's trigram, khon's missing seal, gin … | open | block-31 | 3 to settle | 0 |
 
-418 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
+421 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 
@@ -1543,6 +1540,8 @@ verdict, and the owner's decisions of 2026-10-10:
 - **Gap.** Readings done since the built items they check (the *Left
   open in built work* rows) found entries that the scan reads otherwise
   than the app; each topic file says what changes, and none is built:
+  - **KP's tents and awnings** ([RD443](sources/readings/rd443.md), [word-hunts.md](sources/word-hunts.md), q544) — found 2026-12-12: «ཕྱ་ཐེར» is «ཕྱར་ཐེར», a pitched awning of woven cloth, not felt; `wording.sewing_tents_and_felt` ("sewing tents and felt", Russian «шитьё шатров и войлока») becomes sewing tents and awnings, in every language.
+  - **Daikoku's 子祭** ([RD442](sources/readings/rd442.md), [deity-days.md](sources/deity-days.md), q1386, q1397) — found 2026-12-12, **a decision for the owner**: the 華実年浪草, the 日次紀事 and the 日蓮上人一代図会 put the 子祭 on the eleventh month's (first) 子 day every year, a rite apart from the 甲子祭, while the app (`Kyureki.festivalOf`, the owner's rule of 2026-11-24) shows the 子祭 only in a month without a 甲子. Whether to show both days when the month has a 甲子 is the owner's choice; the 甲子祭's text may keep calling the eleventh month's 甲子 the foremost as the 日次紀事's Kyoto custom, not as today's practice.
   - **Ch. 33's mansion verses** ([RD159](sources/readings/rd159.md), `corpus/wb/ch33.md`) — checked 2026-11-06: Anurādhā's good list gained rites for long life («ཚེ་སྒྲུབ», the machine's «ཚེ་སྣུབ»); Jyeṣṭhā's «ཆུ་ཀ་ལེན» stays drawing water channels, the sense RD176 gives it (q649); «རྗོན» (q630) is a dead end and the list stands.
   - **KP's activity table** ([O1](sources/readings/o1.md)): the links and sme ba of boxes
     5, 7, 20, 48, 50, 53, 55, 59 and 60 as
