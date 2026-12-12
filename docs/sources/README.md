@@ -553,7 +553,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/gdm-gdn-gdr-three-copies-the-thirds-and-the-donkey.md](claims/gdm-gdn-gdr-three-copies-the-thirds-and-the-donkey.md) | claim, note | Three Mongolian copies of the dream text read side by side: the thirds of the night, the dawn line and the donkey | cites gdm:i88-93, gdn:i252-254, gdr:i151-157, rst:p1-8, kbs:p68-70; feeds S1 |
 | [claims/gdm-is-the-text-rst-names-as-ma-gcigs.md](claims/gdm-is-the-text-rst-names-as-ma-gcigs.md) | claim, note | The Mother's Chöd collection is the text's own first verses: a manuscript holds the whole under that title without an author | cites gdm:i88-93, rst:p1-8, mdp:p138; feeds S1 |
 | [claims/gdm-readings-against-rst-and-kbs.md](claims/gdm-readings-against-rst-and-kbs.md) | claim, note | The manuscript, RST's etext and KBS's verses are one text; where they differ (the thirds of the night, the dawn third, what KBS leaves out) | cites gdm:i88-93, rst:p1-8, kbs:p68-70, kbs:p72-78; feeds S1 |
-| [claims/gdn-colophons-klong-rdol-and-a-second-hand.md](claims/gdn-colophons-klong-rdol-and-a-second-hand.md) | claim, note | A Mongolian copy of the dream text carries Klong rdol bla ma's name and a second writer's colophon | cites gdn:i262, gdr:i151-157, rst:p17-20; feeds S1 |
+| [claims/gdn-colophons-klong-rdol-and-a-second-hand.md](claims/gdn-colophons-klong-rdol-and-a-second-hand.md) | claim, note | A Mongolian copy of the dream text carries Klong rdol bla ma's name and a second writer's colophon | cites gdn:i262, gdr:i151-157, rst:p17-20, gdn:i262b; feeds S1 |
 | [claims/glossary-stack-ltas-leans-on-enlarged-crop.md](claims/glossary-stack-ltas-leans-on-enlarged-crop.md) | claim, note | The stack under ལ before ཚོར་བའི་དུས in the glossary's line 2 leans ྟ on a 6× crop, not settled | cites st:p350-351d; feeds S2 |
 | [claims/gnam-lcags-thog-rgod-compiled-by-gsang-sngags-bstan-dzin.md](claims/gnam-lcags-thog-rgod-compiled-by-gsang-sngags-bstan-dzin.md) | claim, note | The torma-repelling manual Gnam lcags thog rgod was compiled by Gnam lcags Gsang sngags bstan 'dzin in 2010 | cites tsl.28:i569, tsl.27:i591; feeds — |
 | [claims/gnc-dream-wheel-at-pillow.md](claims/gnc-dream-wheel-at-pillow.md) | claim, note | Gnam chos: the Great Compassionate One's dream rite, mantra water and the wheel at the pillow | cites gnc.1:p557-558, gnc.1:p559-561; feeds S1 |
@@ -724,6 +724,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/la-board-root-is-wb-p45-lt-copies-p260.md](claims/la-board-root-is-wb-p45-lt-copies-p260.md) | claim, rule | The notes' root text for the la board is WB vol. 2, p. 45; LT's count is WB's birth verse copied | cites wb.2:p45, wb.2:p499-500, wb.1:p260-261, lt:p26-28, dz:i055-057; feeds block-31 |
 | [claims/la-pebbles-colours-manuals.md](claims/la-pebbles-colours-manuals.md) | claim, list | The la places' pebbles by number and colour in the manuals | cites dz:i055-057, lt:p26-28, wb.2:p499-500; feeds block-31 |
 | [claims/lay-patrons-mani-always-fast-on-full-new-eighth-zhabs-dkar.md](claims/lay-patrons-mani-always-fast-on-full-new-eighth-zhabs-dkar.md) | claim, rule | What Zhabs dkar tells lay patrons: the maṇi always, prostrations and circumambulation when free, the fasting practice and the one-day vow on the full moon, the new moon and the eighth | cites zkt:p582; feeds SPEC, §5.8 |
+| [claims/lcb-notes-copied-from-ba-thur-mkhan-chens-copy.md](claims/lcb-notes-copied-from-ba-thur-mkhan-chens-copy.md) | claim, note | The Larung print's foot notes to the Phyogs bcu'i mun sel were copied from Ba thur mkhan chen Thub bstan chos 'phel's own copy | cites lcb:p635, lcb:p568; feeds — |
 | [claims/lgd-attendant-god-and-demon-swap-epithets-in-the-oath-bound-rite.md](claims/lgd-attendant-god-and-demon-swap-epithets-in-the-oath-bound-rite.md) | claim, note | The god who comes alongside and the demon born together swap epithets in the Rin chen gter mdzod's rite of killing: one person's attendant pair | cites lgd:p970; feeds S1 |
 | [claims/lgd-bad-dream-signs.md](claims/lgd-bad-dream-signs.md) | claim, list | The bad dream signs of LGD and what they foretell | cites lgd:p968-969; feeds S2, RD216 |
 | [claims/lgd-co-born-god-and-companion-demon-cause-disturbance-and-dream-confusion.md](claims/lgd-co-born-god-and-companion-demon-cause-disturbance-and-dream-confusion.md) | claim, note | The co-born god and the demon who comes alongside as causes of body's pains and of dreams in tumult (Bdud 'joms gling pa, Dpa' bo) | cites lgd:p970; feeds S1 |
@@ -1024,12 +1025,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/shakyashri-verse-on-the-festivals-and-eclipses.md](claims/shakyashri-verse-on-the-festivals-and-eclipses.md) | claim, conflict | The verse credited to Śākyaśrī: the four great festivals a hundred million, a lunar eclipse seven koṭi, a solar eclipse a hundred thousand koṭi | cites ckg.13:p19, dbl.2:p54-55, bdc:i76, dtn:i316, rcz:p286-288, wb.1:p62; feeds SPEC, §5.7 |
 | [claims/shugaisho-fugomu-nichi-is-source-of-not-told-days.md](claims/shugaisho-fugomu-nichi-is-source-of-not-told-days.md) | claim, note | The table of undreamt days descends from the 拾芥抄's 不語夢日, which gives the reason; the slash is a column break | cites mdz:i772010, mdz:p11, mdz:i234427b; feeds S3 |
 | [claims/sick-nineteen-pebbles.md](claims/sick-nineteen-pebbles.md) | claim, rule | The nineteen pebbles serve the sick and the newborn, over year, month, day and hour | cites dz:i051-052, lt:p20, lt:p43-44, wb.1:p445; feeds block-32 |
-| [claims/six-times-of-the-month-in-the-larung-note.md](claims/six-times-of-the-month-in-the-larung-note.md) | claim, list | The six times of the month in the Larung print's note: the 8th, 10th, 15th, 25th, 29th and the new moon | cites lcb:p568; feeds SPEC §5.8 |
+| [claims/six-times-of-the-month-in-the-larung-note.md](claims/six-times-of-the-month-in-the-larung-note.md) | claim, list | The six times of the month in the Larung print's note: the 8th, 10th, 15th, 25th, 29th and the new moon | cites lcb:p568, lcb:p635; feeds SPEC §5.8 |
 | [claims/sixteen-half-watches-in-the-garuda-treatise-and-the-kalacakra.md](claims/sixteen-half-watches-in-the-garuda-treatise-and-the-kalacakra.md) | claim, note | Sixteen half-watches: Śaṅku's Garuḍa treatise and the Kālacakra's great commentary (RD326) | cites svo:p271y; feeds block-73 |
 | [claims/skd-brahmavaivarta-series-second-print.md](claims/skd-brahmavaivarta-series-second-print.md) | claim, note | The Śabdakalpadruma prints the Brahmavaivarta's series of spans on p. 470, with two lines the other print lacks (RD272) | cites skd:p470-471, bvp:p662-665, svo:p268; feeds block-73 |
 | [claims/skd-svapna-article-parts-and-sources.md](claims/skd-svapna-article-parts-and-sources.md) | claim, list | What the Śabdakalpadruma's article svapna holds, and where it names its sources (RD272) | cites skd:p470-471, skd:p471-472, skd:p473; feeds block-73 |
 | [claims/skl-manual-by-dkon-mchog-bstan-dzin.md](claims/skl-manual-by-dkon-mchog-bstan-dzin.md) | claim, note | The skl manual (Skar rtsis kyi lag len byed grub ...) is by Dkon mchog bstan 'dzin; the multiplier verse is a stock verse in the reckoners' manuals | cites skl:i210; feeds SPEC, §5.8 |
-| [claims/skp-attribution-and-padma-dkar.md](claims/skp-attribution-and-padma-dkar.md) | claim, note | SKP: the Sa skya Paṇḍita attribution rests on the title; the colophon's name is his, but unread by eye; «པདྨ་དཀར» is not tied to a person (RD286) | cites skp:p55h, skp:p40-50, skp:p50-55, mdp:p138; feeds — |
+| [claims/skp-attribution-and-padma-dkar.md](claims/skp-attribution-and-padma-dkar.md) | claim, note | SKP: the Sa skya Paṇḍita attribution rests on the title; the colophon's name is his, but unread by eye; «པདྨ་དཀར» is not tied to a person (RD286) | cites skp:p55h, skp:p40-50, skp:p50-55, mdp:p138, skp:p50h, gdr:i157; feeds — |
 | [claims/skp-auspicious-and-bad-dreams.md](claims/skp-auspicious-and-bad-dreams.md) | claim, list | SKP, first text: the verdict of each dream image, no time rule | cites skp:p40-50; feeds block-73 |
 | [claims/skp-second-text-is-the-rst-verses.md](claims/skp-second-text-is-the-rst-verses.md) | claim, conflict | SKP, second text: the verses of the ACIP method under Vairocana's name | cites skp:p50-55, rst:p1-8; feeds block-73 |
 | [claims/sky-dog-weight-for-bride.md](claims/sky-dog-weight-for-bride.md) | claim, note | The sky dog of particular weight for a bride; no earth lord among the unmendable | cites kd.3:p641-642, lt:p38-41, ut:p240-243; feeds T2.26, D4 |
@@ -1760,8 +1761,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/eb9/eb9.md](corpus/eb9/eb9.md) | corpus | EB9 | 6 passages: 4 machine, 2 etext |
 | [corpus/ezs/ezs.md](corpus/ezs/ezs.md) | corpus | 永代大雑書 | 3 passages: 3 machine |
 | [corpus/gdm/gdm.md](corpus/gdm/gdm.md) | corpus | GDM | 3 passages: 3 machine |
-| [corpus/gdn/gdn.md](corpus/gdn/gdn.md) | corpus | The copy of the dream text in W1NLM9044 | 3 passages: 3 machine |
-| [corpus/gdr/gdr.md](corpus/gdr/gdr.md) | corpus | The copy of the dream text in W1NLM9419 | 2 passages: 2 machine |
+| [corpus/gdn/gdn.md](corpus/gdn/gdn.md) | corpus | The copy of the dream text in W1NLM9044 | 4 passages: 1 scan, 3 machine |
+| [corpus/gdr/gdr.md](corpus/gdr/gdr.md) | corpus | The copy of the dream text in W1NLM9419 | 3 passages: 1 scan, 2 machine |
 | [corpus/gmd/gmd.md](corpus/gmd/gmd.md) | corpus | GMD | 1 passages: 1 etext |
 | [corpus/gnc/gnc.md](corpus/gnc/gnc.md) | corpus | GNC | 4 passages: 1 scan, 3 machine |
 | [corpus/gpu/gpu.md](corpus/gpu/gpu.md) | corpus | GPU | 1 passages: 1 machine |
@@ -1796,7 +1797,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ktr/ktr.md](corpus/ktr/ktr.md) | corpus | Khro ru Mkhan po Tshe rnam, Rgyud bzhi'i 'grel chen, the great commentary on the Four Tantras (modern author) | 6 passages: 6 etext |
 | [corpus/kzl/kzl.md](corpus/kzl/kzl.md) | corpus | KZL | 3 passages: 1 scan, 1 machine, 1 etext |
 | [corpus/lbm/lbm.md](corpus/lbm/lbm.md) | corpus | lbm | 1 passages: 1 etext |
-| [corpus/lcb/lcb.md](corpus/lcb/lcb.md) | corpus | LCB, Longchenpa's Dispelling the Darkness, the Larung print: the commitments | 1 passages: 1 scan |
+| [corpus/lcb/lcb.md](corpus/lcb/lcb.md) | corpus | LCB, Longchenpa's Dispelling the Darkness, the Larung print: the commitments | 2 passages: 2 scan |
 | [corpus/lcg/lcg.md](corpus/lcg/lcg.md) | corpus | LCG | 1 passages: 1 etext |
 | [corpus/lcm/lcm.md](corpus/lcm/lcm.md) | corpus | LCM, Longchenpa's Dispelling the Darkness: the rite of the ground | 1 passages: 1 etext |
 | [corpus/lg/lg.md](corpus/lg/lg.md) | corpus | LG, Mipham's hundred mantras (Las sgrib rgyun gcod kyi sngags brgya pa) | 3 passages: 3 scan |
@@ -1874,7 +1875,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/skf/skf.md](corpus/skf/skf.md) | corpus | SKF | 5 passages: 3 machine, 2 etext |
 | [corpus/skl/skl.md](corpus/skl/skl.md) | corpus | SKL | 1 passages: 1 etext |
 | [corpus/skn/skn.md](corpus/skn/skn.md) | corpus | SKN, Si tu Pad ma nyin byed dbang po, the Rest for the Fortunate (skal ldan ngal gso) | 2 passages: 2 etext |
-| [corpus/skp/skp.md](corpus/skp/skp.md) | corpus | SKP | 4 passages: 1 scan, 3 machine |
+| [corpus/skp/skp.md](corpus/skp/skp.md) | corpus | SKP | 5 passages: 2 scan, 3 machine |
 | [corpus/sn/sn.md](corpus/sn/sn.md) | corpus | SN, the Bon *Mirror of Appearance and Existence*: the household round | 1 passages: 1 scan |
 | [corpus/snr/snr.md](corpus/snr/snr.md) | corpus | SNR | 2 passages: 2 etext |
 | [corpus/snz/snz.md](corpus/snz/snz.md) | corpus | SNZ | 1 passages: 1 etext |

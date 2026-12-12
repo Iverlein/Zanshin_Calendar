@@ -49,6 +49,17 @@ Homage to the Lord Mañjuvajra (འཇམ་དཔལ་རྡོ་རྗེ, '
 
 **Bad dreams** (p. 47 l. 6 – p. 50): a man in black clothes, black meat eaten: illness against life; goods or clothing taken: others' curses, wealth lost; naked going: poverty; flowers scattered: the hungry spirits' army, pestilence; dogs and wolves harming: seized by a spirit; house or monastery collapsing: parents die; lightning on a man's heart: another's ill will; a burning monastery: illness; a burning door: thieves; a red sun: an enemy army; rivers and sea dry: a great famine; a great mountain folded: the lord of the land dies; jewels and turquoise burning: one's wife dies; drum and conch burning: fame lost; one's hand or foot not seen: brother or horse and cattle die; a temple or stūpa collapsing: the abbot or teacher dies; falling into a pit: the king imprisons; a black woman, an elephant, tigers and lions, birds of prey, snakes, turtles: spirit harms (dākinī, earth-lord, king spirit (རྒྱལ་འགོང, rgyal 'gong), pledge-bound spirits); a rosary broken: friends scattered; vomiting, goods carried off by thieves: the wealth falls. There are no remedy lines in it. It gives no watch of the night and no day.
 
+## <a id="skp-p50h"></a>skp:p50h The colophon of the first text and the opening line of the second on the scan: Kun dga' rgyal mtshan dpal bzang po, and «གསུམ་པ», the third
+
+*Read: scan, 2026-12-12.*
+
+> (p. 50, line 2) … །།ཤཱཀྱའི་དགེ་སློང་རིག་(མ?)་སྨྲ་བའི་ཀུན་དགའི་རྒྱལ་མཚན་དཔལ་བཟང་པོས། དཔལ་ས་སྐྱ་བའི་དགོན་པ་
+> (p. 50, lines 3–4) … ཆེན་བཻ་རོ་ཙ་ན་ཡི།། གསུམ་ / པ་ཇི་བཞིན་འདིར་ཉིན་མཚན་ …
+
+The colophon of the bundle's first text and the opening of its second (MW1NLM933, p. 50 = I1NLM933_001 img. 50, 2450 × 668 px), read by eye on the scan at 3.5–5× (the name) and 4× (the line end), with Yigdzin-1 run again on the page (2026-12-12) as the base. The first text closes: "[the examination of] bad dreams is complete. Composed well at the monastery of glorious Sa skya by the Śākya monk, ... who speaks of knowledge (?), Kun dga' rgyal mtshan dpal bzang po." The name reads on the scan syllable by syllable as «ཀུན་དགའི་རྒྱལ་མཚན་དཔལ་བཟང་པོས»: the hand writes «དགའི», with the vowel i over the 'a, where the question and the title page's name have «དགའ». The syllable between «རིག» and «སྨྲ» (the machine's «མ», marked «(མ?)» above) is a short form like the hand's «ས» or «མ», not a «པ»; it is not settled. The words after «དགོན་པ» on line 3 («རིལ་ལེགས་པར་སྦྱར་བའོ།།» in the machine reading) were not read by eye.
+
+The second text opens (its first words by machine only): "Taking refuge in the lama and the Three Jewels, as in the third (chapter) of the learned adept, the great paṇḍita Vairocana (བཻ་རོ་ཙ་ན, bai ro tsa na), the good and bad fruits of dreams by day and night are told here." Line 3 ends «… ཡི།། གསུམ» and line 4 begins «པ་ཇི་བཞིན»: after the stack ག-ས-u the hand writes one letter, the same closed form it uses for the final «མ» of «ནམ», «གསུམ» and «དུམ» on line 6 («ནམ་གྱི་མཚན་མོ་ཐུན་གསུམ་དུམ་བུ»), and no «ང» and «ས» follow. So the manuscript reads «གསུམ་པ», "the third", where RST, GDN and GDR, which name Ma gcig's Chöd collection instead of Vairocana, read «གསུངས་པ་ཇི་བཞིན», "as taught".
+
 ## <a id="skp-p50-55"></a>skp:p50-55 The second text of the bundle: the watches of the night and the images, the verses of the ACIP method
 
 *Read: machine, 2026-11-09.*
