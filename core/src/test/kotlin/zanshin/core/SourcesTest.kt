@@ -10,28 +10,47 @@ import org.junit.jupiter.api.Test
 
 /**
  * The knowledge pool (docs/sources/PLAN.md, STRUCTURE.md): every topic file is in the index, every corpus,
- * claim and question file in its generated index with its layer's frontmatter, every reading the
- * roadmap names a topic file for points at one that exists, and a reading marked done has left its
- * text behind, its topic file naming it and holding the Tibetan it read.
+ * claim and question file in its generated index with its layer's frontmatter, every reading
+ * (docs/sources/readings/, one file each) names a topic file that exists, and a reading marked done has
+ * left its text behind, its topic file naming it and holding the Tibetan it read.
  */
 class SourcesTest {
     private val sources = File("../docs/sources")
     private val index = File(sources, "README.md").readText()
-    private val roadmap = File("../docs/ROADMAP.md").readText()
     private val tibetan = Regex("[ༀ-࿿]")
     /** The 旧暦 readings quote Japanese texts: their passages are in kanji, not Tibetan script. */
     private val kanji = Regex("[一-鿿]")
 
-    private data class Reading(val id: String, val done: Boolean, val files: List<Pair<String, Boolean>>)
-
-    /** The rows of the roadmap's Readings table: id, whether done, and each topic file with whether it is new. */
-    private val readings: List<Reading> = roadmap.lines().filter { it.startsWith("| <a id=\"rd") }.map { row ->
-        val cells = row.split(" | ")
-        val id = Regex("""RD\d+""").find(cells[0])!!.value
-        val done = Regex("""— done \d{4}-\d{2}-\d{2}""").containsMatchIn(cells[1])
-        val files = Regex("""([\w/-]+\.md)( \(new\))?""").findAll(cells[5]).map { it.groupValues[1].removePrefix("sources/") to it.groupValues[2].isNotEmpty() }.toList()
-        Reading(id, done, files)
+    private data class Reading(val id: String, val state: String, val files: List<Pair<String, Boolean>>) {
+        val done get() = state == "done"
     }
+
+    private val front = Regex("""\A---\n(.*?)\n---\n""", RegexOption.DOT_MATCHES_ALL)
+    private val readingStates = setOf("open", "parked", "blocked", "done", "closed")
+
+    /** A one-line list of a file's frontmatter, `key: [a, b]`, as tools/sources/readings.py writes it. */
+    private fun list(head: String, key: String): List<String> =
+        Regex("""^$key: \[(.*)]$""", RegexOption.MULTILINE).find(head)?.groupValues?.get(1)
+            ?.split(",")?.map { it.trim().trim('\'', '"') }?.filter { it.isNotEmpty() } ?: emptyList()
+
+    /**
+     * The readings, one file each: id, state, and each topic file with whether it is still to be made.
+     * The O readings (left open in built work) are checked for their frontmatter only, as before they
+     * were files: what they settled lies in the built work's topic file under another name.
+     */
+    private val allReadings: List<Reading> = File(sources, "readings").listFiles { f -> f.name.endsWith(".md") }!!.sortedBy { it.name }.map { f ->
+        val head = front.find(f.readText())?.groupValues?.get(1) ?: error("${f.name} has no frontmatter")
+        fun field(key: String) = Regex("""^$key:\s*'?([\w-]+)""", RegexOption.MULTILINE).find(head)?.groupValues?.get(1)
+        assertTrue(field("kind") == "reading", "readings/${f.name}: kind is ${field("kind")}, not reading")
+        val id = field("id") ?: error("readings/${f.name} has no id")
+        assertTrue(f.name == "${id.lowercase()}.md", "readings/${f.name}: id $id does not match the file name")
+        val state = field("state")
+        assertTrue(state in readingStates, "readings/${f.name}: state $state is none of $readingStates")
+        val new = list(head, "new").toSet()
+        Reading(id, state!!, list(head, "topic").map { it to (it in new) })
+    }
+
+    private val readings = allReadings.filter { it.id.startsWith("RD") }
 
     @Test
     fun `every topic file is in the index, and the index names no missing file`() {
@@ -61,8 +80,7 @@ class SourcesTest {
 
     @Test
     fun `every layered file carries its layer's frontmatter`() {
-        val front = Regex("""\A---\n(.*?)\n---\n""", RegexOption.DOT_MATCHES_ALL)
-        val states = setOf("open", "narrowed", "answered", "dropped")
+        val states = setOf("open", "narrowed", "parked", "answered", "undecidable", "dropped")
         val ids = mutableMapOf<Int, String>()
         for ((dir, kind) in layers) {
             for (f in File(sources, dir).walkTopDown().filter { it.isFile && it.name.endsWith(".md") }) {
@@ -77,7 +95,7 @@ class SourcesTest {
                 assertTrue(ids.put(n!!, name) == null, "q$n twice: ${ids[n]} and $name")
                 val state = field("state")
                 assertTrue(state in states, "$name: state $state is none of $states")
-                if (state == "answered" || state == "dropped") {
+                if (state == "answered" || state == "undecidable" || state == "dropped") {
                     assertTrue(field("answered")?.matches(Regex("""\d{4}-\d{2}-\d{2}""")) == true, "$name is $state without its date")
                 }
             }
@@ -89,7 +107,7 @@ class SourcesTest {
 
     @Test
     fun `the readings name their topic files`() {
-        assertTrue(readings.size >= 17, "the Readings table was not found in docs/ROADMAP.md")
+        assertTrue(readings.size >= 17, "the readings were not found in docs/sources/readings/")
         for (r in readings) {
             assertTrue(r.files.isNotEmpty(), "${r.id} names no topic file")
             for ((name, new) in r.files) {
