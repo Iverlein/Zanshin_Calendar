@@ -184,6 +184,10 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
+| <a id="rd445"></a>[RD445](sources/readings/rd445.md) | The thirty starting points (q259, q301, q303, q306, q377): whose element, how the count runs, whose year … | open | block-31 | 5 to settle | 0 |
+| <a id="rd446"></a>[RD446](sources/readings/rd446.md) | Open points of chs. 27–29 (q479, q363, q330, q272, q283, q390): the bare element of the circles, the la's … | open | SPEC §5.9.9, block-31 | 6 to settle | 0 |
+| <a id="rd447"></a>[RD447](sources/readings/rd447.md) | The moment's counts of ch. 30 (q342, q344, q424, q425): the thirteen gates' fifth and sixth, the sixty … | open | SPEC §5.9.5, block-31 | 4 to settle | 0 |
+| <a id="rd448"></a>[RD448](sources/readings/rd448.md) | The household round and the match (q318, q355, q392) and the Kazi print's letter (q934) | open | SPEC §5.9.11, block-58 | 4 to settle | 0 |
 
 421 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
