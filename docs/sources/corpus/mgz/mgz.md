@@ -1020,3 +1020,100 @@ Question 1645 ([q1645](../../questions/q1645.md)): Is the Pavilion Sūtra's clau
 *Read: nothing new. Four retrievals of the Gser thang fasting collection's etext (VEIE0OPI258FAEAA_I3CN4920) were made, each into its own scratch folder. The first two gave pp. 3–22 and pp. 3–94 with gaps (the BDRC chunk service answered 429 on the rest); the third gave pp. 3–51 and 66–80; the fourth gave no chunks at all. The Ladder's colophon and day list (pp. 347–366), the Pavilion quotation at p. 356 and the Si tu's p. 230 are therefore not in any retrieval of this pass, and the answers of the third pass stand. No model was run and no scan was fetched.*
 
 The row stays open. The retrieval of the Gser thang etext is the blocker (question 1709); the other etexts the row names (the Zhe chen vol. 1, the treasure vol. 27, the Derge Lokaprajñapti) were not retried in this pass.
+
+## RD433, twelfth pass (2026-12-12): the questions q1587–q1593 and q1673–q1675 (the row's q1499–q1505), read in the etexts
+
+*Read: etext only; no page image; no model run. Etexts: the Gser thang fasting collection, VEIE0OPI258FAEAA_I3CN4920 (BDRC MW3CN4918, 395 pages; the [pN] markers are the etext's own; the contents on etext p. 10 carry the printed folio numbers, which differ from the etext pages). The Gser thang reprint of the White Beryl, VEIE0OPI3864355D_I3CN5028 (BDRC MW3CN5026, 464 pages; [pN] markers as before; its OCR is machine, not checked on the scan). Both fetched into the scratch directory this pass. BDRC phrase searches through `bdrc_search.py` in a headed Chromium of class playwright-work; a phrase that answered «Server error, please retry later» is recorded as unanswered, not as an absence.*
+
+### q1673: the lower rnga zor is the brub khung, and the verse makes that place bad
+
+The verse on the nine-eyed rnga zor, Gser reprint etext [p407]:
+
+> ཡར་གྱི་རྔ་ཟོར་བཤན་པ་སྟེ། །མར་གྱི་རྔ་ཟོར་བྲུབ་ཁུང ང ན། །གཙོ་བོ་ཚུད་ན་ཡུལ་འཁོར་རྩུབ། །སྐྱེས་པ་ཚུད་ན་བུད་མེད་རྩུབ། །བུད་མེད་ཚུད་ན་སྐྱེས་པར་ངན། །མི་རྒན་ཚུད་ན་བུས་པར་ངན། །བུས་པ་ཚུད་ན་སྐྱེས་པར་རྩུབ། །
+
+The upper rnga zor is «བཤན་པ» (not identified); the lower rnga zor is «བྲུབ་ཁུང» (brub khung), with «ང ན» in the OCR, which reads as «ངན» (bad) in the line-end position the other lines keep. The verse then says who is harmed when each person «ཚུད» (enters) it: the lord makes the land-circle harsh, a man makes the woman harsh, a woman makes the man bad, an old man makes the boy bad, a boy makes the man harsh. The verse's pairing of the upper and the lower rnga zor, and the bad judgement on the lower, make brub khung the name of a position in the ring, not a time-measure. The literal sense (a pit, a hollow) is not glossed in the print. The OCR of «ང ན» is read from the sense, not from the scan, and the position's exact meaning in the nine-eyed system is not settled (Question below). The same word stands in the wives' verse on etext [p363] («ལི་ནི་བག་མའི་བྲུབ་ཁུང་ཡིན།», "the li-ni is the wife's brub khung") as a bad position, as the eleventh pass found.
+
+### q1674 and q1675: the wives' verse on etext [p367]
+
+The heading and the first entries of the verse (Gser reprint, etext [p367]):
+
+> བག་མའི་ལོ་སྐྱོན་འདི་ལྟར་ཡིན། །བཅུ་བདུན་གདོང་མོ་སྣ་དམར་མ། །ཁྱོ་ལ་ངན་པས་ཞུར་ནག་འཐེན། །བཅོ་བརྒྱུད་ནག་མོ་རལ་པ་ཅན། །འཁོར་ལ་ངན་པས་ཐོད་དཀར་གྱོན། །བཅུ་དགུ་དགུ་ཀེག་དམེ་ཤ་ཅན། །རང་ལ་ངན་པས་སེར་ཆས་གྱིས། །ཉི་ཤུ་བྲེ་ཡི་ཁ་གཅོད་མ། །འགྲོགས་ཡུན་ཐུང་བས་ཕོད་དང་ནི། །བྱ་རུ་བཙུགས་ན་ཉེས་པ་མེད། །རྩ་གཅིག་བྲུབ་ཁུང་ཆེན་མོ་ཡིན། །དེ་ཉིད་རང་ལ་ངན་པ་སྟེ། །
+
+English, as the lines fall: the wife's year-faults are thus. The seventeen, the red-faced woman with the red nose: bad for the husband, she draws the black ... ; the eighteen, the black woman with the loose hair; the nineteen, the nine-times-nine ... ; the twenty-first (the print's «ཉི་ཤུ་བྲེ», the mouth-cut): because the companionship is short, the «ཕོད» and so on; the one root is the great brub khung, bad for oneself. The entries are counted by the number at their head (17, 18, 19, and the twenty-first), and then by roots («རྩ་གཅིག», «རྩ་གཉིས», «རྩ་བཞི» and on, to «རྩ་དགུ»). The verse's own word for the year of a life, «ལོ», is used for the man and the woman on the same page: «ཕོ་ལོ་བདུན་དང་མོ་ལོ་རྒྱབ། །རང་རང་ཟླ་བས་བག་མ་འཆི།» (the male year seven and the female year behind; each by its own month the wife dies).
+
+**q1675, narrowed.** The numbers at the heads of the entries are the sequence 17, 18, 19 and 21, and the print's word for the year of a person's life (ལོ) is used of a man and of a woman in the same section. That makes it likely that the numbers are years of life or ages of the wife, but the print does not say which, and the heading (year-faults, «ལོ་སྐྱོན») does not settle it. Not answered.
+
+**q1674, narrowed.** «ཕོད» (phod) is not glossed in this print, and it stands in three senses in the same collection: as a trait in a list of qualities, «གཏོང་ཕོད་དགེ་དགའ་རྒྱུད་འཇམ་ཞིང་» (etext p. 226, giving-phod, joyful, gentle of temper), and among harsh faults, «ཚིག་རྩུབ་རྩོལ་ཕོད་ཆེ་བ་སྟེ» (etext p. 258, harsh speech, great rtsol-phod); and as a term of the astrological time-table, «དུ་བ་ཕོད་ཆེན་གྱི་མིང་འདོགས» and «བར་དུ་དུ་ཕོད་རྗེས་སྐར་མ» (etext p. 185). The wife's line is most likely a trait, since the print uses it so; the table reading is not excluded. Not answered; the context of p. 226 and p. 258 is not read whole.
+
+### q1500 and q1588: the Lam ming ba is the Lam rim pa's name in his own spelling
+
+The restoring-vow text of the fasting collection. Its contents on etext p. 10 give its author: «ཐེག་ཆེན་གསོ་སྦྱོང་གི་སྡོམ་པའི་ཕན་ཡོན། {ལམ་མིང་བ་ངག་དབང་ཕུན་ཚོགས།}». Its body begins at etext [p298]: «ཐེག་ཆེན་གསོ་སྦྱོང་གི་སྡོམ་པའི་ཕན་ཡོན་བཞུགས་སོ།» (the benefits of the Mahāyāna restoring vow). Its last verse closes at [p306] with the note: «ཅེས་པ་འདི་ཡང་ལམ་མིང་ངག་དབང་ཕུན་ཚོགས་པས་ཟིན་བྲིས་སུ་བཏབ་པའོ།» ("this verse too was set down in writing by Lam ming Ngag dbang phun tshogs"). The contents' printed number (287) does not match the body's etext page (298); the body is what is quoted.
+
+BDRC's phrase «ལམ་མིང་པ་ངག་དབང་ཕུན་ཚོགས» (five hits) reaches the Lam rim pa's own collected works (MW1PD137798, «rje btsun lam rim pa ngag dbang phun tshogs kyi gsung 'bum», several volumes) and his commentary on the «lta mgur» (MW19617, «lta mgur gdung sel sman gyi myu gu'i rnam 'grel legs bshad sman gyi snye ma», which BDRC ascribes to «lam rim pa ngag dbang phun tshogs»). Their snippets, in Wylie as BDRC shows them, carry the same name in the author's own colophon-style phrases:
+
+> ... ces lta mgur gdung sel sman gyi myu gu'i rnam 'grel legs bshad sman gyi snye ma zhes bya ba 'di yang btsun gzugs lam ming pa ngag dbang phun tshogs kyis rang gi brjed byang du 'gal byed ces pa ...
+
+> ... gzhi med bag tsam dngos gsungs gzhan sbyar ces pa 'di yang lam ming pa ngag dbang phun tshogs kyis bris pa'o ...
+
+English: "... this commentary on the lta mgur, named Legs bshad sman gyi snye ma, is also by the venerable Lam ming pa Ngag dbang phun tshogs ..." and "... this too, the 'gzhi med bag tsam' with the other words, was written by Lam ming pa Ngag dbang phun tshogs." So the name the restoring-vow text gives is the form the Lam rim pa uses for himself in his own colophons, and BDRC files both under one author. That is the same name in the same spelling, which is the basis for taking the two as one person. The dates of the Lam rim pa are not read in this pass, and a biography that would settle the identity was not reached. The fasting collection's own biography of a teacher named Ngag dbang phun tshogs in the lam rim context (etext pp. 131–171) was seen in part only.
+
+**q1588, second part: the Thub bstan byi dor.** The restoring-vow text quotes it on etext [p305], the third point, where the lower vehicle's view is set against taking many days at once:
+
+> ... ཉིན་ཞག་མང་པོ་དུས་གཅིག་ལ་ལེན་དུ་རུང་བ་སྟེ། ཐུབ་བསྟན་བྱི་དོར་ལས། དེས་ན་བསྙེན་གནས་ཉིན་ཞག་གི་མཐའ་ཅན་དུ་ངེས་ཀྱང༌། ཆོ་འཕྲུལ་ཆེན་པོ་ལྟ་བུ་ལ་ཟླ་བ་ཕྱེད་བར་མ་ཆད་དུ་བསྲུང་པ་དུས་གཅིག་ལ་བླང ...
+
+English: "... many days' vows may be taken at one time. The Thub bstan byi dor says: 'Therefore, though the bsnyen gnas is bound to its day-count, for a great rite such as the keeping of it unbroken through the half-month, it is taken at one time ...'"
+
+BDRC's phrase «ཐུབ་བསྟན་བྱི་དོར» (218 hits) gives this title in two works and one copy. The first is «sdom pa gsum gyi rnam gzhag thub bstan byi dor» (MW1KG24646; BDRC's author: mkhas grub rje dge legs dpal bzang; a treatise on the three vows, the pratimokṣa, the bodhisattva and the mantra vows; its etext is not available there), with a Mongolian copy (MW1NLM3205, same author). The second is a polemic collection, «rtsod lan gyi rim phyogs gcig tu bsdebs pa thub bstan byi dor» (MW1KG23650, a 270-page collection of polemic writings, etext available), the title given as the other title. The record of the first names no school, so it gives no ground for taking the quoted work as a Nyingma text. Which work the restoring-vow text quotes is not settled: the sentence was not found in the treatise, whose etext is not available, and the polemic collection was not read.
+
+### q1589 and q1590: the Indra sentence and the zhal gdams in the fasting collection
+
+The sentence on the one-day vow and rebirth as Indra, in the text of the collection that cites «གདགས་པའི་མདོ» (etext [p228]):
+
+> ... ལན་ལྔས་འཕྲུལ་དགའ། ལན་དྲུག་གིས་གཞན་འཕྲུལ་དབང་བྱེད་ཀྱི་ལྷ་རྣམས་སུ་སྐྱེ་བར་མདོ་དེ་ལས་གསུངས། གདགས་པའི་མདོར་བསྙེན་གནས་ལན་གཅིག་གིས་བརྒྱ་བྱིན་ཏུ་སྐྱེ་བ་དང་བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་སོགས་མདོ་སྡེ་མང་པོར་སྐྱེ་བ་ཀུན་ཏུ་ངན་འགྲོ་ལོག་པར་མི་ལྟུང་། ...
+
+English: "... by five times, the joy of magic; by six, the gods who rule others' magic ... It is said in that sūtra. In the Gdags pa'i mdo, one fast kept once gives rebirth as Indra, and rebirth in many sūtras such as the bodhisattva's piṭaka; one never falls to the bad migrations ..." The sentence and the verse that follows it (etext p. 229, ending «ཞེས་དབང་པོ་བརྒྱ་བྱིན། ཤཱ་རིའི་བུ། བཅོམ་ལྡན་འདས་ཀྱིས་རེ་རེ་བཞིན་དུ་གསུངས་པས་ལྷ་དབང༌།») are the collection's own text, quoted under the name «གདགས་པའི་མདོ». This is the text of the fasting collection, not the Tengyur's sūtra: the Indra sentence is found in this text and in the copies of the Rest named in the eighth and tenth passes. Which Kangyur or Tengyur witness carries it is still not settled.
+
+The day list and its source (etext pp. 236–239): the list is said to come from the sūtra collections in general, and the order of practice from the king's instruction:
+
+> ... ཚེས་གཉན་སོ་སོའི་ངེས་པ་སོགས་མདོ་སྡེ་ལས་འབྱུང༌། ... ཉམས་སུ་ལེན་ཚུལ་གྱི་གོ་རིམ་དེ་རྣམས་སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས་ལས་འབྱུང་ངོ་། ། (etext p. 239)
+
+English: "... the fixed days of each tithe and so on come from the sūtra collections ... the order of practice of these comes from the emanated king's instruction (zhal gdams)."
+
+The same zhal gdams is cited again at etext [p267]: «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས་ཀྱི་སྒྲུབ་སྐོར་རྣམས་སུའང་ཡིག་དྲུག་ཁོ་ན་གཙོ་བོར་མཛད་» ("in the sādhana cycles of the emanated king's instruction too, the six syllables alone are made central"). So the zhal gdams is a named body of instructions with sādhana cycles, not a single text whose title is given here. The king is the emanation who founded the teaching (etext p. 59, the Buddha's form as a king in Tibet). Which text that body is, and whether the day list of pp. 236–237 is taken from it, stays open (q1590).
+
+### q1591: the Ender of Obstructors is not in the fasting collection
+
+The fasting collection's etext holds no «བགེགས་མཐར» (0 hits in 395 pages), and no «བསྙེན་གནས་ཉིན་གཅིག» (0 hits). The phrases of the Guhyasamāja dream context answered «Server error» again (see *Searched and not found*); the Ender of Obstructors as a dream remedy is not reached here. The collection itself is no witness for it.
+
+### q1587, q1592, q1593, q1606: not reached in this pass
+
+The yar mar of the fasting collection and the Gser reprint (q1587), the Vaidya volume and the Sanskrit word (q1592), the hour of the Pe cin print (q1593) and the author of the Rest for the Fortunate (q1606) were not advanced in this pass; the sections above hold their state.
+
+### Open
+
+Question: Is the verse's «ང ན» (etext [p407]) «ངན» on the scan, and is «བྲུབ་ཁུང» there a position name, as the pairing with the upper rnga zor suggests? (q1673)
+
+Question: Is «ཕོད» in the wives' entry (etext [p367]) the trait word of etext pp. 226 and 258, or the time word of etext p. 185? (q1674)
+
+Question: Are the numbers at the heads of the wives' entries years of life, ages of the wife, or something else, given that the print uses «ལོ» for a man's and a woman's year of life? (q1675)
+
+Question: When did Lam rim pa Ngag dbang phun tshogs live, and is the restoring-vow text of the fasting collection (etext pp. 298–306), which its contents credit to «ལམ་མིང་བ་ངག་དབང་ཕུན་ཚོགས», from his own hand? (q1500, q1588)
+
+Question: Is the Thub bstan byi dor quoted at etext [p305] the treatise of mkhas grub rje dge legs dpal bzang on the three vows (MW1KG24646, etext not available), or the polemic collection that carries the same title (MW1KG23650)? (q1588)
+
+Question: Which text is the emanated king's instruction (sprul pa'i rgyal po'i zhal gdams) from which the fasting collection takes the order of practice (etext p. 239), and is the day list of pp. 236–237 taken from it? (q1590)
+
+Question: Which Kangyur or Tengyur witness carries the sentence that the one-day vow kept once brings rebirth as Indra, given that the Derge Tengyur's 'Jig rten gzhag pa lacks it and the fasting collection quotes it under the name Gdags pa'i mdo? (q1589)
+
+Question: Does any witness other than the Heruka rite name the Ender of Obstructors as the remedy of a bad dream, given that the fasting collection holds no Ender at all and the Guhyasamāja dream phrases did not answer? (q1591)
+
+Still open, not advanced here: the Sanskrit word at MMK 15.52 and the Vaidya reading (q1592); the Pe cin hour's brub khung (q1593); the Rest's author (q1606); the yar mar of q1587.
+
+### Searched and not found (this pass)
+
+- The fasting collection's etext (VEIE0OPI258FAEAA_I3CN4920): «བགེགས་མཐར» 0 hits; «བསྙེན་གནས་ཉིན་གཅིག» 0 hits; «ལམ་མིང་པ་ངག་དབང་ཕུན་ཚོགས་པས་» 0 hits on BDRC.
+- BDRC phrase «སྤྲུལ་པའི་རྒྱལ་པོའི་ཞལ་གདམས» (the emanated king's instruction): «Server error, please retry later» on two runs; not an absence. The collection's own etext (above) carries the phrase at pp. 239, 267, and is the reading used.
+- BDRC phrases «གསང་འདུས་ཀྱི་རྨི་ལམ» and «རྨི་ལམ་ངན་པ་བགེགས་མཐར» (the Guhyasamāja dream and the Ender in a dream): «Server error» on the first run; not retried after the second.
+- BDRC phrase «དེས་ན་བསྙེན་གནས་ཉིན་ཞག་གི་མཐའ་ཅན་དུ་ངེས» (the quoted sentence, to find its source): «Server error»; not an absence.
+- BDRC phrase «བརྒྱ་བྱིན་ཏུ་སྐྱེ» (the Indra phrase): «Server error» on the first run; the tenth and eleventh passes read its 37 hits, and no Kangyur link has been found among those shown.
+- The Vaidya volume and its Sanskrit verse (q1592): not reached this pass; the eleventh pass's dead end stands.
