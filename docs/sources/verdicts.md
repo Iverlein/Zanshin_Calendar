@@ -9070,6 +9070,20 @@ Question: on I1LT0800 img. 383, line 5, is the word after «རྡེའུ་�
 
 none in this run.
 
+## The closing word of img. 383 at 5× and its right edge (q1610, RD181 twenty-second run)
+
+*Twenty-second run (RD181, 2026-12-12), by eye only: no model run, no archive.org loan, no agy turn.* The rule's band of I1LT0800 img. 383 was cut at 1.5× (x 1200–3300, y 620–790) and then the word after «རྡེའུ་དཀར་ན་ཟློས་» at 5× twice: x 1700–2100, y 630–770, and x 1900–2350, y 630–770, both over the same band. In the first crop the word is a stacked form, a looped head over a second curved stroke and a vertical with a hooked foot to its right. The second crop begins with that same stacked form, its hook at the left edge, and the next word's first shape starts at about x 2000. The stroke that would give a final ང is not told apart from the vowel stroke beside it, and the word's right edge is not bounded on the scan at this size. Neither «ཆུ» nor «ཆུང» is read, and no reading is written.
+
+**q552, q553, q254, q255, q256, q257, q525, q558 and q570: not run in this session.** The archive.org loan was not opened: the lent leaves of KD vol. 3 are served at 1002 × 1440 px in every earlier run (RD181, fifth to eighteenth runs), so a second loan would return the same copy, and the colour words of p. 726 are about 12 px high on it. No cookie file was made, so none was deleted. The cells, the blanks and the Bhutan wheels keep the states of the eighteenth to twenty-first runs.
+
+### Open
+
+Question: on I1LT0800 img. 383, line 5, is the word after «རྡེའུ་དཀར་ན་ཟློས་» «ཆུ» or «ཆུང» ("small")? Not settled at 5× in either crop (x 1700–2100 and x 1900–2350): the final letter and the right edge run into the next word. Not renumbered: the doubt is q1610.
+
+### Searched and not found
+
+none in this run.
+
 ## The reset square of img. 426, the horse wheel's bottom row, and KP's left block: the seventh run (RD432, 2026-12-11)
 
 Read 2026-12-11 (RD432, seventh run), by one reader, the card through `schedule.py slot` (Yigdzin-1 and MITRA as witnesses, one slot at a time), no agy turn, no archive.org loan. Pages: the Bhutan collection (I1KG11905) img. 426 (printed p. 416, the reset print's square of nine cells on the right of the leaf, cut at 3× whole and at 4× in halves), img. 443 (printed p. 433, the horse wheel's bottom row, the two cells on each side cut at 5×), and KP (I4CZ65599) img. 078 (its left block, the nine text boxes, cut at 2× and read by Yigdzin-1 only). The scans were on disk; nothing was fetched. Scratch: `~/ai/tibetan-ocr/scratch/rd432/` (crops `p426-*`, `p443-*`, `kp078-left-x2.png`; machine text in `yig7/`, `yig7b/`, `mitra7/`).
