@@ -47,6 +47,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 25 | R5 The Together everywhere WB sums up — built 2026-10-31 (block 60); the dead's twenty roots and q428's differences left | M | The moment, each of the dead and the illness get a Together atop, by WB's own summing rules, as the birth, the match and the year of age have one (R4); planned 2026-10-27 | RD58; R4 |
 | 25 | [R9](#r9) The household round — built 2026-11-05 (block 58) | M | The year of age read for a whole house: each member's deciding pebbles and mewa zigzagged, folded into the god's, people's, house's and enemy's places | Question 258 |
 | 26 | R6–R8 Ch. 27's small reckonings: by the year, the rounds by age, and those of the asking time — R6, R7 and R8 built 2026-10-31 (blocks 61–63) | M | What WB gathers at the end of the circles' chapter and the app left out: the four starting points of p. 17, the la's wandering and decline, the grave entered, the end of the womb, the birth by the year's power (R6); the rounds by age of pp. 18–19 (R7); the month for one gone abroad and the reckonings of the asking time, pp. 13–14 and 19 (R8). The meadow's ornament (p. 22) stays out: what the five of a group are is open (question 216), and KD's worked sheet, recomputed, fits its first group only (claims/kd-meadow-sheet-not-reproduced.md) | R6 first |
+| 27 | [U22–U26](#u22-26) The third UX review: the common day's first screen — planned 2026-12-12 | M | The common Tibetan day reads as a trading screen: red and green told apart by hue alone (1.33–1.47:1 between them), counters, pills, a filled toggle. Five items by the studies the section names: tones with a shape each and, by D25, without green; the tone beside the numeral; the counts only where they say something; marks that are not buttons; the header and the sky line quieter. No side, tone or reading changes | D25–D28, the owner's; none for U25 |
 
 ## Blocks
 
@@ -147,6 +148,9 @@ moves up as soon as it is unblocked.
 | <a id="block-90"></a>90 | [T6.4](#t6-4) The days of the Nyingma and Kagyu schools and of the owner's lineages — days built 2026-11-24, frames 2026-11-27 | [RD410](sources/readings/rd410.md), [RD411](sources/readings/rd411.md) | [88](#block-88) | Built: the five days and their frames, Saga Dawa repainted, released in 3.6 (versionCode 21). Was: Build block 90: T6.4, the festival list of SPEC §5.7 extended by the days RD410 and RD411 confirm and the owner chooses, each with its reading from the pool, and a frame painted for each as T6.2's (machine rule 15, the `paint` skill), shown to the owner. |
 | <a id="block-91"></a>91 | [T6.5](#t6-5) Frames for the 旧暦 page's other great days — built 2026-11-27 | [RD412](sources/readings/rd412.md), [RD413](sources/readings/rd413.md) | [89](#block-89) | Built: the deities' yearly days and their eleven frames, released in 3.6 (versionCode 21). Was: Build block 91: T6.5, frames for 節分 and the two 彼岸 and for the days RD412 and RD413 found and the owner chose (Inari, Daikoku, Fudō, Jizō, Kannon, Amida, the Prajñāpāramita, 夏越の祓), each new day with its reading from the pool, painted in T6.3's ukiyo-e hand (machine rule 15, the `paint` skill), shown to the owner. |
 | <a id="block-92"></a>92 | [M3](#m3) The wheel's colours as pairs: dark, light and the five elements — planned 2026-12-08 | — (the elements' colours: T3, Berzin 4) | [64](#block-64) | Build block 92: M3, the prayer wheel's script and ground chosen as one of seventeen pairs in three groups (dark, light, five elements), each swatch ཨོཾ on its ground, M2's choices carried over, the wallpaper telling Android its colours for dark text on light grounds. |
+| <a id="block-93"></a>93 | [U22](#u22) Tones told apart without colour — planned 2026-12-12 | — | D25 | Build block 93: U22, a shape for each tone and a second cue on the hour strip, with the palette D25 decides; the shapes shown to the owner on a sheet first. |
+| <a id="block-94"></a>94 | [U23](#u23) + [U24](#u24) The tone beside the numeral, the counts where they say something — planned 2026-12-12 | — | [93](#block-93); D26, D27 | Build block 94: U23 and U24, the day's tone beside the numeral and the In brief counts as D26 decides. |
+| <a id="block-95"></a>95 | [U25](#u25) + [U26](#u26) Marks that are not buttons, the header and the sky line — planned 2026-12-12 | — | [93](#block-93); D28 for the toggle | Build block 95: U25 and U26, "decides" and "begins today" as plain text, the toggle as D28 decides, the noon's altitude in the balloon. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -3311,6 +3315,244 @@ W1 build on them (below).
   and as the clock passed 17:00 (the lists moved to Aries by
   themselves), in English and Russian, and on 17 October (the day's
   lists, the old sentence). The morning notice keeps the day's counts.
+
+### <a id="u22-26"></a>U22–U26. The third review: the common day's first screen — planned 2026-12-12
+
+A review of how the two day pages look at a glance, on the owner's
+question of 2026-12-12 (the interface "informative but already a bit
+bloated", how to make it "look less like a Binance app"). Looked at:
+store shots 1–7 and 13 (Ink, English, 1080 × 2400), SPEC §10.1–§10.7 and
+the code. The pages were not walked on the emulator; each block below
+begins with that walk. The festival day (shot 1, 18 June 2027) is calm:
+the painted frame and the festival's name fill the first screen. The
+common day (shot 13, 21 December 2026) is where the page reads as a
+trading screen. One screen holds a strip of twelve green and red blocks,
+two counters in green and red ("good 81", "avoid 20"), eight glyphs in
+the same two colours, a dot in one of them before every row and an
+outlined pill, on a near-black page with a gold accent. The amount of
+information is not the cause: the same readings stand on the festival
+day, below the fold.
+
+**No reading:** nothing below touches a source, a side, a tone or a
+reading's text, so no item stands in the Readings table (SPEC §8 does
+not apply). The blocks are [93](#block-93) to [95](#block-95).
+
+#### What the studies say
+
+Read from the papers' abstracts and the publishers' summaries, not the
+full texts; all but the last two tested websites, so their use for an
+almanac page is an inference.
+
+| Study | Finding | On these pages |
+| --- | --- | --- |
+| [Tuch et al. 2012](https://research.google/pubs/pub38315/), *Int. J. Human-Computer Studies* | Low visual complexity and high prototypicality (a page that looks like its own kind) decide the first impression within 17–50 ms | The common day's first screen has the marks of another kind of app: a red and green bar, counters, a gold accent on black |
+| [Reinecke et al. 2013](https://kgajos.seas.harvard.edu/papers/reinecke13aesthetics.pdf), CHI | Complexity and colourfulness explain about half the variance of appeal at 500 ms; complexity far more than colourfulness | Fewer separate things on the first screen does more than new colours |
+| [NN/g 2018](https://www.nngroup.com/articles/scrolling-and-attention/), eyetracking | 57 % of viewing time above the fold, over 65 % of that in its top half | On a common day the top half is the numeral, the month and the year; the day's tone stands below the middle |
+| [WCAG 2.2, 1.4.1](https://w3.org/WAI/WCAG22/Understanding/use-of-color.html) | Colour is not the only means of telling two things apart; a pair of colours counts as a second cue only at 3:1 between them. About 8 % of men have a colour vision deficiency ([arXiv 2401.10357](https://arxiv.org/pdf/2401.10357v2)) | The tones are told apart by hue alone (measured below) |
+| [Jiang, Zhang and Lu](https://behavioraleconomics.com/when-red-means-go); [PLoS ONE 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3933460/) | What red and green mean is learned: red marks a gain on mainland China's exchanges, and stockbrokers reverse the usual red effect | Green for good and red for bad is the Western exchanges' convention, which is what the page is taken for |
+| [Blascheck et al. 2019](https://hal.archives-ouvertes.fr/hal-01851306), *IEEE TVCG* | Twelve values are compared on a bar chart in under 300 ms, on a radial bar chart in about 1.5–1.8 s | The hour strip is the fast form and stays; the dial stays in the panel |
+| [NN/g, glanceable fonts](https://www.nngroup.com/articles/glanceable-fonts/) | Short labels are read faster in capitals; lowercase took 26 % longer | The section headings in capitals stay |
+| [NN/g 2017](https://nngroup.com/articles/flat-ui-less-attention-cause-uncertainty), eyetracking | Weak signs of what can be tapped cost 22 % more viewing time | A pill that is not a button looks like one; the header's toggle must not get weaker than a tab |
+| Piepenbrock et al., Dobres et al., in [NN/g, dark mode](https://www.nngroup.com/articles/dark-mode/) | Dark text on a light page reads better, the more so the smaller the text | Ink stays the default (D5); the small grey text was measured (below) |
+
+#### Measured in the code
+
+- **The tones against each other** (`ui/Theme.kt`, WCAG contrast): good
+  to bad 1.45:1 on Ink and Night, 1.47 on Paper, 1.33 on Maroon, 1.34 on
+  Sepia; good to mixed 1.07–1.21; bad to mixed 1.20–1.35. SPEC §10.1's
+  "apart in lightness as well as hue" holds as an order and not as an
+  amount: no pair reaches the 3:1 that makes lightness a second cue, so a
+  dot, a block of the strip and a glyph say their side by hue alone.
+- **The faint text on the page:** 4.90:1 on Ink, 5.51 on Night, 6.27 on
+  Maroon, 4.71 on Paper, 5.07 on Sepia, each above 4.5:1. The small grey
+  lines need no change.
+- **The "decides" mark** (`ui/Almanac.kt`, `DecidesMark`) is set at
+  11 sp, under §10.1's floor of 12 sp.
+
+#### What stays
+
+- **The hour strip** (U6): the fastest form for twelve values. A dial on
+  the page would be slower to read and is not planned.
+- **The hours' short line** (U5, U11): it is not the strip said again
+  but the runs against the day's tone, each a tap on its hour, in the
+  wording the owner settled on 2026-10-11, and the morning notice and the
+  widget share its form.
+- **Solid for the voice that decides, outline for the rest** (U6, U12):
+  whatever tells the tones apart leaves the fill free for this.
+- **The section headings in capitals:** read faster as they are.
+- **The dotted underline, the chevron and the plain row,** each with its
+  role in SPEC §10.1 and §10.2's first-run line. Every row opens
+  something (the owner, 2026-10-14), so a row has nothing untappable to
+  be confused with; a chevron on each would add thirty marks to a page
+  that is being quieted.
+- **Ink as the default theme** (D5), and the five themes.
+
+#### Owner decisions
+
+- **D25, open: how a tone is told without its colour.** (a) *One
+  accent, recommended:* each tone has a shape of its own (U22), and
+  `good` becomes the theme's text colour, so that green leaves the app:
+  a light mark on the dark themes, an ink mark on the light ones, as
+  the white and black pebbles of the reckonings already are; bad keeps
+  vermilion, mixed its gold. The palette is then the page, its text,
+  saffron and vermilion, the red and black of a printed almanac. (b)
+  *Shapes only:* the shapes of U22, the three tone colours as they
+  are; it closes the gap of 1.4.1 and leaves the look. (c) As it is.
+- **D26, open: the counts on the In brief row**, put there by the
+  owner's decision of 2026-10-07, "since the row cannot show the
+  proportion and on 11 % of days the lists run against the tone"
+  (SPEC §5.12, §10.3). (a) *Only when they say that, recommended:* on
+  the days §5.12 counts as running against their tone (more than twice
+  as many works on the other side) the tone's line says it in words,
+  as the sheet does ("an unlucky day · by the combination · 81 works
+  still good"); on the other days no number. The words "good" and
+  "avoid" stay over the two groups of glyphs, the numbers stay in the
+  sheet and for screen readers. (b) Both counts every day, in muted
+  text and not in the tones. (c) As it is. The 旧暦 page has no tone
+  and its counts are its summary (SPEC §10.4, U16), so there the
+  choice is (b) or (c) only; the pages need not match (the owner,
+  2026-10-15).
+- **D27, open: the day's tone beside the numeral.** (a) *Recommended:*
+  the tone's mark and words with what decided it ("an unlucky day",
+  "by the combination") stand in the free space to the right of the
+  numeral, under "from dawn", as on the Day widget (SPEC §10.6), and
+  open the brief's sheet; the In brief row keeps its glyphs and D26's
+  words. The Hours row still stands above the works, as U6 set it:
+  the combination period outweighs the works of the day, not the
+  naming of its tone. (b) As it is, under the Hours.
+- **D28, open: the header's toggle** (U15, built 2026-10-11: the shown
+  calendar filled in its accent). (a) *Recommended:* the shown
+  calendar's name in its accent over a line of 2 dp in it, the other in
+  muted text, no fill and no outline; two segments of 44 dp to the
+  touch and the tab roles as now. The filled pill is the brightest
+  thing on every screen; the day's number should be. The eyetracking
+  study speaks against going further than a tab's usual form. (b) As
+  it is.
+
+#### <a id="u22"></a>U22 Tones told apart without colour — planned 2026-12-12 (SPEC §10.1, §10.3, §10.7)
+
+- **Gap.** A dot, a block of the hour strip and a glyph of the brief
+  say good, bad or mixed by hue alone (*Measured in the code*), and the
+  two hues are the exchanges' pair.
+- **Work.** `ToneDot` (`ui/Almanac.kt`, drawn at 22 places in eight
+  files) takes a shape by tone: a circle for good, a diamond for bad, a
+  circle half filled for mixed, a circle of 6 dp for neutral; the
+  outline form of each is its contour at a fifth of its size, as U12
+  set it. The shapes are looked at first on a sheet in the debug build,
+  at 10 dp and at the election grid's 8 dp, solid and outline, on the
+  five themes, and the owner picks from it. The hour strip
+  (`HourStrip` in `ui/HoursRow.kt`, the hours panel's dial and the wide
+  widget's strip) gets a second cue of its own, a period to avoid drawn
+  at half the height of one to be accomplished; a hatched block is the
+  other candidate, a hollow one is not, since hollow means "does not
+  decide". The widget's dot (`widget_dot`) follows the page's. With
+  D25 (a), `good` in each theme of `ui/Theme.kt` becomes its text
+  colour, which reaches every place that reads the role (`Palette.good`
+  and `toneColor`, 37 in eleven files); where "good" then stands as a word in the colour of
+  the text beside it ("good 05–07", "to be accomplished"), it is set
+  semi-bold. `PaletteTest` holds what is true afterwards: every mark
+  3:1 on the page, the sheets and the raised cells, as now, and bad and
+  mixed apart from good by 3:1 where D25 (a) is taken.
+- **Block.** [93](#block-93); waits on D25.
+- **Done when.** On the emulator in Kyoto, English and Russian: the
+  Tibetan page on 21 December 2026 and 18 June 2027, the 旧暦 page on
+  23 October 2026, the brief's sheet, the hours panel, the election for
+  a work and both widgets, on each of the five themes; a greyscale copy
+  of each screenshot still tells every good mark from every bad one;
+  the Russian labels fit beside the marks; screen readers hear what
+  they heard (`dot_not_deciding` and the tones' labels unchanged); SPEC
+  §10.1, §10.3 and §10.7 say it; the store shots that show a mark
+  (1–4, 7–9, 12–14) retaken in both languages.
+
+#### <a id="u23"></a>U23 The day's tone beside the numeral — planned 2026-12-12 (SPEC §10.3)
+
+- **Gap.** On a common day the first screen's top half holds the
+  numeral, the month and the year, with the space to the right of the
+  numeral empty but for "from dawn"; the day's tone, the one line that
+  answers "what kind of day is it", stands below the middle, after the
+  hours. On a festival the first screen does not reach it at all.
+- **Work.** With D27 (a): the tone's mark, its words and what decided
+  it to the right of the numeral, under "from dawn", two short lines,
+  the whole a tap that opens the brief's sheet; on the person's enemy
+  weekday or death mansion "every work to avoid, for you" under them.
+  Where the words do not fit beside the numeral (a festival's frame, a
+  large font, Russian), they go on one line under the numeral and above
+  the month, found by measuring as `ui/Fit.kt` does. The In brief row
+  keeps its heading, the glyphs and D26's words. In two columns (from
+  600 dp) the same, in the left column. The 旧暦 page has no tone and
+  keeps the moon there.
+- **Block.** [94](#block-94); waits on D27, and on [93](#block-93) for
+  the mark.
+- **Done when.** 21 December 2026 (unlucky by the combination),
+  18 June 2027 (a festival), a practice day, the test person's enemy
+  weekday (8 October 2026) and a day past 05:00 and before it, at font
+  scale 1.0, 1.3 and 2.0, in landscape, English and Russian: the tone
+  is on the first screen's top half on each, nothing clips, and a tap
+  opens the sheet; SPEC §10.3; store shots 1, 8, 12 and 13.
+
+#### <a id="u24"></a>U24 The counts where they say something — planned 2026-12-12 (SPEC §5.12, §10.3, §10.4)
+
+- **Gap.** "good 81" and "avoid 20" stand over the glyphs every day in
+  the tones' colours, and read as a score. They were put there for the
+  11 % of days whose lists run against their tone (the owner,
+  2026-10-07); on the other days they say what the tone says.
+- **Work.** As D26 decides. With (a): the rule of the days that run
+  against their tone, which only `DaySummaryTest` computes today, moves
+  into `DaySummary` as a property the test reads; on those days the
+  tone's line carries the count of the other side in the sheet's own
+  words, on today's page for the present hour as U21 has the row; the two groups of glyphs keep "good" and "avoid"
+  over them without a number. On the 旧暦 page the counts stay, in
+  muted text with (b). The widget's 旧暦 counts follow the page.
+- **Block.** [94](#block-94); waits on D26.
+- **Done when.** A day that runs against its tone and one that does not
+  (21 December 2026 and 2 October 2026), today and another day, with
+  and without a birth date, English and Russian at 1.0 and 1.3, one
+  line each; screen readers still hear both counts; SPEC §5.12's last
+  sentence, §10.3 and §10.4.
+
+#### <a id="u25"></a>U25 Marks that are not buttons — planned 2026-12-12 (SPEC §10.3, §10.4)
+
+- **Gap.** The "decides" mark is an outlined pill at 11 sp inside a row
+  that is itself the tap; "begins today" on the solar term's box is a
+  filled pill inside a box that is itself the tap. Each looks like a
+  button of its own and is none.
+- **Work.** "decides" as plain text in the row's tone at 12 sp, no
+  outline (`DecidesMark`); "begins today" as plain semi-bold text in the
+  page's accent, no fill (`ui/KyurekiPage.kt`). Nothing else on the two
+  pages is drawn as a pill without being one; the block's walk checks
+  the sheets and the screens of the menu for more.
+- **Block.** [95](#block-95); waits on no decision.
+- **Done when.** The Almanac on a day the combination decides and one a
+  weekday decides, 23 October 2026 on the 旧暦 page, English and
+  Russian, at 1.0 and 2.0; SPEC §10.3 and §10.4; store shots 2 and 13.
+
+#### <a id="u26"></a>U26 The header and the sky line, quieter — planned 2026-12-12 (SPEC §10.1, §10.2, §10.5)
+
+- **Gap.** The filled segment of the calendar toggle is the brightest
+  thing on every screen. The sky line, "facts only, read once a day"
+  (SPEC §10.5), carries five figures, the fifth the sun's altitude at
+  noon, which A2 already moves into the line's balloon where the font
+  is large.
+- **Work.** The toggle as D28 decides. The noon's altitude always in
+  the balloon ("Sun at noon"), the line the three times; the fitting
+  code that chose between the two goes.
+- **Block.** [95](#block-95); the toggle waits on D28.
+- **Done when.** Both pages in English and Russian at 1.0 and 1.3, with
+  and without the person ring and "Today" in the header, the five
+  themes; screen readers get two tabs with the shown one selected; the
+  balloon gives the altitude; SPEC §10.1 (A2's sentence on the sky
+  line), §10.2 and §10.5; every store shot that shows the header
+  retaken in both languages.
+
+#### Order
+
+Block 93 first: every later screenshot shows its marks. Blocks 94 and 95
+in either order. Each block ends as every feature merge does (AGENTS.md,
+*Docs on every feature merge*): the SPEC sections it names, README and
+`website/data/screenshots.toml` where an alt text names what changed, the
+store shots in both languages, the website built and looked at, and the
+changelog left for the release. The listing's texts name none of this and
+stay.
 
 ### <a id="x"></a>X1–X10. The readings' wording — planned 2026-10-11
 
