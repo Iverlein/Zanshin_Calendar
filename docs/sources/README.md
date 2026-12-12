@@ -744,6 +744,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/lgd-goods-of-gossip-prints.md](claims/lgd-goods-of-gossip-prints.md) | claim, conflict | The prints of the Lama Gongdu's dream signs differ on the three words of the goods of gossip | cites lgd.42:p969b, lgd:p968-969; feeds RD228, RD254 |
 | [claims/lgd-mi-kha-goods-of-gossip-are-rite-substances.md](claims/lgd-mi-kha-goods-of-gossip-are-rite-substances.md) | claim, definition | མི་ཁའི་རྫས in the Lama Gongdü's bad dreams: the substances of a rite against gossip | cites lgd.42:p969b, lgd:p968-969; feeds S2 |
 | [claims/lgd-middling-yogin-rang-bzhin-against-rang-gzhan.md](claims/lgd-middling-yogin-rang-bzhin-against-rang-gzhan.md) | claim, conflict | The middling yogin's line: «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» in Palri and Kazi, «རང་གཞན་ལ་ཉེ་བརྟགས» in the etexts | cites lgd.42:p966-971c, lgd.42:p966-971b; feeds RD318 |
+| [claims/lgd-mixed-clause-zhe-chen-hand-reads-ma-phyed-by-eye.md](claims/lgd-mixed-clause-zhe-chen-hand-reads-ma-phyed-by-eye.md) | claim, note | The mixed kind's last clause: the Zhe chen hand reads «མ་ཕྱེད» by eye; Kazi and Ngodrup only by machine | cites lgd.42:p966-971d, lgd.42:p966-971c; feeds SPEC §5.9.11 |
 | [claims/lgd-mnyam-por-ong-ba-bdud-is-the-companion-demon-of-self-clinging.md](claims/lgd-mnyam-por-ong-ba-bdud-is-the-companion-demon-of-self-clinging.md) | claim, definition | མཉམ་པོར་འོང་བའི་བདུད in Machik's Chöd and Kongtrul: the demon that arrives as a companion, one's own self-clinging | cites lgd:p970; feeds S1 |
 | [claims/lgd-p962-page-opening-om-is-a-page-head-mark.md](claims/lgd-p962-page-opening-om-is-a-page-head-mark.md) | claim, note | The page-opening Om of the Rin chen gter mdzod is a page-head mark, found on the page before LGD | cites lgd.42:p962; feeds S1 |
 | [claims/lgd-p962-seed-string-is-ornamental-and-unread.md](claims/lgd-p962-seed-string-is-ornamental-and-unread.md) | claim, note | The string after Om on LGD p. 962 is in an ornamental letter and is not read | cites lgd.42:p962, lgd.42:p962b; feeds S1 |
@@ -1812,7 +1813,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/lcg/lcg.md](corpus/lcg/lcg.md) | corpus | LCG | 1 passages: 1 etext |
 | [corpus/lcm/lcm.md](corpus/lcm/lcm.md) | corpus | LCM, Longchenpa's Dispelling the Darkness: the rite of the ground | 1 passages: 1 etext |
 | [corpus/lg/lg.md](corpus/lg/lg.md) | corpus | LG, Mipham's hundred mantras (Las sgrib rgyun gcod kyi sngags brgya pa) | 3 passages: 3 scan |
-| [corpus/lgd/lgd.md](corpus/lgd/lgd.md) | corpus | LGD | 17 passages: 11 scan, 4 machine, 2 etext |
+| [corpus/lgd/lgd.md](corpus/lgd/lgd.md) | corpus | LGD | 18 passages: 12 scan, 4 machine, 2 etext |
 | [corpus/lhq/lhq.md](corpus/lhq/lhq.md) | corpus | Sde srid Sangs rgyas rgya mtsho, Man ngag lhan thabs (Qinghai 1991) | 1 passages: 1 etext |
 | [corpus/ljz/ljz.md](corpus/ljz/ljz.md) | corpus | LJZ | 1 passages: 1 etext |
 | [corpus/lsv/lsv.md](corpus/lsv/lsv.md) | corpus | LSV | 1 passages: 1 etext |

@@ -194,6 +194,29 @@ The mixed kind's last clause. Palri: "if it mixes and one does not make [it / th
 
 The middling yogin's line. Palri and, by machine, Kazi: "the middling, by their own nature (རང་བཞིན, rang bzhin), examine the omens (ལ་ཉེ, la nye)". Etexts: "the middling examine the omens of self and other (རང་གཞན, rang gzhan)", with «བརྟགས» (examined, past stem) against Palri's and Kazi's «བརྟག». Sbas-yul by machine has «རང་གཞན».
 
+## <a id="lgd-42-p966-971d"></a>lgd.42:p966-971d The mixed kind's last clause at the letter after «མ», by eye in the Zhe chen and Ngodrup hands (I4PD2250 img. 311, I1867 img. 310)
+
+*Read: scan, 2026-12-12.*
+
+> Zhe chen (I4PD2250 img. 311, the end of line 4 and the start of line 5, hand script, by eye at 4–8×):
+> > སྤེལ་ཞིང་མ་ཕྱེད་ན་ཆོ་འཕྲུལ་དུ་ཤེས་པར་བྱའོ༔
+> 
+> Ngodrup and Sherab Drimay (I1867 img. 310, line 1, a small cut in a two-tone scan, by eye at 3–8×, the letter after «མ» not settled):
+> > སྤེལ་ཞིང་མ་[ཕ or བ]ྱེད་ན
+> and on, by Yigdzin-1 only (the next word one stack on «ཆ», not read letter by letter): «ཆྲོུལ་དུ་ཤེས་པར་བྱའོ༔»
+
+The mixed kind's last clause (the fourth kind of dream, good and bad interspersed), "if they are interspersed and not told apart, know it as a trick (ཆོ་འཕྲུལ, cho 'phrul)", read by eye at the letter after «མ» in the two hands RD318 and inv-o had read by machine only. The question is whether that letter is ཕ («མ་ཕྱེད», ma phyed, not told apart) or བ («མ་བྱེད», ma byed, not done), as the Palri print has it (lgd.42:p966-971c).
+
+**Zhe chen (I4PD2250 img. 311).** The clause breaks over the line: «སྤེལ་ཞིང་མ» closes line 4 at the right margin, and line 5 opens with the stack. The stack is a letter with subjoined ཡ and the e vowel, then ད and ན. Its left side is a hooked stroke curling down into the bowl, and that is how this hand writes ཕ on the same page: in «ཕྱིས» (phyis, afterwards) twice and «ཕྱོགས» (phyogs, side) in line 4 the stack has the same hooked left stroke joined to a rounded bowl. This hand's བ is a flat-topped box with straight sides (the «བ» of «བཞི», bzhi, four, at the end of line 3 and of «བཟང», bzang, good, in line 4), and in «བྱའོ» (bya'o, is to be done) of line 5 the བྱ has no hook either. Read by eye at 4× in the line and at 5–8× beside these words: ཕ. The clause reads «སྤེལ་ཞིང་མ་ཕྱེད་ན», as Yigdzin-1 had it.
+
+**Ngodrup and Sherab Drimay (I1867 img. 310).** The clause stands in line 1, x about 2830–3100 of 4760, in a small cut of about 25 pixels a letter, scanned in two tones. Beside the stack after «མ» is a small square at the height of the head line, cut off from the head by a gap of two pixels. A tsheg falls in that place, and so does the hook of a ཕ. The rest of the stack, a head bar, a right stem, a bowl, the subjoined ཡ and the e vowel, is the same for ཕ and བ. The same print's «ཕྱིས» (line 1, twice), «ཕྱོགས» and «བྱའོ» do not tell the two apart at this size either: the head of «ཕྱིས» reaches about six pixels to the left of its bowl, but a tsheg also stands there. Read by eye at 3–8×, with the pixels of the three stacks compared one by one: the letter is not settled. Yigdzin-1 reads «མ་ཕྱེད». The next word is written as one stack on «ཆ» with marks below it (Yigdzin-1 «ཆྲོུལ»), probably the hand's contraction of «ཆོ་འཕྲུལ»; it was not read letter by letter.
+
+**agy (Gemini 4 Neon), one neutral transcription per crop, judged against the scan.** On the Ngodrup line (x 2690–3110 at 3×) it gave «[?]ལ་ཞིང་མ་ཕྱེད་ན་ཚུལ་རུ་ཤེ[?]» and marked only the cut letters at the ends as unsure. Its ཕ cannot be confirmed on the scan, which does not show the hook, so it stays a machine reading like Yigdzin-1's. On the Zhe chen line 5 (x 180–760 at 3×) it read the first stack as «ཕྱི» and garbled most of the rest of the cursive («ཆེ», «ག[?]ུལར», with [?] for ན, ད and ཞ/ཤ). It is no witness for the vowel, and its ཕ only agrees with the eye.
+
+**Kazi (I6132 img. 559).** Not read again: inv-o (2026-11-24) found the letter not legible by eye at 3× on the line crop, with Yigdzin-1 and MITRA both reading ཕ.
+
+So of the three witnesses the question names, the Zhe chen hand is legible at the letter and reads ཕ, with the hand's own ཕ and བ beside it. Kazi and Ngodrup are not legible at the letter, and Yigdzin-1 (with MITRA on Kazi) reads ཕ on both. None of the three shows བ. The Palri print's «མ་བྱེད» (by eye, lgd.42:p966-971c) stays the only བ.
+
 ## <a id="lgd-p967"></a>lgd:p967 The good dreams
 
 *Read: scan, 2026-11-09.*
@@ -337,3 +360,11 @@ Samaya. *The stages of telling the signs of good and bad dreams apart.* Set down
 ### RD384, the third Karmapa's dream teaching (2026-11-10)
 
 Read for q1007 in [corpus/rrd/rrd.md](../rrd/rrd.md) (the Karmapa's verses and counsel in vol. 5 of his collected works, the commentaries on his Zab mo nang gi don, Zur mkhar ba, the Gser mchan): the Karmapa's own «གུང» is the session between dusk and dawn for the clear light (rrd.5:p111-112), his verses call the middle part «ནམ་ཕྱེད» (rrd.5:p57-59), so in his usage the two words name the same part; LGD's «afflictions», Marpa's «power of spirits» and the commentators' «bile» are three characterisations, and no text read says that one reads the other (claim rrd-karmapa-midnight-spirits-and-lgd-gung-afflictions-same-part-two-characterisations). The humour verse, the four watches of the Mañjuśrī root tantra and the open question of which tantra the three-part verse is from: claims rrd-verse-of-dusk-midnight-dawn-is-a-commentators-addition and rrd-the-humour-verse-is-not-in-the-derge-manjushri-root-tantra. The questions and the dead ends are at the end of the RRD file.
+
+### Open (RD448)
+
+- Doubt: In the Ngodrup and Sherab Drimay print (I1867 img. 310, line 1), in the mixed kind's last clause, the word after «ཕྱེད་ན» (or «བྱེད་ན») is written as one stack on «ཆ» with marks below it, and Yigdzin-1 reads it «ཆྲོུལ». Is it the hand's contraction of «ཆོ་འཕྲུལ» (cho 'phrul, a trick), and which letters does the stack hold?
+
+### Searched and not found (RD448)
+
+- none
