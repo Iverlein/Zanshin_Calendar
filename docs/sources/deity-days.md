@@ -689,3 +689,158 @@ November.
 - 高尾山薬王院's site (takaosan.or.jp) did not open in the headed browser
   (certificate error, 2026-11-24); not read.
 - KY: 金剛峯寺's list of yearly rites today names no Prajñāpāramita rite.
+
+## Daikoku's eleventh-month 甲子 and 子祭, a dictionary and an almanac (RD442)
+
+Read 2026-12-12 (RD442), for q1386 and q1397: a dictionary or 歳時記 entry,
+or a living temple or shrine, that names the eleventh month's 甲子 as the
+main one, or that keeps the 子祭 in a year whose eleventh month has no 甲子.
+RD412's *甲子* and RD413's *甲子 and 子祭* are not repeated here.
+
+### The texts
+
+- HJ: 華実年浪草 (Kajitsu toshinami-gusa, 三余斎麁文, 1783), the NDL copy
+  特1-1626: the winter volume 2 (the eleventh month), pid 2556913, image 17,
+  read on the page image at sheet size; the spring volume 1, pid 2556900,
+  image 33, the NDL text layer only.
+- WK: 倭訓栞 (Wakun no shiori, 谷川士清), the NDL copy 837-48, pid 2562801,
+  image 10 (vol. 22, the entry ねまつり), read on the page image.
+- SD: 神道大辞典 (Heibonsha, 1937–41), pid 1913333, image 247, the entry
+  キノエネマツリ, read on the page image.
+- NI: 日蓮上人一代図会, book 5, as printed in 1921 (pid 912140), image 172,
+  printed page 334, read on the page image.
+- SJ: 日本社会事彙 (1891), pid 898057, image 632, the NDL text layer only.
+- Temples: 甲子大黒天本山 (Yonezawa), its own site onogawa-daikokuten.jp and
+  the るるぶ&more event page, read 2026-12-12 in the headed browser.
+
+### Answer in short
+
+The eleventh month's 甲子 as the foremost of the six: SD's entry 甲子祭
+quotes the 日次紀事 to that effect («其內十一月甲子を以て最とす»), the same
+passage RD413 read in the 日次紀事 itself (HN frame 40); no other dictionary
+or 歳時記 read singles out a month for the 甲子. HJ, the 歳時記, files
+Daikoku's rite under the eleventh month and calls it, in a cross-reference,
+the «霜月甲子祭»; but its entry itself is the 子祭 on the 子 day, not the 甲子.
+No living temple read keeps the eleventh month's 甲子 as its main day:
+甲子大黒天本山 holds its yearly great festival on a fixed 19 November, and
+RD412–RD413 and the question files already found 圓應寺's on the year's last
+甲子 and other temples on all six or on the first.
+
+The 子祭: HJ (1783) keeps it on the eleventh month's 子 day because the
+month is the month of the rat, and so does SJ, quoting an older list of
+Shinto rites; NI says that in its day people worshipped Daikoku on the
+first 子 day of the eleventh month. A 子 day falls in every month, so in
+these sources the 子祭 is kept every year, whether or not the month has a
+甲子. WK alone puts the 子祭 on a 甲子, of the tenth month. No shrine or
+temple keeping a 子祭 today was found; the latest witnesses of it as a
+kept day are two county gazetteers in the NDL text search, 都窪郡誌 (1923,
+pid 978657: «十一月(霜月)初子の日子祭大黑天を祭りて福德を祈る») and
+三河国額田郡誌 (1924, pid 980466: «十一月行事初子の日大黑樣の緣日»), read in
+the search's highlights only.
+
+### 子祭 in the 華実年浪草 (HJ)
+
+HJ, the winter volume 2, pid 2556913, image 17, left page, the end of the
+entry 子祭 子燈心, read on the page image at sheet size (the column before
+«十一月» partly by the NDL text layer):
+
+> 〔子祭（ねまつり）　子燈心（ことうしん）〕……求者称情ト十一月ハ子ノ月ナレハ子ノ日ヲ用ルコト其子細アリト云○紀事曰凡諸商賈此月子日子時祭之蓋……
+
+("... the eleventh month being the month of the rat, there is a reason
+for using the 子 day. The 日次紀事 says: all merchants worship on this
+month's 子 day at the hour of the rat ...") The next leaf (image 18, the
+NDL text layer only) continues with the offerings of soybeans and forked
+daikon, and under 子燈心 quotes the 和漢三才図会 that lamp-wicks are laid in
+«毎十一月子ノ日», on each eleventh month's 子 day. In the spring volume 1
+(pid 2556900, image 33, text layer only), after the Daikoku dancers:
+«夷大黒ノ事正月十日霜月甲子祭ノ下ニ記ス» ("the matter of Ebisu and Daikoku
+is written under the tenth of the first month and the 甲子祭 of the
+eleventh month").
+
+### ねまつり in the 倭訓栞 (WK)
+
+WK, pid 2562801, image 10, right page, read on the page image:
+
+> ねまつり　子祭の義十月甲子日に大己貴命を祭るといへり大國主神とも申をもて世に大国と称す……禁中行事にも十月子祭大黒天神を祭る……
+
+("ne-matsuri: the meaning of 子祭; it is said that Ōnamuchi is worshipped
+on the 甲子 day of the tenth month ... the 禁中行事 too: in the tenth month
+the 子祭, Daikoku is worshipped ...") The 十月 is clear on the scan in the
+first place; the second is read by the text layer only.
+
+### 甲子祭 in the 神道大辞典 (SD)
+
+SD, pid 1913333, image 247, the entry キノエネマツリ 甲子祭, read on the
+page image (a modern dictionary; quoted no further than the fact):
+
+> キノエネマツリ　甲子祭　甲子の夜大黒天神を祀る。……『日次紀事』に凡そ一年中、六甲子の夜禁裏子を祭らる。……其内十一月甲子を以て最とす。（中略）六甲子を祭る。是を子祭といふ」と記してゐる。
+
+("Kinoene-matsuri, 甲子祭: Daikoku is worshipped on the night of a 甲子. ...
+The 日次紀事 says that the court worships the rat on the six 甲子 nights of
+the year ... and that of these the eleventh month's 甲子 is the foremost;
+... the worship of the six 甲子 is called 子祭.") The entry goes on to the
+甲子待 vigil and to the 甲子 as the first day of the sixty.
+
+### The first 子 of the eleventh month in the 日蓮上人一代図会 (NI)
+
+NI, book 5, pid 912140, image 172, printed page 334, right page, read on
+the page image:
+
+> 毎年十一月子日正月子日、これを讃歎し供養せよと示し給ふ。按るに、今俗間十一月は子なるに依て、この月初ての子の日大黒天を祭り、或ひは人を招きて饗宴す、その所謂なきにあらず。
+
+("[Nichiren] taught to praise and worship [Daikoku] every year on the 子
+day of the eleventh month and of the first month. Note: today among the
+people, because the eleventh month is the rat's, Daikoku is worshipped on
+the first 子 day of this month, or people are invited to a feast; this is
+not without reason.") The book was read in its 1921 printing; the year of
+the first print was not read.
+
+### 子祭 in the 日本社会事彙 (SJ)
+
+SJ, pid 898057, image 632, the entry for the 根津 shrine quoting the 江戸砂子,
+the NDL text layer only:
+
+> ……神道名目錄、十一月子の日大黑神を祭る、これを子祭といふ、大黒は大國玉命也……
+
+("... the list of Shinto names: on the eleventh month's 子 day the god
+Daikoku is worshipped; this is called 子祭 ...")
+
+### A living temple: 甲子大黒天本山
+
+The temple's own site (onogawa-daikokuten.jp, read 2026-12-12): its
+Daikoku is called 甲子大黒天 because Daikoku's ennichi is the 甲子 day of
+the old calendar («大黒天の縁日が旧暦の甲子日であることに由来»); the
+front page names no festival date. The るるぶ&more page for the temple's
+«越年例大祭» (read the same day): held «毎年11月19日», a fixed Gregorian
+date, with the mountain ascetics purifying the year and praying for the
+new year's fortune; the 2026 date given as 19 November.
+
+### Open
+
+- Doubt: HJ, image 17: the character before «一月ハ子ノ月» is read 十 at
+  sheet size only (the text layer has «ト»); the volume is the eleventh
+  month's, so 十一月 is the likely reading.
+- Doubt: WK gives the tenth month's 甲子 for the 子祭, against the eleventh
+  month of HJ, SJ, NI, HN and TS; whether the 倭訓栞's 十月 is a variant
+  usage or an error is not said by any text read.
+- Doubt: the second «十月» of WK (in «禁中行事にも十月子祭») is read from
+  the text layer only; the 嘉永年中行事考証, in the NDL text search, quotes
+  the same sentence with «十一月».
+- Doubt: HJ's cross-reference calls the eleventh month's rite «霜月甲子祭»
+  while its own entry is the 子祭 on the 子 day; which day HJ means by the
+  name is not settled on these two leaves.
+
+### Searched and not found
+
+- NDL Lab full-text search (2026-12-12): «子祭大黒» (13 hits), «大黒子祭»
+  (0), «霜月子日» (1, not Daikoku), «十一月子の日大黒» (8), «甲子祭» (250,
+  the first 15 read), «大黒天甲子» (10), «子の日大黒» (25), «十一月甲子»
+  (986, the first 15: calendars and Chinese chronology only), «霜月甲子»
+  (2: HJ and the 甲子夜話's date), «甲子大黒» (66, the first 15), «子祭甲子»
+  (7), «甲子の大黒» (32, the first 15): no other dictionary or 歳時記 that
+  names the eleventh month's 甲子 as the main one, and none that says the
+  子 day stands in for a missing 甲子.
+- Web search (2026-12-12) for a shrine or temple keeping the 子祭 on the
+  first 子 of 霜月 today, and for a temple naming the eleventh month's 甲子
+  as its great day: none found; the 松ヶ崎大黒天 (妙円寺) page found
+  (tabi-mag.jp/ky0560) answered 403 in the headed browser and was not read.

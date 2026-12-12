@@ -887,6 +887,18 @@ Open:
 
 Searched and not found (RD400), 2026-11-11: (1) a table of the days a dream is not told in the Tokyo Gakugei prints bid 100408974 and 100408973 (all leaves on sheets of 700 px, image 24 and the last text leaf enlarged; running text not read letter by letter); (2) the same in ヤ0-32 and ヤ0-116 (images 25-36 of ヤ0-116 and 37-48 of ヤ0-32 on sheets only, the earlier images not looked at); (3) the Edo-Tokyo Museum 嘉永大雑書, the right-hand columns of 東都歳事記 canvas 18, the 江戸府内絵本風俗往来 and the 諸国年中行事 were not opened for lack of time; Kokubunken answered every call normally.
 
+## RD442 (2026-12-12): the 守貞謾稿 manuscript, the 古事類苑's quotations and two Edo prints for the 2 January night; Open; Searched and not found
+
+**Answers.** (1) The Edo source that fixes the first dream on the night of 2 January is the 守貞謾稿, book 26, under the heading 正月二日: «今夜宝船ノ繪ヲ枕下ニシキテ寐ル也» and «今夜ノ夢ヲ初夢ト云» (mdz:i259241210, the author's manuscript at the NDL, read by eye; the same words in the 古事類苑's quotation, mdz:i89757556). Its 正月二日 is the second day of the first month of the calendar in use when it was written; the manuscript was written before 1872, so the day is the lunisolar one (the date of writing is the NDL's "late Edo" of its other copy, pid 2542961; no year of writing was read on the leaf). (2) A 2 January night as the first dream's is in print in Edo: the 岡目八目 (mdz:i253237721, the 1782 review of the year's picture books, dated by the 世界大百科事典 in Kotobank) has «正月二日の初夢», and a Toyokuni print of 1859 the same words (mdz:i13108101). (3) Five Edo texts quoted in the 古事類苑 (mdz:i89757555, mdz:i89757556) date the shift: the 貞丈雑記 says the ship is now laid on the night of 2 January and was laid on the night of 節分 in the past; the 嬉遊笑覧 says Edo now takes the night of the second, passing over New Year's Day, the reason not known; the 近世事物考 that the move to 2 January is "quite recent"; the 神代餘波 that some mistake the dawn of the second for it; the Osaka 浪花の風 calls the Edo 2 January night a mistake. The 歳時記栞草's 初夢 entry and the 改正月令博物筌 keep the eve-to-dawn night (mdz:i87533211, mdz:i89757555); the 東都歳事記 has no 初夢 entry (mdz:i8369317).
+
+Open:
+
+- Doubt: the 守貞謾稿's small notes after «今夜宝船ノ繪ヲ枕下ニシキテ寐ル也» on image 10 (pid 2592412): the third and fourth characters after «夜行之» are read «伊勢守» with doubt; the 古事類苑's print of the note is itself garbled at the same place («伊勢伊勢»).
+- Doubt: the 岡目八目, image 21: the third word of «一冨士二[?]早松茸» is read as 鷹 with doubt; its form is close to 鳶.
+- Doubt: the year in which the 守貞謾稿's book 26 was written was not read on any leaf; the NDL record of pid 2592412 gives no date.
+
+Searched and not found (RD442), 2026-12-12: (1) NDL Lab full-text search for 二日ノ宵, 小民コレヲ売リ (no hit), 宝船売, 守貞漫稿, 喜田川守貞, 人毎に初夢, 二日の夜とするもの, 二日夜を初夢, 今夜ノ夢ヲ初夢, 二日の初夢: the hits used above, and otherwise Meiji and later books; (2) the NDL 守貞謾稿 pid 2542961 is the 40-image Kanō copy, extracts only, with no New Year entry (its text layer has 宝船 once, in a list of courtesans' relics); (3) the 江戸歳事記 of 1893 (博文館) has no pid in the catalogue; (4) the year of writing of the 浪花の風, 近世事物考, 神代餘波 and 水戸歳時記 was not found in the NDL catalogue, which lists them only in Meiji collections (温知叢書 1891, 燕石十種 1907); the 嬉遊笑覧 only in prints of 1903 and later in the text search.
+
 ## <a id="mdz-i7333115b"></a>mdz:i7333115b 歳時記栞草 (Tokyo TOKY-73331), image 15 read again at 6700 px: 初夢, 初鶏 and 鶏旦 (inv-c)
 
 *Read: by eye on the page image, 2026-11-13 (the tool's state field says machine because it takes the state scan for Tibetan script only).*
@@ -908,6 +920,17 @@ Entry "First dream" (初夢, hatsuyume) of the Shiori-gusa, right page of the sp
 > ○三座歌舞妓芝居初興行 式三番翁渡し … 今日昼時頃三番叟終りて脇狂言とて … 初春狂言の標目編号をよみ座元立上り扇を開て千秋楽をうたふ是を哥舞妓の年例とす　道中双六・白酒売出る　今明日宝船の絵売歩行　鳥追来る　大黒舞は続江戸砂子等に出たれど今は山の手のみ売歩行
 
 Edo saijiki of 1838 (NDL pid 8369317, shelfmark 121-85, four volumes and an appendix), vol. 1 spring, image 14, left page, read on the page image and the NDL text layer 2026-11-16. The item after the New Year's Day entries is the first performance of the three Edo theatres (三座歌舞妓芝居初興行); the heading of the day itself is not on the leaf (its small type is not read). It lists the day's street trades: sugoroku sellers, white-sake sellers, "today and tomorrow (今明日) the sellers of treasure-ship pictures walk the streets", bird-chasers, Daikoku dancers. There is no 初夢 entry and no night is named in the leaf. The NDL text layer of the whole book (95 frames) holds no 初夢 and no 二日の夜: 宝船 stands twice, here and in the Kameido sai-no-kami children's treasure ship of the 14th (frame 23).
+
+## <a id="mdz-i13108101"></a>mdz:i13108101 梅暦見立八勝人 no. 8 (Toyokuni, 1859, NDL 1310810): 正月二日の初夢 (RD442)
+
+*Read: by eye on the page image, 2026-12-12 (the tool's state field says machine because it takes the state scan for Tibetan script only).*
+
+> 〔梅暦見立八勝人　八　男達一富士の高右衛門（豊国画、ゑひすや板、安政六、NDL 1310810、請求記号 本別7-521）、詞書〕
+> 正月二日の初夢に其名も高き一ふじは……
+
+Utagawa Toyokuni (III), Umegoyomi mitate hasshōjin, no. 8, "the gallant Ichifuji no Takaemon", colour woodblock print published by Ebisuya, dated by the NDL Ansei 6 (1859), NDL pid 1310810 (shelfmark 本別7-521), the text panel. Read by eye on the page image at sheet size; the NDL text layer agrees.
+
+"In the first dream of the second day of the first month (正月二日の初夢), the 'first Fuji', high in name ..." — the print opens its verse on the lucky first-dream saying set on 2 January.
 
 ## <a id="mdz-i76425418"></a>mdz:i76425418 東都歳事記 (Meiji reprint 1893, NDL 764254), image 18: the entry for the second day, no 初夢
 
@@ -956,6 +979,44 @@ Entry "Laying the treasure ship" under the first month, Shiori-gusa, Meiji repri
 
 Entry 鶏旦 (keitan) in the section け of the Shiori-gusa, Meiji reprint (pid 875332, image 40, left page; same in pid 875338): from the 東方朔占書 (Dongfang Shuo's divination book) "after the year, the eighth day..., the first day is the cock", whence New Year's Day is called keitan, as the seventh is called jinjitsu. The entry cites no 紀事, says nothing of a night or a dream. The leaf is printed with the numeral 六十七; the quotation's second word read as 八 is uncertain.
 
+## <a id="mdz-i89757555"></a>mdz:i89757555 古事類苑 歳時部 (1914, NDL 897575), image 55: the 初夢 of 節分, of New Year's Eve and of New Year's night, and the 2 January night called a mistake or recent (RD442)
+
+*Read: by eye on the page image, 2026-12-12 (the tool's state field says machine because it takes the state scan for Tibetan script only).*
+
+> 〔古事類苑 歳時部十三 年始雑載（神宮司庁、NDL 897575）、画像55、左頁（八九一頁）〕
+> 〔浪花の風〕寶船を賣ること節分の日の事にして、正月二日に賣ことなし、節分の夜の夢を初夢となすこと、事理に叶へりと云ふべし、江戸にて正月二日夜を初夢とするは、誤なるべし、
+> 〔嬉遊笑覧 八 忌諱〕初夢、〇中略 日次紀事、〇中略 この説にては除夜の夢をいへり、〇中略 日次紀事の説は誤れり、いつにても節分の夜のを初夢とするなり、
+> 〔改正月令博物筌 正月〕初夢　大晦日夜より、元日あかつきにいたるまでに見る夢也、
+> 〔俳諧歳時記 正月〕初夢寶船敷、大晦日より元日に至るの夢を、はつ夢と稱す、
+> 〔近世事物考〕寶船、〇中略 近き頃まで終晦日にせしなり、季吟の句にも、よべは舟あすはふくわら式さ法とあり、是よべは俗にゆふべにて、昨夜は舟を枕に敷、けさは元日にて、福わらとて新敷菰を門口に敷たるをよめるなり、季吟は元祿の頃の人にて、芭蕉の師なり、されば此頃迄は、舟は晦日に敷たるなり、正月二日に成たるは、至て近き頃なり、
+> 〔神代餘波 下〕當世正月元日、朝とく寶船の繪うりありくを買て、元日の夜枕の下に敷て、初夢に吉事を見るよし也、今は二日の曉なるを心得たがへて、二日の初夢と思ふ人もあれば、二日にもうる人あり、かふ人あり、をかしき事也、
+
+Koji ruien, section 歳時部 (seasons), part 13, "miscellanea of the New Year" (年始雑載), the entry 初夢 with its margin heads 節分夜初夢, 除夜初夢 and 元日夜初夢, printed page 891 (NDL pid 897575, the 1914 printing, image 55, left page). Read by eye on the page image, the quoted columns enlarged; the NDL text layer agrees but for its usual noise. The Koji ruien is a compendium of quotations; the texts below are quoted from it, not from their own prints.
+
+- 浪花の風 (an Osaka account of customs): "The treasure ship is sold on the day of 節分 [in Osaka], never on 2 January; to take the dream of the night of 節分 as the first dream is reasonable. In Edo the night of 2 January is taken as the first dream; that must be a mistake."
+- 嬉遊笑覧, book 8 (taboos): the 日次紀事 means the dream of New Year's Eve; "the 日次紀事 is wrong: the first dream is always the one of the night of 節分".
+- 改正月令博物筌 (first month): the first dream is the dream from the night of the last day of the year to the dawn of New Year's Day.
+- 俳諧歳時記 (first month), 初夢 and 寶船敷: the dream from New Year's Eve to New Year's Day is called the first dream.
+- 近世事物考, 寶船: until recently the ship was laid on the last night of the year (a verse of Kigin, Bashō's teacher, of the Genroku years, is quoted: last night the ship, this morning the New Year straw); "its moving to 2 January is quite recent".
+- 神代餘波, book 2: "nowadays one buys the treasure-ship picture, hawked early on the morning of New Year's Day, lays it under the pillow on the night of New Year's Day and sees a lucky first dream; but some, mistaking it for the dawn of the second, take the first dream as the second's, so that some sell and some buy on the second too; a funny thing."
+
+## <a id="mdz-i89757556"></a>mdz:i89757556 古事類苑 歳時部 (1914), image 56: 二日夜初夢, the 水戸歳時記, 貞丈雑記, 嬉遊笑覧 and 守貞漫稿 (RD442)
+
+*Read: by eye on the page image, 2026-12-12 (the tool's state field says machine because it takes the state scan for Tibetan script only).*
+
+> 〔古事類苑 歳時部十三 年始雑載、画像56、右頁（八九二頁）、欄外「二日夜初夢」〕
+> 〔水戸歳時記〕正月二日、〇中略 此夜寶舟ノ畫ヲ枕ニ敷テ、其夜ノ夢ヲ見テ、其事ノ吉凶ヲ占スル事アリ、
+> 〔貞丈雑記 一 祝儀〕今時正月二日の夜、寶船の繪を枕の下に敷事あり、昔は節分の夜に、これを用ひし也、正月二日にはあらず、
+> 〔嬉遊笑覧 八 忌諱〕初夢、〇中略 今江戸にて元日をおきて、二日の夜とするものは其故をしらず、晦日は民間には事繁く、大かたは寐るものなし、この故に元日の夜はいたくこうじていぬめれば、さるまじなひ事などは、麁略にしたるよりの事にや、〇中略 江戸にはそのかみより、元日か二日を用ひしなり、兩日定まらざりしにや、船の繪内裏より公卿に賜るは二日なりとぞ、かゝる故なるべし、
+> 〔守貞漫稿 二十六〕正月二日　今夜寶船ノ繪ヲ枕下ニシキテ寢ル也、〇中略 江戸ハ今モ專ラ元日二日ノ宵ニ、小民賣之巡ル、寶船ノ印紙ニ、道中雙六ノ印紙ヲ兼賣ル、其詞曰、道中雙六、オタカラ〳〵、今夜ノ夢ヲ初夢ト云、故ニ吉夢ヲ見ント寶船ヲシクコト也、
+
+Koji ruien, 歳時部 part 13, printed page 892 (NDL pid 897575, 1914 printing, image 56, right page), under the margin head "the first dream of the night of the second day" (二日夜初夢). Read by eye on the page image, the columns enlarged.
+
+- 水戸歳時記 (Mito): on 2 January, "on this night one lays the picture of the treasure ship under the pillow, sees that night's dream and reads from it good or ill".
+- 貞丈雑記, book 1 (celebrations): "Nowadays one lays the treasure-ship picture under the pillow on the night of 2 January; in the past it was used on the night of 節分, not on 2 January."
+- 嬉遊笑覧, book 8 (taboos), 初夢: "Now in Edo it is taken, passing over New Year's Day, as the night of the second; the reason is not known. On the last day of the year the common people are so busy that hardly anyone sleeps, so on the night of New Year's Day they sleep exhausted, and such a charm may have been neglected for that reason." And further: "in Edo, New Year's Day or the second has been used since earlier times; perhaps the two days were never settled; the court gives the ship pictures to the nobles on the second, which may be the reason."
+- 守貞漫稿, book 26: the same passage as mdz:i259241210, with the heading 正月二日 and the sentence "tonight's dream is called the first dream".
+
 ## <a id="mdz-i100408974"></a>mdz:i100408974 大雑書 (東京学芸大 安永9), image 24: the boxed dream item 百十七, read in single glyphs only (RD400)
 
 *Read: machine.*
@@ -964,3 +1025,30 @@ Entry 鶏旦 (keitan) in the section け of the Shiori-gusa, Meiji reprint (pid 
 > 夢 … 吉凶 … 七 … 〔十行ほど。「夢」「七」「唱」にあたる字のみ読める。残りは崩し字で読み切れず〕
 
 Tokyo Gakugei University, Mochizuki collection, Daizassho (An'ei 9 = 1780, DIG-TKGK-52334, kokusho.nijl.ac.jp bid 100408974), image 24 of 27, right page, the boxed item under the picture of a man before a shrine gate (printed item number 百十七 or 百十八, the box is partly worn by a white scratch): the heading begins with the character for "dream" and the text is a short run of about ten columns of cursive that is read only in single glyphs (a "seven", a verb of reciting); by its place beside the picture and its length it is a charm or a rule for a dream, not a table. Not read letter by letter: no table of twelve months with day branches was seen on the leaf, which is a column text with two small tables of "one person, seven ..." lines on the left.
+
+## <a id="mdz-i253237721"></a>mdz:i253237721 岡目八目 (Ōta Nanpo, print, NDL 2532377), image 21: 正月二日の初夢 (RD442)
+
+*Read: by eye on the page image, 2026-12-12 (the tool's state field says machine because it takes the state scan for Tibetan script only).*
+
+> 〔岡目八目（大田南畝、NDL 2532377、請求記号 WB2-7）、画像21、右頁、跋〕
+> ……拍子を揃へて打ておけ。しやんと小づまを寅の春。正月二日の初夢に。一冨士二〔鷹か、字形は鳶に近い〕早松茸をのむと夢見て。……
+
+Ōta Nanpo, Okame hachimoku (岡目八目), a woodblock-printed review of the picture books (kibyōshi) of a year of the tiger, NDL pid 2532377 (shelfmark WB2-7; the NDL dates the print only "[mid-Edo]"), image 21, right page, the afterword (跋). Read by eye on the page image, enlarged. The 世界大百科事典 (old edition, Kotobank, entry 大田南畝, read 2026-12-12 in the browser) dates the Okame hachimoku to the year after the 菊寿草 of 1781, that is 1782.
+
+"... in the spring of the tiger [year], in the first dream of the second day of the first month (正月二日の初夢), dreaming of swallowing 'first Fuji, second hawk', and an early matsutake ..." — a pun on the saying of lucky first dreams, set in a printed book on the night of 2 January. The third word of the saying is written with a character read here as 鷹 with doubt (the print's 鳶-like form); the date phrase is clear.
+
+## <a id="mdz-i259241210"></a>mdz:i259241210 守貞謾稿 (the manuscript, NDL 2592412), book 26, image 10: 正月二日, tonight's dream is the first dream (RD442)
+
+*Read: by eye on the page image, 2026-12-12 (the tool's state field says machine because it takes the state scan for Tibetan script only).*
+
+> 〔守貞謾稿、巻二十六（国会図書館 寄別13-41、NDL 2592412）、画像10、左頁〕
+> 正月二日
+> 今夜宝船ノ繪ヲ枕下ニシキテ寐ル也　〔割注〕昔ハ節分ノ夜行之、伊勢守〔一字不確か〕足利幕府進上之、将軍大引、其他小引、下ハ引合、末女ハ杉原、皆紙ノ名也
+> 今世　禁裡ニ用ヒ玉フハ舟ニ米俵ヲ積ムノ図也、印板也　民間ニ賣ル者ハ七福神或ハ宝尽等ヲ画ク　〔割注〕宝尽、丁子、打出槌、分銅、カクレ蓑、カクレ笠等也、鍵、七宝
+> 京坂ハ近世廃衰ス、江戸ハ今モ専ラ元日二日ノ宵ニ小民賣之巡ル、宝船ノ印紙ニ道中双六ノ印紙ヲ兼賣ル、其詞曰、道中双六オタカラ〳〵、今夜ノ夢ヲ初夢ト云、故ニ吉夢ヲ見ント宝船ヲシクコト也
+
+Kitagawa Morisada, Morisada mankō, the author's manuscript in the National Diet Library (shelfmark 寄別13-41), book 26, NDL pid 2592412, image 10, left page, under the heading "the second day of the first month" (正月二日). Read by eye on the page image, the words checked against the NDL text layer and against the quotation in the Koji ruien (mdz:i89757556); the small notes (割注) are read from the Koji ruien's print where the hand is small.
+
+"Tonight one sleeps with the picture of the treasure ship under the pillow." (Note: in the past this was done on the night of 節分; Ise presented it to the Ashikaga shogunate, on large paper for the shogun, small paper for the others, and so on; all are names of papers.) "Today the court uses a picture of a boat loaded with rice bales, printed from a block; those sold among the people show the Seven Gods of Fortune or the treasures" (note: the list of the treasures). "In Kyoto and Osaka the custom has lately declined; in Edo the common people still go round selling them chiefly on the evenings of New Year's Day and the second day, selling the printed sheets of a road sugoroku with the treasure-ship sheets; their cry is 'Road sugoroku! Treasure, treasure!' Tonight's dream is called the first dream (初夢); therefore one lays the treasure ship [under the pillow] to see a lucky dream."
+
+The entry stands under the second day, and "tonight" is the night of the second day: the night of 2 January is the first dream's night in Edo, in so many words. The day is the second day of the first month of the calendar in use when the manuscript was written, which the manuscript does not name; the NDL dates the other copy of the work it holds (pid 2542961, the Kanō copy) to the late Edo period.
