@@ -1969,7 +1969,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ysn/ysn.md](corpus/ysn/ysn.md) | corpus | YSN | 1 passages: 1 etext |
 | [corpus/yyt/yyt.md](corpus/yyt/yyt.md) | corpus | YYT | 2 passages: 2 machine |
 | [corpus/zbc/zbc.md](corpus/zbc/zbc.md) | corpus | ZBC, the Zhi byed collection of Ding ri, vol. 5: Phadampa Sangye's life | 4 passages: 3 scan, 1 etext |
-| [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 6 passages: 4 scan, 1 machine, 1 etext |
+| [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 7 passages: 5 scan, 1 machine, 1 etext |
 | [corpus/zgp/zgp.md](corpus/zgp/zgp.md) | corpus | ZGP | 3 passages: 1 scan, 2 machine |
 | [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 7 passages: 4 scan, 3 etext |
 | [corpus/zkt/zkt.md](corpus/zkt/zkt.md) | corpus | ZKT | 1 passages: 1 etext |
@@ -2314,9 +2314,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0339.md](questions/q0339.md) | question q339 | «ལུག་ལོ་ཁོ་ན་ཤི» among the belly strikes | answered; cites wb.2:p504-512 |
 | [questions/q0340.md](questions/q0340.md) | question q340 | «སྨྱུག་མོ» and «ཚོས» among the kin a bad trigram touches | answered; cites wb.2:p504-512 |
 | [questions/q0341.md](questions/q0341.md) | question q341 | «མཚོལ» or «མནོལ» on p. 165 | answered; cites wb.2:p165 |
-| [questions/q0342.md](questions/q0342.md) | question q342 | The five of the thirteen gates' fifth and sixth, and the own-element signs | narrowed; cites wb.2:p170-171 |
+| [questions/q0342.md](questions/q0342.md) | question q342 | The five of the thirteen gates' fifth and sixth, and the own-element signs | undecidable; cites wb.2:p170-171 |
 | [questions/q0343.md](questions/q0343.md) | question q343 | Horse or bird in the thirteenth gate | answered; cites wb.2:p170-171, wbz:i880 |
-| [questions/q0344.md](questions/q0344.md) | question q344 | Which year the sixty fixed signs count | narrowed; cites wb.2:p171-172 |
+| [questions/q0344.md](questions/q0344.md) | question q344 | Which year the sixty fixed signs count | undecidable; cites wb.2:p171-172 |
 | [questions/q0345.md](questions/q0345.md) | question q345 | The right shoulder and «ཡམས་སྐུད» on p. 163 | parked; cites wb.2:p163 |
 | [questions/q0346.md](questions/q0346.md) | question q346 | The marks' line of p. 170 and the earth hour's hair | parked; cites wb.2:p170 |
 | [questions/q0347.md](questions/q0347.md) | question q347 | «ཀླུམ་མནན» or «གྲུམ་མནན» on p. 169 | parked; cites wb.2:p168-169, wb.2:p169-170 |
@@ -2396,8 +2396,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0421.md](questions/q0421.md) | question q421 | Where does earth stand in one's own place? | parked; cites wb.2:p167-168 |
 | [questions/q0422.md](questions/q0422.md) | question q422 | How are the thirteen gates counted? | parked; cites wb.2:p170-171 |
 | [questions/q0423.md](questions/q0423.md) | question q423 | How are the moment's small examinations of the asker combined? | answered; cites wb.2:p168-169, wb.2:p169-170, wb.2:p170 |
-| [questions/q0424.md](questions/q0424.md) | question q424 | Whose aspects fight the landed year of the moment's counts, and what do the notes' «ཡར་གསུམ་སོགས» count? | narrowed; cites wb.2:p171-172, wb.2:p537-538 |
-| [questions/q0425.md](questions/q0425.md) | question q425 | How far does the count of the sixty-year pairs and of the ogre's and demon's seven run? | narrowed; cites wb.2:p171-172, wb.2:p537-538 |
+| [questions/q0424.md](questions/q0424.md) | question q424 | Whose aspects fight the landed year of the moment's counts, and what do the notes' «ཡར་གསུམ་སོགས» count? | undecidable; cites wb.2:p171-172, wb.2:p537-538 |
+| [questions/q0425.md](questions/q0425.md) | question q425 | How far does the count of the sixty-year pairs and of the ogre's and demon's seven run? | undecidable; cites wb.2:p171-172, wb.2:p537-538 |
 | [questions/q0426.md](questions/q0426.md) | question q426 | Which six fight in the notes' 360 starting points? | parked; cites wb.2:p537-538 |
 | [questions/q0427.md](questions/q0427.md) | question q427 | Is a place's verdict laid where the cutting and the rise and decline agree? | parked; cites wb.2:p166, wb.2:p167-168 |
 | [questions/q0428.md](questions/q0428.md) | question q428 | What do differences of one, two and seven and more read in the illness's nine classes? | parked; cites wb.1:p425, wb.2:p496 |

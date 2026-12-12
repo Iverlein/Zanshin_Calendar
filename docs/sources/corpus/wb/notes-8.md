@@ -7,6 +7,8 @@ Sigla, numbering and quoting rules are in [README.md](../../README.md);
 the shape of this file, [STRUCTURE.md](../../STRUCTURE.md). Passages in the
 text's order, each under its id, with its `*Read:*` line.
 
+Read by RD447 (2026-12-12): WB vol. 2, pp. 170–172 and the notes pp. 536–538, set beside ch. 27 and the Yellow Lapis reply 158 (RD447, 2026-12-12; corpus/wb/ch30.md).
+
 Read by RD40 (2026-10-23): pp. 538–541, the close of the notes, the postscript's small reckonings, Mipham's colophon and the closing exhortation, on the Gser thang reprint (I3CN5029 img. 544–547) against Yigdzin-1; pp. 539–541's exhortation by machine.
 
 Read by RD38 (2026-10-23): pp. 535–538, the opening of section eight, the reckoning of the moment, the omens and the small reckonings, on the Gser thang reprint (I3CN5029 img. 541–544) against Yigdzin-1 and MITRA; these pages gloss ch. 30 and ch. 28, not ch. 27.
