@@ -2227,7 +2227,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0256.md](questions/q0256.md) | question q256 | The life reckoning's blanks (I1KG12897, img. 004, 048, 147, 160, 227). | dropped; cites — |
 | [questions/q0257.md](questions/q0257.md) | question q257 | Prajñāmaṇi and *The Precious Key*'s date (I1KG12897, img. 383–384). | answered; cites — |
 | [questions/q0258.md](questions/q0258.md) | question q258 | The household round for a household other than five | answered; cites wb.1:p385-387, wb.2:p490-491 |
-| [questions/q0259.md](questions/q0259.md) | question q259 | Whose element starts the thirty and the thirteen circles | narrowed; cites wb.1:p453, wb.2:p3, wb.2:p532-533 |
+| [questions/q0259.md](questions/q0259.md) | question q259 | Whose element starts the thirty and the thirteen circles | undecidable; cites wb.1:p453, wb.2:p3, wb.2:p532-533 |
 | [questions/q0260.md](questions/q0260.md) | question q260 | Which trigram of the dead picks the grave provisions | undecidable; cites wb.2:p129-132, wb.2:p522 |
 | [questions/q0261.md](questions/q0261.md) | question q261 | The sealing trigram of each provision block, and khon's missing seal | undecidable; cites wb.2:p129-132 |
 | [questions/q0262.md](questions/q0262.md) | question q262 | Dwa's food on p. 130 | answered; cites wb.2:p129-132, wbz:i817 |
@@ -2269,12 +2269,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0298.md](questions/q0298.md) | question q298 | The spud pa and rgyug of «རྒྱ་ཡི་སྤུད་པ་དགུ» | answered; cites wb.2:p109-111, wb.2:p111-112, wb.2:p517 |
 | [questions/q0299.md](questions/q0299.md) | question q299 | The rites gzhob sel, gung phur, sha ri bhyo, sha ru, ma tram, ur mnan | answered; cites wb.2:p105-106, wb.2:p107-108, wb.2:p112-114 |
 | [questions/q0300.md](questions/q0300.md) | question q300 | The five clans of the strikes, p. 114 | answered; cites wb.2:p112-114, wb.2:p114-115 |
-| [questions/q0301.md](questions/q0301.md) | question q301 | How the thirty's count runs through the years | narrowed; cites wb.1:p453-454, wb.2:p532-533 |
+| [questions/q0301.md](questions/q0301.md) | question q301 | How the thirty's count runs through the years | undecidable; cites wb.1:p453-454, wb.2:p532-533 |
 | [questions/q0302.md](questions/q0302.md) | question q302 | The thirty pairs and the thirty readings in one order | answered; cites wb.1:p453-454, wb.1:p454, wb.2:p532-533, dz:i029-034 |
-| [questions/q0303.md](questions/q0303.md) | question q303 | Whose year serves for the son and bride and the points the notes pass over | narrowed; cites wb.2:p532-533 |
+| [questions/q0303.md](questions/q0303.md) | question q303 | Whose year serves for the son and bride and the points the notes pass over | undecidable; cites wb.2:p532-533 |
 | [questions/q0304.md](questions/q0304.md) | question q304 | The thirty's 241st pebble | parked; cites wb.1:p453-454 |
 | [questions/q0305.md](questions/q0305.md) | question q305 | Doubtful words and unidentified rites of the thirty's readings | parked; cites wb.1:p453-454, wb.1:p454, wbz:i605-607, wbz:i608-627 |
-| [questions/q0306.md](questions/q0306.md) | question q306 | Is the check order the order of the eight fighting pebbles | narrowed; cites wb.1:p454, wb.1:p454-455, wb.1:p457-458, wb.2:p532-533 |
+| [questions/q0306.md](questions/q0306.md) | question q306 | Is the check order the order of the eight fighting pebbles | undecidable; cites wb.1:p454, wb.1:p454-455, wb.1:p457-458, wb.2:p532-533 |
 | [questions/q0307.md](questions/q0307.md) | question q307 | Over which pebbles the sounding's black and white are counted | answered; cites wb.2:p90-93 |
 | [questions/q0308.md](questions/q0308.md) | question q308 | The age of the nine-eye and the old kinds, and the rounds to the executioner | answered; cites wb.2:p86-90, wb.2:p77-80 |
 | [questions/q0309.md](questions/q0309.md) | question q309 | The ages with no old kind | answered; cites wb.2:p77-80 |
@@ -2345,7 +2345,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0374.md](questions/q0374.md) | question q374 | The plank-tree's fifteenth and sixteenth heads, «ལྔ་ཐུན» and «དྲུག་འབྲས» | parked; cites dz:i052-055 |
 | [questions/q0375.md](questions/q0375.md) | question q375 | Fire and iron clans' great and small cut-off: LT against the notes | parked; cites lt:p26-28, wb.2:p499-500 |
 | [questions/q0376.md](questions/q0376.md) | question q376 | Which animal a planet rises on, and the Sun, Mercury and Venus | parked; cites lt:p9-11 |
-| [questions/q0377.md](questions/q0377.md) | question q377 | The Moonbeams' readings 28 and 29 exchanged | narrowed; cites dz:i029-034, wb.1:p453-454 |
+| [questions/q0377.md](questions/q0377.md) | question q377 | The Moonbeams' readings 28 and 29 exchanged | undecidable; cites dz:i029-034, wb.1:p453-454 |
 | [questions/q0378.md](questions/q0378.md) | question q378 | The Moonbeams' eight pebbles without the progressed year | parked; cites dz:i029-034, wb.2:p532-533 |
 | [questions/q0379.md](questions/q0379.md) | question q379 | «ལྷ་ཁང་འགོའི» or «ལྷ་གང», «བསྔོས་ཚང» or «བསྡུས་ཚད» | parked; cites dz:i029-034 |
 | [questions/q0380.md](questions/q0380.md) | question q380 | «spo» and «spo smad»: the Phalgunī mansions | answered; cites wbz:i720, wbz:i805 |
