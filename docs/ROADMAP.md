@@ -184,43 +184,11 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd158"></a>[RD158](sources/readings/rd158.md) | Ch. 33's last pages and ch. 34 on the scan: pp. 360–363, 366–370, 378–384, 387, 407–411, 415–416, 428 | parked | — | 0 to settle | 0; 39 before the pass log |
-| <a id="rd159"></a>[RD159](sources/readings/rd159.md) | Ch. 33 on the scan, the mansions' results: pp. 313–330 | parked | — | 0 to settle | 0; 24 before the pass log |
-| <a id="rd180"></a>[RD180](sources/readings/rd180.md) | Vol. 2's early leaves on the Zhol and Taikhang scans: the dog day, p. 37's «ལོངས་པའི་ཉིན», the smudge on … | parked | — | 0 to settle | 0; 23 before the pass log |
-| <a id="rd181"></a>[RD181](sources/readings/rd181.md) | The manuscripts, the sheets and the Bhutan collection on the lent scans: the numbered cells, the blanks, … | parked | — | 0 to settle | 0; 17 before the pass log |
-| <a id="rd195"></a>[RD195](sources/readings/rd195.md) | WB ch. 13's earth-lord charts and woodcuts by eye (pp. 136–147) | parked | — | 0 to settle | 0; 23 before the pass log |
-| <a id="rd196"></a>[RD196](sources/readings/rd196.md) | WB ch. 13's tables of the model almanac by eye (pp. 154–171) | parked | — | 0 to settle | 0; 24 before the pass log |
-| <a id="rd199"></a>[RD199](sources/readings/rd199.md) | WB ch. 13's chart cells (pp. 136–147) on the 1996 print and the Zhol print | parked | — | 0 to settle | 0; 13 before the pass log |
-| <a id="rd200"></a>[RD200](sources/readings/rd200.md) | The model almanac's month heads, pp. 155–171, line by line | parked | — | 0 to settle | 0; 14 before the pass log |
-| <a id="rd201"></a>[RD201](sources/readings/rd201.md) | The model almanac's month heads, the 2nd to 6th months | parked | — | 0 to settle | 0; 15 before the pass log |
-| <a id="rd202"></a>[RD202](sources/readings/rd202.md) | The model almanac's month heads, the 7th to 11th months | parked | — | 0 to settle | 0; 18 before the pass log |
-| <a id="rd214"></a>[RD214](sources/readings/rd214.md) | Scheuermann's study of the Svapnohana | parked | S1 | 0 to settle | 0 |
-| <a id="rd366"></a>[RD366](sources/readings/rd366.md) | The Dunhuang Tibetan dream texts: the dream-interpretation manuscripts among the Dunhuang Tibetan … | parked | S1 | 0 to settle | 0; 9 before the pass log |
-| <a id="rd414"></a>[RD414](sources/readings/rd414.md) | WB vol. 1 ch. 1, 2 and 9: the doubts the reprint leaves, against the Zhol blocks | parked | — | 0 to settle | 0; 7 before the pass log |
-| <a id="rd416"></a>[RD416](sources/readings/rd416.md) | WB vol. 2 ch. 32: the bracketed doubts of the reprint on the Taikhang | parked | — | 0 to settle | 0; 11 before the pass log |
-| <a id="rd418"></a>[RD418](sources/readings/rd418.md) | WB vol. 1 ch. 2: the five open letter doubts of pp. 16–18 on the Taikhang and the Zhol print (q1440, … | parked | — | 0 to settle | 0; 6 before the pass log |
-| <a id="rd420"></a>[RD420](sources/readings/rd420.md) | The fasting and festival-day questions left without a reading (q1267, q1268, q1270, q1282–q1286, q1296, … | parked | — | 0 to settle | 0; 7 before the pass log |
-| <a id="rd421"></a>[RD421](sources/readings/rd421.md) | WB vol. 1 ch. 3 pp. 22–28 on the Taikhang and Zhol blocks: the stack in «བིགས» (p. 27 l. 26, q783) and … | parked | — | 0 to settle | 0; 2 before the pass log |
-| <a id="rd422"></a>[RD422](sources/readings/rd422.md) | The source-comparison questions left without a reading (q715, q732, q894, q898, q928, q929, q930, q935, … | parked | — | 0 to settle | 0; 7 before the pass log |
-| <a id="rd428"></a>[RD428](sources/readings/rd428.md) | The WB-rule questions left without a reading, second group (q119 the 9th hair date, q238 the moment's … | parked | — | 0 to settle | 0; 16 before the pass log |
-| <a id="rd430"></a>[RD430](sources/readings/rd430.md) | The model almanac's boxes and cycles, pp. 154–171: the 2nd and 3rd months (q1458, q1459, q1460), the … | parked | — | 0 to settle | 0; 9 before the pass log |
-| <a id="rd431"></a>[RD431](sources/readings/rd431.md) | The ring charts and the Zhol strip charts, pp. 136–147, and the 1996 charts: the cells' meaning (q1457, … | parked | — | 0 to settle | 0; 9 before the pass log |
-| <a id="rd432"></a>[RD432](sources/readings/rd432.md) | The Bhutan month wheels and KP's square, and the Lto-'phye labels of KD vol. 3: the wheel boxes by day or … | parked | — | 0 to settle | 0; 6 before the pass log |
-| <a id="rd433"></a>[RD433](sources/readings/rd433.md) | The Tibetan and Sanskrit questions of the practice days and the Mipham texts that no row names (q1499 Pad … | parked | — | 0 to settle | 0; 9 before the pass log |
-| <a id="rd434"></a>[RD434](sources/readings/rd434.md) | The Western-side doubts of the Gser thang reprint and the Taikhang print that no row names (q1507 p. 319 … | parked | — | 0 to settle | 0; 4 before the pass log |
-| <a id="rd435"></a>[RD435](sources/readings/rd435.md) | The chart-cell, month-head and stack doubts of WB ch. 13 that no row names, read with the padded … | parked | — | 0 to settle | 0; 4 before the pass log |
-| <a id="rd436"></a>[RD436](sources/readings/rd436.md) | The Bhutan bull wheel and the Taikhang img. 201 wheel line, which no row names: the bull wheel's … | parked | — | 0 to settle | 0; 8 before the pass log |
-| <a id="rd437"></a>[RD437](sources/readings/rd437.md) | WB vol. 1 ch. 1 pp. 3–13: the questions that no row names (q1456 the second long figure's twenty digits of … | parked | — | 0 to settle | 0; 5 before the pass log |
-| <a id="rd438"></a>[RD438](sources/readings/rd438.md) | WB vol. 1 ch. 2 pp. 14–21: the questions that no row names (q1462, q1463, q1543, q1544, q1545), and the … | parked | — | 0 to settle | 0; 2 before the pass log |
-| <a id="rd439"></a>[RD439](sources/readings/rd439.md) | WB vol. 1 ch. 13 pp. 155–157: the questions that no row names (q1537 the breath-taking stack, q1538 and … | parked | — | 0 to settle | 0; 4 before the pass log |
-| <a id="rd440"></a>[RD440](sources/readings/rd440.md) | WB vol. 1 ch. 13 and the manuscript I1LT0800: the doubts that no row names (q1479 and q1480 the 11th … | parked | — | 0 to settle | 0; 7 before the pass log |
-| <a id="rd441"></a>[RD441](sources/readings/rd441.md) | WB vol. 2 pp. 367–369 (ch. 33): the doubts that no row names (q1464 the grave's sri, «བཏུད» or «བདུད», and … | parked | — | 0 to settle | 0; 3 before the pass log |
 | <a id="rd442"></a>[RD442](sources/readings/rd442.md) | The first dream's night and Daikoku's days (q917, q1002, q1386, q1397): the Edo source for the 初夢 on 2 … | open | S3, text:reading.Festival.子祭, text:reading.Festival.甲子祭 | 4 to settle | 0 |
 | <a id="rd443"></a>[RD443](sources/readings/rd443.md) | Words no dictionary glosses (q544, q612, q943, q312): «ཕྱ་ཐེར», the Chub day, SKP's «སོ་ནི་འབུད», the … | open | SPEC §5.9.11, block-31, text:reading.CombinationDay.CHUB_NYI, text:wording.sewing_tents_and_felt | 4 to settle | 0 |
 | <a id="rd444"></a>[RD444](sources/readings/rd444.md) | The grave provisions' trigrams and seals (q260, q261, q637): the dead's trigram, khon's missing seal, gin … | open | block-31 | 3 to settle | 0 |
-| <a id="o5"></a>[O5](sources/readings/o5.md) | Open question 1: the yoga ranking's «རང་སྐྱེས» line; no reading found; not planned | parked | — | 0 to settle | 0 |
 
-418 readings done and 0 closed, each in its file under [sources/readings/](sources/readings/).
+418 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 
