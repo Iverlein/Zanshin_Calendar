@@ -35,8 +35,15 @@ row or a line of code that states a fact of the texts:
    the Four Tantras above it on medicine, Mipham next, a Bon text a witness
    only. A disagreement between sources is a claim of `type: conflict`, not a
    silent choice.
-4. A fact nobody has quoted is not found: say so, and either read it now
-   (the readings skill) or write a question (step 3).
+4. A fact nobody has quoted is not found: say so, and write a question
+   that names what waits on it (step 2); the readings skill reads for it.
+5. **A build pulls its questions.** Before building on a passage, list
+   the parked questions that cite it: `kb.py cites <passage id>` and
+   `kb.py questions --parked --source <siglum>`. For each one whose answer
+   would change what you are about to build, give it its purpose:
+   `pool.py unpark q<n> --waits <block-n | item | "SPEC §x"> --effect
+   "<what comes out differently for one answer than for the other>"`.
+   The others stay parked.
 
 ## 2. Record what was learned
 
@@ -60,10 +67,24 @@ Every fact a session learns from a source goes into the pool in that session
   warns when a cited passage is quoted nowhere or rests on the etext only:
   then the passage comes first, or the claim says so in its body.
 - **A question** for a reader of the tradition (a doubt about the text, not
-  about the app): `pool.py question --title … --cites <ids> [--waits RDn|
-  block-n] --body FILE`. It is numbered on from the last question anywhere
-  (`pool.py next-question`). A subagent reading under the readings skill does
-  not number: it reports its questions verbatim and the launcher runs this.
+  about the app): `pool.py question --title … --cites <ids> [--waits
+  <block-n | item | "SPEC §x"> --effect "…"] --body FILE`. It is numbered on
+  from the last question anywhere (`pool.py next-question`). With `--waits`
+  and `--effect` it is **open** and a reading may be made for it; without
+  them it is **parked**: kept, never read for. `--waits` names what needs
+  the answer (a block or item of docs/ROADMAP.md still to be built, a SPEC
+  section, a text of the catalog as `text:<key>`); `--effect` says in one
+  sentence what the app shows or computes differently for one answer than
+  for the other. "The text would be more certain" is not an effect: such a
+  doubt is parked. Never invent a purpose to keep a question open. A
+  subagent reading under the readings skill does not number: it reports its
+  doubts verbatim and the launcher runs this.
+- **A question closed without an answer**: `pool.py undecidable qN --date …
+  --body FILE` when every witness at hand was read and none decides (the
+  body names each witness, what it shows and what would decide it);
+  `pool.py drop qN --date … --body FILE` when it is no question (a
+  duplicate, a misreading); `pool.py park qN --note …` when nothing waits
+  on it any more.
 - **An answer**: `pool.py answer qN --date … --body FILE [--cites …]`, for
   every question, 1–257 included (moved out of `open-questions.md`
   2026-12-02). It refuses a body whose «…» does not stand word for word,
@@ -72,7 +93,9 @@ Every fact a session learns from a source goes into the pool in that session
   `docs/` (`quote_lock.py`). An answer read from a scan therefore records
   its passage first (`pool.py passage`) and cites it; words of your own
   never stand in «…».
-- **A search with no result** is a result: PLAN.md, *Dead ends*, by hand.
+- **A search with no result** is a result: in a reading, under *Searched
+  and not found* of its section (the launcher moves it into the reading's
+  file); outside a reading, PLAN.md, *Dead ends*, by hand.
 
 After writing: `kb.py check` clean (an error is fixed, never silenced); the
 new files are committed with the work they belong to, in the repository's
@@ -117,4 +140,5 @@ a session edits one for another reason, it takes the step that fits the time:
 
 Write a reading from memory; copy a modern translation's wording; cite a file
 where a passage id exists; mark a passage scan that was read by machine; edit
-`build/sources/kb.sqlite` (a build artifact); edit the main checkout.
+`build/sources/kb.sqlite` (a build artifact); edit the main checkout; give a
+question a purpose nothing in the roadmap or the owner's word supports.

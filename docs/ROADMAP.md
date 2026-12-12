@@ -55,7 +55,7 @@ block is built in one go and is done when each of its items meets its own
 "Done when" below. **"Build the next block"** means the lowest-numbered
 block not marked built; a built block keeps its number, marked built with
 its date, so each prompt stays valid. Each block links to its items;
-"Readings" names the readings it waits on (below) and "Builds" the blocks
+"Readings" names the readings it waits on (their files, [sources/readings/](sources/readings/)) and "Builds" the blocks
 it needs; a new item names its block the same way. A block blocked from outside (14)
 moves up as soon as it is unblocked.
 
@@ -6820,7 +6820,17 @@ Weblate and GitHub, with the owner's accounts:
   leads to them; `kb.py` reads questions from files only), and
   `SourcesTest` covering the layers (every corpus, claim and question
   file in README's generated index, each with its layer's `kind:`, a
-  question's id, state and answer date). What remains: every new reading
+  question's id, state and answer date). Built 2026-12-12, on the
+  owner's finding that readings were run for their own sake (889 commits
+  named a reading in a month, 17 finished one, no block waited on any
+  open reading): the readings a file each in `sources/readings/` with
+  their questions and a pass log (`tools/sources/readings.py`), the
+  roadmap's table generated from them; a question read for only when it
+  names what waits on its answer and what the answer changes (`waits:`,
+  `effect:`), every other parked; a reading spent after two passes that
+  close nothing; three readers a ceiling, not a floor; `kb.py serve`,
+  the index in Datasette (sources/PROTOCOL.md, *Why a reading runs* and
+  *When a reading stops*). What remains: every new reading
   written in the layers; each old topic file split when next touched
   (first step allowed: anchor its passages with ids); then README's Files
   table and *State* column generated from the frontmatter, which waits

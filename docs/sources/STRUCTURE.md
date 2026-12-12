@@ -28,7 +28,8 @@ questions point, what rests on the etext only.
 | Corpus | one file per source chapter or section, in the text's own order; every passage in Tibetan with the English beside it, its reading state and its id | `corpus/<siglum>/<chapter>.md` | the passage id, below |
 | Claims | one note per fact, rule, list, table, definition or remedy, short, citing passage ids, tagged with terms, naming what it feeds | `claims/<slug>.md` | the file's path, or `id:` in its frontmatter |
 | Terms | one id per Tibetan term, with script, Wylie and English | the texts catalog (SPEC §8.2) and the claims' `terms:` | the Wylie, hyphenated: `bla-gnas`, `spar-kha` |
-| Questions | one file per question to the texts, with its state, what it cites and what waits on it | `questions/q<nnnn>.md` | `q<n>`, numbered on from the last question file |
+| Questions | one file per question to the texts, with its state, what it cites, what waits on its answer and what the answer changes | `questions/q<nnnn>.md` | `q<n>`, numbered on from the last question file |
+| Readings | one file per reading: the questions it settles, its task, its passes with what each closed | `readings/rd<n>.md` (`o<n>.md` for what was left open in built work) | `RD<n>`, numbered on from the last reading |
 | Index | the graph of all of the above with the roadmap's readings and blocks, in SQLite with full text | `build/sources/kb.sqlite`, gitignored, rebuilt by every query | — |
 
 The topic files as they stand are the first cut of the claims layer with
@@ -118,17 +119,66 @@ the app.
 ---
 kind: question
 id: q258
-state: open              # open | answered | dropped
+state: open              # open | narrowed | parked | answered | undecidable | dropped
 asked: 2026-10-22
-answered:
+answered:                # the date it was answered, found undecidable or dropped
 cites: [wb.1:p378a]
-waits: [RD30]            # the reading or block that will settle it
+waits: [block-31]        # what waits on the answer: a block, a roadmap item (S3, T2.28),
+                         # a SPEC section ("SPEC §5.9.4") or a text of the catalog (text:<key>)
+effect: The bride's Remedy row names the nose rite, or names none.
 ---
 # Is the first verse's remedy the nose rite?
 
 The question, as a reader of the rtsis tradition would need it; the answer
 below it when it comes, dated, with its passage.
 ```
+
+A question is **scheduled** (a reading may be made for it) only when it is
+open or narrowed, something in `waits:` is still to be built or is a SPEC
+section or text, and `effect:` says what its answer changes in the app
+([PROTOCOL.md](PROTOCOL.md), *Why a reading runs*). The states: **open**;
+**narrowed** (part of it answered, the rest stated); **parked** (nothing
+waits on it: kept, found by `kb.py questions --parked`, never read for);
+**answered**; **undecidable** (every witness at hand read, none decides:
+the file names each, what it shows and what would decide it); **dropped**
+(no question: a duplicate, a misreading). A reading id in `waits:` (older
+files) is not a purpose. `kb.py check` fails on an open question with
+nothing waiting, and on one asked since 2026-12-13 without its effect.
+
+**Reading** (`readings/rd442.md`):
+
+```markdown
+---
+kind: reading
+id: RD442
+state: open              # open | parked | blocked | done | closed
+title: The grave's sri on p. 369, on the Taikhang
+source: WB vol. 2, p. 369 (Taikhang I5878 img. 377)
+needs: []                # readings that must be done or closed first
+after: []                # best after these
+waits: [block-31]        # what waits on its questions (kept by readings.py)
+questions: [q1464]       # what it settles
+topic: [corpus/wb/ch33.md]
+new: []                  # topic files still to be made by `schedule.py stubs`
+budget: 2                # passes in a row that close no question before it is spent
+earlier_passes: 0        # passes before the pass log began (2026-12-12), from the commits
+done: null               # the date it was done or closed
+blocked: null            # what it waits on from outside, when blocked
+passes:
+- {date: '2026-12-14', closed: [q1464], narrowed: [], note: 'Taikhang img. 377 at 4x: the ད is clear.'}
+---
+# RD442 The grave's sri on p. 369, on the Taikhang
+
+## Task
+
+What to read and how, for the reader's prompt.
+```
+
+The file's body also keeps the reading's log from before the pass log (the
+roadmap's old row), its searches without a result, and why it was closed.
+The states and what moves a reading between them are PROTOCOL.md's *When a
+reading stops*. The roadmap's *Readings* section holds a table of the
+readings not finished, generated from these files (`readings.py table`).
 
 Questions 1–257 were items of `open-questions.md` until 2026-12-02; each
 is now a file like the rest, and `open-questions.md` keeps only a list
@@ -145,8 +195,9 @@ that leads to them, so the old links to it still land.
 | `coverage [SIGLUM]` | each source's pages by the best state they were read in, chapter by chapter, with the gaps |
 | `passage ID` | where a passage is quoted (file, heading, line, anchor) and who cites it |
 | `cites TARGET` | what cites a passage, a file or a question |
-| `questions [--open] [--source S] [--file F]` | the questions, filtered |
-| `next` | the readings whose needs are met, ranked by what waits on them (blocks, readings, open questions on their pages); the chapters with open questions and no reading planned; the open questions no row names, done or not |
+| `questions [--open\|--answered\|--parked\|--live] [--source S] [--file F]` | the questions, filtered; `--live` those a reading may be made for |
+| `next` | the readings that can run, each with the questions it settles; the held ones with the reason (blocked, spent, a need); the questions with a purpose and an effect that no open reading names; how many name what waits but not what their answer changes; how many are parked |
+| `serve` | the index in a browser: Datasette (read-only) on the built database, with the saved queries of `tools/sources/datasette.yaml` (readings not finished with their passes, questions to settle, parked questions on a passage, claims that feed nothing) |
 | `search WORDS` | full text over the passages' and files' text |
 | `orphans` | files nothing links to; passages no claim, question or reading cites |
 | `graph` | readings, blocks and topic files as Mermaid |
@@ -167,9 +218,9 @@ a script, every step that needs judgement a skill that drives it.
 | Step | Script (mechanical) | Skill (judgement) |
 | --- | --- | --- |
 | Find the passage behind a fact | `kb.py search`, `passage`, `cites`, `coverage` | `sources`: which witness counts, whether the state may be built on, what is missing |
-| Record a passage, a claim, a question, an answer | `pool.py passage`, `claim`, `question`, `answer`, `stub` | `sources`: the honest state, one fact per claim, what is a question |
-| Lead the reading | `kb.py next`, `schedule.py plan`, `prompts`, `stubs` | `readings`: which chapter deserves a row, how many readers, what each prompt lacks |
-| Bookkeep a reading | `pool.py question` for each reported question, `kb.py check`, `SourcesTest` | `readings`: whether the topic file holds what the row asked |
+| Record a passage, a claim, a question, an answer | `pool.py passage`, `claim`, `question`, `answer`, `park`, `unpark`, `undecidable`, `drop`, `stub` | `sources`: the honest state, one fact per claim, what is a question, what waits on it and what its answer changes |
+| Lead the reading | `kb.py next`, `readings.py new`, `schedule.py plan`, `prompts`, `stubs` | `readings`: whether a question's purpose is real, what each prompt lacks; never a reading to fill a slot |
+| Bookkeep a reading | `launcher.py bookkeep` (`pool.py question` for each doubt, `readings.py pass` or `block`, `readings.py table`), `readings.py close`, `kb.py check`, `SourcesTest` | `readings`: whether the topic file holds what was read, which questions the pass closed, what a spent reading's questions become |
 | Migrate a topic file | `pool.py anchor`, `split`, `index` | `sources`: confirm each inferred state and volume, cut the claims, repoint the citers |
 
 `pool.py` validates against the registry and the index and writes nothing on
@@ -194,8 +245,8 @@ a layered file states all of it in its frontmatter and is held to it.
 
 ## Migration
 
-- **A new reading is written in the layers from now**: the roadmap's
-  Readings row names `corpus/<siglum>/<chapter>.md` as its topic file;
+- **A new reading is written in the layers from now**: its file in
+  `readings/` names `corpus/<siglum>/<chapter>.md` as its topic file;
   `schedule.py stubs` or `pool.py stub` makes the file with its frontmatter;
   the reader writes passages with `pool.py passage`, its facts with
   `pool.py claim`, and reports its questions for the launcher's

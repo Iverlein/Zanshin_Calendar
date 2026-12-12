@@ -2,13 +2,16 @@
 
 For whoever continues the source work. The settled findings are in the
 topic files listed in [README.md](README.md). What is still to be read, and
-why the app needs it, is in the roadmap's *Readings*
-([ROADMAP.md](../ROADMAP.md#rd1)), each reading with its source, pages,
-the readings it needs, the blocks that wait on it and its topic file;
-what is left open in built work is listed under it. This file says how to read: the rules, the tools, the
-services and the dead ends. Running several readings at once, as many
-as the machine bears, each by a subagent and a launcher that merges
-and keeps the shared files, is [PROTOCOL.md](PROTOCOL.md).
+why the app needs it, is in the reading files of [readings/](readings/),
+each with the questions it settles, what waits on them, its source, pages
+and topic file; the roadmap's *Readings* section lists the ones not
+finished. A reading is made to settle a question that something waits on,
+never for the sake of reading, and it stops when its passes close nothing
+([PROTOCOL.md](PROTOCOL.md), *Why a reading runs*, *When a reading
+stops*). This file says how to read: the rules, the tools, the
+services and the dead ends. Running several readings at once, at most
+three, each by a subagent and a launcher that merges
+and keeps the shared files, is PROTOCOL.md too.
 
 **Tools and their limits** (all in `tools/sources/`, see *Tools* below):
 Yigdzin-1 is the main reader but **drops lines beside woodcuts** (WB
@@ -31,8 +34,11 @@ every model they start, even when killed.
 - A negative result is a result: write down what was searched and found
   absent (see *Dead ends* below), so that nobody searches it again.
 - New questions about the texts go into [questions/](questions/), one file
-  each, numbered on from the last one (`pool.py question`); new reading tasks into the roadmap's
-  *Readings* (RD…, or O… for what is left open in built work).
+  each, numbered on from the last one (`pool.py question`): open when the
+  question names what waits on its answer and what the answer changes in
+  the app, parked otherwise. A reading is a file of [readings/](readings/),
+  made with `readings.py new` for questions that can be scheduled, and for
+  nothing else.
 - A reading session commits its topic files without asking, as every
   session commits its verified work (AGENTS.md); pushing waits for the
   owner.
@@ -71,9 +77,11 @@ an old topic file is split into those when next touched.
   [wb-contents.md](wb-contents.md) for WB's structure, the same session,
   marked etext-only or machine-read where it is. A search with no result
   goes under *Dead ends*.
-- **Marking a reading done.** In the roadmap's Readings table, "— done
-  YYYY-MM-DD" after its name, only once its topic file holds it, names it
-  ("RD7") and carries the Tibetan it read. `SourcesTest` (core) fails if
+- **Marking a reading done.** `readings.py pass` records each pass in the
+  reading's file with the questions it closed, and marks the reading done
+  when none of its questions is left open; before that its topic file
+  holds what was read, names it ("RD7") and carries the Tibetan.
+  `SourcesTest` (core) fails if
   a done reading's topic file is missing, does not name it or holds no
   Tibetan, or if a topic file is missing from [README.md](README.md)'s
   index.
@@ -386,7 +394,11 @@ Tesseract's `bod` model is no use on these prints.
 
 ## Dead ends
 
-Searched and found wanting, so not to be repeated:
+Searched and found wanting, so not to be repeated. Since 2026-12-12 a
+reading's searches without a result go into its own file in
+[readings/](readings/), under *Searched and not found*, and are found with
+`kb.py search`; the list below is what was recorded before and is not
+added to.
 
 - **RD414, 2026-12-09, WB vol. 1 p. 10's figure 2:** the first twenty of its 29 digits on the Taikhang I5877 img. 36 (y 1028–1058, x 6340–6640) cut by eye at 7.5–14×: the digits are about 15 px tall and the 1/7/9 and 6/9 hooks stay joined; not told by glyph (q1456). The Zhol WBZ is smaller still and was not cut.
 - **Open-question investigation inv9, 2026-11-29 (q1367 q1370-q1373 q1376 q1377 q1379-q1381 q1383 q1384; none settled, notes added):** the Round 3 route by BDRC person records was tried and gives years only. `https://purl.bdrc.io/resource/P....json` is readable with curl (the person's `personEvent` entries: `onYear`, `eventWhen`, no month or day on any of these); the RID is found by a person search in the headed library (`library.bdrc.io/osearch/search?q=<Wylie>&t=Person`, links `show/bdr:P...`; the ldspdi `/lookup`, `/sparql`, queryTemplates and POST `osearch/search` endpoints are disabled or 405). Records read: P66 Karmapa 03 (1284-1339, age 56 in a note), P7 Gter bdag gling pa (1646-1714), P680 Gnam lcags rtsa gsum gter bdag gling pa (1694-1738), P1844 Sgam po pa (1079-1153), P1243 Pha dam pa sangs rgyas (death 1117?), P3312 Ma cig lab sgron (1055-1149; another source 1031-1129), P2424 Nyag bla Pad+ma bdud 'dul (1816-1872), P4024 Tilopa (988-1069 or 928-1009), P3085 Nāropa (1016-1100). Wikidata has no BDRC id for these (property empty). BDRC phrases, 0 hits: «རང་བྱུང་རྡོ་རྗེ་དགུང་ལོ་ལྔ་བཅུ་རྩ་དྲུག», «རྩ་གསུམ་གླིང་པ་དགུང་ལོ་བཞི་བཅུ་རྩ་ལྔ», «ཕ་དམ་པ་སངས་རྒྱས་ཚེས་བཅུ་ལ་གཤེགས», «མ་གཅིག་ལབ་སྒྲོན་དགུང་ལོ་དགུ་བཅུ་རྩ་དགུ», «བླ་མ་གཉིས་ཀྱི་དུས་མཆོད», «ཏི་ལོ་ནཱ་རོ་དུས་མཆོད», «ཏཻ་ལོ་པའི་འདས་མཆོད», «ཉག་བླ་པདྨ་བདུད་འདུལ་གཤེགས་པའི»; «དགུང་ལོ་ལྔ་བཅུ་རྩ་དྲུག་པ་ལ་གཤེགས» 2 hits (a king in the Tshe dbang nor bu chronicle); «སྒམ་པོ་པ་དགུང་ལོ་བདུན་ཅུ་རྩ་ལྔ» 1 hit (Dgongs gcig commentary: Gampopa passed at 75, no month). The institutions' own calendars (KTD, Rigpa, Tsurphu and the rest) were not opened in the browser in this pass.

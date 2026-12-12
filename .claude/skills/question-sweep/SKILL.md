@@ -1,13 +1,15 @@
 ---
 name: question-sweep
-description: Mark the knowledge pool's open questions that a later reading already settled. tools/sources/question_sweep.py lists the candidates in batches; one subagent per batch answers or narrows each question from the pool's own text; you merge. Use when asked to sweep, close or tidy the open questions, or for "question sweep" by name.
+description: Mark the knowledge pool's open, narrowed and parked questions that a later reading already settled. tools/sources/question_sweep.py lists the candidates in batches; one subagent per batch answers or narrows each question from the pool's own text; you merge. Use when asked to sweep, close or tidy the open questions, or for "question sweep" by name.
 ---
 
 # Question sweep
 
 Why: a reader who settles an old question usually corrects the passage and moves on, but
 leaves the question file open. This sweep updates those files. It uses only text already in
-the repository: no scans, no web, no model, no memory. When unsure, a question stays open.
+the repository: no scans, no web, no model, no memory. When unsure, a question stays as it
+is. A parked question (nothing waits on it) is swept like an open one: it can be answered,
+and it is never unparked here.
 
 Follow the steps in order. Do not skip one.
 

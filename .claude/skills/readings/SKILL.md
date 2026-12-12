@@ -1,74 +1,131 @@
 ---
 name: readings
-description: Run the open readings of docs/ROADMAP.md's Readings table in parallel, as many as the machine bears: plan with tools/sources/schedule.py, stub the shared topic files, launch one subagent per reading, merge and bookkeep each report, replan until nothing is left. Use when asked to run, launch or continue the readings, or "do the readings".
+description: Run the readings of docs/sources/readings/ that have a question to settle, at most three at once: see what can run with tools/sources/kb.py next and schedule.py plan, launch one subagent per reading, merge each report, record its pass with the questions it closed, close what is spent, stop when nothing is left. Use when asked to run, launch or continue the readings, or "do the readings". It never makes a reading to have something to run.
 ---
 
-# Readings in parallel
+# Readings: settle questions, then stop
 
-You are the launcher of docs/sources/PROTOCOL.md; its *The launcher's
-loop* is the full text, this is the order of calls. Read PROTOCOL.md
-once before the first plan.
+You are the launcher of docs/sources/PROTOCOL.md. Read its sections *Why a
+reading runs*, *When a reading stops* and *The launcher's loop* once before
+the first plan; this file is the order of calls. Run every command from the
+repository root of your worktree.
 
-1. **Worktree.** Main checkout clean on `main`; `git worktree list`.
-   Make `work/readings` as AGENTS.md says and work there.
-2. **Plan.** `python3 tools/sources/kb.py next` first: the readings whose
-   needs are met, ranked by what waits on them, and the chapters with
-   open questions and no reading planned, and the open questions no row
-   names; a chapter or a group of such questions worth a reading gets
-   its RD row in the roadmap (topic file `corpus/<siglum>/<chapter>.md`)
-   before the plan. Then `python3 tools/sources/schedule.py plan`. **Three
-   readings at once is the floor** (the owner, 2026-10-22): when it
-   launches fewer, make rows for what `kb.py next` names until three are
-   ready, unless `schedule.py machine` says the machine bears fewer; never one reading alone while another could run. Check what it
-   assumed (card, loan) against the rows; rerun with `--gpu`,
-   `--no-gpu`, `--agents` if needed, and `--skip` for rows whose last run
-   ended blocked. It writes the slot count for
-   `schedule.py slot`.
-3. **Stubs.** `python3 tools/sources/schedule.py stubs`; fix a poor
-   title; `./gradlew :core:test --tests 'zanshin.core.SourcesTest'`
-   and `python3 tools/sources/kb.py check`;
-   commit `docs: topic file stubs for <ids>`; fast-forward into `main`.
-4. **Prompts.** `python3 tools/sources/schedule.py prompts DIR` (DIR in
-   the session's scratch directory, or a new `mktemp -d`); read each; add
-   what the row lacks.
-5. **Launch** each prompt as a background subagent, one per reading, all
-   at once: a fresh executor whose only context is the prompt file (Claude
-   Code: the `Agent` tool, general-purpose, run in the background;
-   OpenCode: the `subagent` tool; Antigravity: a new conversation per reading).
-   A harness that cannot start one runs the readings one after another in
+The rule that decides everything (the owner, 2026-12-12): **a reading
+settles questions that something waits on. It is never run for the sake of
+reading.** If nothing can run, the right result of this skill is a short
+report that says so.
+
+1. **Worktree.** The main checkout is clean and on `main`; `git worktree
+   list`. Make `work/readings` as AGENTS.md says and work there.
+   **Check:** `git -C <worktree> status` is clean.
+
+2. **What can run.** `python3 tools/sources/kb.py next`, then `python3
+   tools/sources/schedule.py plan`.
+   - If the plan says "launch now (0)", **go to step 8**. Do not make a
+     reading, do not give a question a purpose, do not unpark anything to
+     get a launch.
+   - `kb.py next` may list questions "with a purpose and an effect that no
+     open reading names". For those, and only those, make a reading:
+     `python3 tools/sources/readings.py new --title "…" --source "<work,
+     volume, pages, images>" --questions q<n>,q<m> --topic
+     corpus/<siglum>/<chapter>.md --task "<what to read and how>"`. Group
+     questions of the same pages into one reading. The tool refuses a
+     question without a purpose; do not work around the refusal.
+   - A question's `waits:` and `effect:` are never yours to invent. They
+     come from a block or item of docs/ROADMAP.md that needs the answer, or
+     from the owner. If you believe a parked question matters, write it
+     under *Open* in your report with the block you think waits on it.
+   - At most three readings run at once. Fewer is normal. `--agents N`
+     lowers the number; `--gpu`/`--no-gpu` correct a wrong guess about the
+     card.
+
+   **Check:** every reading under "launch now" shows the questions it
+   settles.
+
+3. **Stubs.** `python3 tools/sources/schedule.py stubs`; fix a poor title;
+   `./gradlew :core:test --tests 'zanshin.core.SourcesTest'` and `python3
+   tools/sources/kb.py check`; commit `docs: topic file stubs for <ids>`;
+   fast-forward into `main`. Skip the commit when the stubs changed nothing.
+
+4. **Prompts.** `python3 tools/sources/schedule.py prompts DIR` (DIR in the
+   session's scratch directory, or a new `mktemp -d`). Read each prompt; add
+   a detail the reading's file lacks (an image group id, a page that moved).
+   **Check:** each prompt lists the reading's questions with "What the
+   answer changes".
+
+5. **Launch** each prompt as a background subagent, one per reading, all at
+   once: a fresh executor whose only context is the prompt file (Claude
+   Code: the `Agent` tool, general-purpose, run in the background; OpenCode:
+   the `subagent` tool; Antigravity: a new conversation per reading). A
+   harness that cannot start one runs the readings one after another in
    this session, each from its prompt file, and the end report says so. Do
    nothing else that builds or uses the emulator while they run.
-6. **Each report**: `python3 tools/sources/launcher.py merge RD<n>` from
-   `work/readings` (it rebases the reader's branch, resolves README, the corpus
-   files and wb-contents.md keeping both sides, tests and fast-forwards
-   `main`), or merge `--ff-only work/rd<n>` from the main checkout by hand
-   (rebase in its worktree if refused); in `work/readings`: mark the
-   row done only after reading the topic file's section, make each of
-   its questions a file with `python3 tools/sources/pool.py question`
-   (the sources skill; `launcher.py
-   bookkeep SPEC.json` does this, the row, the topic file's naming and the
-   dead ends from one JSON, its shape in the script's docstring), append
-   its dead ends to PLAN.md,
-   put each change for a build it reports into ROADMAP's T2.28 (an
-   owner's decision named there),
-   extend docs/sources/wb/README.md's *Images done*; `./gradlew
-   :core:test` and `python3 tools/sources/kb.py check`; commit `docs: RD<n> done, <what it settled>`;
-   fast-forward; remove the subagent's worktree and branch and its
-   scratch; then `schedule.py plan` again and launch what it frees
-   (steps 3–5 for those).
-7. **End** when the plan launches nothing and no subagent runs:
-   `python3 tools/sources/gpu.py` clean, loan returned, no browser
-   left; `git worktree list` shows the main checkout alone (remove
-   `work/readings` too), `~/ai/tibetan-ocr/scratch/` is empty, no
-   `.playwright-mcp/` in the checkout: every subagent's worktree, branch
-   and scratch is gone, also a subagent's that reported nothing. Do not
-   push. Report to the owner in English, under these labels, verbatim:
-   *Done:* each reading with its commit on `main` and what it settled;
-   *Open:* each reading not finished, with what is left and why (a
-   blocked row names its block: access, a print, the owner);
-   *Waiting:* what waits on what; *Machine:* how many ran at once and,
-   when fewer than three, the reason `schedule.py` gave. "None" under a
-   label only after the plan and the roadmap were checked for it.
 
-Never: sign a commit, push, read from memory, edit the main checkout,
-or mark a reading done on a subagent's word alone.
+6. **Each report**, one at a time, in this order:
+   1. Merge: `python3 tools/sources/launcher.py merge RD<n>` from your
+      worktree (it rebases the reader's branch, resolves the shared files
+      keeping both sides, tests and fast-forwards `main`).
+   2. Read the reading's section of its topic file. The report is checked
+      against it, not trusted.
+   3. For each question the report calls **answered**: write the answer to
+      a file and run `python3 tools/sources/pool.py answer q<n> --date
+      <today> --body FILE --cites <passage ids>`. For each it calls
+      **undecidable**: `python3 tools/sources/pool.py undecidable q<n>
+      --date <today> --body FILE`, the body naming every witness read, what
+      each shows and what would decide it. A question the report calls
+      narrowed or not reached stays as it is.
+   4. Write the bookkeeping spec (its shape is in the docstring of
+      tools/sources/launcher.py) and run `python3 tools/sources/launcher.py
+      bookkeep SPEC.json`: `closed` the questions of step 3, `narrowed`
+      the narrowed ones, `note` one or two sentences on what was read and
+      what that settled; each new doubt of the report a question, with
+      `null` as its purpose (it is filed parked). If nothing was read
+      because something outside did not answer, give `"blocked": "<what,
+      tried when>"` instead of `closed`, `narrowed` and `note`.
+   5. If the tool prints that the reading **is spent**: for each question
+      it names, run `pool.py undecidable` (the witnesses are in the
+      reading's passes) or `python3 tools/sources/pool.py park q<n> --note
+      "<why>"`; then `python3 tools/sources/readings.py close RD<n> --date
+      <today> --note "<what the passes read and why it stops>"`.
+   6. A change for a build the report names goes into ROADMAP's T2.28 (an
+      owner's decision named there). Extend docs/sources/wb/README.md's
+      *Images done* (local, not committed).
+   7. `./gradlew :core:test` and `python3 tools/sources/kb.py check`; commit
+      `docs: RD<n> pass <k>, <what it closed>` (or `RD<n> done, …`, `RD<n>
+      closed, …`, `RD<n> blocked, …`); fast-forward `main`; remove the
+      subagent's worktree and branch and its scratch.
+
+   **Check:** `python3 tools/sources/readings.py show RD<n>` shows the pass
+   and each question's state as the report gave it.
+
+7. **Replan.** `python3 tools/sources/schedule.py plan` again and launch
+   what it lists (steps 3–5). A reading that is blocked, spent, done or
+   closed is not in the plan; do not launch it by hand.
+
+8. **End**, when the plan launches nothing and no subagent runs: `python3
+   tools/sources/gpu.py` clean, loan returned, no browser left; `git
+   worktree list` shows the main checkout alone (remove `work/readings`
+   too), `~/ai/tibetan-ocr/scratch/` is empty, no `.playwright-mcp/` in the
+   checkout. Do not push. Report to the owner in English, under these
+   labels, verbatim:
+   - *Settled:* each question closed, with its reading, whether answered
+     or undecidable, and the commit on `main`;
+   - *Stopped:* each reading closed as spent or blocked, with the reason
+     and what would reopen it;
+   - *Open:* each reading still open, with the questions left and the
+     passes it has had; and any parked question you think matters, with
+     the block you think waits on it;
+   - *Machine:* how many ran at once.
+
+   "None" under a label only after `kb.py next` was read for it. When
+   nothing could run, *Settled:* and *Stopped:* are "none" and *Open:*
+   repeats what `kb.py next` printed about questions without an effect.
+
+Never: sign a commit, push, read from memory, edit the main checkout, mark
+a question answered on a subagent's word alone, give a question a purpose
+of your own invention, make a reading to fill a free subagent, or launch a
+reading the plan does not list.
+
+Before the report, check: no reading is spent and still open (`kb.py
+check` is clean); every pass you recorded names the questions it closed;
+the report has the four labels in that order.

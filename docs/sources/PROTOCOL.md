@@ -1,21 +1,83 @@
 # Reading in parallel: the protocol
 
-How the open readings of the roadmap's *Readings* table
-([ROADMAP.md](../ROADMAP.md#rd1)) are run several at a time, as many as
-the machine bears and **three at the least** (the owner, 2026-10-22: the
-machine's resources are used in full, never one reading alone while
-another could run beside it). One session, the **launcher**, picks the readings
-that can start, gives each to a subagent of its own, and does the
-bookkeeping that many hands cannot share; the subagents read. The rules
-of reading are [PLAN.md](PLAN.md)'s and are not repeated here. The
-arithmetic of this file is `tools/sources/schedule.py`; the launcher's
-steps are also the `readings` skill (`.claude/skills/readings/SKILL.md`,
-a plain file any agent can open and follow).
+How the readings of [readings/](readings/) are run, at most three at a
+time. One session, the **launcher**, picks the readings that can start,
+gives each to a subagent of its own, and does the bookkeeping that many
+hands cannot share; the subagents read. The rules of reading are
+[PLAN.md](PLAN.md)'s and are not repeated here. The arithmetic of this
+file is `tools/sources/schedule.py` and `tools/sources/readings.py`; the
+launcher's steps are also the `readings` skill
+(`.claude/skills/readings/SKILL.md`, a plain file any agent can open and
+follow).
+
+## Why a reading runs
+
+Decided by the owner on 2026-12-12, after a month in which 889 commits
+named a reading and 17 finished one, no block waited on any open reading,
+and single rows had been passed over more than forty times: **a reading
+settles points; it is never run for the sake of reading.**
+
+1. **A question has a purpose or it is parked.** A question file names
+   what waits on its answer in `waits:` (a block `block-31`, a roadmap
+   item `S3` or `T2.28`, a SPEC section `SPEC §5.9.4`, a text of the
+   catalog `text:<key>`) and, in `effect:`, what the answer changes in the
+   app: which text, row, list entry or rule comes out differently for one
+   answer than for the other. A question that names neither is `parked`:
+   kept in the pool, found by `kb.py questions --parked`, and never read
+   for. A reading is not a purpose, and neither is "the text would be
+   more certain".
+2. **A reading is a list of such questions.** `readings.py new` refuses a
+   reading without at least one question that can be scheduled. Nothing
+   else makes a reading: not a chapter nobody has opened, not a list of
+   questions no reading names, not a free subagent.
+3. **A doubt met in passing is filed parked.** What a reader reads still
+   goes into the pool with its Tibetan (PLAN.md, *The knowledge pool*);
+   the doubts it meets on the way are recorded, as parked questions. One
+   becomes open only when the launcher can name what waits on it and
+   what its answer changes.
+4. **A build pulls, a reading does not push.** When a block or an item
+   needs a fact, its builder looks for the parked questions on that
+   passage (`kb.py cites <passage>`, the saved query *Parked questions
+   that cite a passage*), gives the ones it needs their purpose
+   (`pool.py unpark QID --waits … --effect …`), and a reading is made
+   for them.
+
+`readings.py purpose QID` says why a question can or cannot be scheduled.
+
+## When a reading stops
+
+1. **Done**: none of its questions is left open or narrowed. Each was
+   answered (`pool.py answer`), found undecidable (`pool.py
+   undecidable`: every witness read, what each shows, what would decide
+   it), dropped as no question (`pool.py drop`) or parked.
+   `readings.py pass` marks it done by itself.
+2. **Spent**: its last two passes closed no question (`budget:` in its
+   file, 2 unless the owner gives more). Narrowing is recorded and does
+   not count: a pass counts when a question leaves the open set. A spent
+   reading is not launched again; `kb.py check` fails until the launcher
+   closes it (`readings.py close`), which is refused while one of its
+   questions is still open: each is marked undecidable with its
+   witnesses, or parked.
+3. **Blocked**: what it needs from outside did not come (a site that
+   does not answer, a loan that does not open, a file of the owner's).
+   The reader tries once more after ten minutes and reports the block;
+   the launcher records it (`readings.py block RDn --why …`, or
+   `"blocked"` in the bookkeeping spec). A blocked reading is not
+   launched and its attempt is not a pass; `readings.py unblock` when
+   the outside thing has come. It is never retried to see whether it
+   still fails.
+4. **Parked**: none of its questions can be scheduled (`readings.py
+   sync` does this, and opens it again when one can).
+
+A plan that launches nothing is an end, reported as such. The launcher
+does not make readings to have something to run.
 
 ## What bounds the number
 
-Readings are independent of the build, so the only bounds are the
-machine's, each with a margin, and a few things that exist once:
+At most three readings run at once (`MAX_AGENTS`; the owner,
+2026-12-12, in place of the floor of three of 2026-10-22): a ceiling,
+never a number to fill. Below it the bounds are the machine's, each with
+a margin, and a few things that exist once:
 
 | Resource | Cost of one reader, measured 2026-10-11 | Margin kept free | Bound |
 | --- | --- | --- | --- |
@@ -36,30 +98,29 @@ with the memory hogs closed it is 2 slots and more subagents.
 
 ## Which readings, in what order
 
-`schedule.py plan` reads the table and sorts:
+`schedule.py plan` reads the reading files and sorts:
 
-1. **Available**: not done, every need before the first ";" of its
-   *Needs* cell done. Needs after the ";" ("RD3 for the sky dog of
-   brides", "RD8 beside") are *best after*: the reading starts, and its
-   prompt names them, so the subagent reads what they produced if it is
-   there and marks what it could not use.
-2. **Priority**: the reading that gates the most undone readings first
-   (RD11 gates six), then the lowest number. O rows (*Left open in built
-   work*) are fillers, launched last, when subagents remain.
-3. **Resources**: a reading needs the card if its source cell names
-   images, scans, crops or boxes, and the loan if it names lent scans;
-   `--gpu` and `--no-gpu` overrule the guess, and the plan prints what
-   it assumed. The slots are filled first with card readings, then the
+1. **Can run**: state `open`, every reading in its `needs` done or
+   closed, at least one of its questions schedulable, not spent. Its
+   `after` readings are *best after*: the reading starts, and its prompt
+   names them, so the subagent reads what they produced if it is there.
+2. **Priority**: the reading that gates the most unfinished readings
+   first, then the one with the most questions to settle, then the
+   lowest number.
+3. **Resources**: a reading needs the card if its source names images,
+   scans, crops or boxes, and the loan if it names lent scans; `--gpu`
+   and `--no-gpu` overrule the guess, and the plan prints what it
+   assumed. The slots are filled first with card readings, then the
    remaining subagents with etext and catalogue readings, then more card
-   readings, which queue on the slot locks (they read the etext and the
-   pages already machine-read while they wait). The loan goes to the
+   readings, which queue on the slot locks. The loan goes to the
    highest-priority reading that needs it; the agy turn to the first
    launched.
-4. **Held**: the rest, each with its reason (the cap, the loan).
+4. **Held**, each with its reason: blocked, spent, the cap, the loan.
 
-The plan is recomputed each time a subagent reports, from the table as
-it then stands: a reading that finished frees the ones it gated, and the
-next report launches them. So the process is a pool, not fixed waves.
+The plan is recomputed each time a subagent reports, from the files as
+they then stand. `kb.py next` shows the same with each reading's
+questions, the questions with a purpose that no open reading names, and
+how many questions name what waits but not what their answer changes.
 
 ## The launcher's loop
 
@@ -68,36 +129,34 @@ next report launches them. So the process is a pool, not fixed waves.
    touched. The launcher's own edits go into its worktree,
    `work/readings`, made as AGENTS.md says (*One worktree per session*).
 2. **The plan.** In its worktree, rebased on `main`: `python3
-   tools/sources/schedule.py plan`, and look at what it assumed for the
-   card and the loan; rerun with `--gpu`/`--no-gpu`/`--agents` if the
-   table's words misled it, and with `--skip RDa RDb …` for ready rows
-   whose last run ended blocked (access, a print, the owner's PDF), so
-   that their place goes to a row that can read; `prompts` takes DIR
-   before `--skip`. The plan writes the slot count to
+   tools/sources/kb.py next`, then `python3 tools/sources/schedule.py
+   plan`, and look at what it assumed for the card and the loan; rerun
+   with `--gpu`/`--no-gpu`/`--agents` if a reading's source misled it.
+   The plan writes the slot count to
    `$XDG_RUNTIME_DIR/zanshin-gpu-slots`, which `schedule.py slot` reads.
-   **Three at once is the floor.** The plan launches at least three
-   whenever three rows are ready and the machine bears three
-   (`schedule.py machine` says whether the floor holds; card readings
-   beyond the slots queue on the lock). Fewer than
-   three only when fewer rows are ready, and then not before rows have
-   been made for what `kb.py next` names (the chapters with open
-   questions and no reading planned, the O rows left open), or when the
-   machine cannot hold three, which the report says. `--agents N` below
-   three is for a machine busy with something else, not a habit.
+   **If it launches nothing, go to step 7**: there is nothing to settle,
+   and the report says so. A reading is made only by rule 2 of *Why a
+   reading runs*: for the questions `kb.py next` lists as having a
+   purpose and no open reading, with `python3 tools/sources/readings.py
+   new --title … --source … --questions q1,q2 --topic … --task …`. The
+   launcher gives no question a purpose of its own invention: `waits:`
+   and `effect:` come from the roadmap item or block that needs the
+   answer, or from the owner.
 3. **The stubs.** `schedule.py stubs` gives every new topic file of the
    plan, and every existing file two launched readings share, a section
    per reading, `## <reading> (RDn)`, far enough apart that two
    subagents' writing never meets in one hunk, and a new file its row in
    README.md's index; a new file under `corpus/` gets the frontmatter of
-   [STRUCTURE.md](STRUCTURE.md), and the reading's row names it so
+   [STRUCTURE.md](STRUCTURE.md), and the reading's file names it so
    (`corpus/<siglum>/<chapter>.md`). Correct a new file's title if the file name made a
    poor one. Commit, `docs: topic file stubs for <RDa, RDb, …>`, merge
    fast-forward into `main`.
 4. **The prompts.** `schedule.py prompts DIR` writes one prompt per
-   launched reading, from the row's *Prompt* cell, its pages, its topic
-   file and section, the `main` it starts from and its resources. Read
-   each once: a prompt that needs a detail the row lacks (an image
-   group id, a page that moved) gets it added by hand.
+   launched reading, from its file: the questions it settles with what
+   each answer changes, its task, its pages, its topic file and section,
+   the `main` it starts from and its resources. Read each once: a prompt
+   that needs a detail the file lacks (an image group id, a page that
+   moved) gets it added by hand.
 5. **Launch** every planned reading as a background subagent with its
    prompt: a fresh executor with no context but the prompt (Claude Code:
    the `Agent` tool, run in the background; OpenCode: the `subagent` tool;
@@ -112,22 +171,39 @@ next report launches them. So the process is a pool, not fixed waves.
    - **Merge**: from the main checkout, `git merge --ff-only work/rd<n>`.
      A refusal means `main` moved: rebase in that subagent's worktree
      keeping both sides, run `SourcesTest` there, merge again.
-   - **Bookkeep**, in `work/readings` rebased on the new `main`: the
-     reading's row marked "— done YYYY-MM-DD" after its name only if its
-     topic file now holds its text (the subagent's checks of step 5 are
-     read, not trusted); a reading not finished keeps its row with a
-     note of what is left, or a new O… row; each of its questions a
-     file, `python3 tools/sources/pool.py question --title … --cites …
-     --waits …`, numbered on from the last question anywhere, and the
-     "Question:" lines in the topic file replaced by the numbers; its dead ends appended to PLAN.md's *Dead ends*
-     with the date; every change for a build it reports (a list entry
-     or a reading the scan reads otherwise) added to the roadmap's
-     corrections item, [T2.28](../ROADMAP.md#t2-28), with its row and
-     topic file, so that a block builds it, and one that waits on the
-     owner named as a decision there;
-     `docs/sources/wb/README.md`'s *Images done* extended
-     (local, not committed). `./gradlew :core:test` in full; commit
-     `docs: RD<n> done, <what it settled>`; merge fast-forward.
+   - **Bookkeep**, in `work/readings` rebased on the new `main`, in
+     this order:
+     1. Read the reading's section of its topic file (the subagent's
+        checks of step 5 are read, not trusted).
+     2. For each question of the reading the report calls answered:
+        `pool.py answer`; undecidable: `pool.py undecidable` with the
+        witnesses the report names; neither: left as it is.
+     3. Each new doubt the report lists becomes a question file. It is
+        parked unless the launcher can name what waits on it and what
+        its answer changes, from a block or item of the roadmap and not
+        of its own invention.
+     4. The pass goes into the reading's file with the questions it
+        closed and narrowed and a note of one or two sentences; a block
+        instead, if nothing was read. `python3 tools/sources/launcher.py
+        bookkeep SPEC.json` does 3 and 4, the topic file's naming, the
+        dead ends (into the reading's file) and the roadmap's table from
+        one JSON, its shape in the script's docstring; by hand they are
+        `pool.py question`, `readings.py pass` or `block`, `readings.py
+        table`.
+     5. If the tool says the reading is **spent**: dispose of each
+        question left (`pool.py undecidable` or `pool.py park`), then
+        `readings.py close RDn --date … --note …`. It is not launched
+        again.
+     6. Every change for a build the report names (a list entry or a
+        reading the scan reads otherwise) goes into the roadmap's
+        corrections item, [T2.28](../ROADMAP.md#t2-28), with its reading
+        and topic file, and one that waits on the owner is named as a
+        decision there; `docs/sources/wb/README.md`'s *Images done*
+        extended (local, not committed).
+     7. `./gradlew :core:test` in full and `python3 tools/sources/kb.py
+        check`; commit `docs: RD<n> pass <k>, <what it closed>` (or
+        `RD<n> done`, `RD<n> closed`, `RD<n> blocked`); merge
+        fast-forward.
    - **Clean**: `git worktree remove --force` and `git branch -d` for
      that subagent; its scratch directory deleted (also when the subagent
      reported nothing: a run that read nothing still leaves a worktree, a
@@ -135,12 +211,15 @@ next report launches them. So the process is a pool, not fixed waves.
      under `docs/sources/wb/` kept.
    - **Replan**: `schedule.py plan` again; what became available, within
      the subagents now free, is stubbed, prompted and launched as above.
+     A reading that just reported is launched again only if its pass
+     closed a question or it has a pass left in its budget.
 7. **The end**, when the plan launches nothing and no subagent runs:
    `gpu.py` clean, no browser left running, the loan returned, `git
    worktree list` showing the main checkout and `work/readings` alone
    (then that one removed too), `~/ai/tibetan-ocr/scratch/` empty, no
    `.playwright-mcp/` in the checkout (owner, 2026-11-07: nothing is left
-   behind), and the report to the owner: the readings done with their commits, what
+   behind), and the report to the owner: each reading with the questions its
+   passes closed, what was closed as spent or blocked and why, what
    stays open, what waits on what. Pushing waits for the owner's word;
    a push carries every session's commits.
 
@@ -163,14 +242,16 @@ mkdir -p ~/ai/tibetan-ocr/scratch/rd<n>
 No vectors are needed: a reading runs `SourcesTest` only. **Check:**
 `git -C $W log -1` shows the `main` the prompt names (the stub commit).
 
-### 1. The rules and the row
+### 1. The rules and the reading
 
 Read, in this order: [README.md](README.md) (sigla, how the files
 quote), [PLAN.md](PLAN.md) (*Before starting*, *The knowledge pool*,
 *Tools*, *Workflow*, *Dead ends*), SPEC §8 (no text without a published
 source, facts in our own words, no non-commercial licence), the
-reading's row in the roadmap's *Readings* table and the item sections it
-is *For*, the topic file as it stands, `wb-contents.md`'s rows for the
+reading's file `readings/rd<n>.md` (its questions, its task, and its
+log of earlier passes: a place a pass already read with the same
+witnesses is not read again), each question file it names, the item
+sections that wait on them, the topic file as it stands, `wb-contents.md`'s rows for the
 chapters it will open, and the questions that name its pages
 (`kb.py questions --open`, `kb.py cites`). Write down the page and image numbers to read (WB vol. 1:
 image = page + 10; vol. 2: image = page + 8; check on the first scan).
@@ -258,25 +339,26 @@ old shape:
   (བླ, bla)"); bla is never "soul", sri never "vampire";
 - a modern author's text (Dr. Chenagtsang, KD's essays) quoted no
   further than the facts need; the public-domain texts in full;
-- under a heading *Open* at the end of the section: questions for a
-  reader of the tradition, **unnumbered**, each starting "Question:"; and
-  under *Searched and not found*: each search without a result, with
-  where it was made. The launcher makes the questions files in
-  `questions/` and moves the dead ends into PLAN.md, so neither is
-  edited by the subagent.
+- under a heading *Open* at the end of the section: every doubt met on
+  the way that is not one of the reading's questions, **unnumbered**,
+  each starting "Doubt:"; and under *Searched and not found*: each
+  search without a result, with where it was made. The launcher files
+  the doubts as questions (parked, unless something waits on them) and
+  moves the dead ends into the reading's file, so neither is edited by
+  the subagent.
 
 Besides the topic file: the chapter's row in `wb-contents.md` (what has
 now been read of it), and the topic file's row in README.md's index
 (*State*: what was read on the scan, with the date; a stub's "nothing
 read yet" replaced). Nothing else: not the roadmap, not PLAN.md, not
-`questions/`, not SPEC or code. **Check**, against the list of
+`questions/` or `readings/`, not SPEC or code. **Check**, against the list of
 pages from step 1: every page appears with its image number;
 `grep -c '[ༀ-࿿]'` on the section is not zero; no sentence about the
 app or its code in the section; no Tibetan script or Wylie without its
 English; nothing written from memory, nothing under a non-commercial
 licence, no personal data; every doubt met in steps 3–5 (a flag left
 unsettled, an agy answer not confirmed on the scan, a page not found, a
-word not identified) is either settled in the text or a "Question:"
+word not identified) is either settled in the text or a "Doubt:"
 line under *Open*, and every search without a result is under
 *Searched and not found*.
 
@@ -316,17 +398,22 @@ the kind:
 2. the pages and images read, and with what (Yigdzin-1 only, with
    MITRA, by eye, agy for N crops);
 3. what was found, in a few lines, with the topic file's section named;
-4. the questions, verbatim, for numbering;
+4. each question of the reading on a line of its own, `q<n>:` and one of
+   **answered** (the answer, with its passage id), **narrowed** (to
+   what), **undecidable** (each witness read and what it shows, and what
+   would decide it) or **not reached** (why); then, under "New doubts:",
+   the "Doubt:" lines verbatim, or "none";
 5. the dead ends, verbatim;
-6. what the row asked for and was not done, and why (pages missing on
-   BDRC, a restricted volume, a *best after* reading not yet there,
-   time);
+6. what the reading asked for and was not done, and why (pages missing
+   on BDRC, a restricted volume, a *best after* reading not yet there,
+   time), and any block: what did not answer, tried when, twice;
 7. the scratch directory, and whether the shared scan cache gained
    pages;
 8. `gpu.py`'s last line.
 
 A subagent that is blocked (a loan that will not open, a volume that
-answers 401, no slot for twenty minutes) says so in its report rather
+answers 401, a site in error, no slot for twenty minutes) tries once
+more after ten minutes, then says so in its report and stops, rather
 than working around it with a new tool or a reading from memory.
 
 ## The prompt for a subagent
@@ -335,13 +422,21 @@ than working around it with a new tool or a reading from memory.
 written by hand:
 
 ```text
-Read RD<n> for Zanshin Calendar: <the row's Prompt column, verbatim>.
+Read RD<n> for Zanshin Calendar: <the reading's Task, verbatim>.
+
+The reading exists to settle these questions, and nothing else decides
+whether it succeeded:
+- q<n> (docs/sources/questions/q<nnnn>.md): <its title>
+  What the answer changes: <its effect>
 
 You are one of several readers working at once; follow
 docs/sources/PROTOCOL.md, "The subagent's sequence", step by step, and
 docs/sources/PLAN.md for how to read. Your worktree is
 ../Zanshin_Calendar-wt/rd<n>, branch work/rd<n>, from main at <hash>.
-Pages: <the row's source cell>.
+The reading's file, with its earlier passes:
+docs/sources/readings/rd<n>.md. Read its log first and do not repeat a
+pass it records.
+Pages: <the reading's source>.
 Your topic file: <file>; section "<heading>" in <file>.
 [when the topic file is under corpus/:] Your topic file is a corpus file:
 each passage with `pool.py passage`, the facts as claims (the sources skill).
@@ -349,14 +444,25 @@ Resources: <card | etext>, <loan>, <agy>, <best after RDm>. A model
 runs only through `python3 tools/sources/schedule.py slot -- ...`, which
 waits for a free GPU slot. The archive.org loan is <yours | not yours>;
 agy is <your turn | not your turn: write doubts down as doubts>.
-Do not merge, push, edit the main checkout, number questions, edit
-ROADMAP.md, PLAN.md or questions/, or sign anything. Stop after
-the rebase and report in the shape of step 8.
 
-Before the report, check: step 5's check passed; every doubt met in
-steps 3-5 (…) is either settled in the text or written as a
-"Question:" line under *Open*; the report has step 8's eight items in
-that order, every sentence English (Tibetan only in quoted passages
-and questions), and items 4 and 5 say "none" only when the section's
-*Open* and *Searched and not found* are empty.
+When to stop on a question: once every witness the reading's file and
+PLAN.md name for the place has been read, and they still disagree or
+none is legible, the question is undecidable on these witnesses. Say so,
+name each witness and what it shows, and name what would decide it. Do
+not enlarge the same crop again and do not look for one more witness
+than the place has. A site that does not answer, a loan that does not
+open or a file that is missing is a block: try it once more after ten
+minutes, then report it as a block and stop.
+
+Do not merge, push, edit the main checkout, number questions, edit
+ROADMAP.md, PLAN.md, questions/ or readings/, or sign anything. Stop
+after the rebase and report in the shape of step 8.
+
+Before the report, check: step 5's check passed; each of the questions
+above has its line under item 4 (answered, narrowed, undecidable or not
+reached); every doubt met in steps 3-5 that is not one of those
+questions is a "Doubt:" line under *Open* in your section; the report
+has step 8's eight items in that order, every sentence English (Tibetan
+only in quoted passages and questions), and items 4 and 5 say "none"
+only where there is nothing of the kind.
 ```
