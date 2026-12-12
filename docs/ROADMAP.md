@@ -215,6 +215,9 @@ tools/sources/readings.py table`) and lists the readings not finished.
 | <a id="rd439"></a>[RD439](sources/readings/rd439.md) | WB vol. 1 ch. 13 pp. 155–157: the questions that no row names (q1537 the breath-taking stack, q1538 and … | parked | — | 0 to settle | 0; 4 before the pass log |
 | <a id="rd440"></a>[RD440](sources/readings/rd440.md) | WB vol. 1 ch. 13 and the manuscript I1LT0800: the doubts that no row names (q1479 and q1480 the 11th … | parked | — | 0 to settle | 0; 7 before the pass log |
 | <a id="rd441"></a>[RD441](sources/readings/rd441.md) | WB vol. 2 pp. 367–369 (ch. 33): the doubts that no row names (q1464 the grave's sri, «བཏུད» or «བདུད», and … | parked | — | 0 to settle | 0; 3 before the pass log |
+| <a id="rd442"></a>[RD442](sources/readings/rd442.md) | The first dream's night and Daikoku's days (q917, q1002, q1386, q1397): the Edo source for the 初夢 on 2 … | open | S3, text:reading.Festival.子祭, text:reading.Festival.甲子祭 | 4 to settle | 0 |
+| <a id="rd443"></a>[RD443](sources/readings/rd443.md) | Words no dictionary glosses (q544, q612, q943, q312): «ཕྱ་ཐེར», the Chub day, SKP's «སོ་ནི་འབུད», the … | open | SPEC §5.9.11, block-31, text:reading.CombinationDay.CHUB_NYI, text:wording.sewing_tents_and_felt | 4 to settle | 0 |
+| <a id="rd444"></a>[RD444](sources/readings/rd444.md) | The grave provisions' trigrams and seals (q260, q261, q637): the dead's trigram, khon's missing seal, gin … | open | block-31 | 3 to settle | 0 |
 | <a id="o5"></a>[O5](sources/readings/o5.md) | Open question 1: the yoga ranking's «རང་སྐྱེས» line; no reading found; not planned | parked | — | 0 to settle | 0 |
 
 418 readings done and 0 closed, each in its file under [sources/readings/](sources/readings/).
