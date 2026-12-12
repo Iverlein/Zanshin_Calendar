@@ -9288,23 +9288,23 @@ So the line is the belly-crawler's head and face, and it changes with the season
 
 **Open**
 
-Question: is «ཀན་རྐོན» (kan rkon), the block's spelling in the mouse, tiger, hare and pig wheels of I1KG11905, a spelling of the old couple «རྒན་རྒོན» (rgan rgon), as the machines write it, or another name?
+- Question 1787 ([q1787](questions/q1787.md)): is «ཀན་རྐོན» (kan rkon), the block's spelling in the mouse, tiger, hare and pig wheels of I1KG11905, a spelling of the old couple «རྒན་རྒོན» (rgan rgon), as the machines write it, or another name?
 
-Question: on img. 443 (printed p. 433), do the bottom-row boxes of the horse and the sheep read «མགོ་བྱང» (Yigdzin-1 in both, the eye's lean) or «མགོ་བྱུང» (MITRA in both)? The same doubt as q1749 on the bull box, not renumbered.
+- Question 1788 ([q1788](questions/q1788.md)): on img. 443 (printed p. 433), do the bottom-row boxes of the horse and the sheep read «མགོ་བྱང» (Yigdzin-1 in both, the eye's lean) or «མགོ་བྱུང» (MITRA in both)? The same doubt as q1749 on the bull box, not renumbered.
 
-Question: why do both the Bhutan horse wheel (img. 443) and KP's horse panel put the belly-crawler's head south in summer, against WB no. 50's west, while the Bhutan sheep wheel keeps WB's west where KP's sheep panel has south (q1494)?
+- Question 1789 ([q1789](questions/q1789.md)): why do both the Bhutan horse wheel (img. 443) and KP's horse panel put the belly-crawler's head south in summer, against WB no. 50's west, while the Bhutan sheep wheel keeps WB's west where KP's sheep panel has south (q1494)?
 
-Question: on img. 443, do the horse's and the sheep's top-row boxes (x 1850–2075 and 3450–3690, y 200–365) read «ཀན་རྐོན» after «འབྲུག་ལྷ» on a second cut that MITRA does not loop on, and does either name a head, as the tiger's, hare's and pig's old-couple boxes do?
+- Question 1790 ([q1790](questions/q1790.md)): on img. 443, do the horse's and the sheep's top-row boxes (x 1850–2075 and 3450–3690, y 200–365) read «ཀན་རྐོན» after «འབྲུག་ལྷ» on a second cut that MITRA does not loop on, and does either name a head, as the tiger's, hare's and pig's old-couple boxes do?
 
-Question: on img. 445, is the head word after the pig's «ཀན་རྐོན» «མགོ་ལྷོ» (the eye at 3×; Yigdzin-1 «ཚག་གོ་ལྷ», MITRA no reading)?
+- Question 1791 ([q1791](questions/q1791.md)): on img. 445, is the head word after the pig's «ཀན་རྐོན» «མགོ་ལྷོ» (the eye at 3×; Yigdzin-1 «ཚག་གོ་ལྷ», MITRA no reading)?
 
-Question: on img. 441, is the last word of the tiger's top-row belly-crawler line «ནུབ» (the eye at 3× and 6×; MITRA «ཤུབྷ»), on a second machine cut?
+- Question 1792 ([q1792](questions/q1792.md)): on img. 441, is the last word of the tiger's top-row belly-crawler line «ནུབ» (the eye at 3× and 6×; MITRA «ཤུབྷ»), on a second machine cut?
 
-Question: which side of the Bhutan month wheels is east, so that the place of the blue and the earth's mouse road boxes can be read as a direction (q1476)?
+- Question 1793 ([q1793](questions/q1793.md)): which side of the Bhutan month wheels is east, so that the place of the blue and the earth's mouse road boxes can be read as a direction (q1476)?
 
-Question: the centre of both squares reads «སྡེ་བརྒྱད། ཚེས་ཐེབས།» by eye: is the square the dates on which the eight classes strike, and is RD124's «སྤྱི་བརྒྱུད» for KP's centre a misreading?
+- Question 1794 ([q1794](questions/q1794.md)): the centre of both squares reads «སྡེ་བརྒྱད། ཚེས་ཐེབས།» by eye: is the square the dates on which the eight classes strike, and is RD124's «སྤྱི་བརྒྱུད» for KP's centre a misreading?
 
-Question: what do the marks «××» and «++» of the Bhutan wheels count, now that «××» stands after «ས་དམག། བསམས་ཁང།» in the tiger wheel's bottom-left box and not after the golden power or Vaiśravaṇa (q1497)?
+- Question 1795 ([q1795](questions/q1795.md)): what do the marks «××» and «++» of the Bhutan wheels count, now that «××» stands after «ས་དམག། བསམས་ཁང།» in the tiger wheel's bottom-left box and not after the golden power or Vaiśravaṇa (q1497)?
 
 Question 1211 ([q1211](questions/q1211.md)), 1213 ([q1213](questions/q1213.md)), 1219 ([q1219](questions/q1219.md)) and 1224 ([q1224](questions/q1224.md)): the KD vol. 3 leaves, not opened in this run for want of the loan; the questions stand as they are.
 

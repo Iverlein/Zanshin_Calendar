@@ -3430,8 +3430,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | open; cites wb.1:p154r |
 | [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | open; cites wb.1:p147u |
 | [questions/q1482.md](questions/q1482.md) | question q1482 | Zhol rat chart: «བྱིས་པ» heading or name | open; cites wb.1:p147u |
-| [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | open; cites — |
-| [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | open; cites — |
+| [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | answered; cites — |
+| [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | answered; cites — |
 | [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | open; cites — |
 | [questions/q1486.md](questions/q1486.md) | question q1486 | Model almanac: what moves the zhing phung run by quarter | open; cites wb.1:p163j |
 | [questions/q1487.md](questions/q1487.md) | question q1487 | Model almanac: btsan with sunrise every third month | open; cites wb.1:p163j |
@@ -3529,8 +3529,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1579.md](questions/q1579.md) | question q1579 | WB vol. 1 ch. 13, p. 139 upper chart question 1 (RD195, fourteenth pass) | open; cites wb.1:p139 |
 | [questions/q1580.md](questions/q1580.md) | question q1580 | WB vol. 1 ch. 13, p. 139 upper chart question 2 (RD195, fourteenth pass) | open; cites wb.1:p139 |
 | [questions/q1581.md](questions/q1581.md) | question q1581 | Bhutan mouse wheel, the old-couple box of I1KG11905 img. 446 (RD181, ninth run) | open; cites — |
-| [questions/q1582.md](questions/q1582.md) | question q1582 | Bhutan mouse wheel, the box before ལྷོ on img. 446, face or བེ (RD432, second cut) | open; cites — |
-| [questions/q1583.md](questions/q1583.md) | question q1583 | KP corner cells, numerals or panel corners, and the square count (RD432) | open; cites — |
+| [questions/q1582.md](questions/q1582.md) | question q1582 | Bhutan mouse wheel, the box before ལྷོ on img. 446, face or བེ (RD432, second cut) | answered; cites — |
+| [questions/q1583.md](questions/q1583.md) | question q1583 | KP corner cells, numerals or panel corners, and the square count (RD432) | answered; cites — |
 | [questions/q1584.md](questions/q1584.md) | question q1584 | WB vol. 1 ch. 13, 2nd month boxes, question 1 (RD430) | open; cites wb.1:p159q |
 | [questions/q1585.md](questions/q1585.md) | question q1585 | WB vol. 1 ch. 13, 2nd month boxes, question 2 (RD430) | open; cites wb.1:p159q |
 | [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | open; cites wb.1:p159q |
@@ -3563,7 +3563,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1613.md](questions/q1613.md) | question q1613 | RD420 the Ladder of Liberation (pp. 347–379): who wrote it, and its colophon's lineage | open; cites — |
 | [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | open; cites — |
 | [questions/q1615.md](questions/q1615.md) | question q1615 | RD199 Zhol img. 152, the dragon chart's top-left cell: earth lords by name, and the heading | open; cites — |
-| [questions/q1616.md](questions/q1616.md) | question q1616 | RD432 pig wheel's old-couple box, img. 445: the second line and the head word | open; cites — |
+| [questions/q1616.md](questions/q1616.md) | question q1616 | RD432 pig wheel's old-couple box, img. 445: the second line and the head word | answered; cites — |
 | [questions/q1617.md](questions/q1617.md) | question q1617 | RD434 p. 359 at lines 13 and 19: «ཤིས» or «ཤེས» | open; cites — |
 | [questions/q1618.md](questions/q1618.md) | question q1618 | RD434 p. 358 line 1: «ཕོ» or «པོ» in «ཕོ་ཆས» | open; cites — |
 | [questions/q1619.md](questions/q1619.md) | question q1619 | RD434 p. 359 line 18: which Taikhang strip carries the hour line | open; cites — |
@@ -3596,7 +3596,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
 | [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
 | [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | answered; cites wb.1:p10-11 |
-| [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | open; cites — |
+| [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | answered; cites — |
 | [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | open; cites — |
 | [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | open; cites — |
 | [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | open; cites — |
@@ -3654,7 +3654,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1704.md](questions/q1704.md) | question q1704 | RD434 fourth pass: ཤིས or ཤེས in the stacks of img. 365 bands 13 and 19 (p. 359) | open; cites — |
 | [questions/q1705.md](questions/q1705.md) | question q1705 | RD434 fourth pass: ཕོ or པོ in ཕོ་ཆས on img. 364 band 1 (p. 358 line 1) | open; cites — |
 | [questions/q1706.md](questions/q1706.md) | question q1706 | RD434 fourth pass: which of the 21 and 16 flagged bands the reprint or Taikhang settles at 4x (pp. 359, 358) | open; cites — |
-| [questions/q1707.md](questions/q1707.md) | question q1707 | RD432 fifth run: the hare wheel's old-couple box, one whole-wheel cut (img. 441, p. 431) | open; cites — |
+| [questions/q1707.md](questions/q1707.md) | question q1707 | RD432 fifth run: the hare wheel's old-couple box, one whole-wheel cut (img. 441, p. 431) | answered; cites — |
 | [questions/q1708.md](questions/q1708.md) | question q1708 | RD420 third pass: are the ང་ཉིད and བདག་ལ་གསོལ་བཏབ lines the Guru's own words or the practitioner's prayers (q1268) | open; cites — |
 | [questions/q1709.md](questions/q1709.md) | question q1709 | RD420 third pass: which BDRC etext chunks cover pp. 256–370 of the Gser thang fasting collection | open; cites — |
 | [questions/q1710.md](questions/q1710.md) | question q1710 | RD435 second run: on the 1996 print's p. 136 (img. 146), can the first stack of upper T4 be told as ཊ («སྟག» | open; cites — |
@@ -3699,7 +3699,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1749.md](questions/q1749.md) | question q1749 | Bull wheel, img. 446: the head word after མགོ in the bull box (RD436) | open; cites — |
 | [questions/q1750.md](questions/q1750.md) | question q1750 | Left wheel, img. 446: which box is the old-couple box (RD436) | open; cites — |
 | [questions/q1751.md](questions/q1751.md) | question q1751 | Zhol img. 1072: does the print carry p. 319 with its nine lines (RD434) | open; cites wb.2:p319 |
-| [questions/q1752.md](questions/q1752.md) | question q1752 | KP square, img. 78: are the numerals printed numbers or panel marks (RD432) | open; cites — |
+| [questions/q1752.md](questions/q1752.md) | question q1752 | KP square, img. 78: are the numerals printed numbers or panel marks (RD432) | answered; cites — |
 | [questions/q1753.md](questions/q1753.md) | question q1753 | The Punarvasu verse's fourth syllable, «རླུང» or «ཆུང» (p. 316, RD159) | open; cites wb.2:p316b |
 | [questions/q1754.md](questions/q1754.md) | question q1754 | The foot line of p. 367's Nine block, in a sharper copy (RD158) | open; cites wb.2:p367 |
 | [questions/q1755.md](questions/q1755.md) | question q1755 | Does view 12's lower band name where the remedy is taught (RD366) | open; cites — |
@@ -3734,6 +3734,15 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1784.md](questions/q1784.md) | question q1784 | Box 17 of the 2nd month: the klu of the 1996 print (RD430) | open; cites — |
 | [questions/q1785.md](questions/q1785.md) | question q1785 | WB ch. 2 p. 16 ll. 23–28: the letter groups after «གྷོ་ངལ་གྷ།» on the Taikhang | open; cites wb.1:p16 |
 | [questions/q1786.md](questions/q1786.md) | question q1786 | WB ch. 2 p. 16 l. 23: the stored «དལ» against the blocks' «ངལ» — a misprint of the 1996 typeset, or «དལ» on the Zhol too? | open; cites wb.1:p16 |
+| [questions/q1787.md](questions/q1787.md) | question q1787 | Bhutan month wheels: is the block's «ཀན་རྐོན» the old couple «རྒན་རྒོན» or another name? | open; cites — |
+| [questions/q1788.md](questions/q1788.md) | question q1788 | Bhutan img. 443: the horse's and sheep's bottom-row «མགོ་བྱང» or «མགོ་བྱུང»? | open; cites — |
+| [questions/q1789.md](questions/q1789.md) | question q1789 | Why do the Bhutan and KP horse wheels put the belly-crawler's summer head south, against WB no. 50's west? | open; cites — |
+| [questions/q1790.md](questions/q1790.md) | question q1790 | Bhutan img. 443: the horse's and sheep's top-row old-couple boxes on a second cut, and their heads | open; cites — |
+| [questions/q1791.md](questions/q1791.md) | question q1791 | Bhutan img. 445: the pig's old-couple head word «མགོ་ལྷོ»? | open; cites — |
+| [questions/q1792.md](questions/q1792.md) | question q1792 | Bhutan img. 441: the tiger's top-row belly-crawler line's last word «ནུབ», on a second machine cut | open; cites — |
+| [questions/q1793.md](questions/q1793.md) | question q1793 | Which side of the Bhutan month wheels is east (q1476)? | open; cites — |
+| [questions/q1794.md](questions/q1794.md) | question q1794 | The squares' centre «སྡེ་བརྒྱད། ཚེས་ཐེབས།»: the dates the eight classes strike, and RD124's «སྤྱི་བརྒྱུད» | open; cites — |
+| [questions/q1795.md](questions/q1795.md) | question q1795 | What do the Bhutan wheels' marks «××» and «++» count (q1497)? | open; cites — |
 
 <!-- end pool index -->
 
