@@ -135,8 +135,10 @@ below it when it comes, dated, with its passage.
 
 A question is **scheduled** (a reading may be made for it) only when it is
 open or narrowed, something in `waits:` is still to be built or is a SPEC
-section or text, and `effect:` says what its answer changes in the app
-([PROTOCOL.md](PROTOCOL.md), *Why a reading runs*). The states: **open**;
+section or text, and `effect:` says what its answer changes in what the
+app computes or shows today, or in what an item not yet built will
+([PROTOCOL.md](PROTOCOL.md), *Why a reading runs*; an answer that would
+only add something new is parked with a note "Would add:"). The states: **open**;
 **narrowed** (part of it answered, the rest stated); **parked** (nothing
 waits on it: kept, found by `kb.py questions --parked`, never read for);
 **answered**; **undecidable** (every witness at hand read, none decides:

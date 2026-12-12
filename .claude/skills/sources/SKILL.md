@@ -75,8 +75,11 @@ Every fact a session learns from a source goes into the pool in that session
   the answer (a block or item of docs/ROADMAP.md still to be built, a SPEC
   section, a text of the catalog as `text:<key>`); `--effect` says in one
   sentence what the app shows or computes differently for one answer than
-  for the other. "The text would be more certain" is not an effect: such a
-  doubt is parked. Never invent a purpose to keep a question open. A
+  for the other, where the app computes or shows that thing today or a
+  roadmap item not yet built says it will. "The text would be more certain"
+  is not an effect: such a doubt is parked. An answer that would only let
+  something new be added to the app is not one either: park it with
+  `pool.py park qN --note "Would add: <what>"`. Never invent a purpose to keep a question open. A
   subagent reading under the readings skill does not number: it reports its
   doubts verbatim and the launcher runs this.
 - **A question closed without an answer**: `pool.py undecidable qN --date …

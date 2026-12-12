@@ -25,7 +25,13 @@ settles points; it is never run for the sake of reading.**
    answer than for the other. A question that names neither is `parked`:
    kept in the pool, found by `kb.py questions --parked`, and never read
    for. A reading is not a purpose, and neither is "the text would be
-   more certain".
+   more certain". The effect is on something the app computes or shows
+   today, or on what a roadmap item not yet built says it will compute
+   or show. A question whose answer would only let something new be
+   added (a lord the app leaves out for want of a seat, a row it does
+   not show) is parked with a note that begins "Would add:", until a
+   roadmap item plans the addition: whether to add is the owner's
+   choice, not a reading's (`grep -l "Would add:" docs/sources/questions/*`).
 2. **A reading is a list of such questions.** `readings.py new` refuses a
    reading without at least one question that can be scheduled. Nothing
    else makes a reading: not a chapter nobody has opened, not a list of
