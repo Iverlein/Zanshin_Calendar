@@ -3405,7 +3405,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1441.md](questions/q1441.md) | question q1441 | p. 18 l. 23: «སྐྲ་གཉིས་པ» or «སྒྲ་གཉིས་པ»? | answered; cites wb.1:p18 |
 | [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | answered; cites wb.1:p17 |
 | [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
-| [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | open; cites wb.1:p156f, wb.1:p157f |
+| [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | answered; cites wb.1:p156f, wb.1:p157f, wb.1:p156g, wb.1:p157g, wb.1:p161b, wb.1:p170g |
 | [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | answered; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e, wb.2:p234r |
 | [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | narrowed; cites wb.1:p158-165k |
 | [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
@@ -3419,9 +3419,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | open; cites wb.2:p360-361 |
 | [questions/q1456.md](questions/q1456.md) | question q1456 | WB vol. 1 p. 10's second long figure: its first twenty of 29 digits | answered; cites wb.1:p10-11 |
 | [questions/q1457.md](questions/q1457.md) | question q1457 | WB ch. 13 pp. 136–141: what the ring charts' cells stand for | open; cites wb.1:p136e |
-| [questions/q1458.md](questions/q1458.md) | question q1458 | Model almanac box 15 of the 2nd and 3rd months: its own entry | open; cites wb.1:p159f |
-| [questions/q1459.md](questions/q1459.md) | question q1459 | Model almanac 2nd month: klu with zhebs against klu bzlog | open; cites wb.1:p159f |
-| [questions/q1460.md](questions/q1460.md) | question q1460 | Model almanac 2nd month box 4: the blotted mewa numeral | open; cites wb.1:p159f |
+| [questions/q1458.md](questions/q1458.md) | question q1458 | Model almanac box 15 of the 2nd and 3rd months: its own entry | narrowed; cites wb.1:p159f |
+| [questions/q1459.md](questions/q1459.md) | question q1459 | Model almanac 2nd month: klu with zhebs against klu bzlog | answered; cites wb.1:p159f, wb.1:p159u, wb.1:p159v, wb.1:p160g |
+| [questions/q1460.md](questions/q1460.md) | question q1460 | Model almanac 2nd month box 4: the blotted mewa numeral | answered; cites wb.1:p159f, wb.1:p159u |
 | [questions/q1461.md](questions/q1461.md) | question q1461 | WB p. 71: the syllable before «ཆུང», «གླུ» or «གཞུང» | open; cites wb.2:p71 |
 | [questions/q1462.md](questions/q1462.md) | question q1462 | WB ch. 2 p. 16 line 23: «གྲྀ» and «གྷུ» in one fused stack? | answered; cites wb.1:p16 |
 | [questions/q1463.md](questions/q1463.md) | question q1463 | WB ch. 2 pp. 16–17: the Zhol rows need a larger print | open; cites wb.1:p16 |
@@ -3447,11 +3447,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | answered; cites — |
 | [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | answered; cites — |
 | [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | open; cites — |
-| [questions/q1486.md](questions/q1486.md) | question q1486 | Model almanac: what moves the zhing phung run by quarter | open; cites wb.1:p163j |
-| [questions/q1487.md](questions/q1487.md) | question q1487 | Model almanac: btsan with sunrise every third month | open; cites wb.1:p163j |
-| [questions/q1488.md](questions/q1488.md) | question q1488 | Model almanac: the framed letter ཀ | open; cites wb.1:p163j |
-| [questions/q1489.md](questions/q1489.md) | question q1489 | Model almanac 4th month box 25: sprel and BAG | open; cites wb.1:p163j |
-| [questions/q1490.md](questions/q1490.md) | question q1490 | Model almanac: the longest boxes' words | open; cites wb.1:p163j |
+| [questions/q1486.md](questions/q1486.md) | question q1486 | Model almanac: what moves the zhing phung run by quarter | narrowed; cites wb.1:p163j |
+| [questions/q1487.md](questions/q1487.md) | question q1487 | Model almanac: btsan with sunrise every third month | answered; cites wb.1:p163j, wb.1:p161b, wb.1:p170g, wb.1:p169k |
+| [questions/q1488.md](questions/q1488.md) | question q1488 | Model almanac: the framed letter ཀ | narrowed; cites wb.1:p163j |
+| [questions/q1489.md](questions/q1489.md) | question q1489 | Model almanac 4th month box 25: sprel and BAG | answered; cites wb.1:p163j, wb.1:p163k |
+| [questions/q1490.md](questions/q1490.md) | question q1490 | Model almanac: the longest boxes' words | narrowed; cites wb.1:p163j |
 | [questions/q1491.md](questions/q1491.md) | question q1491 | 1996 rat chart: the bold right-hand caption | open; cites wb.1:p147u |
 | [questions/q1492.md](questions/q1492.md) | question q1492 | 1996 strip charts: the five-line list of names (ku ku, khri drug bya, grams 'dzin) | open; cites wb.1:p147u |
 | [questions/q1493.md](questions/q1493.md) | question q1493 | 1996 charts: stove god or garuda | open; cites wb.1:p147u |
@@ -3467,7 +3467,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1503.md](questions/q1503.md) | question q1503 | Mar me mdzad bzang po's Ender of Obstructors: from the Heruka rite or another work | open; cites hmv:p588-589 |
 | [questions/q1504.md](questions/q1504.md) | question q1504 | MMK 15.52: «śūnyārtha», «śuddhyārtha» or another word in the manuscripts | open; cites mmk.2:p150b |
 | [questions/q1505.md](questions/q1505.md) | question q1505 | The hour «བྲུབ་ཁུང»: a commentary's gloss | open; cites wb.2:p358-359 |
-| [questions/q1506.md](questions/q1506.md) | question q1506 | Model almanac 3rd month: klu bzlog on 18, 20 and 22 against the engine's {8, 15} | open; cites wb.2:p234r |
+| [questions/q1506.md](questions/q1506.md) | question q1506 | Model almanac 3rd month: klu bzlog on 18, 20 and 22 against the engine's {8, 15} | answered; cites wb.2:p234r, wb.1:p161a |
 | [questions/q1507.md](questions/q1507.md) | question q1507 | p. 319 line 9: the subscript before «བྱུང» on the Gser thang reprint, «ལྷས» or «ལྟས» | open; cites wb.2:p319 |
 | [questions/q1508.md](questions/q1508.md) | question q1508 | p. 319 line 5: «གོལ» or «རྒོལ» after «ཕར» on the Gser thang reprint | open; cites wb.2:p319 |
 | [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | open; cites wb.2:p157-161 |
@@ -3545,9 +3545,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1581.md](questions/q1581.md) | question q1581 | Bhutan mouse wheel, the old-couple box of I1KG11905 img. 446 (RD181, ninth run) | open; cites — |
 | [questions/q1582.md](questions/q1582.md) | question q1582 | Bhutan mouse wheel, the box before ལྷོ on img. 446, face or བེ (RD432, second cut) | answered; cites — |
 | [questions/q1583.md](questions/q1583.md) | question q1583 | KP corner cells, numerals or panel corners, and the square count (RD432) | answered; cites — |
-| [questions/q1584.md](questions/q1584.md) | question q1584 | WB vol. 1 ch. 13, 2nd month boxes, question 1 (RD430) | open; cites wb.1:p159q |
-| [questions/q1585.md](questions/q1585.md) | question q1585 | WB vol. 1 ch. 13, 2nd month boxes, question 2 (RD430) | open; cites wb.1:p159q |
-| [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | open; cites wb.1:p159q |
+| [questions/q1584.md](questions/q1584.md) | question q1584 | WB vol. 1 ch. 13, 2nd month boxes, question 1 (RD430) | answered; cites wb.1:p159q, wb.1:p159v, wb.1:p159u |
+| [questions/q1585.md](questions/q1585.md) | question q1585 | WB vol. 1 ch. 13, 2nd month boxes, question 2 (RD430) | answered; cites wb.1:p159q, wb.1:p159u, wb.1:p159v |
+| [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | answered; cites wb.1:p159q, wb.1:p159u |
 | [questions/q1587.md](questions/q1587.md) | question q1587 | RD433 Tibetan and Sanskrit question 1 (the practice days and Mipham) | open; cites — |
 | [questions/q1588.md](questions/q1588.md) | question q1588 | RD433 Tibetan and Sanskrit question 2 (the practice days and Mipham) | open; cites — |
 | [questions/q1589.md](questions/q1589.md) | question q1589 | RD433 Tibetan and Sanskrit question 3 (the practice days and Mipham) | answered; cites zgt.1:p486-487, skn:p6 |
@@ -3612,11 +3612,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | answered; cites wb.1:p10-11 |
 | [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | answered; cites — |
 | [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | answered; cites wb.1:p139g, wb.1:p139 |
-| [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | open; cites — |
-| [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | open; cites — |
-| [questions/q1653.md](questions/q1653.md) | question q1653 | What is the klu line of the 3rd month's box 18, if one is written? | open; cites — |
-| [questions/q1654.md](questions/q1654.md) | question q1654 | Is the 4th month's box 25 framed word kin, and is the sprel of the cycle misprinted? | open; cites — |
-| [questions/q1655.md](questions/q1655.md) | question q1655 | Which box holds the 5th month's longest entry, if box 10 has no zhebs word? | open; cites — |
+| [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | answered; cites wb.1:p159u |
+| [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | narrowed; cites — |
+| [questions/q1653.md](questions/q1653.md) | question q1653 | What is the klu line of the 3rd month's box 18, if one is written? | answered; cites wb.1:p161a |
+| [questions/q1654.md](questions/q1654.md) | question q1654 | Is the 4th month's box 25 framed word kin, and is the sprel of the cycle misprinted? | answered; cites wb.1:p163k |
+| [questions/q1655.md](questions/q1655.md) | question q1655 | Which box holds the 5th month's longest entry, if box 10 has no zhebs word? | narrowed; cites — |
 | [questions/q1656.md](questions/q1656.md) | question q1656 | Which syllable of the stored verse of p. 314 begins line 3 on the reprint? | open; cites — |
 | [questions/q1657.md](questions/q1657.md) | question q1657 | Does Chen Jian's nineteen-line count of PT 55 cover the dream text alone? | open; cites — |
 | [questions/q1658.md](questions/q1658.md) | question q1658 | Is PT 55 on Old Tibetan Documents Online under another name, or was it withdrawn? | open; cites — |
@@ -3654,9 +3654,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1690.md](questions/q1690.md) | question q1690 | RD195 eighteenth pass: the first header line of p. 136's upper ring chart, gser dbang or gnyer dbang | open; cites wb.1:p136 |
 | [questions/q1691.md](questions/q1691.md) | question q1691 | RD422 launch 15: the page of the Dehradun 1978 print that carries the verse 'mi yi srid du phebs pa'i lo' (narrows q732) | open; cites — |
 | [questions/q1692.md](questions/q1692.md) | question q1692 | RD422 launch 15: does the front matter of the Tengyur series' vol. 1 explain the sigla past the contents (narrows q952) | open; cites — |
-| [questions/q1693.md](questions/q1693.md) | question q1693 | RD430 fourth pass: the 5th month's box 10 line 5 klu bzlog word (p. 164) | open; cites wb.1:p164q |
-| [questions/q1694.md](questions/q1694.md) | question q1694 | RD430 fourth pass: the 12th month's box 9 line 3 word, gnod or other (p. 156) | open; cites wb.1:p156q |
-| [questions/q1695.md](questions/q1695.md) | question q1695 | RD430 fourth pass: the framed foot words of the 12th month's boxes 9 and 19 (p. 156) | open; cites wb.1:p156q |
+| [questions/q1693.md](questions/q1693.md) | question q1693 | RD430 fourth pass: the 5th month's box 10 line 5 klu bzlog word (p. 164) | answered; cites wb.1:p164q, wb.1:p164k |
+| [questions/q1694.md](questions/q1694.md) | question q1694 | RD430 fourth pass: the 12th month's box 9 line 3 word, gnod or other (p. 156) | answered; cites wb.1:p156q, wb.1:p156g |
+| [questions/q1695.md](questions/q1695.md) | question q1695 | RD430 fourth pass: the framed foot words of the 12th month's boxes 9 and 19 (p. 156) | answered; cites wb.1:p156q, wb.1:p156g, wb.1:p161b |
 | [questions/q1696.md](questions/q1696.md) | question q1696 | RD430 fourth pass: the Taikhang stack under the 3rd month's head line 2, 0;26 or 0;36 (q1443) | open; cites — |
 | [questions/q1697.md](questions/q1697.md) | question q1697 | RD431 fifth run: the narrow cells' first lines, gnya' sten and spang mche, and the mtshe (img. 146, p. 139) | narrowed; cites wb.1:p139n |
 | [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | narrowed; cites — |
@@ -3706,9 +3706,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | answered; cites wb.1:p16 |
 | [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | answered; cites wb.1:p10, wb.1:p10-11 |
 | [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | answered; cites wb.1:p10, wb.1:p10-11 |
-| [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | open; cites wb.1:p163q |
-| [questions/q1746.md](questions/q1746.md) | question q1746 | Box 25 of the 4th month, the framed word of line 3 (RD430) | open; cites wb.1:p163q |
-| [questions/q1747.md](questions/q1747.md) | question q1747 | Box 25 of the 4th month: the second word of line 3, pho nya or byi (RD430) | open; cites wb.1:p163q |
+| [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | answered; cites wb.1:p163q, wb.1:p163k |
+| [questions/q1746.md](questions/q1746.md) | question q1746 | Box 25 of the 4th month, the framed word of line 3 (RD430) | answered; cites wb.1:p163q, wb.1:p163k |
+| [questions/q1747.md](questions/q1747.md) | question q1747 | Box 25 of the 4th month: the second word of line 3, pho nya or byi (RD430) | answered; cites wb.1:p163q, wb.1:p163k |
 | [questions/q1748.md](questions/q1748.md) | question q1748 | Bull wheel, img. 446: the old-couple word of the bull box's first line (RD436) | open; cites — |
 | [questions/q1749.md](questions/q1749.md) | question q1749 | Bull wheel, img. 446: the head word after མགོ in the bull box (RD436) | open; cites — |
 | [questions/q1750.md](questions/q1750.md) | question q1750 | Left wheel, img. 446: which box is the old-couple box (RD436) | open; cites — |
@@ -3741,11 +3741,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | narrowed; cites — |
 | [questions/q1778.md](questions/q1778.md) | question q1778 | The ox chart's top cell 1, line 2 first word (RD431) | answered; cites wb.1:p147i |
 | [questions/q1779.md](questions/q1779.md) | question q1779 | The rat chart's top cell 4 against cells 1 and 2 (RD431) | answered; cites wb.1:p147h, wb.1:p147j, wb.1:p147g |
-| [questions/q1780.md](questions/q1780.md) | question q1780 | Box 15 of the 2nd month: line 2's second word and line 3's end (RD430) | open; cites — |
-| [questions/q1781.md](questions/q1781.md) | question q1781 | Box 5 of the 2nd month: the word between the framed words (RD430) | open; cites — |
-| [questions/q1782.md](questions/q1782.md) | question q1782 | The blot under box 4's trigram letter, 2nd month (RD430) | open; cites — |
-| [questions/q1783.md](questions/q1783.md) | question q1783 | Box 8 of the 2nd month: line 3 after klu (RD430) | open; cites — |
-| [questions/q1784.md](questions/q1784.md) | question q1784 | Box 17 of the 2nd month: the klu of the 1996 print (RD430) | open; cites — |
+| [questions/q1780.md](questions/q1780.md) | question q1780 | Box 15 of the 2nd month: line 2's second word and line 3's end (RD430) | answered; cites wb.1:p159v |
+| [questions/q1781.md](questions/q1781.md) | question q1781 | Box 5 of the 2nd month: the word between the framed words (RD430) | narrowed; cites — |
+| [questions/q1782.md](questions/q1782.md) | question q1782 | The blot under box 4's trigram letter, 2nd month (RD430) | answered; cites wb.1:p159u |
+| [questions/q1783.md](questions/q1783.md) | question q1783 | Box 8 of the 2nd month: line 3 after klu (RD430) | answered; cites wb.1:p159u |
+| [questions/q1784.md](questions/q1784.md) | question q1784 | Box 17 of the 2nd month: the klu of the 1996 print (RD430) | answered; cites wb.1:p159v |
 | [questions/q1785.md](questions/q1785.md) | question q1785 | WB ch. 2 p. 16 ll. 23–28: the letter groups after «གྷོ་ངལ་གྷ།» on the Taikhang | open; cites wb.1:p16 |
 | [questions/q1786.md](questions/q1786.md) | question q1786 | WB ch. 2 p. 16 l. 23: the stored «དལ» against the blocks' «ངལ» — a misprint of the 1996 typeset, or «དལ» on the Zhol too? | open; cites wb.1:p16 |
 | [questions/q1787.md](questions/q1787.md) | question q1787 | Bhutan month wheels: is the block's «ཀན་རྐོན» the old couple «རྒན་རྒོན» or another name? | open; cites — |
@@ -3766,6 +3766,16 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1802.md](questions/q1802.md) | question q1802 | WB ch. 13, Zhol img. 151: the rat chart's top cell 3 after se, and whether the la-knower (bla mkhyen) stands in it | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
 | [questions/q1803.md](questions/q1803.md) | question q1803 | WB ch. 13, p. 139 (img. 146): the dragon-god cell's line 4, gzig or gzhig before mjug, and mjug or mdzub | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
 | [questions/q1804.md](questions/q1804.md) | question q1804 | WB ch. 13, p. 140 (img. 147): three unsettled words of the dragon-god cell | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1805.md](questions/q1805.md) | question q1805 | WB ch. 13 model almanac: the word klog after the turning on the 2nd month's box 5 and the 11th month's box 19 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1806.md](questions/q1806.md) | question q1806 | WB ch. 13 model almanac: the word after rgyal on the 2nd month's boxes 8 and 18, the dawn of the king spirits? | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1807.md](questions/q1807.md) | question q1807 | WB ch. 13 model almanac: the word beginning nyi before the nāgas' strike on the 2nd month's box 8 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1808.md](questions/q1808.md) | question q1808 | WB ch. 13 model almanac: strike or turning with an animal's time on the 2nd month's box 8 and the 3rd month's boxes 15 and 18 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1809.md](questions/q1809.md) | question q1809 | WB ch. 13 model almanac: the words after zin phung on the 3rd month's box 18, line 1 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1810.md](questions/q1810.md) | question q1810 | WB ch. 13 model almanac: the 3rd month's box 15, line 1 after the trigram, and its framed run (q1469) | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1811.md](questions/q1811.md) | question q1811 | WB ch. 13 model almanac: the 5th month's box 10, line 1, hal, nyi dros and dmas | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1812.md](questions/q1812.md) | question q1812 | WB ch. 13 model almanac: the last letter of zin phung on the 11th month's boxes 19 and 25 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1813.md](questions/q1813.md) | question q1813 | WB ch. 13 model almanac: the stage word of the 2nd month's box 5, byis or smin | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1814.md](questions/q1814.md) | question q1814 | WB ch. 13 model almanac: the 2nd month's box 25, the first two stacks and pho phying | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
 
 <!-- end pool index -->
 
