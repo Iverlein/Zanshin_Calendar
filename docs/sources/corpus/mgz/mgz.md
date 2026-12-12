@@ -1023,6 +1023,8 @@ The row stays open. The retrieval of the Gser thang etext is the blocker (questi
 
 ## RD420, fifth pass (2026-12-12): the fasting collection read whole; the Ladder's author, the day list's source, the Pavilion Sūtra's witnesses, the speaker of the day's verse, the half of the 8th and 14th, the god's request
 
+Launcher's note, 2026-12-12: this section calls the Rest for the Fortunate's author «Si tu Paṇ chen», after the collection's contents; the catalogue of Si tu Pad ma nyin byed dbang po's collected works lists it among his works (q1606, answered the same day; corpus/skn/skn.md, corpus/stk/stk.md).
+
 *Read: etext only, 2026-12-12; no page image was read and no model was run. The etexts were fetched whole into the scratch directory, and their own [pN] markers are the pages given: the Gser thang fasting collection, VEIE0OPI258FAEAA_I3CN4920 (MW3CN4918; all 395 pages, [p3]–[p398], in one retrieval); the treasure vol. 27, VEIE0OPI46409446_I1PD108815 (tsl.27, 585 page markers); the Derge Tengyur's Vimalaprabhā volume VE23703_1328 (kcd vol. 12); Phyogs las rnam rgyal's annotations on the Kālacakra, VEIE0OPI969185C1_I1PD95825 (MW1PD95814, Jo nang dpe tshogs vol. 19); a volume of Zhabs dkar Tshogs drug rang grol's collected works, VEIE0OPIE55EC9AF_I3158 (MW23893); vol. 11 of Brag dkar ba Chos kyi dbang phyug's collected works, VEIE0OPIF378E009_I1KG14569; the Dpe bsdur ma Tengyur's Lokaprajñapti volume, VEIE0OPIA3E40644_I1PD95923. The 84000 page for Toh 332 (introduction and notes) was read in the headed browser. BDRC phrase searches through `bdrc_search.py`, four runs of six phrases; a zero for a phrase of many syllables is not taken as an absence (earlier passes).*
 
 ### q1709: the fasting collection's etext is whole
@@ -1127,13 +1129,13 @@ So: q1561 (does the god's sūtra stand in the Derge Lokaprajñapti) is **narrowe
 
 ### Open
 
-Question: Which of the two texts in the fasting collection drew its list of the days' visitors from the other, Si tu Paṇ chen's Rest for the Fortunate (pp. 236–237) or the anonymous Benefits of the Fast (pp. 363–365), and who wrote the Benefits of the Fast, which the collection's contents and BDRC's record leave without an author? (q1612, q1590)
+- Question 1797 ([q1797](../../questions/q1797.md)): Which of the two texts in the fasting collection drew its list of the days' visitors from the other, Si tu Pad ma nyin byed's Rest for the Fortunate (pp. 236–237; the author by q1606) or the anonymous Benefits of the Fast (pp. 363–365), and who wrote the Benefits of the Fast, which the collection's contents and BDRC's record leave without an author? (q1612, q1590)
 
-Question: Does any Kangyur or Tengyur print of the Lokaprajñapti carry Indra's verse with the gnam stong and the line «ང་ཉིད་ཅི་འདྲ་དེ་འདྲར་འགྱུར», as Brag dkar ba Chos kyi dbang phyug cites it from the «འཇིག་རྟེན་གདགས་པའི་མདོ», or is his form the later authors' own? (q1561, q1578)
+- Question 1798 ([q1798](../../questions/q1798.md)): Does any Kangyur or Tengyur print of the Lokaprajñapti carry Indra's verse with the gnam stong and the line «ང་ཉིད་ཅི་འདྲ་དེ་འདྲར་འགྱུར», as Brag dkar ba Chos kyi dbang phyug cites it from the «འཇིག་རྟེན་གདགས་པའི་མདོ», or is his form the later authors' own? (q1561, q1578)
 
-Question: Is the «ལྷས་ཞུས་པ» of Zhe chen rgyal tshab and Si tu Paṇ chen the name of Indra's question in the Lokaprajñapti, as Brag dkar's citation suggests, or the title of a separate work; and which «རྟོགས་བརྗོད» (Avadāna) do they pair with it? (q1577, q1646)
+- Question 1799 ([q1799](../../questions/q1799.md)): Is the «ལྷས་ཞུས་པ» of Zhe chen rgyal tshab and the Si tu (Pad ma nyin byed, q1606) the name of Indra's question in the Lokaprajñapti, as Brag dkar's citation suggests, or the title of a separate work; and which «རྟོགས་བརྗོད» (Avadāna) do they pair with it? (q1577, q1646)
 
-Question: Does any commentary of Mipham's own line, or the Vimalaprabhā's other commentators (Bu ston's annotations among them), read the householder's eighth and fourteenth of the Kālacakra rule as the waxing half, as Phyogs las rnam rgyal does, or as both halves? (q1298)
+- Question 1800 ([q1800](../../questions/q1800.md)): Does any commentary of Mipham's own line, or the Vimalaprabhā's other commentators (Bu ston's annotations among them), read the householder's eighth and fourteenth of the Kālacakra rule as the waxing half, as Phyogs las rnam rgyal does, or as both halves? (q1298)
 
 ### Searched and not found (2026-12-12)
 

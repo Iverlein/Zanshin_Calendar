@@ -3217,7 +3217,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1265.md](questions/q1265.md) | question q1265 | In WB's bathing list, «སྨིན་དྲུག་མགོ་ཟླའི་ཚེས་བརྒྱད་ལ། །ཁྱད་པར་སྡིག་པ་འདག་པ་དང་། །རྒྱལ་རྟ་ཉེར་ལྔ་ཤེས་རབ་འཕེལ»: are «རྒྱལ་རྟ» the months of Rgyal and Rta (the 12th and 1st), so that bathing on their 25th increases wisdom, or mansions, and is the 8th of the 10th and 11th months a known day of cleansing? | answered; cites wb.2:p404 |
 | [questions/q1266.md](questions/q1266.md) | question q1266 | WB's model almanac calls the days of months 1, 3 and 9 «དུས་ཆེན» and those of months 4 and 6 «དུས་སྟོན»: a difference of rank, or only of wording? | answered; cites wb.1:p157, wb.1:p160b, wb.1:p162b, wb.1:p165c, wb.1:p170b, wb.1:p174-178, dgk:i491, bdc:i76, rcz:p286-288 |
 | [questions/q1267.md](questions/q1267.md) | question q1267 | In Pad rgyal gling pa's vajra restoring rite, are «ཡར་མར་དུས» the full and the new moon (the days of the monastic restoring rite), the tenth of each half, or the two halves at large? | narrowed; cites tsl.28:i232 |
-| [questions/q1268.md](questions/q1268.md) | question q1268 | In the treasure's verse on the day's course, are the lines beginning «ང་ཉིད», «བདག་ལ་གསོལ་བཏབ» and «དངོས་སུ་ལུང་བསྟན་ཚེས་བཅུར་དག་སྣང་མཇལ» the Guru's promises answering each practice line, and is the tenth tied to noon, or does the line only stand in the noon couplet? | open; cites tsl.27:i221-222 |
+| [questions/q1268.md](questions/q1268.md) | question q1268 | In the treasure's verse on the day's course, are the lines beginning «ང་ཉིད», «བདག་ལ་གསོལ་བཏབ» and «དངོས་སུ་ལུང་བསྟན་ཚེས་བཅུར་དག་སྣང་མཇལ» the Guru's promises answering each practice line, and is the tenth tied to noon, or does the line only stand in the noon couplet? | answered; cites tsl.27:i221-222 |
 | [questions/q1269.md](questions/q1269.md) | question q1269 | In 'Jigs med gling pa's tenth-day prayer the birth is on the tenth of the sixth Hor month and the other eleven tenths are named by mansion month (Rgyal, Mchu, … Mgo): which Hor number does each mansion month take there, and is the sixth Hor month the monkey month of the treasure verses (q1166: monkey month = Tibetan 7 = Hor 5)? | answered; cites jgl.8:p739-742, mph.127:i302, mph.127:i305, wb.1:p154-171, zgp.13:p541, sgc:i208-214, zgp.13:p537-540 |
 | [questions/q1270.md](questions/q1270.md) | question q1270 | Rtsa gsum gling pa's prayer names only the tenth of the waxing half («ཡར་ངོ་ཚེས་བཅུ»): does his lineage keep the twenty-fifth as a feast day at all, and on what text? | narrowed; cites sgc:i207-208, tsl.30:i265, tsl.30:i287 |
 | [questions/q1271.md](questions/q1271.md) | question q1271 | Which text is the confession with «ཉ་སྟོང་ཚེས་བརྒྱད་ལ་སོགས་དུས་ཀྱི་མཆོད་པ་ཆག» in the Sgo chen liturgy collection, and does "and the rest" include the tenth and the twenty-fifth? | answered; cites sgc:i589, sgc:i580, sgc:i590-591, sgc:i568 |
@@ -3503,7 +3503,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1551.md](questions/q1551.md) | question q1551 | WB vol. 1 ch. 13, model almanac question 3 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
 | [questions/q1552.md](questions/q1552.md) | question q1552 | WB vol. 1 ch. 13, model almanac question 4 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
 | [questions/q1553.md](questions/q1553.md) | question q1553 | WB vol. 2 ch. 32, bracketed stack question 1 (RD416, tenth run) | open; cites wb.2:p269 |
-| [questions/q1554.md](questions/q1554.md) | question q1554 | WB vol. 2 ch. 32, bracketed stack question 2 (RD416, tenth run) | open; cites wb.2:p269 |
+| [questions/q1554.md](questions/q1554.md) | question q1554 | WB vol. 2 ch. 32, bracketed stack question 2 (RD416, tenth run) | answered; cites wb.2:p269 |
 | [questions/q1555.md](questions/q1555.md) | question q1555 | WB vol. 2 ch. 32, bracketed stack question 3 (RD416, tenth run) | open; cites wb.2:p286 |
 | [questions/q1556.md](questions/q1556.md) | question q1556 | WB vol. 2 ch. 32, bracketed stack question 4 (RD416, tenth run) | open; cites wb.2:p275 |
 | [questions/q1557.md](questions/q1557.md) | question q1557 | WB vol. 2 ch. 32, bracketed stack question 5 (RD416, tenth run) | open; cites wb.2:p290 |
@@ -3557,12 +3557,12 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1605.md](questions/q1605.md) | question q1605 | RD158 WB vol. 2 p. 366: the stack «རྫིང» in the Three verse, second line | open; cites wb.2:p366-368 |
 | [questions/q1606.md](questions/q1606.md) | question q1606 | RD433 Si tu's «Rest for the Fortunate»: Si tu Pad ma nyin byed or the other Si tu | answered; cites stk:p1, stk:p28-29, skn:p59-60 |
 | [questions/q1607.md](questions/q1607.md) | question q1607 | RD433 Toh 543: the Trivandrum manuscript and the manuscripts of the 84000 Sanskrit | open; cites — |
-| [questions/q1608.md](questions/q1608.md) | question q1608 | RD416 Taikhang u-sign control: a tail to set against p. 269's «ལྷུངས» stack | open; cites wb.2:p269 |
+| [questions/q1608.md](questions/q1608.md) | question q1608 | RD416 Taikhang u-sign control: a tail to set against p. 269's «ལྷུངས» stack | answered; cites wb.2:p269 |
 | [questions/q1609.md](questions/q1609.md) | question q1609 | RD181 mouse wheel's old-couple box: the words two models read that the eye does not find | open; cites — |
 | [questions/q1610.md](questions/q1610.md) | question q1610 | RD181 I1LT0800 img. 383, the closing rule: «ཆུ» or «ཆུང» after «ཟློས» | open; cites — |
 | [questions/q1611.md](questions/q1611.md) | question q1611 | RD196 model almanac, 11th month, box 1: the top line and oval of day-letters.md | open; cites — |
-| [questions/q1612.md](questions/q1612.md) | question q1612 | RD420 the Ladder's day list (pp. 363–366): which text does it quote | open; cites — |
-| [questions/q1613.md](questions/q1613.md) | question q1613 | RD420 the Ladder of Liberation (pp. 347–379): who wrote it, and its colophon's lineage | open; cites — |
+| [questions/q1612.md](questions/q1612.md) | question q1612 | RD420 the Ladder's day list (pp. 363–366): which text does it quote | answered; cites — |
+| [questions/q1613.md](questions/q1613.md) | question q1613 | RD420 the Ladder of Liberation (pp. 347–379): who wrote it, and its colophon's lineage | answered; cites — |
 | [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | open; cites — |
 | [questions/q1615.md](questions/q1615.md) | question q1615 | RD199 Zhol img. 152, the dragon chart's top-left cell: earth lords by name, and the heading | open; cites — |
 | [questions/q1616.md](questions/q1616.md) | question q1616 | RD432 pig wheel's old-couple box, img. 445: the second line and the head word | answered; cites — |
@@ -3594,7 +3594,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1642.md](questions/q1642.md) | question q1642 | On Taikhang I5877 img. 45, is the line finder's line 1 the top frame bar? | answered; cites wb.1:p16, wb.1:p10-11 |
 | [questions/q1643.md](questions/q1643.md) | question q1643 | Which sūtra sentence gives the hundred-koti multiplier of the four festivals, and does the hundred-million verse rest on it? | open; cites — |
 | [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | open; cites — |
-| [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | open; cites — |
+| [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | answered; cites — |
 | [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
 | [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
 | [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | answered; cites wb.1:p10-11 |
@@ -3657,8 +3657,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1705.md](questions/q1705.md) | question q1705 | RD434 fourth pass: ཕོ or པོ in ཕོ་ཆས on img. 364 band 1 (p. 358 line 1) | open; cites — |
 | [questions/q1706.md](questions/q1706.md) | question q1706 | RD434 fourth pass: which of the 21 and 16 flagged bands the reprint or Taikhang settles at 4x (pp. 359, 358) | open; cites — |
 | [questions/q1707.md](questions/q1707.md) | question q1707 | RD432 fifth run: the hare wheel's old-couple box, one whole-wheel cut (img. 441, p. 431) | answered; cites — |
-| [questions/q1708.md](questions/q1708.md) | question q1708 | RD420 third pass: are the ང་ཉིད and བདག་ལ་གསོལ་བཏབ lines the Guru's own words or the practitioner's prayers (q1268) | open; cites — |
-| [questions/q1709.md](questions/q1709.md) | question q1709 | RD420 third pass: which BDRC etext chunks cover pp. 256–370 of the Gser thang fasting collection | open; cites — |
+| [questions/q1708.md](questions/q1708.md) | question q1708 | RD420 third pass: are the ང་ཉིད and བདག་ལ་གསོལ་བཏབ lines the Guru's own words or the practitioner's prayers (q1268) | answered; cites — |
+| [questions/q1709.md](questions/q1709.md) | question q1709 | RD420 third pass: which BDRC etext chunks cover pp. 256–370 of the Gser thang fasting collection | answered; cites — |
 | [questions/q1710.md](questions/q1710.md) | question q1710 | RD435 second run: on the 1996 print's p. 136 (img. 146), can the first stack of upper T4 be told as ཊ («སྟག» | open; cites — |
 | [questions/q1711.md](questions/q1711.md) | question q1711 | RD435 second run: for upper L b's second line (p. 136), is the last syllable «སྔོ» or «སྤྲོ», when the top s | open; cites — |
 | [questions/q1712.md](questions/q1712.md) | question q1712 | RD435 second run: for the lower T2 cell's second word (p. 136), which letter stands first in the stack, ཟ, ས | open; cites — |
@@ -3745,6 +3745,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1793.md](questions/q1793.md) | question q1793 | Which side of the Bhutan month wheels is east (q1476)? | open; cites — |
 | [questions/q1794.md](questions/q1794.md) | question q1794 | The squares' centre «སྡེ་བརྒྱད། ཚེས་ཐེབས།»: the dates the eight classes strike, and RD124's «སྤྱི་བརྒྱུད» | open; cites — |
 | [questions/q1795.md](questions/q1795.md) | question q1795 | What do the Bhutan wheels' marks «××» and «++» count (q1497)? | open; cites — |
+| [questions/q1796.md](questions/q1796.md) | question q1796 | WB ch. 32 pp. 269, 275 on the Taikhang: ja or dza in «ཛོག[ཇོག?]» and «ཛོན[ཇོན?]», and what the horse's «ཛོག་མ» and the bon po's «ཛོན་ཆ» are | open; cites — |
+| [questions/q1797.md](questions/q1797.md) | question q1797 | The fasting collection: which drew its day list from the other, the Si tu's Rest or the anonymous Benefits of the Fast, and who wrote the Benefits? | open; cites — |
+| [questions/q1798.md](questions/q1798.md) | question q1798 | Does any Kangyur or Tengyur print of the Lokaprajñapti carry Indra's verse with the gnam stong, as Brag dkar ba cites it? | open; cites — |
+| [questions/q1799.md](questions/q1799.md) | question q1799 | Is «ལྷས་ཞུས་པ» the name of Indra's question in the Lokaprajñapti or a separate work, and which Avadāna is paired with it? | open; cites — |
+| [questions/q1800.md](questions/q1800.md) | question q1800 | Does any commentary of Mipham's line or of the Vimalaprabhā read the householder's 8th and 14th as the waxing half, or both halves? | open; cites — |
 
 <!-- end pool index -->
 
