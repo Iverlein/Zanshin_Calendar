@@ -184,9 +184,8 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd448"></a>[RD448](sources/readings/rd448.md) | The household round and the match (q318, q355, q392) and the Kazi print's letter (q934) | open | SPEC §5.9.11, block-58 | 4 to settle | 0 |
 
-424 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
+425 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 

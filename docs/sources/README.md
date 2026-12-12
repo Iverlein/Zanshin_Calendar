@@ -2292,7 +2292,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0315.md](questions/q0315.md) | question q315 | The eight places that open death for khen, gin and zon | parked; cites wb.2:p86-90, wb.2:p504-512 |
 | [questions/q0316.md](questions/q0316.md) | question q316 | The mansions of the sounding's examination under other names | parked; cites wb.2:p90-93 |
 | [questions/q0317.md](questions/q0317.md) | question q317 | «གསུམ་གྱིས་བགོས» or «བཞི»: dividing the household's pebbles | parked; cites wb.2:p490-491 |
-| [questions/q0318.md](questions/q0318.md) | question q318 | A speckled deciding pebble in the household round | narrowed; cites wb.1:p385-387, wb.2:p490-491, dz:i048-049 |
+| [questions/q0318.md](questions/q0318.md) | question q318 | A speckled deciding pebble in the household round | undecidable; cites wb.1:p385-387, wb.2:p490-491, dz:i048-049 |
 | [questions/q0319.md](questions/q0319.md) | question q319 | The wealth's places among the household's rows | dropped; cites wb.1:p385-387, wb.2:p490-491 |
 | [questions/q0320.md](questions/q0320.md) | question q320 | «རྡེལ་ཕྲེང་གསུམ» and the box over the fold | answered; cites wb.2:p490-491 |
 | [questions/q0321.md](questions/q0321.md) | question q321 | Ch. 28's seasons against the Phugpa months | parked; cites wb.2:p26, wb.2:p537 |
@@ -2329,7 +2329,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0352.md](questions/q0352.md) | question q352 | «རྒྱ་ཁང» or «གྱོ་ཁང» of the gold reckoning | answered; cites wb.2:p538 |
 | [questions/q0353.md](questions/q0353.md) | question q353 | The watch and the kung of the hand reckoning, and mung, krung, kyis | parked; cites wb.2:p538-539 |
 | [questions/q0354.md](questions/q0354.md) | question q354 | A name for a match of mixed kinds | answered; cites wb.1:p355, wb.2:p524 |
-| [questions/q0355.md](questions/q0355.md) | question q355 | Which findings make an aspect bad in the karma reckoning | narrowed; cites wb.2:p526, wb.2:p478 |
+| [questions/q0355.md](questions/q0355.md) | question q355 | Which findings make an aspect bad in the karma reckoning | undecidable; cites wb.2:p526, wb.2:p478 |
 | [questions/q0356.md](questions/q0356.md) | question q356 | «གནས་སྐྱུག» or «གནས་སྒྱུག» on higher-resolution blocks | answered; cites wb.2:p526 |
 | [questions/q0357.md](questions/q0357.md) | question q357 | The iron dog or the iron rat among the best years, p. 355 | answered; cites wb.1:p355, wbz:i464 |
 | [questions/q0358.md](questions/q0358.md) | question q358 | «ཟ་མ» and whom the nineteen pebbles are for | answered; cites wb.1:p445-447, wb.1:p445, lt:p43-44, lt:p20, dz:i051-052 |
@@ -2366,7 +2366,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0389.md](questions/q0389.md) | question q389 | The illness's first four pebbles: the regent's trigram elements or the notes' life force | answered; cites ys:i491, wb.2:p497, wb.1:p435 |
 | [questions/q0390.md](questions/q0390.md) | question q390 | The Vaiḍūrya line on the moment's trigram: year or month, and the later dates | undecidable; cites ys.2:i016-017 |
 | [questions/q0391.md](questions/q0391.md) | question q391 | The meaning of «རྟ་ཞག་སྔོན་པོ» and «ཐེ་ཁྱིམ་བཙུན་མོ» | parked; cites wb.1:p460, wb.1:p462 |
-| [questions/q0392.md](questions/q0392.md) | question q392 | Does a middling life reckoning bar the match | narrowed; cites ys:i467-468, wb.1:p349 |
+| [questions/q0392.md](questions/q0392.md) | question q392 | Does a middling life reckoning bar the match | undecidable; cites ys:i467-468, wb.1:p349 |
 | [questions/q0393.md](questions/q0393.md) | question q393 | «སྲོག་མ་མ་གུད་པ» in the five doors of bad luck | answered; cites wb.2:p483 |
 | [questions/q0394.md](questions/q0394.md) | question q394 | Whether «མཐུན་གསུམ་རང་དང་ལྔ་འཛོམ་ན» counts the sick person's own triad | parked; cites wb.1:p445 |
 | [questions/q0395.md](questions/q0395.md) | question q395 | Where the day of falling ill turns at night | answered; cites wb.1:p428-429 |
@@ -2908,7 +2908,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0931.md](questions/q0931.md) | question q931 | Is the «Rga lo» of the lineage on MDP p. 135 the translator Rga lo tsā ba, or a misreading of «G.yag sde lo tsā ba» (Bsod nams bzang po), whom three Sa skya lineages name as the teacher of Ze dmar ba Sangs rgyas ye shes? | answered; cites mdp:p135 |
 | [questions/q0932.md](questions/q0932.md) | question q932 | Is the monk Sgra tshad pa of MDP p. 137 Rin chen rnam rgyal, Bu ston's pupil and biographer, whom BDRC's records call «dge slong sgra tshad pa»? | answered; cites mdp:p137b, bsr:p825-828 |
 | [questions/q0933.md](questions/q0933.md) | question q933 | Who wrote or compiled the three dream examinations of the third section (Śramaṇā, Śākyamuni, Tārā) in the 'Brong rtse be'u bum? | parked; cites tdr:p21e |
-| [questions/q0934.md](questions/q0934.md) | question q934 | On the Kazi print (I6132 img. 559) and the Zhe chen and Ngodrup hands, is the letter after «མ» in the mixed kind's last clause ཕ or བ, that is «མ་ཕྱེད་ན» or «མ་བྱེད་ན»? | narrowed; cites lgd.42:p966-971c |
+| [questions/q0934.md](questions/q0934.md) | question q934 | On the Kazi print (I6132 img. 559) and the Zhe chen and Ngodrup hands, is the letter after «མ» in the mixed kind's last clause ཕ or བ, that is «མ་ཕྱེད་ན» or «མ་བྱེད་ན»? | answered; cites lgd.42:p966-971c, lgd.42:p966-971d |
 | [questions/q0935.md](questions/q0935.md) | question q935 | In the middling yogin's line did the Lama Gongdü read «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» (Palri and Kazi) or «རང་གཞན་ལ་ཉེ་བརྟགས» (the Rin chen gter mdzod and Shechen)? | dropped; cites lgd.42:p966-971c |
 | [questions/q0936.md](questions/q0936.md) | question q936 | The Four Tantras' line about the spirit entering has the same «རྨི་ལམ་ཟ་ཟི་མང»; Khro ru adds a rite there (I5622 p. 341) and treats it as the spirit's sign, against the fever places (I5621 p. 120): is the dream the sick one's symptom or the spirit's sign, and does the Tantra mean one by both lines? | answered; cites st:p183, st:p350-351 |
 | [questions/q0937.md](questions/q0937.md) | question q937 | Is ཟ་ཟི་ནི་ཉག་ཉོག in the Lhan thabs's life-wind chapter the same word as in the fevers, or a term in a list? | answered; cites st:p183, lth:p53 |
