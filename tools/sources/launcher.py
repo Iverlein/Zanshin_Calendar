@@ -3,8 +3,9 @@
   launcher.py resolve corpus|row|both FILE   a rebase conflict in FILE resolved keeping both sides
   launcher.py merge ID...                    each reader's branch rebased on main, the shared files
                                              resolved, kb.py check and SourcesTest run, main fast-forwarded
-  launcher.py bookkeep SPEC.json             a reading's report filed: its questions as files, its row
-                                             marked done, its topic files naming it, its dead ends in PLAN.md
+  launcher.py bookkeep SPEC.json             a reading's report filed: its new doubts as question files
+                                             (parked unless a purpose is given), its pass in the reading's
+                                             file, its topic files naming it, its dead ends there too
 
 `resolve corpus` merges the passages of both sides in page order (an `## Open`
 or `## Searched` heading met twice has its items joined); `row` keeps our table
@@ -15,14 +16,22 @@ written parts, the generated index left to `pool.py index`), corpus files by
 
 The bookkeeping spec is JSON:
 
-  {"rd": "RD36", "waits": "block-31", "date": "2026-10-23",
-   "summary": "what the reading settled, for the row after «— done <date>:»",
+  {"rd": "RD36", "date": "2026-12-14",
+   "closed": ["q412"],                      the reading's questions this pass closed: each answered, marked
+                                            undecidable or dropped with pool.py before this runs
+   "narrowed": ["q413"],                    those it brought nearer without closing
+   "note": "what the pass read and what that settled, one or two sentences",
+   "blocked": "BDRC's search answers 500",  instead of closed/narrowed/note: nothing was read, the reading
+                                            waits on this and is not launched again until `readings.py unblock`
    "topic": ["corpus/wb/ch29-grave.md"],   files that must name the reading
    "pages": "WB vol. 2, pp. 128–143 …",    the sentence naming it, if one is missing
-   "files": ["corpus/wb/ch29-grave.md"],   files whose "- Question: …" lines become question files
+   "files": ["corpus/wb/ch29-grave.md"],   files whose "- Doubt: …" lines become question files
    "titles": [...], "cites": [[...], ...],  one title and one list of passage ids per such line
-   "questions": [{"title", "cites", "body"}, ...],   questions given in the report only
-   "dead_heading": "…", "dead_ends": ["…", ...]}
+   "purposes": [null, {"waits": "block-31", "effect": "…"}, ...],
+                                            one per such line: null parks the doubt (the rule: a doubt met in
+                                            passing is parked), an object opens it and adds it to the reading
+   "questions": [{"title", "cites", "body", "waits", "effect"}, ...],   doubts given in the report only
+   "dead_ends": ["…", ...]}                 searches without a result, into the reading's file
 
 Run from the repository root of a worktree (the launcher's `work/readings`).
 """
@@ -34,6 +43,8 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 CONF = re.compile(r"^<<<<<<< [^\n]*\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]*\n", re.S | re.M)
 NUMBERED = re.compile(r"^- Question \d+ \(\[q\d+\]\([^)]*\)\): ")
@@ -201,40 +212,61 @@ def merge(ids):
 
 # bookkeep
 
-def _question(title, cites, waits, body, date):
+def _question(title, cites, body, date, purpose=None):
+    """A doubt filed; returns its number and whether it came out open (a purpose and an effect given)."""
     with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False) as f:
         f.write(body.strip()[0].upper() + body.strip()[1:] + "\n")
-    out = run(["python3", "tools/sources/pool.py", "question", "--title", title, "--cites", ",".join(cites),
-               "--waits", waits, "--body", f.name, "--date", date])
+    cmd = ["python3", "tools/sources/pool.py", "question", "--title", title, "--cites", ",".join(cites), "--body", f.name, "--date", date]
+    if purpose:
+        cmd += ["--waits", purpose["waits"], "--effect", purpose["effect"]]
+    out = run(cmd)
     os.unlink(f.name)
     n = int(re.search(r"q(\d+)", out.stdout).group(1))
-    print(f"q{n}: {title}")
-    return n
+    print(f"q{n}: {title}" + ("" if "[open]" in out.stdout else " (parked)"))
+    return n, "[open]" in out.stdout
 
 
 def bookkeep(spec_path):
+    import readings as rd
     spec = json.loads(Path(spec_path).read_text())
-    rid, date, waits = spec["rd"], spec.get("date", "2026-10-23"), spec["waits"]
+    rid, date = spec["rd"], spec["date"]
     src = Path("docs/sources")
+    r = rd.get(".", rid)
+    opened = []
     for q in spec.get("questions", []):
-        _question(q["title"], q["cites"], waits, q["body"], date)
+        n, is_open = _question(q["title"], q["cites"], q["body"], date, q if q.get("waits") and q.get("effect") else None)
+        if is_open:
+            opened.append(n)
     lines = [(f, l) for f in spec.get("files", []) for l in (src / f).read_text().splitlines()
-             if l.startswith("- Question: ")]
-    if len(lines) != len(spec.get("titles", [])):
-        sys.exit(f"{len(lines)} questions in the files, {len(spec.get('titles', []))} titles")
-    for (f, line), title, cites in zip(lines, spec.get("titles", []), spec.get("cites", [])):
-        body = line[len("- Question: "):]
-        n = _question(title, cites, waits, body, date)
+             if l.startswith(("- Doubt: ", "- Question: "))]
+    titles, cites = spec.get("titles", []), spec.get("cites", [])
+    purposes = spec.get("purposes") or [None] * len(lines)
+    if not len(lines) == len(titles) == len(cites) == len(purposes):
+        sys.exit(f"{len(lines)} doubts in the files, {len(titles)} titles, {len(cites)} cites, {len(purposes)} purposes")
+    for (f, line), title, c, purpose in zip(lines, titles, cites, purposes):
+        body = line.split(": ", 1)[1]
+        n, is_open = _question(title, c, body, date, purpose)
+        if is_open:
+            opened.append(n)
         up = "../" * (len(Path(f).parts) - 1)
         p = src / f
         p.write_text(p.read_text().replace(line, f"- Question {n} ([q{n:04d}]({up}questions/q{n:04d}.md)): {body}", 1))
-    road = Path("docs/ROADMAP.md")
-    t = road.read_text()
-    m = re.search(rf'(\| <a id="{rid.lower()}"></a>{rid} \| )([^|]*?)( \|)', t)
-    if not m or "— done" in m.group(2):
-        sys.exit(f"row {rid} not found or already done")
-    road.write_text(t[:m.start(2)] + f"{m.group(2)} — done {date}: {spec['summary']}" + t[m.end(2):])
-    print(f"{rid} marked done")
+    r = rd.get(".", rid)
+    if opened:                                      # a doubt with a purpose is the reading's to settle
+        r.questions += [n for n in opened if n not in r.questions]
+        r.save()
+    if spec.get("dead_ends"):
+        r = rd.get(".", rid)
+        r.body = r.body.rstrip("\n") + f"\n\n## Searched and not found, {date}\n\n" + "".join(f"- {d}\n" for d in spec["dead_ends"])
+        r.save()
+        print(f"{len(spec['dead_ends'])} dead ends into {r.path}")
+    if spec.get("blocked"):
+        r = rd.get(".", rid)
+        r.state, r.blocked = "blocked", spec["blocked"].strip()
+        r.save()
+        print(f"{rid} blocked: {r.blocked}")
+    else:
+        rd.record_pass(".", rid, date, spec.get("closed", []), spec.get("narrowed", []), spec["note"])
     for f in spec.get("topic", []):
         p = src / f
         t = p.read_text()
@@ -243,12 +275,8 @@ def bookkeep(spec_path):
                 sys.exit(f"{f}: no intro to name {rid} after")
             p.write_text(t.replace(INTRO, INTRO + f"\nRead by {rid} ({date}): {spec['pages']}.\n", 1))
             print(f"{f}: names {rid}")
-    if spec.get("dead_ends"):
-        plan = src / "PLAN.md"
-        t = plan.read_text().rstrip("\n")
-        t += f"\n- **{spec['dead_heading']}** ({rid}, {date}):\n" + "".join(f"  - {d}\n" for d in spec["dead_ends"])
-        plan.write_text(t)
-        print(f"{len(spec['dead_ends'])} dead ends appended")
+    rd.sync(".")
+    rd.write_table(".")
     run(["python3", "tools/sources/pool.py", "index"])
 
 

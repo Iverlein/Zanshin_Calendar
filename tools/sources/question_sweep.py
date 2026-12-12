@@ -5,7 +5,7 @@ The mechanical half of the `question-sweep` skill (.claude/skills/question-sweep
 the skill's readers judge each candidate. No model is called here.
 
   question_sweep.py find OUTDIR [--batches N]
-      Every question file in docs/sources/questions/ whose state is open or narrowed, with
+      Every question file in docs/sources/questions/ whose state is open, narrowed or parked, with
       each place in docs/**/*.md (question files and README.md left out) that names it
       (q123 or q0123) near a word like "answered", "settled", "confirmed", "reads",
       "dead end". Writes OUTDIR/batch<i>.json (question number -> file, state, asked,
@@ -42,7 +42,7 @@ PROMPT = """Question sweep, batch {i} of {n}, for Zanshin Calendar's knowledge p
 
 Read first: docs/sources/STRUCTURE.md and .claude/skills/sources/SKILL.md.
 
-The job: some questions in docs/sources/questions/ are still marked open or narrowed,
+The job: some questions in docs/sources/questions/ are still marked open, narrowed or parked,
 but a later reading already settled them. Find those and update their files. Use only
 the text already in the repository. Do not look at scans, do not search the web, do not
 run a model, do not answer from memory. If you are not sure, leave the question as it is.
@@ -117,7 +117,7 @@ def questions(root):
     for f in glob.glob(os.path.join(root, QDIR, 'q*.md')):
         t = open(f, encoding='utf-8').read()
         st = re.search(r'^state: *(\w+)', t, re.M)
-        if not st or st.group(1) not in ('open', 'narrowed'):
+        if not st or st.group(1) not in ('open', 'narrowed', 'parked'):
             continue
         n = int(re.search(r'q0*(\d+)', os.path.basename(f)).group(1))
         asked = re.search(r"^asked: *'?([\d-]+)", t, re.M)

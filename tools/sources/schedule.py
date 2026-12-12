@@ -1,7 +1,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Which readings of docs/ROADMAP.md can run now, and how many at once the machine bears.
+"""Which readings of docs/sources/readings/ can run now, and how many at once the machine bears.
 
   schedule.py machine                 the card, the memory, the readers' costs, the slots
   schedule.py plan [--agents N] [--gpu RDn...] [--no-gpu RDn...] [--json]
@@ -19,12 +19,14 @@ a 1400 px page, MITRA 2.3 GB and 2.8 GB; a subagent's test run (Gradle) about
 2 GB of RAM for a minute. The margins keep 1 GB of the card and 4 GB of RAM
 free whatever the plan.
 
-The Readings table: a row's needs before the first ";" must be done, those
-after it are "best after" (RD15: RD11; RD3 for one part). A reading needs
-the card if its source cell names images, scans, crops or boxes, and the
-archive.org loan if it names lent scans; --gpu and --no-gpu overrule the
-guess. O rows (left open in built work) are fillers: launched last, when
-agents remain.
+A reading (readings.py) is launched only when it is open, its `needs` are
+finished, at least one of its questions can be scheduled (it names what
+waits on its answer and what the answer changes) and it is not spent
+(`budget` passes in a row that closed no question). Its `after` readings
+are "best after". A reading needs the card if its source names images,
+scans, crops or boxes, and the archive.org loan if it names lent scans;
+--gpu and --no-gpu overrule the guess. At most MAX_AGENTS run at once: a
+ceiling, never a number to fill. A plan that launches nothing is an end.
 """
 import argparse
 import fcntl
@@ -35,7 +37,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROADMAP = Path("docs/ROADMAP.md")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import readings as rd  # noqa: E402  the readings' files, their questions and states
+
 SOURCES = Path("docs/sources")
 RUNTIME = Path(os.environ.get("XDG_RUNTIME_DIR", "/tmp"))
 SLOTS_FILE = RUNTIME / "zanshin-gpu-slots"
@@ -48,56 +52,15 @@ AGENT_RSS = 2048         # a subagent's Gradle test run
 VRAM_MARGIN = 1024
 RAM_MARGIN = 4096
 MAX_SLOTS = 4            # more readers than this only share the card's compute
-MIN_AGENTS = 3           # the floor (the owner, 2026-10-22): three readings at once whenever three rows are
-                         # ready and the machine bears three; the plan says why when it launches fewer
-GPU_WORDS = ("img.", "scan", "crop", "box")
-LOAN_WORDS = ("lent", "archive.org")
+MAX_AGENTS = 3           # the ceiling (the owner, 2026-12-12, in place of the floor of 2026-10-22): at most
+                         # three readings at once, and fewer whenever fewer have a question to settle
 
 
-# --- the roadmap ---------------------------------------------------------------------------
+# --- the readings ---------------------------------------------------------------------------
 
-class Reading:
-    def __init__(self, cells):
-        self.id = re.search(r"(RD|O)\d+", cells[0]).group()
-        self.name = re.sub(r"\s*— done .*", "", cells[1]).strip()
-        self.done = bool(re.search(r"— done \d{4}-\d{2}-\d{2}", cells[1]))
-        self.unplanned = bool(re.search(r"\bnot planned\b", cells[1], re.I))
-        self.filler = self.id.startswith("O")
-        if self.filler:
-            self.source, needs, self.topic, self.prompt = cells[1], "", cells[2], ""
-            self.name = cells[1][:70]
-        else:
-            self.source, needs, self.topic, self.prompt = cells[2], cells[3], cells[5], cells[6].strip(" |")
-        hard, _, soft = needs.partition(";")
-        self.needs = re.findall(r"RD\d+", hard)
-        self.after = re.findall(r"RD\d+", soft)
-        files = {}                      # a link names its file twice, as text and as target
-        for m in re.finditer(r"([\w/-]+\.md)( \(new\))?", self.topic):
-            f = m.group(1).removeprefix("sources/")         # the roadmap links from docs/
-            files[f] = files.get(f, False) or bool(m.group(2))
-        self.files = list(files.items())
-        self.gpu = any(w in self.source for w in GPU_WORDS)
-        self.loan = any(w in self.source for w in LOAN_WORDS)
-        self.gates = 0
-
-    def __repr__(self):
-        return self.id
-
-
-def readings(roadmap=ROADMAP):
-    rows = [l for l in roadmap.read_text().splitlines() if re.match(r'\| <a id="(rd|o)\d+"', l)]
-    out = [Reading(l.split(" | ")) for l in rows]
-    by_id = {r.id: r for r in out}
-    for r in out:                       # how many undone readings wait on this one, transitively
-        seen, todo = set(), [r.id]
-        while todo:
-            x = todo.pop()
-            for y in out:
-                if x in y.needs and y.id not in seen and not y.done:
-                    seen.add(y.id)
-                    todo.append(y.id)
-        r.gates = len(seen)
-    return out, by_id
+def readings(root="."):
+    """Every reading and the same by id (readings.py reads the files)."""
+    return rd.load(root)
 
 
 # --- the machine -----------------------------------------------------------------------------
@@ -139,33 +102,44 @@ def print_machine(m):
     print(f"a reader: {READER_VRAM} MiB of the card, {READER_RSS} MiB of RAM, capped at {READER_CAP};"
           f" margins {VRAM_MARGIN} MiB and {RAM_MARGIN} MiB")
     print(f"GPU slots: {m['slots']} (by the card {m['slots_by_vram']}, by RAM {m['slots_by_ram']}, at most {MAX_SLOTS})")
-    print(f"subagents at once: {m['agents']} (the slots, and {AGENT_RSS} MiB of RAM for each one more); "
-          f"the floor of {MIN_AGENTS} {'holds' if m['agents'] >= MIN_AGENTS else 'does not hold: the machine bears ' + str(m['agents'])}")
+    print(f"subagents the machine bears: {m['agents']} (the slots, and {AGENT_RSS} MiB of RAM for each one more); "
+          f"at most {MAX_AGENTS} are launched")
 
 
 # --- the plan --------------------------------------------------------------------------------
 
 def plan(args):
     all_, by_id = readings()
+    questions, known = rd.load_questions(), rd.targets()
     m = machine()
-    agents = args.agents or m["agents"]
+    agents = args.agents or min(MAX_AGENTS, m["agents"])
     for r in all_:
         if r.id in args.gpu:
             r.gpu = True
         if r.id in args.no_gpu:
             r.gpu = False
     done = {r.id for r in all_ if r.done}
-    waiting, ready = [], []
+    waiting, ready, held = [], [], []
     for r in all_:
-        if r.done or r.unplanned:
+        if r.done or r.state == "parked":
             continue
         if r.id in args.skip:
             continue
+        if r.state == "blocked":
+            held.append((r, f"blocked: {r.blocked}"))
+            continue
+        r.settle = r.schedulable(questions, known)
+        if not r.settle:
+            held.append((r, "none of its questions can be scheduled: `readings.py sync` parks it"))
+            continue
+        if r.spent:
+            held.append((r, f"spent: {r.barren} passes in a row closed no question; close it (`readings.py close`)"))
+            continue
         missing = [n for n in r.needs if n not in done]
         (waiting if missing else ready).append((r, missing))
-    # priority: what gates most first, then the lowest number; fillers last
-    ready.sort(key=lambda x: (x[0].filler, -x[0].gates, int(re.search(r"\d+", x[0].id).group())))
-    launch, held, loan_taken, agy_taken, slots_left = [], [], False, False, m["slots"]
+    # priority: what gates most first, then the most questions to settle, then the lowest number
+    ready.sort(key=lambda x: (x[0].filler, -x[0].gates, -len(x[0].settle), rd.number(x[0].id)))
+    launch, loan_taken, agy_taken, slots_left = [], False, False, m["slots"]
     # first the card's slots, then whatever else fits, then more card readings (they queue on the locks)
     card = [x for x in ready if x[0].gpu and not x[0].filler]
     order = card[:m["slots"]] + [x for x in ready if not x[0].gpu and not x[0].filler] + card[m["slots"]:] \
@@ -198,33 +172,58 @@ def plan(args):
             role.append("best after " + ", ".join(later))
         launch.append((r, role))
     held += [(by_id[s], "skipped by the launcher") for s in args.skip if s in by_id and not by_id[s].done]
+    for r, _ in launch:
+        r.ask = [(q, questions[q]) for q in r.settle]
     return m, launch, held, waiting, done
+
+
+def title_of(fm):
+    for line in rd.front_of(fm["path"].read_text())[1].splitlines():
+        if line.startswith("# "):
+            return line[2:].strip()
+    return ""
 
 
 def prompt_for(r, head, files_sections):
     sections = "; ".join(f'section "{h}" in {f}' for f, h in files_sections.get(r.id, []))
     role = ", ".join(r.role)
-    pages = r.source if not r.filler else r.topic
-    task = re.sub(rf"^Read {r.id}\b:?\s*", "", (r.prompt or r.name)).rstrip(".")  # the cell repeats the opening
+    task = re.sub(rf"^Read {r.id}\b:?\s*", "", (r.prompt or r.name)).rstrip(".")  # the task may repeat the opening
+    asks = "\n".join(f"- q{q} ({fm['path'].as_posix()}): {title_of(fm)}\n  What the answer changes: {str(fm.get('effect')).strip()}"
+                     for q, fm in r.ask)
+    corpus = ("Your topic file is a corpus file (docs/sources/STRUCTURE.md): write each passage with "
+              "`python3 tools/sources/pool.py passage <id> --title ... --state ... --tibetan F --english F` and the facts "
+              "as claims with `pool.py claim`; the method is .claude/skills/sources/SKILL.md.\n") if "corpus/" in r.topic else ""
     text = f"""Read {r.id} for Zanshin Calendar: {task}.
+
+The reading exists to settle these questions, and nothing else decides whether it succeeded:
+{asks}
 
 You are one of several readers working at once; follow docs/sources/PROTOCOL.md,
 "The subagent's sequence", step by step, and docs/sources/PLAN.md for how to read.
 Your worktree is ../Zanshin_Calendar-wt/{r.id.lower()}, branch work/{r.id.lower()}, from main at {head}.
-Pages: {pages}.
+The reading's file, with its earlier passes: docs/sources/readings/{r.id.lower()}.md. Read its log first and
+do not repeat a pass it records: the same place read with the same witnesses gives the same doubt.
+Pages: {r.source}.
 Your topic file: {r.topic}{'; ' + sections if sections else ''}.
-{"Your topic file is a corpus file (docs/sources/STRUCTURE.md): write each passage with `python3 tools/sources/pool.py passage <id> --title ... --state ... --tibetan F --english F` and the facts as claims with `pool.py claim`; the method is .claude/skills/sources/SKILL.md." + chr(10) if "corpus/" in r.topic else ""}Resources: {role}. A model runs only through `python3 tools/sources/schedule.py slot -- ...`,
+{corpus}Resources: {role}. A model runs only through `python3 tools/sources/schedule.py slot -- ...`,
 which waits for a free GPU slot. The archive.org loan is {'yours' if r.loan else 'not yours'};
 agy is {'your turn, for single crops the readers and the eye leave unsettled' if 'agy' in r.role else 'not your turn: write doubts down as doubts'}.
-Do not merge, push, edit the main checkout, number questions, edit ROADMAP.md, PLAN.md
-or questions/, or sign anything. Stop after the rebase and report in the shape of step 8.
 
-Before the report, check: step 5's check passed; every doubt met in steps 3-5 (a flag
-left unsettled, an agy answer not confirmed on the scan, a page not found, a word not
-identified) is either settled in the text or written as a "Question:" line under *Open*;
-the report has step 8's eight items in that order, every sentence English (Tibetan only
-in quoted passages and questions), and items 4 and 5 say "none" only when the section's
-*Open* and *Searched and not found* are empty.
+When to stop on a question: once every witness the reading's file and PLAN.md name for the place
+has been read, and they still disagree or none is legible, the question is undecidable on these
+witnesses. Say so, name each witness and what it shows, and name what would decide it (another
+print, a person who reads the hand). Do not enlarge the same crop again and do not look for one
+more witness than the place has. A site that does not answer, a loan that does not open or a file
+that is missing is a block: try it once more after ten minutes, then report it as a block and stop.
+
+Do not merge, push, edit the main checkout, number questions, edit ROADMAP.md, PLAN.md,
+questions/ or readings/, or sign anything. Stop after the rebase and report in the shape of step 8.
+
+Before the report, check: step 5's check passed; each of the questions above has its line
+under item 4 (answered, narrowed, undecidable or not reached); every doubt met in steps 3-5
+that is not one of those questions is a "Doubt:" line under *Open* in your section; the report
+has step 8's eight items in that order, every sentence English (Tibetan only in quoted passages
+and questions), and items 4 and 5 say "none" only where there is nothing of the kind.
 """
     return text
 
@@ -238,24 +237,22 @@ def cmd_plan(args):
     for r, role in launch:
         r.role = role
     if args.json:
-        print(json.dumps(dict(machine=m, launch=[dict(id=r.id, name=r.name, role=role, gpu=r.gpu, loan=r.loan,
+        print(json.dumps(dict(machine=m, launch=[dict(id=r.id, name=r.name, role=role, gpu=r.gpu, loan=r.loan, settles=r.settle,
                                                        files=[f for f, _ in r.files], gates=r.gates) for r, role in launch],
                               held=[dict(id=r.id, why=w) for r, w in held],
                               waiting=[dict(id=r.id, needs=n) for r, n in waiting]), indent=1, ensure_ascii=False))
         return
     print_machine(m)
-    print(f"\ndone: {', '.join(sorted(done, key=lambda s: (not s.startswith("RD"), int(re.search(r"\d+", s).group())))) or 'none'}")
+    print(f"\nfinished: {len(done)} readings")
     print(f"\nlaunch now ({len(launch)}):")
-    if len(launch) < MIN_AGENTS:
-        ready_n = len(launch) + len(held)
-        why = ("the cap --agents %d" % args.agents if args.agents and args.agents < MIN_AGENTS
-               else "only %d ready: make rows for what `kb.py next` names before launching fewer than %d" % (ready_n, MIN_AGENTS)
-               if ready_n < MIN_AGENTS else "the machine bears %d" % m["agents"])
-        print(f"  fewer than the floor of {MIN_AGENTS} ({why})")
+    if not launch:
+        print("  nothing: no open reading has a question that names what waits on it and what its answer changes.\n"
+              "  That is an end, not a gap. Do not make readings to fill the slots; a reading is made when a build\n"
+              "  or the owner needs a point settled (`kb.py next`, `readings.py new`).")
     for r, role in launch:
-        print(f"  {r.id:5} {r.name[:60]:60} gates {r.gates}  [{', '.join(role)}]  -> {', '.join(f for f, _ in r.files)}")
+        print(f"  {r.id:5} {r.name[:60]:60} settles {', '.join('q%d' % q for q in r.settle)}  [{', '.join(role)}]  -> {', '.join(f for f, _ in r.files)}")
     if held:
-        print("\nready but held:")
+        print("\nheld:")
         for r, why in held:
             print(f"  {r.id:5} {r.name[:60]:60} {why}")
     if waiting:
@@ -373,11 +370,11 @@ def main(argv):
     sub.add_parser("machine")
 
     def plan_options(sp):
-        sp.add_argument("--agents", type=int, help="subagents at once (default: what the machine bears)")
+        sp.add_argument("--agents", type=int, help=f"subagents at once (default: what the machine bears, at most {MAX_AGENTS})")
         sp.add_argument("--gpu", nargs="*", default=[], help="readings that need the card, overruling the guess")
         sp.add_argument("--no-gpu", nargs="*", default=[], help="readings that do not")
         sp.add_argument("--skip", nargs="*", default=[],
-                        help="ready readings the launcher holds back (blocked on access, a print or the owner): held, with that reason")
+                        help="ready readings the launcher holds back this run; one blocked from outside is `readings.py block`ed instead")
         sp.add_argument("--json", action="store_true")
     plan_options(sub.add_parser("plan"))
     sp = sub.add_parser("prompts")

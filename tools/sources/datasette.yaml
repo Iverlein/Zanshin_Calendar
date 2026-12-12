@@ -1,0 +1,40 @@
+# The saved queries of `python3 tools/sources/kb.py serve`: the knowledge pool's index
+# (build/sources/kb.sqlite, rebuilt on every start) in a browser, read-only.
+title: Zanshin Calendar, the knowledge pool
+description: Sources, passages, claims, questions and readings of docs/sources/, as tools/sources/kb.py indexes them.
+databases:
+  kb:
+    queries:
+      readings_not_finished:
+        title: Readings not finished, with their passes
+        sql: |-
+          select id, state, spent, waits as "for", questions, passes, barren as "last passes that closed nothing",
+                 earlier_passes, blocked, name, file
+          from reading where state not in ('done', 'closed') order by state, id
+      questions_to_settle:
+        title: Questions a reading may be made for (a purpose and an effect)
+        sql: |-
+          select q.id, q.state, q.waits, q.effect, q.text, q.file,
+                 (select group_concat(l.src, ', ') from link l where l.kind = 'asks' and l.dst = 'q' || q.id) as readings
+          from question q where q.schedulable = 1 order by q.waits, q.id
+      questions_without_effect:
+        title: Unsettled questions that name what waits but not what the answer changes
+        sql: |-
+          select waits, count(*) as questions, group_concat('q' || id, ', ') as ids
+          from question where state in ('open', 'narrowed') and schedulable = 0 group by waits order by 2 desc
+      questions_by_state:
+        title: Questions by state
+        sql: select state, count(*) as questions from question group by state order by 2 desc
+      parked_on_passage:
+        title: Parked questions that cite a passage (give a passage id, e.g. wb.2:p369b)
+        sql: |-
+          select q.id, q.text, q.file from question q join link l on l.src = 'q' || q.id and l.kind = 'cites'
+          where q.state = 'parked' and l.dst like :passage || '%' order by q.id
+      claims_that_feed_nothing:
+        title: Claims that feed no block, item or SPEC section
+        sql: |-
+          select c.id, c.type, c.title from claim c
+          where not exists (select 1 from link l where l.src = c.id and l.kind = 'feeds') order by c.id
+      what_cites_passage:
+        title: What cites a passage (give a passage id)
+        sql: select src, kind, dst, line from link where kind = 'cites' and dst like :passage || '%' order by src

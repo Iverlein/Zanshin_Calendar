@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 """The knowledge pool's index: the graph of sources, passages, topic files, claims, questions,
-readings and blocks in docs/sources/ and docs/ROADMAP.md, built into SQLite and queried.
+readings (docs/sources/readings/) and blocks (docs/ROADMAP.md), built into SQLite and queried.
 
   kb.py build                       rebuild build/sources/kb.sqlite from the files (every query does)
   kb.py check                       what the files get wrong: unknown sigla, dangling links, readings
@@ -12,9 +12,13 @@ readings and blocks in docs/sources/ and docs/ROADMAP.md, built into SQLite and 
                                     machine, etext) and the pages nothing has opened, by chapter
   kb.py passage ID                  where a passage is quoted (file, heading, line) and who cites it
   kb.py cites TARGET                 what cites a passage id, a file or a question (q167)
-  kb.py questions [--open|--answered] [--source S] [--file F]
-  kb.py next                        what to read next: readings whose needs are met, ranked by what
-                                    waits on them; chapters with open questions and no reading
+  kb.py questions [--open|--answered|--parked|--live] [--source S] [--file F]
+                                    --live: the ones a reading may be made for (a purpose and an effect)
+  kb.py next                        what to read next, and why: the readings that can run with the
+                                    questions each settles; the spent and the blocked; the questions
+                                    with a purpose that no open reading names; how many are parked
+  kb.py serve [--port N]            the index in a browser (Datasette, read-only), with the saved
+                                    queries of tools/sources/datasette.yaml
   kb.py search WORDS...             full-text search over the passages' and files' text (FTS5)
   kb.py orphans                     files nothing links to; passages no claim or question cites
   kb.py graph                       the files, readings, blocks and questions as Mermaid
@@ -47,7 +51,7 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import schedule  # noqa: E402  the roadmap's Readings table, parsed once there
+import readings as rd  # noqa: E402  the readings' files, the questions' purposes
 
 STATES = ("scan", "machine", "etext")       # from the best witness to the weakest
 STATE_RANK = {s: i for i, s in enumerate(STATES)}
@@ -84,8 +88,10 @@ create table file(path text primary key, kind text, title text, words int, front
 create table passage(id text primary key, siglum text, vol int, loc text, lo int, hi int, state text,
                      file text, heading text, line int, anchor text);
 create table claim(id text primary key, file text, type text, title text, line int);
-create table question(id int primary key, state text, file text, line int, text text);
-create table reading(id text primary key, name text, done int, source text, topic text);
+create table question(id int primary key, state text, file text, line int, text text, waits text, effect text,
+                      asked text, answered text, schedulable int, why_not text);
+create table reading(id text primary key, name text, done int, source text, topic text, state text, waits text,
+                     questions text, passes int, barren int, earlier_passes int, spent int, blocked text, file text);
 create table block(id int primary key, name text, built int);
 create table link(src text, kind text, dst text, line int);
 create index link_dst on link(dst);
@@ -153,6 +159,7 @@ class Index:
         self.passages = {}
         self.fts = []
         self.reading_vol = {}                       # RDn -> the volume its source cell names
+        self.known = rd.targets(self.root)          # block-N, S1, T2.28 -> still to be built
 
     def problem(self, where, what):
         self.problems.append((where, what))
@@ -202,7 +209,21 @@ class Index:
         self.rows["file"].append((rel, kind, title, len(body.split()), json.dumps(front, default=str) if front else None))
         if kind == "question" and front.get("id"):
             qid = int(str(front["id"]).lstrip("q"))
-            self.rows["question"].append((qid, front.get("state", "open"), rel, 1, title))
+            why = rd.why_not(front, self.known)
+            self.rows["question"].append((qid, front.get("state", "open"), rel, 1, title,
+                                          ", ".join(str(w) for w in front.get("waits") or []), front.get("effect"),
+                                          str(front.get("asked") or ""), str(front.get("answered") or ""), int(why is None), why))
+            if front.get("state") not in rd.Q_STATES:
+                self.problem(rel, f"state {front.get('state')} is none of {', '.join(rd.Q_STATES)}")
+            named = [str(w) for w in front.get("waits") or [] if rd.is_purpose(w)]
+            if front.get("state") in rd.Q_UNSETTLED:
+                if not named:
+                    self.problem(rel, "open with nothing waiting on it: name what waits (pool.py unpark) or park it (pool.py park)")
+                elif str(front.get("asked") or "") >= rd.GATE and not (front.get("effect") or "").strip():
+                    self.problem(rel, "open without `effect:`: say what its answer changes in the app, or park it")
+            for w in named:
+                if not w.startswith(("SPEC", "text:")) and w not in self.known:
+                    self.problem(rel, f"waits on {w}, which is no block or item of the roadmap")
             for c in front.get("cites", []) or []:
                 self.rows["link"].append((f"q{qid}", "cites", str(c), 1))
             for w in front.get("waits", []) or []:
@@ -349,9 +370,34 @@ class Index:
 
     def read_roadmap(self):
         roadmap = self.root / "docs" / "ROADMAP.md"
-        out, _ = schedule.readings(roadmap)
+        out, by_id = rd.load(self.root)
+        questions = rd.load_questions(self.root)
         for r in out:
-            self.rows["reading"].append((r.id, r.name, int(r.done), r.source, r.topic))
+            rel = r.path.relative_to(self.root).as_posix()
+            self.rows["reading"].append((r.id, r.name, int(r.done), r.source, r.topic, r.state, ", ".join(r.waits),
+                                         ", ".join(f"q{q}" for q in r.questions), len(r.passes), r.barren, r.earlier,
+                                         int(r.spent), r.blocked, rel))
+            if r.state not in rd.STATES:
+                self.problem(rel, f"state {r.state} is none of {', '.join(rd.STATES)}")
+            if not r.files:
+                self.problem(rel, "names no topic file")
+            for q in r.questions:
+                self.rows["link"].append((r.id, "asks", f"q{q}", 0))
+                if q not in questions:
+                    self.problem(rel, f"q{q} is not a question file")
+            can = r.schedulable(questions, self.known)
+            if r.state == "open" and not can:
+                self.problem(rel, "open, but none of its questions can be scheduled: run readings.py sync")
+            if r.state == "parked" and can:
+                self.problem(rel, f"parked, but q{can[0]} can be scheduled: run readings.py sync")
+            if r.spent:
+                self.problem(rel, f"spent: {r.barren} passes in a row closed no question; close it (readings.py close)")
+            if r.state == "blocked" and not (r.blocked or "").strip():
+                self.problem(rel, "blocked without saying on what")
+            if r.state in ("done", "closed") and not r.front.get("done"):
+                self.problem(rel, f"{r.state} without its date")
+            if r.state == "closed" and r.unsettled(questions):
+                self.problem(rel, "closed with a question still open or narrowed")
             vm = re.search(r"\bvol\.\s*([12])\b", r.source)
             if vm and ("WB" in r.source or not re.search(SIGLA_IN_TEXT, r.source)):
                 self.reading_vol[r.id] = vm.group(1)
@@ -362,7 +408,7 @@ class Index:
             for f, new in files.items():
                 p = self.sources_dir / f
                 if not p.exists() and not new and not r.done:
-                    self.problem(f"ROADMAP {r.id}", f"topic file {f} does not exist and is not (new)")
+                    self.problem(rel, f"topic file {f} does not exist and is not under new:")
                 self.rows["link"].append((r.id, "topic", f"docs/sources/{f}", 0))
             for d in r.needs:
                 self.rows["link"].append((r.id, "needs", d, 0))
@@ -445,7 +491,7 @@ def cmd_check(args):
     for (src, dst, line) in q(db, "select src, dst, line from link where kind in ('needs','after','waits','topic')"):
         if dst.startswith("RD") or dst.startswith("O"):
             if not q(db, "select 1 from reading where id=?", dst):
-                problems.append((f"{src}:{line}", f"{dst} is not in the Readings table"))
+                problems.append((f"{src}:{line}", f"{dst} is not a reading of docs/sources/readings/"))
         elif dst.startswith("block-"):
             if not q(db, "select 1 from block where id=?", int(dst[6:])):
                 problems.append((f"{src}:{line}", f"{dst} is not in the Blocks table"))
@@ -562,11 +608,16 @@ def cmd_cites(args):
 
 def cmd_questions(args):
     ix, db = build(args)
-    rows = q(db, "select id, state, file, line, text from question order by id")
+    rows = q(db, "select id, state, file, line, text, schedulable from question order by id")
     if args.open:
-        rows = [r for r in rows if r[1] == "open"]
+        rows = [r for r in rows if r[1] in rd.Q_UNSETTLED]
     if args.answered:
-        rows = [r for r in rows if r[1] != "open"]
+        rows = [r for r in rows if r[1] in rd.Q_CLOSED]
+    if args.parked:
+        rows = [r for r in rows if r[1] == "parked"]
+    if args.live:
+        rows = [r for r in rows if r[5]]
+    rows = [r[:5] for r in rows]
     if args.source:
         sig = args.source.lower()
         ids = {int(s[1:]) for s, d in q(db, "select src, dst from link where kind='cites' and src like 'q%'") if (p := parse_pid(d)) and p["siglum"] == sig}
@@ -577,66 +628,80 @@ def cmd_questions(args):
         ids |= {int(s[1:]) for s, d in q(db, "select src, dst from link where kind='file' and src like 'q%' and dst=?", f)}
         rows = [r for r in rows if r[0] in ids]
     emit(args, [dict(zip(("id", "state", "file", "line", "text"), r)) for r in rows],
-         lambda: [print(f"q{i:<4}{'open' if s == 'open' else 'done':5} {t[:110]}") for i, s, f, l, t in rows] or print(f"{len(rows)} questions"))
+         lambda: [print(f"q{i:<5}{s:12} {t[:110]}") for i, s, f, l, t in rows] or print(f"{len(rows)} questions"))
 
 
 def cmd_next(args):
     ix, db = build(args)
-    readings, by_id = schedule.readings(ix.root / "docs" / "ROADMAP.md")
-    open_q = [(int(s[1:]), d) for s, d in q(db, "select src, dst from link where kind='cites' and src like 'q%'")]
-    open_ids = {r[0] for r in q(db, "select id from question where state='open'")}
-    blocks_waiting = defaultdict(set)
-    for s, d in q(db, "select src, dst from link where kind='needs' and src like 'block-%'"):
-        blocks_waiting[d].add(s)
-    built = {f"block-{b}" for (b,) in q(db, "select id from block where built=1")}
-    ranked = []
+    readings, by_id = rd.load(ix.root)
+    questions = rd.load_questions(ix.root)
+    title = dict(q(db, "select id, text from question"))
+    run, held, asked = [], [], set()
     for r in readings:
-        if r.done or r.unplanned:
+        if r.done or r.state == "parked":
             continue
+        can = r.schedulable(questions, ix.known)
+        asked |= set(r.questions)
         unmet = [d for d in r.needs if not by_id[d].done]
-        cited = [parse_pid(d) for s, k, d, l in q(db, "select src, kind, dst, line from link where src=? and kind='cites'", r.id)]
-        qs = sorted({qi for qi, d in open_q if qi in open_ids and (pp := parse_pid(d))
-                     and any(c and c["siglum"] == pp["siglum"] and c["vol"] == pp["vol"] and overlaps(c["lo"], c["hi"], pp["lo"], pp["hi"]) for c in cited)})
-        waiting = sorted(blocks_waiting.get(r.id, set()) - built)
-        score = (0 if unmet else 1, len(waiting) + r.gates, len(qs))
-        ranked.append((score, r, unmet, waiting, qs))
-    ranked.sort(key=lambda x: x[0], reverse=True)
-    # chapters nothing has opened or planned, with open questions pointing at them
-    cov = []
-    cited_by_plans = [parse_pid(d) for (d,) in q(db, "select dst from link where kind='cites' and (src like 'RD%' or src like 'O%')")]
-    for sig, src in ix.sources.items():
-        for vol, v in (src.get("volumes") or {}).items():
-            chs = sorted((v.get("chapters") or {}).items(), key=lambda kv: kv[1])
-            for i, (ch, start) in enumerate(chs):
-                end = chs[i + 1][1] - 1 if i + 1 < len(chs) else (v.get("pages") or [0, start])[1]
-                read = q(db, "select count(*) from passage where siglum=? and vol=? and lo<=? and hi>=?", sig, vol, end, start)[0][0]
-                planned = any(c and c["siglum"] == sig and c["vol"] == vol and overlaps(c["lo"], c["hi"], start, end) for c in cited_by_plans)
-                qs = sorted({qi for qi, d in open_q if qi in open_ids and (pp := parse_pid(d)) and pp["siglum"] == sig and pp["vol"] == vol and overlaps(pp["lo"], pp["hi"], start, end)})
-                if qs and not planned:
-                    cov.append({"source": sig, "volume": vol, "chapter": ch, "pages": [start, end], "passages": read, "open_questions": qs})
-    cov.sort(key=lambda c: -len(c["open_questions"]))
-    # a chapter counts as planned through its done rows too, so an open question filed after them
-    # is seen only here: named in no row at all, done or not
-    rows = "\n".join(l for l in (ix.root / "docs" / "ROADMAP.md").read_text().splitlines() if l.startswith('| <a id="'))
-    named = {int(n) for n in re.findall(r"\bq0*(\d+)\b", rows)}
-    for run in re.findall(r"[Qq]uestions? ([\d, and]+)", rows):
-        named |= {int(n) for n in re.findall(r"\d+", run)}
-    rowless = sorted(open_ids - named)
-    out = {"readings": [{"id": r.id, "name": r.name, "ready": not unmet, "unmet": unmet, "blocks_waiting": waiting, "gates": r.gates, "open_questions": qs} for _, r, unmet, waiting, qs in ranked],
-           "chapters": cov, "rowless": rowless}
+        if r.state == "blocked":
+            held.append((r, f"blocked: {r.blocked}"))
+        elif r.spent:
+            held.append((r, f"spent: {r.barren} passes in a row closed no question; close it"))
+        elif not can:
+            held.append((r, "none of its questions can be scheduled: readings.py sync"))
+        elif unmet:
+            held.append((r, "needs " + ", ".join(unmet)))
+        else:
+            run.append((r, can))
+    run.sort(key=lambda x: (-x[0].gates, -len(x[1]), rd.number(x[0].id)))
+    live = [n for (n,) in q(db, "select id from question where schedulable=1 order by id")]
+    unasked = [n for n in live if n not in asked]
+    untold = defaultdict(list)                      # a purpose named, no effect: by what waits
+    for n, fm in questions.items():
+        if fm.get("state") in rd.Q_UNSETTLED and n not in live:
+            for w in rd.live_targets(fm.get("waits"), ix.known) or ["what waited is built"]:
+                untold[w].append(n)
+    parked = q(db, "select count(*) from question where state='parked'")[0][0]
+    parked_r = [r.id for r in readings if r.state == "parked"]
+    out = {"run": [{"id": r.id, "name": r.name, "for": r.waits, "settles": can, "passes": len(r.passes), "gates": r.gates} for r, can in run],
+           "held": [{"id": r.id, "name": r.name, "why": why} for r, why in held],
+           "no_reading": unasked, "no_effect": {k: v for k, v in untold.items()},
+           "parked_questions": parked, "parked_readings": parked_r}
 
     def show():
-        print("Readings, the readiest first (needs met; blocks and readings waiting; open questions on its pages):")
-        for _, r, unmet, waiting, qs in ranked:
-            flag = "ready" if not unmet else "needs " + ",".join(unmet)
-            print(f"  {r.id:5} {flag:18} waits {len(waiting) + r.gates:2}  q {len(qs):2}  {r.name[:70]}")
-        if cov:
-            print("\nChapters with open questions and no reading planned:")
-            for c in cov:
-                print(f"  {c['source'].upper()} vol. {c['volume']} ch. {c['chapter']:2} pp. {c['pages'][0]}–{c['pages'][1]}: {len(c['passages']) if isinstance(c['passages'], list) else c['passages']} passages quoted, questions {', '.join(str(x) for x in c['open_questions'][:8])}")
-        if rowless:
-            print(f"\nOpen questions no row names ({len(rowless)}): {', '.join(str(x) for x in rowless[:40])}")
+        print(f"Readings that can run ({len(run)}), each with the questions it settles:")
+        for r, can in run:
+            print(f"  {r.id:6} for {', '.join(r.waits):18} {r.name[:70]}")
+            for n in can:
+                print(f"         q{n}: {title.get(n, '')[:90]}")
+        if not run:
+            print("  none. That is an end, not a gap: a reading is made when a build or the owner needs a point settled.")
+        if held:
+            print(f"\nHeld ({len(held)}):")
+            for r, why in held:
+                print(f"  {r.id:6} {why}")
+        if unasked:
+            print(f"\nQuestions with a purpose and an effect that no open reading names ({len(unasked)}): a reading may be made for them (readings.py new):")
+            for n in unasked:
+                print(f"  q{n}: {title.get(n, '')[:90]}  [{', '.join(str(w) for w in questions[n].get('waits') or [])}]")
+        if untold:
+            print("\nNot scheduled until they say what their answer changes (pool.py unpark QID --waits X --effect TEXT), by what waits:")
+            for w, ns in sorted(untold.items(), key=lambda kv: -len(kv[1])):
+                print(f"  {w}: {len(ns)}")
+        print(f"\nParked: {parked} questions and {len(parked_r)} readings, kept and not scheduled (kb.py questions --parked).")
     emit(args, out, show)
+
+
+def cmd_serve(args):
+    """The index in a browser: Datasette on the built database, read-only."""
+    import shutil
+    build(args)[1].close()
+    exe = shutil.which("datasette")
+    if not exe:
+        sys.exit("kb.py serve: datasette is not installed (uv tool install datasette, or pipx install datasette)")
+    meta = HERE / "datasette.yaml"
+    os.execv(exe, [exe, "serve", "--immutable", str(args.db), "--metadata", str(meta), "--port", str(args.port),
+                   "--setting", "default_page_size", "200"])
 
 
 def cmd_search(args):
@@ -683,7 +748,7 @@ def cmd_graph(args):
             seen.add(key)
             lines.append(f'  {key}{shape[0]}"{label}"{shape[1]}')
         return key
-    for rid, name, done in q(db, "select id, name, done from reading"):
+    for rid, name, done in q(db, "select id, name, done from reading where state != 'parked'"):
         node(rid, f"{rid}{' ✓' if done else ''}", ("(", ")"))
     for bid, name, built in q(db, "select id, name, built from block"):
         node(f"block-{bid}", f"block {bid}{' ✓' if built else ''}", ("{{", "}}"))
@@ -700,7 +765,9 @@ def cmd_graph(args):
 def cmd_stats(args):
     ix, db = build(args)
     out = {t: q(db, f"select count(*) from {t}")[0][0] for t in ("source", "file", "passage", "claim", "question", "reading", "block", "link")}
-    out["open_questions"] = q(db, "select count(*) from question where state='open'")[0][0]
+    out["questions_by_state"] = dict(q(db, "select state, count(*) from question group by state"))
+    out["questions_to_settle"] = q(db, "select count(*) from question where schedulable=1")[0][0]
+    out["readings_by_state"] = dict(q(db, "select state, count(*) from reading group by state"))
     out["passages_by_state"] = dict(q(db, "select coalesce(state,'?'), count(*) from passage group by state"))
     out["words"] = q(db, "select sum(words) from file")[0][0]
     emit(args, out, lambda: [print(f"{k:18} {v}") for k, v in out.items()])
@@ -726,8 +793,10 @@ def main(argv=None):
     p = sp.add_parser("passage"); p.add_argument("id"); p.set_defaults(fn=cmd_passage)
     p = sp.add_parser("cites"); p.add_argument("target"); p.set_defaults(fn=cmd_cites)
     p = sp.add_parser("questions"); p.add_argument("--open", action="store_true"); p.add_argument("--answered", action="store_true")
+    p.add_argument("--parked", action="store_true"); p.add_argument("--live", action="store_true")
     p.add_argument("--source"); p.add_argument("--file"); p.set_defaults(fn=cmd_questions)
     sp.add_parser("next").set_defaults(fn=cmd_next)
+    p = sp.add_parser("serve"); p.add_argument("--port", type=int, default=8017); p.set_defaults(fn=cmd_serve)
     p = sp.add_parser("search"); p.add_argument("words", nargs="+"); p.add_argument("--limit", type=int, default=20); p.set_defaults(fn=cmd_search)
     sp.add_parser("orphans").set_defaults(fn=cmd_orphans)
     sp.add_parser("graph").set_defaults(fn=cmd_graph)
