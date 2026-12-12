@@ -246,9 +246,17 @@ def cmd_plan(args):
     print(f"\nfinished: {len(done)} readings")
     print(f"\nlaunch now ({len(launch)}):")
     if not launch:
-        print("  nothing: no open reading has a question that names what waits on it and what its answer changes.\n"
-              "  That is an end, not a gap. Do not make readings to fill the slots; a reading is made when a build\n"
-              "  or the owner needs a point settled (`kb.py next`, `readings.py new`).")
+        questions, known = rd.load_questions(), rd.targets()
+        asked = {q for r in readings()[0] if not r.done for q in r.questions}
+        free = [q for q, fm in questions.items() if rd.why_not(fm, known) is None and q not in asked]
+        if free:
+            print(f"  nothing yet: {len(free)} questions name what waits on them and what their answer changes, and no open\n"
+                  "  reading names them. `kb.py next` lists them; make a reading for those of the same pages\n"
+                  "  (`readings.py new`), then plan again.")
+        else:
+            print("  nothing: no question names what waits on it and what its answer changes.\n"
+                  "  That is an end, not a gap. Do not make readings to fill the slots; a reading is made when a build\n"
+                  "  or the owner needs a point settled.")
     for r, role in launch:
         print(f"  {r.id:5} {r.name[:60]:60} settles {', '.join('q%d' % q for q in r.settle)}  [{', '.join(role)}]  -> {', '.join(f for f, _ in r.files)}")
     if held:
