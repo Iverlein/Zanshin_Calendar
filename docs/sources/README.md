@@ -3117,7 +3117,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1160.md](questions/q1160.md) | question q1160 | On the 9th month head of the model almanac (WB vol. 1 p. 170, 1996 print img. 180), at the end of the dated avoidances the print has, before «west» (nub), a five and a syllable that looks like lha at 6x, in the order five, lha, west; the machine wrote lha, five, west. Is the syllable a stray of the printing or a word? | answered; cites wb.1:p170b, wb.1:p170c, wb.1:p154g |
 | [questions/q1161.md](questions/q1161.md) | question q1161 | The 11th month head (WB vol. 1 p. 154, reprint img. 161), printed lines 6 and 7: the dated entries (the 10th and the clauses of the 20s) are not read letter by letter; read them at 4x or more and set them against RD2's table of the 11th month's avoidances. | answered; cites wb.1:p154g, wb.1:p155 |
 | [questions/q1162.md](questions/q1162.md) | question q1162 | What does «རྐྱང་ལྷགས» (rkyang lhags) mean in the closing note of the 7th month head of the model almanac (WB vol. 1 p. 167): the doing reckoning takes the ninth of the sun's mansion-places and seven chu tshod, and whatever stands there in this month and the next, a rkyang lhags is born? | narrowed; cites — |
-| [questions/q1163.md](questions/q1163.md) | question q1163 | Does the cursive hand of the Zhol print's strip charts (WB vol. 1, Zhol img. 151 and the other eleven) become legible at 6x in one-cell strips, so that the twelve strip charts can be matched cell for cell to pp. 142–147 of the 1996 etext? | open; cites — |
+| [questions/q1163.md](questions/q1163.md) | question q1163 | Does the cursive hand of the Zhol print's strip charts (WB vol. 1, Zhol img. 151 and the other eleven) become legible at 6x in one-cell strips, so that the twelve strip charts can be matched cell for cell to pp. 142–147 of the 1996 etext? | narrowed; cites — |
 | [questions/q1164.md](questions/q1164.md) | question q1164 | What do the cells of the strip charts of WB vol. 1 pp. 142–147 stand for (the nine sme ba, the earth lords of ch. 14, the sun's course named in the heading row), and by what rule is one cell filled and its neighbour left empty? | narrowed; cites — |
 | [questions/q1165.md](questions/q1165.md) | question q1165 | Does a published astrology text define «སྐག», spelled so, as the keg obstacle year and give the own-year returns (ages 13 and 25) as its dates? Only the keg spelling is verified in a published work (tsl.30:i139). | answered; cites tsl.30:i138-140, tsl.30:i193-194, tsl.28:i612 |
 | [questions/q1166.md](questions/q1166.md) | question q1166 | Does the dākinī in the dream of Rtsa gsum gling pa's life (tsl.30:i87) count months as the WB model almanac does (monkey month = Hor 5, wb.1:p163), or as the Phugpa count; do the vol. 30 dates with the author's birth year fix the year of the dream? | answered; cites tsl.30:i86-88, wb.1:p163, tsl.28:i72, tsl.30:i661 |
@@ -3427,16 +3427,16 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | open; cites wb.1:p155h |
 | [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | narrowed; cites wb.1:p154h |
 | [questions/q1472.md](questions/q1472.md) | question q1472 | Ring charts pp. 140–141: «ཤུལ་ཁུགས» or «ཤུལ་ཁུང» | open; cites wb.1:p139e |
-| [questions/q1473.md](questions/q1473.md) | question q1473 | Ring charts pp. 139–141: the queen of the dragon-god lists | open; cites wb.1:p139e |
-| [questions/q1474.md](questions/q1474.md) | question q1474 | Ring charts: the third word of the body-part cell | open; cites wb.1:p139e |
+| [questions/q1473.md](questions/q1473.md) | question q1473 | Ring charts pp. 139–141: the queen of the dragon-god lists | answered; cites wb.1:p139e, wb.1:p139d, wb.1:p140d |
+| [questions/q1474.md](questions/q1474.md) | question q1474 | Ring charts: the third word of the body-part cell | answered; cites wb.1:p139e, wb.1:p139h |
 | [questions/q1475.md](questions/q1475.md) | question q1475 | Model almanac: the text lines of the 12th and 1st month heads, word by word | open; cites wb.1:p158-165k |
 | [questions/q1476.md](questions/q1476.md) | question q1476 | Bhutan month wheels: the old couple's box in the other four months | open; cites — |
 | [questions/q1477.md](questions/q1477.md) | question q1477 | KP's square turns a quarter per seven dates, eight exceptions | open; cites — |
 | [questions/q1478.md](questions/q1478.md) | question q1478 | The manuscript's long cells: the key beside the number | open; cites — |
 | [questions/q1479.md](questions/q1479.md) | question q1479 | 11th head: the stack after the cold, 16 or 36 (reprint img. 161) | open; cites wb.1:p154r |
 | [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | open; cites wb.1:p154r |
-| [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | open; cites wb.1:p147u |
-| [questions/q1482.md](questions/q1482.md) | question q1482 | Zhol rat chart: «བྱིས་པ» heading or name | open; cites wb.1:p147u |
+| [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | narrowed; cites wb.1:p147u |
+| [questions/q1482.md](questions/q1482.md) | question q1482 | Zhol rat chart: «བྱིས་པ» heading or name | answered; cites wb.1:p147u, wb.1:p147j, wb.1:p144t |
 | [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | answered; cites — |
 | [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | answered; cites — |
 | [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | open; cites — |
@@ -3604,7 +3604,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
 | [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | answered; cites wb.1:p10-11 |
 | [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | answered; cites — |
-| [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | open; cites — |
+| [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | answered; cites wb.1:p139g, wb.1:p139 |
 | [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | open; cites — |
 | [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | open; cites — |
 | [questions/q1653.md](questions/q1653.md) | question q1653 | What is the klu line of the 3rd month's box 18, if one is written? | open; cites — |
@@ -3651,10 +3651,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1694.md](questions/q1694.md) | question q1694 | RD430 fourth pass: the 12th month's box 9 line 3 word, gnod or other (p. 156) | open; cites wb.1:p156q |
 | [questions/q1695.md](questions/q1695.md) | question q1695 | RD430 fourth pass: the framed foot words of the 12th month's boxes 9 and 19 (p. 156) | open; cites wb.1:p156q |
 | [questions/q1696.md](questions/q1696.md) | question q1696 | RD430 fourth pass: the Taikhang stack under the 3rd month's head line 2, 0;26 or 0;36 (q1443) | open; cites — |
-| [questions/q1697.md](questions/q1697.md) | question q1697 | RD431 fifth run: the narrow cells' first lines, gnya' sten and spang mche, and the mtshe (img. 146, p. 139) | open; cites wb.1:p139n |
-| [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | open; cites — |
+| [questions/q1697.md](questions/q1697.md) | question q1697 | RD431 fifth run: the narrow cells' first lines, gnya' sten and spang mche, and the mtshe (img. 146, p. 139) | narrowed; cites wb.1:p139n |
+| [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | narrowed; cites — |
 | [questions/q1699.md](questions/q1699.md) | question q1699 | RD431 fifth run: the 1996 rat chart's left top cell and the bold caption's lines 3–4 (img. 157; q1491) | open; cites wb.1:p147c |
-| [questions/q1700.md](questions/q1700.md) | question q1700 | RD431 fifth run: the dragon-god cell's second line, rgyal mo or skul so (img. 147, p. 140) | open; cites — |
+| [questions/q1700.md](questions/q1700.md) | question q1700 | RD431 fifth run: the dragon-god cell's second line, rgyal mo or skul so (img. 147, p. 140) | answered; cites wb.1:p140d, wb.1:p139d |
 | [questions/q1701.md](questions/q1701.md) | question q1701 | RD434 fourth pass: the syllable before ལྟས་བྱུང on img. 325 band 15 (ལྟས or ལྷས; p. 319) | open; cites — |
 | [questions/q1702.md](questions/q1702.md) | question q1702 | RD434 fourth pass: the syllables after དམག in ཕར་རྒོལ་དམག་ on img. 326 band 14 (p. 320) | open; cites — |
 | [questions/q1703.md](questions/q1703.md) | question q1703 | RD434 fourth pass: the hour word བྲུབ or ཐུབ on img. 365 band 18 (p. 359 line 18) | open; cites — |
@@ -3730,10 +3730,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | open; cites wb.2:p27 |
 | [questions/q1774.md](questions/q1774.md) | question q1774 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 1) | answered; cites wb.1:p10-11 |
 | [questions/q1775.md](questions/q1775.md) | question q1775 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 2) | answered; cites wb.1:p10-11 |
-| [questions/q1776.md](questions/q1776.md) | question q1776 | The rat chart's top cell 4, first word and second word (RD431) | open; cites — |
-| [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | open; cites — |
-| [questions/q1778.md](questions/q1778.md) | question q1778 | The ox chart's top cell 1, line 2 first word (RD431) | open; cites — |
-| [questions/q1779.md](questions/q1779.md) | question q1779 | The rat chart's top cell 4 against cells 1 and 2 (RD431) | open; cites — |
+| [questions/q1776.md](questions/q1776.md) | question q1776 | The rat chart's top cell 4, first word and second word (RD431) | answered; cites wb.1:p147h |
+| [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | narrowed; cites — |
+| [questions/q1778.md](questions/q1778.md) | question q1778 | The ox chart's top cell 1, line 2 first word (RD431) | answered; cites wb.1:p147i |
+| [questions/q1779.md](questions/q1779.md) | question q1779 | The rat chart's top cell 4 against cells 1 and 2 (RD431) | answered; cites wb.1:p147h, wb.1:p147j, wb.1:p147g |
 | [questions/q1780.md](questions/q1780.md) | question q1780 | Box 15 of the 2nd month: line 2's second word and line 3's end (RD430) | open; cites — |
 | [questions/q1781.md](questions/q1781.md) | question q1781 | Box 5 of the 2nd month: the word between the framed words (RD430) | open; cites — |
 | [questions/q1782.md](questions/q1782.md) | question q1782 | The blot under box 4's trigram letter, 2nd month (RD430) | open; cites — |
@@ -3755,6 +3755,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1798.md](questions/q1798.md) | question q1798 | Does any Kangyur or Tengyur print of the Lokaprajñapti carry Indra's verse with the gnam stong, as Brag dkar ba cites it? | open; cites — |
 | [questions/q1799.md](questions/q1799.md) | question q1799 | Is «ལྷས་ཞུས་པ» the name of Indra's question in the Lokaprajñapti or a separate work, and which Avadāna is paired with it? | open; cites — |
 | [questions/q1800.md](questions/q1800.md) | question q1800 | Does any commentary of Mipham's line or of the Vimalaprabhā read the householder's 8th and 14th as the waxing half, or both halves? | open; cites — |
+| [questions/q1801.md](questions/q1801.md) | question q1801 | WB ch. 13, Zhol img. 151: the ox chart's top cell 1, line 2, the middle of the word after 'phyag | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1802.md](questions/q1802.md) | question q1802 | WB ch. 13, Zhol img. 151: the rat chart's top cell 3 after se, and whether the la-knower (bla mkhyen) stands in it | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1803.md](questions/q1803.md) | question q1803 | WB ch. 13, p. 139 (img. 146): the dragon-god cell's line 4, gzig or gzhig before mjug, and mjug or mdzub | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1804.md](questions/q1804.md) | question q1804 | WB ch. 13, p. 140 (img. 147): three unsettled words of the dragon-god cell | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
 
 <!-- end pool index -->
 
