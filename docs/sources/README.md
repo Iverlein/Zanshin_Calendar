@@ -3386,9 +3386,9 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | narrowed; cites wb.1:p158-165k |
 | [questions/q1438.md](questions/q1438.md) | question q1438 | The 11th month head's closing clause: «དབང་ཕྱུག་བཞེངས་བཞུགས་འགོད» or «འབྲས་བཅས» on the reprint? | answered; cites wb.1:p166-171k, wb.1:p154e, wb.1:p154r |
 | [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | narrowed; cites wb.1:p166-171k |
-| [questions/q1440.md](questions/q1440.md) | question q1440 | p. 16 l. 21: «ལཱ» or «ཝཱ» after «བཟུང»? | narrowed; cites wb.1:p16 |
+| [questions/q1440.md](questions/q1440.md) | question q1440 | p. 16 l. 21: «ལཱ» or «ཝཱ» after «བཟུང»? | answered; cites wb.1:p16 |
 | [questions/q1441.md](questions/q1441.md) | question q1441 | p. 18 l. 23: «སྐྲ་གཉིས་པ» or «སྒྲ་གཉིས་པ»? | answered; cites wb.1:p18 |
-| [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | narrowed; cites wb.1:p17 |
+| [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | answered; cites wb.1:p17 |
 | [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
 | [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | open; cites wb.1:p156f, wb.1:p157f |
 | [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | answered; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e, wb.2:p234r |
@@ -3397,7 +3397,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
 | [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | narrowed; cites wb.2:p358-359 |
 | [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | narrowed; cites wb.2:p358-359 |
-| [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | narrowed; cites wb.1:p16 |
+| [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | answered; cites wb.1:p16 |
 | [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | narrowed; cites wb.1:p16 |
 | [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
 | [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | narrowed; cites wb.2:p360-361 |
@@ -3408,7 +3408,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1459.md](questions/q1459.md) | question q1459 | Model almanac 2nd month: klu with zhebs against klu bzlog | open; cites wb.1:p159f |
 | [questions/q1460.md](questions/q1460.md) | question q1460 | Model almanac 2nd month box 4: the blotted mewa numeral | open; cites wb.1:p159f |
 | [questions/q1461.md](questions/q1461.md) | question q1461 | WB p. 71: the syllable before «ཆུང», «གླུ» or «གཞུང» | open; cites wb.2:p71 |
-| [questions/q1462.md](questions/q1462.md) | question q1462 | WB ch. 2 p. 16 line 23: «གྲྀ» and «གྷུ» in one fused stack? | open; cites wb.1:p16 |
+| [questions/q1462.md](questions/q1462.md) | question q1462 | WB ch. 2 p. 16 line 23: «གྲྀ» and «གྷུ» in one fused stack? | answered; cites wb.1:p16 |
 | [questions/q1463.md](questions/q1463.md) | question q1463 | WB ch. 2 pp. 16–17: the Zhol rows need a larger print | open; cites wb.1:p16 |
 | [questions/q1464.md](questions/q1464.md) | question q1464 | WB p. 369: «བཏུད» or «བདུད» of the grave's sri | open; cites wb.2:p369b |
 | [questions/q1465.md](questions/q1465.md) | question q1465 | WB p. 369: «ཀུང» or «ཀྱང» closing the dhāraṇī clauses | open; cites wb.2:p369b |
@@ -3688,7 +3688,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1739.md](questions/q1739.md) | question q1739 | Taikhang leaf I5877 img. 190, weekday caps: numerals and labels in order (RD200) | open; cites wb.1:p154w |
 | [questions/q1740.md](questions/q1740.md) | question q1740 | Taikhang img. 503, p. 369: margin label and the line of the phrase (RD441) | open; cites wb.2:p369 |
 | [questions/q1741.md](questions/q1741.md) | question q1741 | Zhol vol. 2: the image of the Rohiṇī verse of p. 315 (RD159) | open; cites wb.2:p315 |
-| [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | open; cites wb.1:p16 |
+| [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | answered; cites wb.1:p16 |
 | [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | open; cites wb.1:p10 |
 | [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | open; cites wb.1:p10 |
 | [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | open; cites wb.1:p163q |
@@ -3731,6 +3731,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1782.md](questions/q1782.md) | question q1782 | The blot under box 4's trigram letter, 2nd month (RD430) | open; cites — |
 | [questions/q1783.md](questions/q1783.md) | question q1783 | Box 8 of the 2nd month: line 3 after klu (RD430) | open; cites — |
 | [questions/q1784.md](questions/q1784.md) | question q1784 | Box 17 of the 2nd month: the klu of the 1996 print (RD430) | open; cites — |
+| [questions/q1785.md](questions/q1785.md) | question q1785 | WB ch. 2 p. 16 ll. 23–28: the letter groups after «གྷོ་ངལ་གྷ།» on the Taikhang | open; cites wb.1:p16 |
+| [questions/q1786.md](questions/q1786.md) | question q1786 | WB ch. 2 p. 16 l. 23: the stored «དལ» against the blocks' «ངལ» — a misprint of the 1996 typeset, or «དལ» on the Zhol too? | open; cites wb.1:p16 |
 
 <!-- end pool index -->
 
