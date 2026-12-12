@@ -1285,6 +1285,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/ttn-sramana-section-closing-verse-spells-kun-dga-snying-po.md](claims/ttn-sramana-section-closing-verse-spells-kun-dga-snying-po.md) | claim, note | Tāranātha's Śramaṇā section closes on a verse whose marked syllables spell his name; it is his own wording, not the be'u bum's text (q1130, q1013) | cites ttn:p137-138, tdr:p337-342e, dds.41:p304-306; feeds S2 |
 | [claims/ur-mnan-spoke-seeds-on-taikhang.md](claims/ur-mnan-spoke-seeds-on-taikhang.md) | claim, note | The ur mnan wheel's spoke seeds on the Taikhang: hrī-like letters | cites wb.2:p112-114; feeds block-31 |
 | [claims/ut-chase-not-wb-up-three-count.md](claims/ut-chase-not-wb-up-three-count.md) | claim, note | UT's chase upward and downward is not WB's up-three count; the same sign-pair harms | cites ut:p224-226, wb.2:p172-173, wb.2:p22-23; feeds — |
+| [claims/ut-corpse-bearer-trigram-by-sex.md](claims/ut-corpse-bearer-trigram-by-sex.md) | claim, rule | UT's corpse-bearer counts on from the trigram died on, by the dead's sex | cites ut:p72-73, wb.2:p129-132, ut:p69-70, ys:i513-514; feeds block-31 |
+| [claims/ut-grave-mouth-own-seal-skulls.md](claims/ut-grave-mouth-own-seal-skulls.md) | claim, conflict | UT seals each trigram's grave with its own seal, in the skull WB's provisions name | cites ut:p72-73, wb.2:p129-132, wb.2:p124-125, ut:p312-314; feeds block-31 |
 | [claims/ut-turtle-wood-sheep-cow-nine.md](claims/ut-turtle-wood-sheep-cow-nine.md) | claim, conflict | The turtle's wood verse in UT: the wood sheep is the cow's year, the remaining are nine | cites ut:p170-171, wb.2:p20-22; feeds block-31 |
 | [claims/ut-year-store-places-and-wb-four-counts.md](claims/ut-year-store-places-and-wb-four-counts.md) | claim, note | UT's year-store places beside WB's four counts | cites ut:p224-226, wb.2:p171-172; feeds — |
 | [claims/vairocana-abhisambodhi-pupils-dawn-dream-telling.md](claims/vairocana-abhisambodhi-pupils-dawn-dream-telling.md) | claim, note | The Vairocanābhisaṃbodhi has the pupils tell their dreams at dawn and lists good and bad dreams | cites vab:p329-330, vab:p494-495; feeds S1 |
@@ -1903,7 +1905,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ut/ch4-karma.md](corpus/ut/ch4-karma.md) | corpus | UT, the third part's fourth chapter: the golden rosary of rise and decline, the karma reckoning | 2 passages: 2 etext |
 | [corpus/ut/ch7-marriage.md](corpus/ut/ch7-marriage.md) | corpus | UT, ch. 7, the marriage reckoning: the short practice and the bride's going | 1 passages: 1 etext |
 | [corpus/ut/general.md](corpus/ut/general.md) | corpus | UT, the opening: the general presentation of the starting points | 2 passages: 2 etext |
-| [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 9 passages: 1 machine, 8 etext |
+| [corpus/ut/ut.md](corpus/ut/ut.md) | corpus | UT, the preliminaries, the clans' years, and the dead's grave-harm | 10 passages: 1 machine, 9 etext |
 | [corpus/vab/vab.md](corpus/vab/vab.md) | corpus | VAB | 2 passages: 2 etext |
 | [corpus/vjv/vjv.md](corpus/vjv/vjv.md) | corpus | VJV | 3 passages: 2 machine, 1 etext |
 | [corpus/wb/ch01.md](corpus/wb/ch01.md) | corpus | WB ch. 1 | 36 passages: 26 scan, 10 machine |
