@@ -2072,6 +2072,27 @@ sdd:
   locator: page
   notes: "RD rd-a (2026-11-21): etext good OCR, 327 pages; the text's own [pN] marker (the passage on the Guru's life at [p19]-[p20]); the author's own numerals 8-9 stand in the margin"
 
+skn:
+  title: "Yan lag brgyad pa'i gso sbyong smyung gnas sgrub thabs dang 'brel ba'i phan yon mdor bsdus skal ldan ngal gso (the Rest for the Fortunate, on the eight-limbed fasting)"
+  author: "Si tu 09 Pad+ma nyin byed dbang po (1774-1853, BDRC), by the catalogue of his collected works (stk); the colophon names only «སི་ཏུ་པ»"
+  edition: "In his gsung 'bum, Dpal spungs gsung rab nyams gso khang, Upper Bhattu 2006, 3 vols (BDRC MW1KG4280), the Hūṃ volume"
+  bdrc: {work: MW1KG4280, etext: VE1KG4280_002}
+  licence: public-domain
+  rank: 3
+  role: source
+  locator: page
+  notes: "Launcher, 2026-12-12: etext good OCR; the text's own [pN] markers p1-p60 (from char. 422 887 of VE1KG4280_002), colophon at p59-60. Other copies by BDRC phrase search: the Gser thang fasting collection MW3CN4918 (VEIE0OPI258FAEAA_I3CN4920), the Sde dge Dpal spungs gsung 'bum MW1KG21300 (poor OCR), the smyung gnas collection item MW1KG13001_A71027 (search only)"
+
+stk:
+  title: "Tā'i si tu pad+ma'i ljags ldan dang po rje pad+ma nyin byed dbang po'i bka' 'bum gyi dkar chag yid 'phrog bdud rtsi'i gter mdzod (the catalogue of Pad ma nyin byed dbang po's collected works)"
+  edition: "In the same gsung 'bum, Upper Bhattu 2006 (BDRC MW1KG4280), the Hūṃ volume"
+  bdrc: {work: MW1KG4280, etext: VE1KG4280_002}
+  licence: public-domain
+  rank: 3
+  role: source
+  locator: page
+  notes: "Launcher, 2026-12-12: etext good OCR; the catalogue's own [pN] markers (from char. 676 379 of VE1KG4280_002); lists each work of the three volumes with its leaf count"
+
 dkm:
   title: "Mi pham 'jam dbyangs rnam rgyal rgya mtsho'i rnam thar snying po bsdus pa ngo mtshar bdud rtsi'i snang ba (the short life of Mipham)"
   author: "Skyabs rje Dil mgo Mkhyen brtse (1910-1991, a modern author)"

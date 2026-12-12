@@ -1857,6 +1857,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/skd/skd.md](corpus/skd/skd.md) | corpus | SKD | 3 passages: 3 scan |
 | [corpus/skf/skf.md](corpus/skf/skf.md) | corpus | SKF | 5 passages: 3 machine, 2 etext |
 | [corpus/skl/skl.md](corpus/skl/skl.md) | corpus | SKL | 1 passages: 1 etext |
+| [corpus/skn/skn.md](corpus/skn/skn.md) | corpus | SKN, Si tu Pad ma nyin byed dbang po, the Rest for the Fortunate (skal ldan ngal gso) | 2 passages: 2 etext |
 | [corpus/skp/skp.md](corpus/skp/skp.md) | corpus | SKP | 4 passages: 1 scan, 3 machine |
 | [corpus/sn/sn.md](corpus/sn/sn.md) | corpus | SN, the Bon *Mirror of Appearance and Existence*: the household round | 1 passages: 1 scan |
 | [corpus/snr/snr.md](corpus/snr/snr.md) | corpus | SNR | 2 passages: 2 etext |
@@ -1864,6 +1865,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/srm/srm.md](corpus/srm/srm.md) | corpus | SRM | 2 passages: 1 scan, 1 machine |
 | [corpus/ssk/ssk.md](corpus/ssk/ssk.md) | corpus | SSK | 2 passages: 2 etext |
 | [corpus/st/st.md](corpus/st/st.md) | corpus | ST, the Four Tantras, Serthang edition | 30 passages: 10 scan, 8 machine, 12 etext |
+| [corpus/stk/stk.md](corpus/stk/stk.md) | corpus | STK, the catalogue of Si tu Pad ma nyin byed dbang po's collected works | 2 passages: 2 etext |
 | [corpus/svi/svi.md](corpus/svi/svi.md) | corpus | SVI | 13 passages: 6 scan, 5 machine, 2 etext |
 | [corpus/svo/svo.md](corpus/svo/svo.md) | corpus | SVO | 95 passages: 22 scan, 9 machine, 64 etext |
 | [corpus/sy/sy.md](corpus/sy/sy.md) | corpus | SY, Nam mkha' seng ge's *Mirror*: the results of the star chart | 1 passages: 1 scan |
@@ -1921,8 +1923,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/wb/ch30.md](corpus/wb/ch30.md) | corpus | WB ch. 30, the reckoning of the moment | 29 passages: 26 scan, 3 machine |
 | [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md) | corpus | Ch31 gaps | 49 passages: 36 scan, 11 machine, 2 etext |
 | [corpus/wb/ch32.md](corpus/wb/ch32.md) | corpus | WB ch. 32 | 69 passages: 60 scan, 2 machine, 7 etext |
-| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 106 passages: 65 scan, 41 machine |
-| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 43 passages: 38 scan, 4 machine, 1 etext |
+| [corpus/wb/ch33.md](corpus/wb/ch33.md) | corpus | WB ch. 33, the results: the passages read for D4 | 108 passages: 67 scan, 41 machine |
+| [corpus/wb/ch34.md](corpus/wb/ch34.md) | corpus | WB ch. 34, the works one by one: the pages RD56 read | 45 passages: 40 scan, 4 machine, 1 etext |
 | [corpus/wb/ch35.md](corpus/wb/ch35.md) | corpus | WB ch. 35, the closing chapter: pages read for the app | 32 passages: 27 scan, 2 machine, 3 etext |
 | [corpus/wb/notes-1.md](corpus/wb/notes-1.md) | corpus | Mipham's notes on WB, section 1: the birth | 5 passages: 4 scan, 1 machine |
 | [corpus/wb/notes-2.md](corpus/wb/notes-2.md) | corpus | Mipham's notes on WB, section 2: the obstacles | 2 passages: 1 scan, 1 machine |
@@ -3532,7 +3534,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | open; cites wb.1:p159q |
 | [questions/q1587.md](questions/q1587.md) | question q1587 | RD433 Tibetan and Sanskrit question 1 (the practice days and Mipham) | open; cites — |
 | [questions/q1588.md](questions/q1588.md) | question q1588 | RD433 Tibetan and Sanskrit question 2 (the practice days and Mipham) | open; cites — |
-| [questions/q1589.md](questions/q1589.md) | question q1589 | RD433 Tibetan and Sanskrit question 3 (the practice days and Mipham) | open; cites zgt.1:p486-487 |
+| [questions/q1589.md](questions/q1589.md) | question q1589 | RD433 Tibetan and Sanskrit question 3 (the practice days and Mipham) | answered; cites zgt.1:p486-487, skn:p6 |
 | [questions/q1590.md](questions/q1590.md) | question q1590 | RD433 Tibetan and Sanskrit question 4 (the practice days and Mipham) | open; cites — |
 | [questions/q1591.md](questions/q1591.md) | question q1591 | RD433 Tibetan and Sanskrit question 5 (the practice days and Mipham) | open; cites — |
 | [questions/q1592.md](questions/q1592.md) | question q1592 | RD433 Tibetan and Sanskrit question 6 (the practice days and Mipham) | open; cites — |
@@ -3549,7 +3551,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1603.md](questions/q1603.md) | question q1603 | RD428 «ལྔ་པ་འཕྲོད»: a fifth ingredient in the medical formulas, or the astrologers' fifth-section term? | open; cites — |
 | [questions/q1604.md](questions/q1604.md) | question q1604 | RD158 WB vol. 2 p. 366: the head of the first verse, «ཟིན» or «ཟོན» | open; cites wb.2:p366-368 |
 | [questions/q1605.md](questions/q1605.md) | question q1605 | RD158 WB vol. 2 p. 366: the stack «རྫིང» in the Three verse, second line | open; cites wb.2:p366-368 |
-| [questions/q1606.md](questions/q1606.md) | question q1606 | RD433 Si tu's «Rest for the Fortunate»: Si tu Pad ma nyin byed or the other Si tu | open; cites — |
+| [questions/q1606.md](questions/q1606.md) | question q1606 | RD433 Si tu's «Rest for the Fortunate»: Si tu Pad ma nyin byed or the other Si tu | answered; cites stk:p1, stk:p28-29, skn:p59-60 |
 | [questions/q1607.md](questions/q1607.md) | question q1607 | RD433 Toh 543: the Trivandrum manuscript and the manuscripts of the 84000 Sanskrit | open; cites — |
 | [questions/q1608.md](questions/q1608.md) | question q1608 | RD416 Taikhang u-sign control: a tail to set against p. 269's «ལྷུངས» stack | open; cites wb.2:p269 |
 | [questions/q1609.md](questions/q1609.md) | question q1609 | RD181 mouse wheel's old-couple box: the words two models read that the eye does not find | open; cites — |
@@ -3952,6 +3954,8 @@ The prints read for the mantras of the prayer wheel ([claims/wheel-mantras.md](c
 | **OBK** | Yar rje O rgyan gling pa, *Padma bka' thang* (*Padma bka'i thang yig*), the treasure account of the Guru's life in 108 chapters | Ser gtsug nang bstan dpe rnying 'tshol bsdu phyogs sgrig khang, Lha sa 2016, 8 + 383 pp. | BDRC MW1KG25186; etext VEIE0OPI5D4E8578_I1KG25188 (etext page = image number; printed page = image − 14); scans I1KG25188, open; see [corpus/obk/obk.md](corpus/obk/obk.md) |
 | **LBM** | *Gsol 'debs le'u bdun ma* (the Seven Chapters Prayer), the Byang gter version with its history | *Rin chen gter mdzod chen mo*, Dpal spungs print, vol. 5 | BDRC MW1KG14_81B98A; etext VE1KG14_005 from char. 549 061, own [pN] markers; see [corpus/lbm/lbm.md](corpus/lbm/lbm.md) |
 | **SDD** | Si tu Padma don yod nyin byed, *Rig 'dzin dgyes pa'i mchod sprin* | Palpung Sungrab Nyamso Khang, Bhattu 2007 | BDRC MW1KG854; etext VEIE0OPI764E8DE6_I1KG889; see [corpus/sdd/sdd.md](corpus/sdd/sdd.md) |
+| **SKN** | Si tu Pad ma nyin byed dbang po, *Skal ldan ngal gso* (the Rest for the Fortunate, on the eight-limbed fasting) | His gsung 'bum, Dpal spungs gsung rab nyams gso khang, Upper Bhattu 2006, the Hūṃ volume | BDRC MW1KG4280; etext VE1KG4280_002 from char. 422 887, own [pN] markers; see [corpus/skn/skn.md](corpus/skn/skn.md) |
+| **STK** | The catalogue of Si tu Pad ma nyin byed dbang po's collected works, *Yid 'phrog bdud rtsi'i gter mdzod* | The same gsung 'bum, Upper Bhattu 2006, the Hūṃ volume | BDRC MW1KG4280; etext VE1KG4280_002 from char. 676 379, own [pN] markers; see [corpus/stk/stk.md](corpus/stk/stk.md) |
 | **DKM** | Dil mgo Mkhyen brtse, *Mi pham 'jam dbyangs rnam rgyal rgya mtsho'i rnam thar snying po bsdus pa* (a modern author: facts only) | BDRC MW8LS20744 | etext VEIE0OPIFB44F448_I8LS20758; see [corpus/dkm/dkm.md](corpus/dkm/dkm.md) |
 | **BKT** | *Dag snang rin chen gter mdzod las: O rgyan rnam thar mu tig phreng rgyan*, in the anthology *Bka' thang phyogs bsgrigs snyigs ma'i rgud 'joms rdo rje'i me char* | Bod ljongs mi dmangs dpe skrun khang, 2012 | BDRC MW1AC2; etext VEIE0OPIAF862726_I2PD18003 (poor OCR; scans lent on archive.org, not read); see [corpus/bkt/bkt.md](corpus/bkt/bkt.md) |
 | **MRS** | Dil mgo mkhyen brtse rin po che (Dilgo Khyentse, 1910–1991), *Mi pham 'jam dbyangs rnam rgyal rgya mtsho'i rnam thar snying bsdus ngo mtshar bdud rtsi'i snang ba*: the offerings and accumulations Mipham kept (the tenth of both halves, the twenty-ninth, the fifteenth) | BDRC etext of a typeset print; the same text in *Bod kyi skyes chen dam pa rnams kyi rnam thar phyogs bsgrigs* (p. 276) | BDRC MW8LS20744 (etext VEIE0OPIFB44F448_I8LS20758) and MW3CN5285 (VEIE0OPI7B3ADCD2_I3CN5287); etext only, the scans answer empty files; modern, copyrighted: facts only, never its wording; 2026-11-21, see [corpus/mrs/mrs.md](corpus/mrs/mrs.md) |
