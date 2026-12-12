@@ -379,3 +379,15 @@ Question 1755 ([q1755](../../questions/q1755.md)): Does the lower band of view 1
   text, the Academia.edu PDF and the Gallica images were not reached again. No model run was
   made, and no new IDP view was read. Questions 1570, 1571, 1572, 1574, 1657, 1659, 1670, 1671
   and 1672 stay open, and the row stays open.
+
+- Sixteenth attempt 2026-12-12 (RD366, view 12 by eye at its native size): the IIIF
+  manifest on data.idp.bl.uk served through the UK exit (proton-proxy, instance rd366,
+  UK#760, HTTP 200); view 12 (canvas labelled 11, item 11 of the manifest) was fetched
+  at full/max as a 1484 × 1024 px JPEG and looked at as a whole, then the lower band
+  cut into two halves at 3× and two enlarged crops of the time clauses at 3× with
+  autocontrast. No model run was made, as no clause is to be quoted: the machine
+  passes of 2026-12-10 were made on the same pixels and the same clauses. By eye the
+  cursive is legible as a hand, and the syllables of the time clauses do not settle
+  at 3×, as the eleventh and fifteenth attempts found. No new reading; no new
+  question. Questions 1570, 1571, 1572, 1574, 1657, 1659, 1666, 1670, 1671 and 1672
+  stay open, and the row stays open.
