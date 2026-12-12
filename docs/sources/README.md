@@ -195,6 +195,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/ch28-black-small-feet.md](claims/ch28-black-small-feet.md) | claim, table | The twelve black small feet by year, month, hour and link | cites wb.2:p38-39; feeds block-31 |
 | [claims/ch28-building-doors.md](claims/ch28-building-doors.md) | claim, table | Building: the doors of sky and earth and their remedies | cites wb.2:p42; feeds block-31 |
 | [claims/ch28-doors-by-mewa.md](claims/ch28-doors-by-mewa.md) | claim, note | The doors of sky and earth: trigrams by the mewa, the se zhig years, the black days | cites wb.2:p42; feeds block-31 |
+| [claims/ch28-doors-trigram-mother-son-by-zg.md](claims/ch28-doors-trigram-mother-son-by-zg.md) | claim, rule | The doors' trigrams of p. 42: khen and khon in general, the life force's mother and son in particular | cites zg:p271-272, wb.2:p42; feeds block-31 |
 | [claims/ch28-fifty-water-hours.md](claims/ch28-fifty-water-hours.md) | claim, note | The fifty water-hours of the leaking-roof day | cites wb.2:p37; feeds block-31 |
 | [claims/ch28-first-winter-snow.md](claims/ch28-first-winter-snow.md) | claim, note | First winter's snow-rain verse: inner strife on the 5th | cites wb.2:p31; feeds block-31 |
 | [claims/ch28-links-day-times.md](claims/ch28-links-day-times.md) | claim, table | The twelve links on the times of the day, with their readings | cites wb.2:p37-38; feeds block-31 |
@@ -1969,7 +1970,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ysn/ysn.md](corpus/ysn/ysn.md) | corpus | YSN | 1 passages: 1 etext |
 | [corpus/yyt/yyt.md](corpus/yyt/yyt.md) | corpus | YYT | 2 passages: 2 machine |
 | [corpus/zbc/zbc.md](corpus/zbc/zbc.md) | corpus | ZBC, the Zhi byed collection of Ding ri, vol. 5: Phadampa Sangye's life | 4 passages: 3 scan, 1 etext |
-| [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 7 passages: 5 scan, 1 machine, 1 etext |
+| [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 8 passages: 6 scan, 1 machine, 1 etext |
 | [corpus/zgp/zgp.md](corpus/zgp/zgp.md) | corpus | ZGP | 3 passages: 1 scan, 2 machine |
 | [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 7 passages: 4 scan, 3 etext |
 | [corpus/zkt/zkt.md](corpus/zkt/zkt.md) | corpus | ZKT | 1 passages: 1 etext |
