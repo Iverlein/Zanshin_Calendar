@@ -1228,6 +1228,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/thirty-element-moonbeams-example.md](claims/thirty-element-moonbeams-example.md) | claim, note | The element of the thirty and of the reversed year in the Moonbeams' examples | cites kd.3:p498-500, kd.3:p489-490, wb.2:p532-533; feeds block-31 |
 | [claims/thirty-element-phrase-varies-in-illness.md](claims/thirty-element-phrase-varies-in-illness.md) | claim, note | The phrase brtsi bya'i khams in the illness reckoning changes element by examination | cites wb.1:p417-419, wb.1:p453-454; feeds block-31 |
 | [claims/thirty-element-same-phrase.md](claims/thirty-element-same-phrase.md) | claim, note | The thirty's element: the same phrase as the circles, and the year-horse | cites wb.1:p453-454, wb.2:p532-533, wb.2:p533b; feeds block-31 |
+| [claims/thirty-element-zg-power-log-men.md](claims/thirty-element-zg-power-log-men.md) | claim, note | Zhechen Gyaltsab names the power for the progressed year's start and leaves the thirty to other texts | cites zg:p267-268, wb.1:p387, wb.1:p453-454; feeds block-31 |
 | [claims/thirty-garland-glosses.md](claims/thirty-garland-glosses.md) | claim, note | The thirty's rare words in the Garland of Stars and the dictionaries | cites wb.1:p461-462, wb.1:p462, kd.3:p537, kd.3:p538, kd.3:p644; feeds block-31 |
 | [claims/thirty-general-board.md](claims/thirty-general-board.md) | claim, table | The thirty: each starting point's board read whole | cites wb.1:p471-472, wb.1:p468b; feeds block-31, block-58 |
 | [claims/thirty-part-equal-houses-left-row-two-readings-example-27-undecided.md](claims/thirty-part-equal-houses-left-row-two-readings-example-27-undecided.md) | claim, table | The Mchog dga's left row for the equal houses: the etext's 5, 5, 8, 7, 5 is not shown to be a slip, and the example 27 = Mars does not decide between the two readings (q1043) | cites kd.3:p129-130; feeds — |
@@ -1964,7 +1965,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ysn/ysn.md](corpus/ysn/ysn.md) | corpus | YSN | 1 passages: 1 etext |
 | [corpus/yyt/yyt.md](corpus/yyt/yyt.md) | corpus | YYT | 2 passages: 2 machine |
 | [corpus/zbc/zbc.md](corpus/zbc/zbc.md) | corpus | ZBC, the Zhi byed collection of Ding ri, vol. 5: Phadampa Sangye's life | 4 passages: 3 scan, 1 etext |
-| [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 5 passages: 3 scan, 1 machine, 1 etext |
+| [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 6 passages: 4 scan, 1 machine, 1 etext |
 | [corpus/zgp/zgp.md](corpus/zgp/zgp.md) | corpus | ZGP | 3 passages: 1 scan, 2 machine |
 | [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 7 passages: 4 scan, 3 etext |
 | [corpus/zkt/zkt.md](corpus/zkt/zkt.md) | corpus | ZKT | 1 passages: 1 etext |

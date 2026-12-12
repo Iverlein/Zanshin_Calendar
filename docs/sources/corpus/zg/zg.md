@@ -7,7 +7,19 @@ Sigla, numbering and quoting rules are in [README.md](../../README.md);
 the shape of this file, [STRUCTURE.md](../../STRUCTURE.md). Passages in the
 text's order, each under its id, with its `*Read:*` line.
 
-Read by RD44 (2026-10-23): pp. 303–304, the bases and the way of reckoning of the thirteen circles, on the scan (I4PD2444 img. 347–348); the readings of each circle (pp. 304–313) were not read. On 2026-10-25 the household round of the same volume's table manual, the *Lotus Pond*, pp. 285–286, was read on the scan (zg:p285-286).
+Read by RD44 (2026-10-23): pp. 303–304, the bases and the way of reckoning of the thirteen circles, on the scan (I4PD2444 img. 347–348); the readings of each circle (pp. 304–313) were not read. On 2026-10-25 the household round of the same volume's table manual, the *Lotus Pond*, pp. 285–286, was read on the scan (zg:p285-286). On 2026-12-12 (RD445) its pp. 267–268, the progressed year's start from the son of the power and the thirty sent elsewhere, were read on the scan (zg:p267-268).
+
+## <a id="zg-p267-268"></a>zg:p267-268 ZG's Lotus Pond: the progressed year from the son of the power, and the thirty sent elsewhere
+
+*Read: scan, 2026-12-12.*
+
+> [p. 267, img. 311] …གཞན་ཡང་བརྩི་བྱའི་དབང་གི་བུ་སྟག་ནས། །ཕོ་སྦུབ་མ་ཡི་སྤྲེལ་ནས་བུད་མེད་བཀན། །རང་ལོ་གར་བབས་རང་རང་ལོག་མེན་ཟིན། །དེ་ཡི་ཡར་ལྔ་གནམ་འཇུ་མར་ལྔ་ནི། །ས་རྟེན་ཡར་བརྒྱད་མར་བརྒྱད་གནམ་སའི་རྒྱང་། །བརྩི་བྱའི་སྲོག་ལུས་དབང་ཀླུང་རིམ་པར་སྤྲད། …[p. 268, img. 312] …བདུན་ཟུར་ལ་སོགས་རིགས་པས་འཕྲུལ་ཤེས་བྱ། །རྒྱ་བོད་སྐོར་མགོ་ལ་སོགས་གཞན་དུ་ཤེས།།
+
+Zhechen Gyaltsab's (ཞེ་ཆེན་རྒྱལ་ཚབ, zhe chen rgyal tshab) table manual, the *Lotus Pond* (ཀུ་མུ་དའི་རྫིང་བུ, ku mu da'i rdzing bu), in the same volume as the *Garland*, pp. 267–268 (I4PD2444 img. 311–312, image = printed page + 44; BDRC etext pp. 311–312). Read by eye on the typeset page, the whole page at 1000 px and the lines quoted in crops enlarged 1.2–1.6×, against the etext, which agrees with the scan in every syllable quoted. The verse comes after the table of the sixty years and the keys to the life force, power, luck and mewa (p. 267), and closes the manual's section on the year's elements before its charts.
+
+"Further: from the tiger, the son of the power (དབང, dbang) of the one reckoned, a man is counted down (སྦུབ, sbub); from the monkey of the mother, a woman up (བཀན, bkan). Where one's own year (རང་ལོ, rang lo) falls is each one's own progressed year (ལོག་མེན, log men). Its fifth up is the sky's hold (གནམ་འཇུ, gnam 'ju), its fifth down the earth's support (ས་རྟེན, sa rten), its eighth up and eighth down the reach of sky and earth (གནམ་སའི་རྒྱང, gnam sa'i rgyang); the life force, body, power and luck (སྲོག་ལུས་དབང་ཀླུང, srog lus dbang klung) of the one reckoned are matched against them in turn." … (p. 268) "… the seventh's corner and the rest are to be known by reasoning. The Chinese and Tibetan starting points (རྒྱ་བོད་སྐོར་མགོ, rgya bod skor mgo) and the rest are to be known elsewhere."
+
+The count is the one of WB's household round's close (wb.1:p387: «བརྩི་བྱའི་ལོ་ཁམས་གང་ཡིན་གྱི། སྐྱེས་པ་བུ་… སྟག་ཐོག་ནས། … བུད་མེད་མ་ཡི་སྤྲེལ་ཐོག་ནས», "of whatever the year-element of the one reckoned is: a man from the son's tiger …, a woman from the mother's monkey"), where WB says the year-element (ལོ་ཁམས, lo khams); Zhechen Gyaltsab says the power, «དབང», for the same start. The *Lotus Pond* does not lay the thirty: it sends them "elsewhere". The words «གནམ་འཇུ», «ས་རྟེན» and «གནམ་སའི་རྒྱང» are rendered by their parts; the manual does not explain them.
 
 ## <a id="zg-p285-286"></a>zg:p285-286 The household round in the Lotus Pond: one, two or three left by the folds
 
