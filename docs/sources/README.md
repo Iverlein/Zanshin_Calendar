@@ -1983,22 +1983,22 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0018.md](questions/q0018.md) | question q18 | WB vol. 1, p. 64 (img. 74): what do the solar eclipse's two exceptions mean? | answered; cites wb.1:p64 |
 | [questions/q0019.md](questions/q0019.md) | question q19 | WB vol. 2, p. 356 (img. 364): on which hours do birth and aging and death fall, and when do the links run backward? | answered; cites wb.2:p356 |
 | [questions/q0020.md](questions/q0020.md) | question q20 | WB vol. 1, p. 154 (img. 164): which "nine" are drawn in at the winter solstice? | answered; cites wb.1:p154 |
-| [questions/q0021.md](questions/q0021.md) | question q21 | WB vol. 1, p. 249 (img. 259): why does the older system's sum come to 440? | narrowed; cites wb.1:p249 |
+| [questions/q0021.md](questions/q0021.md) | question q21 | WB vol. 1, p. 249 (img. 259): why does the older system's sum come to 440? | parked; cites wb.1:p249 |
 | [questions/q0022.md](questions/q0022.md) | question q22 | 2, p. 26 (img. 34): slips in two sums of pebbles? | answered; cites wb.1:p351, wb.2:p26 |
 | [questions/q0023.md](questions/q0023.md) | question q23 | WB vol. 2, p. 474 (img. 482): «དུས་ཁམས» or «རུས་ཁམས»? | answered; cites wb.2:p474 |
 | [questions/q0024.md](questions/q0024.md) | question q24 | WB vol. 1, p. 351 (img. 361): what is the sixth point of the match, «ཎི་ཤ»? | answered; cites wb.1:p351 |
 | [questions/q0025.md](questions/q0025.md) | question q25 | WB vol. 2, p. 532 (img. 540): the general reckoning's fourth part. | answered; cites wb.2:p532 |
 | [questions/q0026.md](questions/q0026.md) | question q26 | WB vol. 2, pp. 200 and 213 (img. 208, 221): which direction is the month's river? | answered; cites wb.2:p200, wb.1:p105 |
 | [questions/q0027.md](questions/q0027.md) | question q27 | WB vol. 2, p. 215 (img. 223): in the month's nine black ones, does «དང» join a name to the next direction named or to the one before? | answered; cites wb.2:p215 |
-| [questions/q0028.md](questions/q0028.md) | question q28 | WB vol. 2, p. 219 (img. 227): where is the «དུར»? | narrowed; cites wb.2:p219 |
-| [questions/q0029.md](questions/q0029.md) | question q29 | WB vol. 2, p. 210 (img. 218): Wangkhyi's «གླང་གི་ཉི་མ་དུས་ཚོད་ལ». | narrowed; cites wb.2:p210 |
+| [questions/q0028.md](questions/q0028.md) | question q28 | WB vol. 2, p. 219 (img. 227): where is the «དུར»? | parked; cites wb.2:p219 |
+| [questions/q0029.md](questions/q0029.md) | question q29 | WB vol. 2, p. 210 (img. 218): Wangkhyi's «གླང་གི་ཉི་མ་དུས་ཚོད་ལ». | parked; cites wb.2:p210 |
 | [questions/q0030.md](questions/q0030.md) | question q30 | WB vol. 2, pp. 202–222: misprints of the 1996 edition? | answered; cites wb.2:p202-222 |
 | [questions/q0031.md](questions/q0031.md) | question q31 | WB vol. 2, pp. 208–209 (img. 216–217): the guard dog's «འབྲིང་པོ་བཞི་ཡི་སྟེང». | answered; cites wb.2:p208-209 |
-| [questions/q0032.md](questions/q0032.md) | question q32 | WB vol. 2, ch. 31: which view do the almanacs follow? | narrowed; cites — |
+| [questions/q0032.md](questions/q0032.md) | question q32 | WB vol. 2, ch. 31: which view do the almanacs follow? | parked; cites — |
 | [questions/q0033.md](questions/q0033.md) | question q33 | WB vol. 2, pp. 177–192: what does the turning add? | answered; cites wb.2:p177-192 |
 | [questions/q0034.md](questions/q0034.md) | question q34 | WB vol. 2, pp. 177–192: do the year's earth lords change place at the winter solstice? | answered; cites wb.2:p177-192 |
 | [questions/q0035.md](questions/q0035.md) | question q35 | WB vol. 2, p. 186 (img. 194): «ཉི་མའི་གླང་དང་ལྷན་ཅིག». | answered; cites wb.2:p186 |
-| [questions/q0036.md](questions/q0036.md) | question q36 | WB vol. 2, p. 185 (img. 193): the hal khyi's mothers and sons. | narrowed; cites wb.2:p185 |
+| [questions/q0036.md](questions/q0036.md) | question q36 | WB vol. 2, p. 185 (img. 193): the hal khyi's mothers and sons. | parked; cites wb.2:p185 |
 | [questions/q0037.md](questions/q0037.md) | question q37 | WB vol. 2, p. 196 (img. 204): the sky dog's «ཁེན། །བཅོ་བརྒྱད་ཉེར་དྲུག་ལ་སོགས». | answered; cites wb.2:p196, wb.1:p257 |
 | [questions/q0038.md](questions/q0038.md) | question q38 | WB vol. 2, p. 198 (img. 206): «སྨེ་བདུན་ལྷག་གིས». | answered; cites wb.2:p198 |
 | [questions/q0039.md](questions/q0039.md) | question q39 | WB vol. 2, pp. 195–196 (img. 203–204): «ལས་ལ་ཟློད་པ». | answered; cites wb.2:p195-196 |
@@ -2024,36 +2024,36 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0059.md](questions/q0059.md) | question q59 | KL p. 256: the la, life-force and slayer weekdays by birth animal. | answered; cites kl:p256, wb.2:p330 |
 | [questions/q0060.md](questions/q0060.md) | question q60 | KL p. 202: «ལྒང་བ» (lgang ba). | answered; cites kl:p202 |
 | [questions/q0061.md](questions/q0061.md) | question q61 | KL p. 256: Friday's first burning date. | answered; cites kl:p256, wb.1:p177, wb.2:p351 |
-| [questions/q0062.md](questions/q0062.md) | question q62 | Dr. Chenagtsang's English books. | narrowed; cites — |
+| [questions/q0062.md](questions/q0062.md) | question q62 | Dr. Chenagtsang's English books. | parked; cites — |
 | [questions/q0063.md](questions/q0063.md) | question q63 | RS and SY. | answered; cites — |
 | [questions/q0064.md](questions/q0064.md) | question q64 | The Russian *Йога звука* (2016). | answered; cites — |
-| [questions/q0065.md](questions/q0065.md) | question q65 | WB vol. 2, pp. 44–51 (img. 52–59): the reckoning for the dead's total. | narrowed; cites wb.2:p44-51 |
-| [questions/q0066.md](questions/q0066.md) | question q66 | WB vol. 2, pp. 46–47 (img. 54–55): the fourth examination's 87. | narrowed; cites wb.2:p46-47 |
+| [questions/q0065.md](questions/q0065.md) | question q65 | WB vol. 2, pp. 44–51 (img. 52–59): the reckoning for the dead's total. | parked; cites wb.2:p44-51 |
+| [questions/q0066.md](questions/q0066.md) | question q66 | WB vol. 2, pp. 46–47 (img. 54–55): the fourth examination's 87. | parked; cites wb.2:p46-47 |
 | [questions/q0067.md](questions/q0067.md) | question q67 | WB vol. 2, p. 50 (img. 58): «ཁ་སྨྲང». | answered; cites wb.2:p50 |
 | [questions/q0068.md](questions/q0068.md) | question q68 | WB vol. 2, pp. 47–48, 55, 128 (img. 55–56, 63, 136): the *bsgrub* grave, the grave's account and «ར་བསེ». | answered; cites wb.2:p47-48 |
 | [questions/q0069.md](questions/q0069.md) | question q69 | WB vol. 1, pp. 259, 262 (img. 269, 272): the birth reckoning's count. | answered; cites wb.1:p259 |
 | [questions/q0070.md](questions/q0070.md) | question q70 | WB vol. 1, p. 262 (img. 272): «གཅེས་རྡེལ་མི་འབྱུང་ཀླུང་རྡེལ་དགུ». | answered; cites wb.1:p262 |
 | [questions/q0071.md](questions/q0071.md) | question q71 | WB vol. 1, pp. 260–261 (img. 270–271): 24 or 20 decisive pebbles? | answered; cites wb.1:p260-261 |
 | [questions/q0072.md](questions/q0072.md) | question q72 | WB vol. 1, p. 261 (img. 271): «ཚེ་སྨང». | answered; cites wb.1:p261 |
-| [questions/q0073.md](questions/q0073.md) | question q73 | The mother's trigram at the birth: one a year, or the leap at each ten? | narrowed; cites — |
+| [questions/q0073.md](questions/q0073.md) | question q73 | The mother's trigram at the birth: one a year, or the leap at each ten? | parked; cites — |
 | [questions/q0074.md](questions/q0074.md) | question q74 | The father's luck pebble. | answered; cites kd.3:p501 |
 | [questions/q0075.md](questions/q0075.md) | question q75 | WB vol. 1, p. 294 (img. 304): «མོ་ལ་ཆུ་ཡི་བདུད་དུ་སོང». | answered; cites wb.1:p294 |
 | [questions/q0076.md](questions/q0076.md) | question q76 | WB vol. 1, p. 326 (img. 336): «སྐྱེད་པོ་བགྲང». | answered; cites wb.1:p326 |
 | [questions/q0077.md](questions/q0077.md) | question q77 | WB vol. 2, p. 303 (img. 311): three of the Phugpa la places. | answered; cites wb.2:p303, kl:p201-202 |
 | [questions/q0078.md](questions/q0078.md) | question q78 | KL pp. 201–202: the syllables of the la's dates. | answered; cites kl:p201-202, wb.2:p303 |
-| [questions/q0079.md](questions/q0079.md) | question q79 | KL p. 256: the six dates to avoid moxa. | narrowed; cites kl:p256, wb.2:p300 |
+| [questions/q0079.md](questions/q0079.md) | question q79 | KL p. 256: the six dates to avoid moxa. | parked; cites kl:p256, wb.2:p300 |
 | [questions/q0080.md](questions/q0080.md) | question q80 | WB vol. 1, p. 253, and vol. 2, p. 330: the two la. | answered; cites wb.1:p253, wb.2:p330 |
-| [questions/q0081.md](questions/q0081.md) | question q81 | WB vol. 1, pp. 403, 405: the seven-red's two readings. | narrowed; cites wb.1:p403 |
+| [questions/q0081.md](questions/q0081.md) | question q81 | WB vol. 1, pp. 403, 405: the seven-red's two readings. | parked; cites wb.1:p403 |
 | [questions/q0082.md](questions/q0082.md) | question q82 | WB vol. 1, pp. 253, 271: the turtle's skull. | answered; cites wb.1:p253 |
 | [questions/q0083.md](questions/q0083.md) | question q83 | Words not settled on the scan (RD10). | answered; cites wb.2:p298, wb.1:p403, wb.2:p357 |
 | [questions/q0084.md](questions/q0084.md) | question q84 | KL's monthly la course and Deumar's Tsuglag Rigje system. | answered; cites dm:p590-593 |
 | [questions/q0085.md](questions/q0085.md) | question q85 | Mipham's *Treatise on Passion* and the la. | answered; cites — |
-| [questions/q0086.md](questions/q0086.md) | question q86 | KL's «གསོ་རིག་རྒྱུད་བཞི་ལྕགས་པར་མ». | narrowed; cites — |
+| [questions/q0086.md](questions/q0086.md) | question q86 | KL's «གསོ་རིག་རྒྱུད་བཞི་ལྕགས་པར་མ». | parked; cites — |
 | [questions/q0087.md](questions/q0087.md) | question q87 | KL p. 199: «ཉིན་དགོང་མཚན་དགོང». | answered; cites kl:p199 |
 | [questions/q0088.md](questions/q0088.md) | question q88 | KL p. 61: «དེ་ཡིས་ལུས་ཟུངས་བྲི་བར་འགྱུར་བས་ཕྱིར». | answered; cites kl:p61 |
 | [questions/q0089.md](questions/q0089.md) | question q89 | GC's la course. | answered; cites — |
 | [questions/q0090.md](questions/q0090.md) | question q90 | The forefathers' tomb obstacle. | answered; cites wb.1:p390, wb.2:p492 |
-| [questions/q0091.md](questions/q0091.md) | question q91 | The secret obstacle's «མ་སྤར». | narrowed; cites wb.1:p390, wb.2:p492 |
+| [questions/q0091.md](questions/q0091.md) | question q91 | The secret obstacle's «མ་སྤར». | parked; cites wb.1:p390, wb.2:p492 |
 | [questions/q0092.md](questions/q0092.md) | question q92 | The white year. | answered; cites wb.1:p388 |
 | [questions/q0093.md](questions/q0093.md) | question q93 | «རྐྱ་མདའ», «ར་འབད», «རུ་ཤན་ཁ་སྤྲོད». | answered; cites wb.1:p390 |
 | [questions/q0094.md](questions/q0094.md) | question q94 | «ལྔ་སེར་བརྗེ་དྲུག་དཀར་བོན». | answered; cites wb.1:p408 |
@@ -2063,7 +2063,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0098.md](questions/q0098.md) | question q98 | The son's pebble colour. | answered; cites wb.1:p454, wb.1:p417, wb.2:p3 |
 | [questions/q0099.md](questions/q0099.md) | question q99 | «བརྒྱུ». | answered; cites wb.2:p156 |
 | [questions/q0100.md](questions/q0100.md) | question q100 | «ར་བཞི» in the moment's mewa. | answered; cites wb.2:p535 |
-| [questions/q0101.md](questions/q0101.md) | question q101 | The hand reckoning's «ལུ». | narrowed; cites wb.2:p538 |
+| [questions/q0101.md](questions/q0101.md) | question q101 | The hand reckoning's «ལུ». | parked; cites wb.2:p538 |
 | [questions/q0102.md](questions/q0102.md) | question q102 | «བྱི་ཉི» and «ཟིན་ཕུང». | answered; cites wb.2:p146 |
 | [questions/q0103.md](questions/q0103.md) | question q103 | Box 5's bracket. | answered; cites kp:box5, kp2:i244 |
 | [questions/q0104.md](questions/q0104.md) | question q104 | The numerals before the rising signs. | answered; cites kp:box48 |
@@ -2078,16 +2078,16 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0113.md](questions/q0113.md) | question q113 | The black pebbles of p. 425. | answered; cites wb.1:p425 |
 | [questions/q0114.md](questions/q0114.md) | question q114 | «སྲི་རྟ་རྐང་གཉིས». | answered; cites wb.2:p319 |
 | [questions/q0115.md](questions/q0115.md) | question q115 | The six kinds and the 360 sri texts. | answered; cites wb.2:p83-84 |
-| [questions/q0116.md](questions/q0116.md) | question q116 | One condition or two. | narrowed; cites wb.1:p64 |
-| [questions/q0117.md](questions/q0117.md) | question q117 | Which places. | narrowed; cites — |
-| [questions/q0118.md](questions/q0118.md) | question q118 | Smaller, or none. | narrowed; cites — |
-| [questions/q0119.md](questions/q0119.md) | question q119 | The 9th hair date, a gain or a warning. | open; cites wb.2:p404 |
+| [questions/q0116.md](questions/q0116.md) | question q116 | One condition or two. | parked; cites wb.1:p64 |
+| [questions/q0117.md](questions/q0117.md) | question q117 | Which places. | parked; cites — |
+| [questions/q0118.md](questions/q0118.md) | question q118 | Smaller, or none. | parked; cites — |
+| [questions/q0119.md](questions/q0119.md) | question q119 | The 9th hair date, a gain or a warning. | parked; cites wb.2:p404 |
 | [questions/q0120.md](questions/q0120.md) | question q120 | The tiger day's «སྒོ་ཕྱུགས». | answered; cites wb.2:p224 |
 | [questions/q0121.md](questions/q0121.md) | question q121 | The horse day's *bang phyin*, *rta thog* and *sha chings*. | answered; cites — |
 | [questions/q0122.md](questions/q0122.md) | question q122 | The chief earth lord's remedy. | answered; cites — |
-| [questions/q0123.md](questions/q0123.md) | question q123 | The seats' closing remedy. | narrowed; cites — |
+| [questions/q0123.md](questions/q0123.md) | question q123 | The seats' closing remedy. | parked; cites — |
 | [questions/q0124.md](questions/q0124.md) | question q124 | The hearth god's *spang skong*. | answered; cites — |
-| [questions/q0125.md](questions/q0125.md) | question q125 | The *lo* of the day. | narrowed; cites — |
+| [questions/q0125.md](questions/q0125.md) | question q125 | The *lo* of the day. | parked; cites — |
 | [questions/q0126.md](questions/q0126.md) | question q126 | WB's *phyed* and the manuals' *gung*. | answered; cites — |
 | [questions/q0127.md](questions/q0127.md) | question q127 | A *zer* and a *gung*: moment or stretch. | answered; cites — |
 | [questions/q0128.md](questions/q0128.md) | question q128 | «མཱ་ར་ཡ་ཛ» and its four times of change. | answered; cites — |
@@ -2101,7 +2101,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0136.md](questions/q0136.md) | question q136 | Monday's ransom «དྲོ་ཅན». | answered; cites wb.2:p309 |
 | [questions/q0137.md](questions/q0137.md) | question q137 | Tuesday's «[རླིད]་བུ». | answered; cites wb.2:p309 |
 | [questions/q0138.md](questions/q0138.md) | question q138 | Saturday's illness line. | answered; cites wb.2:p312 |
-| [questions/q0139.md](questions/q0139.md) | question q139 | The circuits WB rejects on p. 257. | narrowed; cites wb.1:p257 |
+| [questions/q0139.md](questions/q0139.md) | question q139 | The circuits WB rejects on p. 257. | parked; cites wb.1:p257 |
 | [questions/q0140.md](questions/q0140.md) | question q140 | KP's colophon and its print. | answered; cites — |
 | [questions/q0141.md](questions/q0141.md) | question q141 | Date 1's «རྟེན». | answered; cites — |
 | [questions/q0142.md](questions/q0142.md) | question q142 | Date 6's «སྐྱེས་བསྟུད». | answered; cites — |
@@ -2110,7 +2110,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0145.md](questions/q0145.md) | question q145 | Viṣṭi's «རག་འགག» and «གསེར་འགག». | answered; cites — |
 | [questions/q0146.md](questions/q0146.md) | question q146 | The Rdo rje gtsug lag's Mercury (༧). | answered; cites wb.2:p337 |
 | [questions/q0147.md](questions/q0147.md) | question q147 | Dus dbyig's «ཐོད་རྒལ་དགྲ་ལ་མེ་ཆུ་ཆེ». | answered; cites — |
-| [questions/q0148.md](questions/q0148.md) | question q148 | KP's square on img. 78. | narrowed; cites — |
+| [questions/q0148.md](questions/q0148.md) | question q148 | KP's square on img. 78. | parked; cites — |
 | [questions/q0149.md](questions/q0149.md) | question q149 | The harm wheel's «ཤིང(༢)ས(༣)». | answered; cites wb.1:p358 |
 | [questions/q0150.md](questions/q0150.md) | question q150 | Kikang's «ཉི་ཤར» or «ཉི་མྱུར». | answered; cites wb.2:p212 |
 | [questions/q0151.md](questions/q0151.md) | question q151 | The mansions' «མོན་དྲེ» and «སྒྲོག». | answered; cites wb.1:p234 |
@@ -2133,92 +2133,92 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0168.md](questions/q0168.md) | question q168 | The household's general pebbles (WB vol. 1, ch. 24, p. 415, img. 425, l. 25). | answered; cites — |
 | [questions/q0169.md](questions/q0169.md) | question q169 | "Other verdicts as each case fits" (WB vol. 1, ch. 24, p. 385, img. 395). | answered; cites — |
 | [questions/q0170.md](questions/q0170.md) | question q170 | A son meeting under the notes' count (WB vol. 2, the notes, p. 490, img. 498). | answered; cites — |
-| [questions/q0171.md](questions/q0171.md) | question q171 | A place with both colours in the year of age's count (the notes, vol. 2, p. 490; Gyurme Dorje's chart 6.2). | narrowed; cites wb.2:p490 |
-| [questions/q0172.md](questions/q0172.md) | question q172 | A speckled predictive pebble (WB vol. 1, ch. 24, pp. 381–385). | narrowed; cites — |
+| [questions/q0171.md](questions/q0171.md) | question q171 | A place with both colours in the year of age's count (the notes, vol. 2, p. 490; Gyurme Dorje's chart 6.2). | parked; cites wb.2:p490 |
+| [questions/q0172.md](questions/q0172.md) | question q172 | A speckled predictive pebble (WB vol. 1, ch. 24, pp. 381–385). | parked; cites — |
 | [questions/q0173.md](questions/q0173.md) | question q173 | «ཁ་སྦྲང» and «ངོ་ཐེག» (WB vol. 1, ch. 24, p. 381, img. 391, l. 2–4). | answered; cites — |
 | [questions/q0174.md](questions/q0174.md) | question q174 | «ཁ་སྨྲང» (WB vol. 2, ch. 29, p. 50, img. 58, l. 28). | answered; cites wb.2:p114 |
 | [questions/q0175.md](questions/q0175.md) | question q175 | «སྐབ» or «སྒབ» (WB vol. 1, ch. 22, p. 331). | answered; cites — |
 | [questions/q0176.md](questions/q0176.md) | question q176 | «ཏ» in «དར་གུད་ཏ་ལ་བསྐྱོན» (p. 334). | answered; cites — |
-| [questions/q0177.md](questions/q0177.md) | question q177 | «བེ་ལུག» (p. 334). | narrowed; cites — |
+| [questions/q0177.md](questions/q0177.md) | question q177 | «བེ་ལུག» (p. 334). | parked; cites — |
 | [questions/q0178.md](questions/q0178.md) | question q178 | «རག་མི་ལ» (p. 338). | answered; cites — |
 | [questions/q0179.md](questions/q0179.md) | question q179 | «ཟླ་བའི་སྒང» or «སྣང» (p. 339; the notes, vol. 2, p. 484). | answered; cites wb.2:p484 |
-| [questions/q0180.md](questions/q0180.md) | question q180 | The fierce planets' meeting (p. 340). | open; cites — |
-| [questions/q0181.md](questions/q0181.md) | question q181 | «དུས་ཚོད་ཚང་གི་རྩིས» (p. 349). | narrowed; cites — |
+| [questions/q0180.md](questions/q0180.md) | question q180 | The fierce planets' meeting (p. 340). | parked; cites — |
+| [questions/q0181.md](questions/q0181.md) | question q181 | «དུས་ཚོད་ཚང་གི་རྩིས» (p. 349). | parked; cites — |
 | [questions/q0182.md](questions/q0182.md) | question q182 | «འཛོམས» or «འཇོམས» (the notes, vol. 2, p. 484). | answered; cites wb.2:p484 |
 | [questions/q0183.md](questions/q0183.md) | question q183 | The birth wind's 54 (p. 342). | answered; cites — |
 | [questions/q0184.md](questions/q0184.md) | question q184 | The board of the hundred pebbles (WB vol. 1, ch. 22, p. 331). | answered; cites — |
 | [questions/q0185.md](questions/q0185.md) | question q185 | How many conditions make a child (pp. 338–340). | answered; cites — |
-| [questions/q0186.md](questions/q0186.md) | question q186 | A son meeting in the year of age's verdict: the notes' table against Dorje's chart (WB vol. 2, p. 489; Gyurme Dorje, chart 6.2). | narrowed; cites wb.2:p489, wb.1:p381, wb.2:p490 |
+| [questions/q0186.md](questions/q0186.md) | question q186 | A son meeting in the year of age's verdict: the notes' table against Dorje's chart (WB vol. 2, p. 489; Gyurme Dorje, chart 6.2). | parked; cites wb.2:p489, wb.1:p381, wb.2:p490 |
 | [questions/q0187.md](questions/q0187.md) | question q187 | «བུ་ཕྲད་དཀར་ན་གཟུང་དུ་བོར» (WB vol. 1, ch. 24, p. 380, img. 390, l. 25). | answered; cites wb.1:p380 |
-| [questions/q0188.md](questions/q0188.md) | question q188 | A half place in the *Moonbeams*' verdict (DZ f. 21b–22a, img. 046–047). | narrowed; cites — |
+| [questions/q0188.md](questions/q0188.md) | question q188 | A half place in the *Moonbeams*' verdict (DZ f. 21b–22a, img. 046–047). | parked; cites — |
 | [questions/q0189.md](questions/q0189.md) | question q189 | «དཀར་གསུམ་དཀར་གཉིས་སོགས་སུ་བོར» (DZ f. 22a, img. 047, l. 1). | answered; cites wb.1:p381-384 |
-| [questions/q0190.md](questions/q0190.md) | question q190 | A reading for a half verdict of the year of age (DZ f. 22b). | narrowed; cites — |
+| [questions/q0190.md](questions/q0190.md) | question q190 | A reading for a half verdict of the year of age (DZ f. 22b). | parked; cites — |
 | [questions/q0191.md](questions/q0191.md) | question q191 | The speckled predictive pebble and WB's "white and black, two" (WB vol. 1, pp. 381–385; the *Good Vase*; the Drukpa *Mirror*). | answered; cites wb.1:p381-385, wb.1:p381-384 |
 | [questions/q0192.md](questions/q0192.md) | question q192 | The son's place in the year of age: a pair or speckled (WB vol. 1, p. 380; the notes, vol. 2, pp. 490, 495). | answered; cites wb.1:p380, wb.2:p490, wb.2:p495 |
 | [questions/q0193.md](questions/q0193.md) | question q193 | The best of the six bad stages laid half (Mipham's *Deathless Elixir*, p. 798; the *Good Vase*; Zhechen Gyaltsab). | answered; cites wb.1:p258 |
-| [questions/q0194.md](questions/q0194.md) | question q194 | The faint letters in the *Deathless Elixir* (I1KG8550 img. 809). | open; cites — |
+| [questions/q0194.md](questions/q0194.md) | question q194 | The faint letters in the *Deathless Elixir* (I1KG8550 img. 809). | parked; cites — |
 | [questions/q0195.md](questions/q0195.md) | question q195 | «བསྔོ་རུ་མ་བཏུབ» (WB vol. 1, pp. 419, 423–425). | answered; cites wb.1:p419, wb.2:p495 |
 | [questions/q0196.md](questions/q0196.md) | question q196 | «སྔོ་བགྲང» (the notes, vol. 2, p. 495, img. 503). | answered; cites wb.2:p495 |
 | [questions/q0197.md](questions/q0197.md) | question q197 | A son meeting in the birth's hundred pebbles (WB vol. 2, the notes, p. 475, img. 483). | answered; cites wb.1:p417 |
-| [questions/q0198.md](questions/q0198.md) | question q198 | The marks of the notes' worked table (WB vol. 2, p. 475, img. 483). | narrowed; cites wb.2:p475 |
+| [questions/q0198.md](questions/q0198.md) | question q198 | The marks of the notes' worked table (WB vol. 2, p. 475, img. 483). | parked; cites wb.2:p475 |
 | [questions/q0199.md](questions/q0199.md) | question q199 | The table's first row (WB vol. 2, the notes, p. 475). | answered; cites wb.2:p475b |
-| [questions/q0200.md](questions/q0200.md) | question q200 | The planets-and-mansions round's identifying pebbles: 1,874 or 1,828 (WB vol. 2, p. 50; the notes, p. 513). | narrowed; cites wb.2:p50 |
-| [questions/q0201.md](questions/q0201.md) | question q201 | "The learned secretary Ratna" (WB vol. 2, the notes, p. 538, img. 546). | narrowed; cites — |
-| [questions/q0202.md](questions/q0202.md) | question q202 | The collection of the reckoning's deep points (WB vol. 2, the notes, p. 538). | narrowed; cites — |
+| [questions/q0200.md](questions/q0200.md) | question q200 | The planets-and-mansions round's identifying pebbles: 1,874 or 1,828 (WB vol. 2, p. 50; the notes, p. 513). | parked; cites wb.2:p50 |
+| [questions/q0201.md](questions/q0201.md) | question q201 | "The learned secretary Ratna" (WB vol. 2, the notes, p. 538, img. 546). | parked; cites — |
+| [questions/q0202.md](questions/q0202.md) | question q202 | The collection of the reckoning's deep points (WB vol. 2, the notes, p. 538). | parked; cites — |
 | [questions/q0203.md](questions/q0203.md) | question q203 | «ཁོན་སར» (WB vol. 1, ch. 26, p. 472, img. 482, l. 2). | answered; cites — |
 | [questions/q0204.md](questions/q0204.md) | question q204 | «མི་ཚན» (WB vol. 1, ch. 26, p. 472, l. 1). | answered; cites — |
-| [questions/q0205.md](questions/q0205.md) | question q205 | «ཀླུང་གི་དུར་ཕུགས» (WB vol. 1, p. 335, img. 345). | narrowed; cites wb.1:p335 |
+| [questions/q0205.md](questions/q0205.md) | question q205 | «ཀླུང་གི་དུར་ཕུགས» (WB vol. 1, p. 335, img. 345). | parked; cites wb.1:p335 |
 | [questions/q0206.md](questions/q0206.md) | question q206 | «ལོ་རྟ» and «སྣང་པར་བཤད» (WB vol. 1, p. 391, img. 401). | answered; cites wb.1:p391 |
-| [questions/q0207.md](questions/q0207.md) | question q207 | The birth against the year of age for one year (WB vol. 1, p. 335). | open; cites wb.1:p335 |
-| [questions/q0208.md](questions/q0208.md) | question q208 | «སྐར་འབྲས་སྤྱི་སྡོམ» (WB vol. 1, ch. 23, p. 351, img. 361). | narrowed; cites wb.2:p513 |
+| [questions/q0207.md](questions/q0207.md) | question q207 | The birth against the year of age for one year (WB vol. 1, p. 335). | parked; cites wb.1:p335 |
+| [questions/q0208.md](questions/q0208.md) | question q208 | «སྐར་འབྲས་སྤྱི་སྡོམ» (WB vol. 1, ch. 23, p. 351, img. 361). | parked; cites wb.2:p513 |
 | [questions/q0209.md](questions/q0209.md) | question q209 | A match of mixed kinds (WB vol. 1, p. 355; the notes, vol. 2, p. 524). | answered; cites wb.1:p355, wb.2:p524 |
 | [questions/q0210.md](questions/q0210.md) | question q210 | The karma reckoning over the match (the notes, vol. 2, pp. 524, 526). | answered; cites wb.2:p524 |
 | [questions/q0211.md](questions/q0211.md) | question q211 | «གནས་སྐྱུག» or «གནས་སྒྱུག»; «ཤིད་དུར» or «ཤིང་དུར» (the notes, vol. 2, p. 526, ll. 2, 4). | answered; cites wb.2:p526, wb.2:p152 |
-| [questions/q0212.md](questions/q0212.md) | question q212 | A white verdict, small rites? (WB vol. 2, p. 50). | narrowed; cites wb.2:p50 |
+| [questions/q0212.md](questions/q0212.md) | question q212 | A white verdict, small rites? (WB vol. 2, p. 50). | parked; cites wb.2:p50 |
 | [questions/q0213.md](questions/q0213.md) | question q213 | The trigram's three rites (WB vol. 2, pp. 104–105; the notes, p. 517). | answered; cites wb.2:p104-105 |
 | [questions/q0214.md](questions/q0214.md) | question q214 | Fourteen or fifteen remedies (the notes, vol. 2, p. 517, ll. 6–8). | answered; cites wb.2:p517 |
-| [questions/q0215.md](questions/q0215.md) | question q215 | «རྡེལ་ཁྲ» in the twenty-fifth starting point (WB vol. 1, p. 468). | narrowed; cites wb.1:p468 |
+| [questions/q0215.md](questions/q0215.md) | question q215 | «རྡེལ་ཁྲ» in the twenty-fifth starting point (WB vol. 1, p. 468). | parked; cites wb.1:p468 |
 | [questions/q0216.md](questions/q0216.md) | question q216 | The meadow's ornament's five verdicts (WB vol. 2, p. 22). | answered; cites wb.2:p22 |
-| [questions/q0217.md](questions/q0217.md) | question q217 | Sprugtön's sixteen limbs (WB vol. 2, p. 23). | narrowed; cites wb.2:p23 |
+| [questions/q0217.md](questions/q0217.md) | question q217 | Sprugtön's sixteen limbs (WB vol. 2, p. 23). | parked; cites wb.2:p23 |
 | [questions/q0218.md](questions/q0218.md) | question q218 | «ཁང་གྲངས» or «རྐང་གྲངས» (WB vol. 2, p. 22, l. 24). | answered; cites wb.2:p22 |
 | [questions/q0219.md](questions/q0219.md) | question q219 | «དུས་མིག» or «རུས་མིག» (WB vol. 2, p. 22, l. 27; p. 23, l. 8). | answered; cites wb.2:p22 |
 | [questions/q0220.md](questions/q0220.md) | question q220 | «ཁྱུད་སྐོར» (WB vol. 2, p. 23, l. 2). | answered; cites wb.2:p23 |
 | [questions/q0221.md](questions/q0221.md) | question q221 | «སྐབ» or «སྒབ» on p. 104 (WB vol. 2, p. 104, ll. 27–28). | answered; cites wb.2:p104 |
-| [questions/q0222.md](questions/q0222.md) | question q222 | The *Clear Lamp*'s commentary in twenty (WB vol. 1, p. 248; DZ f. 20b, f. 21a). | narrowed; cites wb.1:p248 |
-| [questions/q0223.md](questions/q0223.md) | question q223 | The works the *Moonbeams* sends its results to (DZ ff. 19b–24a). | narrowed; cites — |
+| [questions/q0222.md](questions/q0222.md) | question q222 | The *Clear Lamp*'s commentary in twenty (WB vol. 1, p. 248; DZ f. 20b, f. 21a). | parked; cites wb.1:p248 |
+| [questions/q0223.md](questions/q0223.md) | question q223 | The works the *Moonbeams* sends its results to (DZ ff. 19b–24a). | parked; cites — |
 | [questions/q0224.md](questions/q0224.md) | question q224 | The general and the particular verdict (DZ f. 26b–27a, f. 22b). | answered; cites — |
-| [questions/q0225.md](questions/q0225.md) | question q225 | The year of age's five general totals (DZ f. 24a; WB vol. 2, p. 22). | narrowed; cites wb.2:p22 |
+| [questions/q0225.md](questions/q0225.md) | question q225 | The year of age's five general totals (DZ f. 24a; WB vol. 2, p. 22). | parked; cites wb.2:p22 |
 | [questions/q0226.md](questions/q0226.md) | question q226 | The fifth pebble's trigram (WB vol. 1, p. 435, ll. 16–17, img. 445). | answered; cites wb.1:p435 |
 | [questions/q0227.md](questions/q0227.md) | question q227 | The notes' seven elements (the notes, vol. 2, p. 497, l. 11). | answered; cites wb.2:p497 |
 | [questions/q0228.md](questions/q0228.md) | question q228 | A third and two thirds (WB vol. 1, p. 438; the notes, vol. 2, p. 497). | answered; cites wb.1:p438, wb.2:p497 |
-| [questions/q0229.md](questions/q0229.md) | question q229 | The nine classes as counts of the fifteen (WB vol. 1, p. 425; the notes, vol. 2, p. 496). | narrowed; cites wb.1:p425, wb.2:p496 |
-| [questions/q0230.md](questions/q0230.md) | question q230 | P. 425's labels (WB vol. 1, p. 425, ll. 6–10). | narrowed; cites wb.1:p425 |
+| [questions/q0229.md](questions/q0229.md) | question q229 | The nine classes as counts of the fifteen (WB vol. 1, p. 425; the notes, vol. 2, p. 496). | parked; cites wb.1:p425, wb.2:p496 |
+| [questions/q0230.md](questions/q0230.md) | question q230 | P. 425's labels (WB vol. 1, p. 425, ll. 6–10). | parked; cites wb.1:p425 |
 | [questions/q0231.md](questions/q0231.md) | question q231 | «རྙོངས» and «ཉ་བཞི» (WB vol. 1, p. 435, ll. 21, 26). | answered; cites wb.1:p435 |
-| [questions/q0232.md](questions/q0232.md) | question q232 | «བླངས་ལན་པའི» (the notes, vol. 2, p. 497, l. 2). | narrowed; cites wb.2:p497 |
+| [questions/q0232.md](questions/q0232.md) | question q232 | «བླངས་ལན་པའི» (the notes, vol. 2, p. 497, l. 2). | parked; cites wb.2:p497 |
 | [questions/q0233.md](questions/q0233.md) | question q233 | The turtle's left side and left leg on p. 358 (WB vol. 1, p. 358). | answered; cites wb.1:p358, wbz:i468 |
-| [questions/q0234.md](questions/q0234.md) | question q234 | The luck's mewa: the birth mewa or the life force's (WB vol. 1, p. 255; the *Moonbeams*). | narrowed; cites wb.1:p255 |
+| [questions/q0234.md](questions/q0234.md) | question q234 | The luck's mewa: the birth mewa or the life force's (WB vol. 1, p. 255; the *Moonbeams*). | parked; cites wb.1:p255 |
 | [questions/q0235.md](questions/q0235.md) | question q235 | «དགྲ་དུར» in point 10 (WB vol. 1, p. 360). | answered; cites wb.1:p360, wb.2:p98 |
 | [questions/q0236.md](questions/q0236.md) | question q236 | «ཕ་ཡི་དྭ་ཟླས་མ་འཆི» (the notes, vol. 2, p. 488). | answered; cites wb.2:p488 |
-| [questions/q0237.md](questions/q0237.md) | question q237 | A child born on Revatī (WB vol. 1, p. 348). | narrowed; cites wb.1:p348 |
-| [questions/q0238.md](questions/q0238.md) | question q238 | The moment's dawn (WB vol. 2, ch. 30; the notes, p. 535). | narrowed; cites — |
-| [questions/q0239.md](questions/q0239.md) | question q239 | The moment's direction within the day (the notes, p. 535; the *Moonbeams*). | open; cites — |
-| [questions/q0240.md](questions/q0240.md) | question q240 | The Mentsikhang's commentary in twenty (MW4CZ354964; WB vol. 1, p. 248). | open; cites wb.1:p248 |
-| [questions/q0241.md](questions/q0241.md) | question q241 | The *Little Red Tiger-Head* (MW1GS66241). | open; cites — |
+| [questions/q0237.md](questions/q0237.md) | question q237 | A child born on Revatī (WB vol. 1, p. 348). | parked; cites wb.1:p348 |
+| [questions/q0238.md](questions/q0238.md) | question q238 | The moment's dawn (WB vol. 2, ch. 30; the notes, p. 535). | parked; cites — |
+| [questions/q0239.md](questions/q0239.md) | question q239 | The moment's direction within the day (the notes, p. 535; the *Moonbeams*). | parked; cites — |
+| [questions/q0240.md](questions/q0240.md) | question q240 | The Mentsikhang's commentary in twenty (MW4CZ354964; WB vol. 1, p. 248). | parked; cites wb.1:p248 |
+| [questions/q0241.md](questions/q0241.md) | question q241 | The *Little Red Tiger-Head* (MW1GS66241). | parked; cites — |
 | [questions/q0242.md](questions/q0242.md) | question q242 | «སྐབས་གསུམ་བཞིར་བགོས» (WB vol. 1, p. 249). | answered; cites wb.1:p249 |
 | [questions/q0243.md](questions/q0243.md) | question q243 | The verdict laid with a count (KD vol. 3, p. 724). | answered; cites kd.3:p724 |
-| [questions/q0244.md](questions/q0244.md) | question q244 | The *Spor thang* (KD vol. 3, pp. 718, 726). | open; cites kd.3:p718 |
+| [questions/q0244.md](questions/q0244.md) | question q244 | The *Spor thang* (KD vol. 3, pp. 718, 726). | parked; cites kd.3:p718 |
 | [questions/q0245.md](questions/q0245.md) | question q245 | «སྟངས་གཅོད» and «བཏང་གཅོད» (KD vol. 3, pp. 722, 729). | answered; cites kd.3:p722, wb.1:p260, wb.2:p46 |
 | [questions/q0246.md](questions/q0246.md) | question q246 | Kun dga' rig 'dzin (KD vol. 3, pp. 713–729). | answered; cites kd.3:p713-729 |
-| [questions/q0247.md](questions/q0247.md) | question q247 | The older spelling of the deciding pebble. | narrowed; cites — |
-| [questions/q0248.md](questions/q0248.md) | question q248 | Dharmaśrī's own spelling. | open; cites — |
-| [questions/q0249.md](questions/q0249.md) | question q249 | The *Xizang tianwen lisuan zonghui* and KD. | open; cites — |
-| [questions/q0250.md](questions/q0250.md) | question q250 | The Tibet University interview. | open; cites — |
-| [questions/q0251.md](questions/q0251.md) | question q251 | When the sheets were drawn. | open; cites — |
-| [questions/q0252.md](questions/q0252.md) | question q252 | «ལྔ་པ་འཕྲོད» in 1989. | open; cites — |
-| [questions/q0253.md](questions/q0253.md) | question q253 | A speckled deciding pebble of the dead (I1LT0800, img. 380–383). | narrowed; cites wb.2:p55-56 |
-| [questions/q0254.md](questions/q0254.md) | question q254 | The repetition by the four deciding pebbles together (I1LT0800, img. 383). | narrowed; cites — |
-| [questions/q0255.md](questions/q0255.md) | question q255 | The manuscript's numbered cells (I1LT0800, img. 370–376). | open; cites — |
-| [questions/q0256.md](questions/q0256.md) | question q256 | The life reckoning's blanks (I1KG12897, img. 004, 048, 147, 160, 227). | narrowed; cites — |
+| [questions/q0247.md](questions/q0247.md) | question q247 | The older spelling of the deciding pebble. | parked; cites — |
+| [questions/q0248.md](questions/q0248.md) | question q248 | Dharmaśrī's own spelling. | parked; cites — |
+| [questions/q0249.md](questions/q0249.md) | question q249 | The *Xizang tianwen lisuan zonghui* and KD. | parked; cites — |
+| [questions/q0250.md](questions/q0250.md) | question q250 | The Tibet University interview. | parked; cites — |
+| [questions/q0251.md](questions/q0251.md) | question q251 | When the sheets were drawn. | parked; cites — |
+| [questions/q0252.md](questions/q0252.md) | question q252 | «ལྔ་པ་འཕྲོད» in 1989. | parked; cites — |
+| [questions/q0253.md](questions/q0253.md) | question q253 | A speckled deciding pebble of the dead (I1LT0800, img. 380–383). | parked; cites wb.2:p55-56 |
+| [questions/q0254.md](questions/q0254.md) | question q254 | The repetition by the four deciding pebbles together (I1LT0800, img. 383). | parked; cites — |
+| [questions/q0255.md](questions/q0255.md) | question q255 | The manuscript's numbered cells (I1LT0800, img. 370–376). | parked; cites — |
+| [questions/q0256.md](questions/q0256.md) | question q256 | The life reckoning's blanks (I1KG12897, img. 004, 048, 147, 160, 227). | parked; cites — |
 | [questions/q0257.md](questions/q0257.md) | question q257 | Prajñāmaṇi and *The Precious Key*'s date (I1KG12897, img. 383–384). | answered; cites — |
 | [questions/q0258.md](questions/q0258.md) | question q258 | The household round for a household other than five | answered; cites wb.1:p385-387, wb.2:p490-491 |
 | [questions/q0259.md](questions/q0259.md) | question q259 | Whose element starts the thirty and the thirteen circles | narrowed; cites wb.1:p453, wb.2:p3, wb.2:p532-533 |
@@ -2226,80 +2226,80 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0261.md](questions/q0261.md) | question q261 | The sealing trigram of each provision block, and khon's missing seal | narrowed; cites wb.2:p129-132 |
 | [questions/q0262.md](questions/q0262.md) | question q262 | Dwa's food on p. 130 | answered; cites wb.2:p129-132, wbz:i817 |
 | [questions/q0263.md](questions/q0263.md) | question q263 | «སྒོམ» or «སྒོ» in the fifteenth's heading | answered; cites wb.2:p128-129, wbz:i814 |
-| [questions/q0264.md](questions/q0264.md) | question q264 | What the road omens of the joined hands say | narrowed; cites wb.2:p139-140 |
-| [questions/q0265.md](questions/q0265.md) | question q265 | «བུ་ནས་གཟུགས་དང་མར་བཅོས» in the notes, p. 522 | narrowed; cites wb.2:p522 |
-| [questions/q0266.md](questions/q0266.md) | question q266 | The colophon's authorities and Ldum po's figure | narrowed; cites wb.2:p142-143 |
+| [questions/q0264.md](questions/q0264.md) | question q264 | What the road omens of the joined hands say | parked; cites wb.2:p139-140 |
+| [questions/q0265.md](questions/q0265.md) | question q265 | «བུ་ནས་གཟུགས་དང་མར་བཅོས» in the notes, p. 522 | parked; cites wb.2:p522 |
+| [questions/q0266.md](questions/q0266.md) | question q266 | The colophon's authorities and Ldum po's figure | parked; cites wb.2:p142-143 |
 | [questions/q0267.md](questions/q0267.md) | question q267 | The la places' cut-off and friend years for the other four clans | answered; cites wb.2:p499-500, wb.2:p52-54, lt:p26-28, lt:p12, ut:p56 |
 | [questions/q0268.md](questions/q0268.md) | question q268 | Which white and which red in the household's birth mewa | answered; cites wb.2:p51-52, wb.2:p54-55 |
-| [questions/q0269.md](questions/q0269.md) | question q269 | The four executioners' pebble door among the la places | narrowed; cites wb.2:p52-54 |
-| [questions/q0270.md](questions/q0270.md) | question q270 | The upper, lower and middle pebbles of the la board | narrowed; cites wb.2:p51-52, wb.2:p52-54 |
+| [questions/q0269.md](questions/q0269.md) | question q269 | The four executioners' pebble door among the la places | parked; cites wb.2:p52-54 |
+| [questions/q0270.md](questions/q0270.md) | question q270 | The upper, lower and middle pebbles of the la board | parked; cites wb.2:p51-52, wb.2:p52-54 |
 | [questions/q0271.md](questions/q0271.md) | question q271 | «དགྲ་དར» or «དགྲ་ལོ» in the special verdict | answered; cites wb.2:p52-54 |
 | [questions/q0272.md](questions/q0272.md) | question q272 | Which mewa the second examination reads | narrowed; cites wb.2:p57-58, wb.2:p503 |
-| [questions/q0273.md](questions/q0273.md) | question q273 | «སྐྱུར», «ལྷོག་པ» and «ཁྲ་བོ་བློ་ཐུབ» | narrowed; cites wb.2:p57-58, wb.2:p55, wb.2:p54-55 |
-| [questions/q0274.md](questions/q0274.md) | question q274 | The stack «བརྫེ» on p. 54 and the other doubtful syllables of pp. 53–55 | narrowed; cites wb.2:p54-55, wb.2:p52-54, wb.2:p55 |
-| [questions/q0275.md](questions/q0275.md) | question q275 | «སེར་གསུམ» in the rebirth by the mewa | narrowed; cites wb.2:p70-72, wb.2:p500-501 |
-| [questions/q0276.md](questions/q0276.md) | question q276 | The thirteen who may not be offered food | narrowed; cites wb.2:p68-70, wb.2:p503-504 |
+| [questions/q0273.md](questions/q0273.md) | question q273 | «སྐྱུར», «ལྷོག་པ» and «ཁྲ་བོ་བློ་ཐུབ» | parked; cites wb.2:p57-58, wb.2:p55, wb.2:p54-55 |
+| [questions/q0274.md](questions/q0274.md) | question q274 | The stack «བརྫེ» on p. 54 and the other doubtful syllables of pp. 53–55 | parked; cites wb.2:p54-55, wb.2:p52-54, wb.2:p55 |
+| [questions/q0275.md](questions/q0275.md) | question q275 | «སེར་གསུམ» in the rebirth by the mewa | parked; cites wb.2:p70-72, wb.2:p500-501 |
+| [questions/q0276.md](questions/q0276.md) | question q276 | The thirteen who may not be offered food | parked; cites wb.2:p68-70, wb.2:p503-504 |
 | [questions/q0277.md](questions/q0277.md) | question q277 | «འཚོལ་བ» or «འཆོལ་བ»: the six funeral shares | answered; cites wb.2:p68-70 |
-| [questions/q0278.md](questions/q0278.md) | question q278 | Unidentified things of the funeral share and the corpse kinds | narrowed; cites wb.2:p68-70, wb.2:p72, wb.2:p72-74 |
+| [questions/q0278.md](questions/q0278.md) | question q278 | Unidentified things of the funeral share and the corpse kinds | parked; cites wb.2:p68-70, wb.2:p72, wb.2:p72-74 |
 | [questions/q0279.md](questions/q0279.md) | question q279 | The dog day's former and next life | answered; cites wb.2:p70-72 |
 | [questions/q0280.md](questions/q0280.md) | question q280 | The auspicious thing taken at death, p. 71 | answered; cites wb.2:p70-72 |
 | [questions/q0281.md](questions/q0281.md) | question q281 | The thirteen kinds of blade | answered; cites wb.2:p72-74, wb.2:p503-504 |
-| [questions/q0282.md](questions/q0282.md) | question q282 | How the death day's planet's state is found | narrowed; cites wb.2:p63-65 |
+| [questions/q0282.md](questions/q0282.md) | question q282 | How the death day's planet's state is found | parked; cites wb.2:p63-65 |
 | [questions/q0283.md](questions/q0283.md) | question q283 | «ཤི་ལོའི་སྤར་སྨེ»: the year's own, or the dead's descended | narrowed; cites wb.2:p503b |
 | [questions/q0284.md](questions/q0284.md) | question q284 | «སྤྲོ» for U. Phalgunī among the mansions | answered; cites wb.2:p65-66 |
-| [questions/q0285.md](questions/q0285.md) | question q285 | The months of the day's-animal entries | narrowed; cites wb.2:p63 |
+| [questions/q0285.md](questions/q0285.md) | question q285 | The months of the day's-animal entries | parked; cites wb.2:p63 |
 | [questions/q0286.md](questions/q0286.md) | question q286 | «གཡང་[ཤེན]་གཅིག» and «ཚགས་བྱ» in U. Phalgunī's entry | answered; cites wb.2:p65-66, wbz:i720 |
-| [questions/q0287.md](questions/q0287.md) | question q287 | Objects and rites of the third examination left unexplained | narrowed; cites wb.2:p58-60, wb.2:p60-62, wb.2:p63-65, wb.2:p65-66, wb.2:p66-68 |
+| [questions/q0287.md](questions/q0287.md) | question q287 | Objects and rites of the third examination left unexplained | parked; cites wb.2:p58-60, wb.2:p60-62, wb.2:p63-65, wb.2:p65-66, wb.2:p66-68 |
 | [questions/q0288.md](questions/q0288.md) | question q288 | «གནམ་གྱི་བྱི་ལམ» or «བྱ་ལམ»: the sky's road | answered; cites wb.2:p94-96 |
-| [questions/q0289.md](questions/q0289.md) | question q289 | The five parts of each direction on the grid of the sun and moon | narrowed; cites wb.2:p96-97 |
-| [questions/q0290.md](questions/q0290.md) | question q290 | «ས་བདག་ཁྲུ་ལུ» and the khar bu of p. 224 | narrowed; cites wb.2:p96-97 |
+| [questions/q0289.md](questions/q0289.md) | question q289 | The five parts of each direction on the grid of the sun and moon | parked; cites wb.2:p96-97 |
+| [questions/q0290.md](questions/q0290.md) | question q290 | «ས་བདག་ཁྲུ་ལུ» and the khar bu of p. 224 | parked; cites wb.2:p96-97 |
 | [questions/q0291.md](questions/q0291.md) | question q291 | Who the «བཙད་པོ» is | answered; cites wb.2:p97-100, wb.2:p126-128 |
-| [questions/q0292.md](questions/q0292.md) | question q292 | Two pegs on the nine-red, none on the eight-white | narrowed; cites wb.2:p126-128 |
+| [questions/q0292.md](questions/q0292.md) | question q292 | Two pegs on the nine-red, none on the eight-white | parked; cites wb.2:p126-128 |
 | [questions/q0293.md](questions/q0293.md) | question q293 | «རྨང་པོར་འགྲོ» among the places not allowed | answered; cites wb.2:p104, wbz:i777 |
 | [questions/q0294.md](questions/q0294.md) | question q294 | «རྗེ་ངན་རྗེ་ཆུང» or «ཇེ» | answered; cites wb.2:p104, wbz:i777 |
 | [questions/q0295.md](questions/q0295.md) | question q295 | The 8 white's direction in the mewa rite | answered; cites wb.2:p112 |
 | [questions/q0296.md](questions/q0296.md) | question q296 | The mansions «སྦ་སྨད», «ལག་སོར» and «སྤོ» on p. 122 | answered; cites wb.2:p122 |
-| [questions/q0297.md](questions/q0297.md) | question q297 | Mipham's thirteen remedy classes against the chapter's twelve | narrowed; cites wb.2:p517 |
+| [questions/q0297.md](questions/q0297.md) | question q297 | Mipham's thirteen remedy classes against the chapter's twelve | parked; cites wb.2:p517 |
 | [questions/q0298.md](questions/q0298.md) | question q298 | The spud pa and rgyug of «རྒྱ་ཡི་སྤུད་པ་དགུ» | answered; cites wb.2:p109-111, wb.2:p111-112, wb.2:p517 |
 | [questions/q0299.md](questions/q0299.md) | question q299 | The rites gzhob sel, gung phur, sha ri bhyo, sha ru, ma tram, ur mnan | answered; cites wb.2:p105-106, wb.2:p107-108, wb.2:p112-114 |
 | [questions/q0300.md](questions/q0300.md) | question q300 | The five clans of the strikes, p. 114 | answered; cites wb.2:p112-114, wb.2:p114-115 |
 | [questions/q0301.md](questions/q0301.md) | question q301 | How the thirty's count runs through the years | narrowed; cites wb.1:p453-454, wb.2:p532-533 |
 | [questions/q0302.md](questions/q0302.md) | question q302 | The thirty pairs and the thirty readings in one order | answered; cites wb.1:p453-454, wb.1:p454, wb.2:p532-533, dz:i029-034 |
 | [questions/q0303.md](questions/q0303.md) | question q303 | Whose year serves for the son and bride and the points the notes pass over | narrowed; cites wb.2:p532-533 |
-| [questions/q0304.md](questions/q0304.md) | question q304 | The thirty's 241st pebble | narrowed; cites wb.1:p453-454 |
-| [questions/q0305.md](questions/q0305.md) | question q305 | Doubtful words and unidentified rites of the thirty's readings | narrowed; cites wb.1:p453-454, wb.1:p454, wbz:i605-607, wbz:i608-627 |
+| [questions/q0304.md](questions/q0304.md) | question q304 | The thirty's 241st pebble | parked; cites wb.1:p453-454 |
+| [questions/q0305.md](questions/q0305.md) | question q305 | Doubtful words and unidentified rites of the thirty's readings | parked; cites wb.1:p453-454, wb.1:p454, wbz:i605-607, wbz:i608-627 |
 | [questions/q0306.md](questions/q0306.md) | question q306 | Is the check order the order of the eight fighting pebbles | narrowed; cites wb.1:p454, wb.1:p454-455, wb.1:p457-458, wb.2:p532-533 |
 | [questions/q0307.md](questions/q0307.md) | question q307 | Over which pebbles the sounding's black and white are counted | answered; cites wb.2:p90-93 |
 | [questions/q0308.md](questions/q0308.md) | question q308 | The age of the nine-eye and the old kinds, and the rounds to the executioner | answered; cites wb.2:p86-90, wb.2:p77-80 |
 | [questions/q0309.md](questions/q0309.md) | question q309 | The ages with no old kind | answered; cites wb.2:p77-80 |
 | [questions/q0310.md](questions/q0310.md) | question q310 | «ཇ་ལ་རྩུབ» at the nine-eye of 27 | answered; cites wb.2:p86-90 |
-| [questions/q0311.md](questions/q0311.md) | question q311 | «འཕུང་སྲི་ཛ་མོ» or «རྫ་མོ» in the sounding | narrowed; cites wb.2:p90-93 |
+| [questions/q0311.md](questions/q0311.md) | question q311 | «འཕུང་སྲི་ཛ་མོ» or «རྫ་མོ» in the sounding | parked; cites wb.2:p90-93 |
 | [questions/q0312.md](questions/q0312.md) | question q312 | Unidentified provisions of the trigrams and the old | narrowed; cites wb.2:p75-77 |
-| [questions/q0313.md](questions/q0313.md) | question q313 | The old one sri'u by the mewa, p. 80 | narrowed; cites wb.2:p80-82 |
+| [questions/q0313.md](questions/q0313.md) | question q313 | The old one sri'u by the mewa, p. 80 | parked; cites wb.2:p80-82 |
 | [questions/q0314.md](questions/q0314.md) | question q314 | The grave days' two accounts | answered; cites wb.2:p86-90 |
-| [questions/q0315.md](questions/q0315.md) | question q315 | The eight places that open death for khen, gin and zon | narrowed; cites wb.2:p86-90, wb.2:p504-512 |
-| [questions/q0316.md](questions/q0316.md) | question q316 | The mansions of the sounding's examination under other names | narrowed; cites wb.2:p90-93 |
-| [questions/q0317.md](questions/q0317.md) | question q317 | «གསུམ་གྱིས་བགོས» or «བཞི»: dividing the household's pebbles | narrowed; cites wb.2:p490-491 |
+| [questions/q0315.md](questions/q0315.md) | question q315 | The eight places that open death for khen, gin and zon | parked; cites wb.2:p86-90, wb.2:p504-512 |
+| [questions/q0316.md](questions/q0316.md) | question q316 | The mansions of the sounding's examination under other names | parked; cites wb.2:p90-93 |
+| [questions/q0317.md](questions/q0317.md) | question q317 | «གསུམ་གྱིས་བགོས» or «བཞི»: dividing the household's pebbles | parked; cites wb.2:p490-491 |
 | [questions/q0318.md](questions/q0318.md) | question q318 | A speckled deciding pebble in the household round | narrowed; cites wb.1:p385-387, wb.2:p490-491, dz:i048-049 |
-| [questions/q0319.md](questions/q0319.md) | question q319 | The wealth's places among the household's rows | open; cites wb.1:p385-387, wb.2:p490-491 |
+| [questions/q0319.md](questions/q0319.md) | question q319 | The wealth's places among the household's rows | parked; cites wb.1:p385-387, wb.2:p490-491 |
 | [questions/q0320.md](questions/q0320.md) | question q320 | «རྡེལ་ཕྲེང་གསུམ» and the box over the fold | answered; cites wb.2:p490-491 |
-| [questions/q0321.md](questions/q0321.md) | question q321 | Ch. 28's seasons against the Phugpa months | narrowed; cites wb.2:p26, wb.2:p537 |
-| [questions/q0322.md](questions/q0322.md) | question q322 | The parts of the hand of stars on p. 28's figure | open; cites wb.2:p26-27, wb.2:p27-28 |
+| [questions/q0321.md](questions/q0321.md) | question q321 | Ch. 28's seasons against the Phugpa months | parked; cites wb.2:p26, wb.2:p537 |
+| [questions/q0322.md](questions/q0322.md) | question q322 | The parts of the hand of stars on p. 28's figure | parked; cites wb.2:p26-27, wb.2:p27-28 |
 | [questions/q0323.md](questions/q0323.md) | question q323 | The six full moons from the tenth month | answered; cites wb.2:p27-28 |
 | [questions/q0324.md](questions/q0324.md) | question q324 | «ནམ་མཇུག», the tail of the year, and the bird «འོལ་བ» | answered; cites wb.2:p27-28, wb.2:p28-29, wb.2:p29-30 |
-| [questions/q0325.md](questions/q0325.md) | question q325 | The sky-bird's parts and «སོ་གཉིས་བར་དུ» | narrowed; cites wb.2:p29-30 |
-| [questions/q0326.md](questions/q0326.md) | question q326 | The first winter month's falling and inner strife, p. 31 | narrowed; cites wb.2:p30-31, wb.2:p31 |
-| [questions/q0327.md](questions/q0327.md) | question q327 | The fifty water-hours and the fourth system, p. 37 | narrowed; cites wb.2:p37 |
-| [questions/q0328.md](questions/q0328.md) | question q328 | The black small feet's months, links and times | narrowed; cites wb.2:p38-39, wbz:i680 |
+| [questions/q0325.md](questions/q0325.md) | question q325 | The sky-bird's parts and «སོ་གཉིས་བར་དུ» | parked; cites wb.2:p29-30 |
+| [questions/q0326.md](questions/q0326.md) | question q326 | The first winter month's falling and inner strife, p. 31 | parked; cites wb.2:p30-31, wb.2:p31 |
+| [questions/q0327.md](questions/q0327.md) | question q327 | The fifty water-hours and the fourth system, p. 37 | parked; cites wb.2:p37 |
+| [questions/q0328.md](questions/q0328.md) | question q328 | The black small feet's months, links and times | parked; cites wb.2:p38-39, wbz:i680 |
 | [questions/q0329.md](questions/q0329.md) | question q329 | Whether a black small foot needs year, month and hour together | answered; cites wb.2:p38-39 |
 | [questions/q0330.md](questions/q0330.md) | question q330 | The doors of sky and earth and the black days, p. 42 | narrowed; cites wb.2:p42 |
-| [questions/q0331.md](questions/q0331.md) | question q331 | The 360's fifth and sixth years and «ཕྱི་རྩིས» | narrowed; cites wb.2:p42-43, wbz:i686 |
-| [questions/q0332.md](questions/q0332.md) | question q332 | The trigrams and «བོན་བཞི» of ordination, p. 39 | narrowed; cites wb.2:p39b |
+| [questions/q0331.md](questions/q0331.md) | question q331 | The 360's fifth and sixth years and «ཕྱི་རྩིས» | parked; cites wb.2:p42-43, wbz:i686 |
+| [questions/q0332.md](questions/q0332.md) | question q332 | The trigrams and «བོན་བཞི» of ordination, p. 39 | parked; cites wb.2:p39b |
 | [questions/q0333.md](questions/q0333.md) | question q333 | «ཤི་སྐབ» or «ཤི་སྒབ» throughout the thirteenth | answered; cites wb.2:p104-105, wb.2:p105-106, wb.2:p106-107, wb.2:p107-108, wbz:i778, wbz:i784 |
 | [questions/q0334.md](questions/q0334.md) | question q334 | The word read «ལྷང» on p. 106 | answered; cites wb.2:p106-107 |
-| [questions/q0335.md](questions/q0335.md) | question q335 | «གཤེད་བཞི་ཤར་དུ་མི་གཏོང»: the east, or where the four slayers rise | narrowed; cites wb.2:p97-100 |
+| [questions/q0335.md](questions/q0335.md) | question q335 | «གཤེད་བཞི་ཤར་དུ་མི་གཏོང»: the east, or where the four slayers rise | parked; cites wb.2:p97-100 |
 | [questions/q0336.md](questions/q0336.md) | question q336 | «བཀྲ་ངོ» or «བཀྲ་རོ» on p. 98 | answered; cites wb.2:p97-100, wbz:i768 |
-| [questions/q0337.md](questions/q0337.md) | question q337 | «སྤྲ་སྒོ» and «རྨེ་བདུན» in the corpse's facing | narrowed; cites wb.2:p97-100 |
+| [questions/q0337.md](questions/q0337.md) | question q337 | «སྤྲ་སྒོ» and «རྨེ་བདུན» in the corpse's facing | parked; cites wb.2:p97-100 |
 | [questions/q0338.md](questions/q0338.md) | question q338 | «ཕ་གུ» or «ཕ་ཁུ» for the kin of wood | answered; cites wb.2:p133-135, wbz:i826 |
 | [questions/q0339.md](questions/q0339.md) | question q339 | «ལུག་ལོ་ཁོ་ན་ཤི» among the belly strikes | answered; cites wb.2:p504-512 |
 | [questions/q0340.md](questions/q0340.md) | question q340 | «སྨྱུག་མོ» and «ཚོས» among the kin a bad trigram touches | answered; cites wb.2:p504-512 |
@@ -2307,135 +2307,135 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0342.md](questions/q0342.md) | question q342 | The five of the thirteen gates' fifth and sixth, and the own-element signs | narrowed; cites wb.2:p170-171 |
 | [questions/q0343.md](questions/q0343.md) | question q343 | Horse or bird in the thirteenth gate | answered; cites wb.2:p170-171, wbz:i880 |
 | [questions/q0344.md](questions/q0344.md) | question q344 | Which year the sixty fixed signs count | narrowed; cites wb.2:p171-172 |
-| [questions/q0345.md](questions/q0345.md) | question q345 | The right shoulder and «ཡམས་སྐུད» on p. 163 | narrowed; cites wb.2:p163 |
-| [questions/q0346.md](questions/q0346.md) | question q346 | The marks' line of p. 170 and the earth hour's hair | narrowed; cites wb.2:p170 |
-| [questions/q0347.md](questions/q0347.md) | question q347 | «ཀླུམ་མནན» or «གྲུམ་མནན» on p. 169 | narrowed; cites wb.2:p168-169, wb.2:p169-170 |
+| [questions/q0345.md](questions/q0345.md) | question q345 | The right shoulder and «ཡམས་སྐུད» on p. 163 | parked; cites wb.2:p163 |
+| [questions/q0346.md](questions/q0346.md) | question q346 | The marks' line of p. 170 and the earth hour's hair | parked; cites wb.2:p170 |
+| [questions/q0347.md](questions/q0347.md) | question q347 | «ཀླུམ་མནན» or «གྲུམ་མནན» on p. 169 | parked; cites wb.2:p168-169, wb.2:p169-170 |
 | [questions/q0348.md](questions/q0348.md) | question q348 | «རྨི་ལྟས» or «ཕྱི་ལྟས» at the foot of p. 144 | answered; cites wb.2:p144, wb.2:p144e |
 | [questions/q0349.md](questions/q0349.md) | question q349 | «ཁ་སྨྲང» for the king-and-minister pebbles, p. 166 | answered; cites wb.2:p166 |
 | [questions/q0350.md](questions/q0350.md) | question q350 | The year «དོ་གཅིག» of the blue mewa, p. 164 | answered; cites wb.2:p164-165, wb.2:p163-164, wb.2:p480 |
-| [questions/q0351.md](questions/q0351.md) | question q351 | The thirty 'bri wang and their results | narrowed; cites wb.2:p538 |
+| [questions/q0351.md](questions/q0351.md) | question q351 | The thirty 'bri wang and their results | parked; cites wb.2:p538 |
 | [questions/q0352.md](questions/q0352.md) | question q352 | «རྒྱ་ཁང» or «གྱོ་ཁང» of the gold reckoning | answered; cites wb.2:p538 |
-| [questions/q0353.md](questions/q0353.md) | question q353 | The watch and the kung of the hand reckoning, and mung, krung, kyis | narrowed; cites wb.2:p538-539 |
+| [questions/q0353.md](questions/q0353.md) | question q353 | The watch and the kung of the hand reckoning, and mung, krung, kyis | parked; cites wb.2:p538-539 |
 | [questions/q0354.md](questions/q0354.md) | question q354 | A name for a match of mixed kinds | answered; cites wb.1:p355, wb.2:p524 |
 | [questions/q0355.md](questions/q0355.md) | question q355 | Which findings make an aspect bad in the karma reckoning | narrowed; cites wb.2:p526, wb.2:p478 |
 | [questions/q0356.md](questions/q0356.md) | question q356 | «གནས་སྐྱུག» or «གནས་སྒྱུག» on higher-resolution blocks | answered; cites wb.2:p526 |
 | [questions/q0357.md](questions/q0357.md) | question q357 | The iron dog or the iron rat among the best years, p. 355 | answered; cites wb.1:p355, wbz:i464 |
 | [questions/q0358.md](questions/q0358.md) | question q358 | «ཟ་མ» and whom the nineteen pebbles are for | answered; cites wb.1:p445-447, wb.1:p445, lt:p43-44, lt:p20, dz:i051-052 |
-| [questions/q0359.md](questions/q0359.md) | question q359 | The pillow-guard among the five people the sick need | narrowed; cites wb.1:p445 |
+| [questions/q0359.md](questions/q0359.md) | question q359 | The pillow-guard among the five people the sick need | parked; cites wb.1:p445 |
 | [questions/q0360.md](questions/q0360.md) | question q360 | The day's animal or the birth's in the twelve, pp. 428–429 | answered; cites wb.1:p428-429 |
 | [questions/q0361.md](questions/q0361.md) | question q361 | The sky year of p. 426's table | answered; cites wb.1:p425-426, wb.1:p426-427 |
 | [questions/q0362.md](questions/q0362.md) | question q362 | The time «མྱུར་སྨད» of sending the ransoms | answered; cites wb.1:p431-433, wb.1:p443-444 |
 | [questions/q0363.md](questions/q0363.md) | question q363 | The la's wandering of the snake and horse, the rat and pig | narrowed; cites wb.2:p16 |
 | [questions/q0364.md](questions/q0364.md) | question q364 | The golden turtle's wood sheep and how a year becomes an element | answered; cites wb.2:p20 |
-| [questions/q0365.md](questions/q0365.md) | question q365 | For whom the four reckonings of «བརྗེ» are | narrowed; cites wb.2:p23-25 |
+| [questions/q0365.md](questions/q0365.md) | question q365 | For whom the four reckonings of «བརྗེ» are | parked; cites wb.2:p23-25 |
 | [questions/q0366.md](questions/q0366.md) | question q366 | «ཚད་ཟླ་མག་སྐུད», «ན་ཟླ་སྟོན་མོ», «ཞུར/འུར་ཞོགས», «ལྕོང་མོའི་ཛ་མས» | answered; cites wb.2:p9, wb.2:p17 |
 | [questions/q0367.md](questions/q0367.md) | question q367 | «རུས་ནག», the black bone of the tenth circle | answered; cites wb.2:p10-11 |
-| [questions/q0368.md](questions/q0368.md) | question q368 | How the circles' two mewas are combined | narrowed; cites wb.2:p533b, wb.2:p3 |
+| [questions/q0368.md](questions/q0368.md) | question q368 | How the circles' two mewas are combined | parked; cites wb.2:p533b, wb.2:p3 |
 | [questions/q0369.md](questions/q0369.md) | question q369 | The first circle's broken luck remedy, p. 4 | answered; cites wb.2:p3-4, wbz:i631 |
 | [questions/q0370.md](questions/q0370.md) | question q370 | «བསྒྲུབ» or «བསྣུབ» among the five graves | answered; cites wb.2:p124-125, wbz:i809, ut:p312-314, wb.2:p74-75 |
 | [questions/q0371.md](questions/q0371.md) | question q371 | The root text's count for the la board: the Moonbeams' or LT's | answered; cites dz:i055-057, lt:p26-28, wb.2:p499-500 |
-| [questions/q0372.md](questions/q0372.md) | question q372 | Whose mewa and trigram among the burial reckoning's eleven roots | narrowed; cites dz:i057-061 |
-| [questions/q0373.md](questions/q0373.md) | question q373 | «ར་བར», where the living's year pebble is laid | narrowed; cites dz:i055-057 |
-| [questions/q0374.md](questions/q0374.md) | question q374 | The plank-tree's fifteenth and sixteenth heads, «ལྔ་ཐུན» and «དྲུག་འབྲས» | narrowed; cites dz:i052-055 |
-| [questions/q0375.md](questions/q0375.md) | question q375 | Fire and iron clans' great and small cut-off: LT against the notes | narrowed; cites lt:p26-28, wb.2:p499-500 |
-| [questions/q0376.md](questions/q0376.md) | question q376 | Which animal a planet rises on, and the Sun, Mercury and Venus | narrowed; cites lt:p9-11 |
+| [questions/q0372.md](questions/q0372.md) | question q372 | Whose mewa and trigram among the burial reckoning's eleven roots | parked; cites dz:i057-061 |
+| [questions/q0373.md](questions/q0373.md) | question q373 | «ར་བར», where the living's year pebble is laid | parked; cites dz:i055-057 |
+| [questions/q0374.md](questions/q0374.md) | question q374 | The plank-tree's fifteenth and sixteenth heads, «ལྔ་ཐུན» and «དྲུག་འབྲས» | parked; cites dz:i052-055 |
+| [questions/q0375.md](questions/q0375.md) | question q375 | Fire and iron clans' great and small cut-off: LT against the notes | parked; cites lt:p26-28, wb.2:p499-500 |
+| [questions/q0376.md](questions/q0376.md) | question q376 | Which animal a planet rises on, and the Sun, Mercury and Venus | parked; cites lt:p9-11 |
 | [questions/q0377.md](questions/q0377.md) | question q377 | The Moonbeams' readings 28 and 29 exchanged | narrowed; cites dz:i029-034, wb.1:p453-454 |
-| [questions/q0378.md](questions/q0378.md) | question q378 | The Moonbeams' eight pebbles without the progressed year | narrowed; cites dz:i029-034, wb.2:p532-533 |
-| [questions/q0379.md](questions/q0379.md) | question q379 | «ལྷ་ཁང་འགོའི» or «ལྷ་གང», «བསྔོས་ཚང» or «བསྡུས་ཚད» | narrowed; cites dz:i029-034 |
+| [questions/q0378.md](questions/q0378.md) | question q378 | The Moonbeams' eight pebbles without the progressed year | parked; cites dz:i029-034, wb.2:p532-533 |
+| [questions/q0379.md](questions/q0379.md) | question q379 | «ལྷ་ཁང་འགོའི» or «ལྷ་གང», «བསྔོས་ཚང» or «བསྡུས་ཚད» | parked; cites dz:i029-034 |
 | [questions/q0380.md](questions/q0380.md) | question q380 | «spo» and «spo smad»: the Phalgunī mansions | answered; cites wbz:i720, wbz:i805 |
-| [questions/q0381.md](questions/q0381.md) | question q381 | The household round's «སྐྱེད་པུར» and «མ་ཏྲཾ» | narrowed; cites wbz:i506 |
+| [questions/q0381.md](questions/q0381.md) | question q381 | The household round's «སྐྱེད་པུར» and «མ་ཏྲཾ» | parked; cites wbz:i506 |
 | [questions/q0382.md](questions/q0382.md) | question q382 | The Lord Lama's replies and the iron bird and monkey | answered; cites ys:i494-496 |
-| [questions/q0383.md](questions/q0383.md) | question q383 | The old text of the servants' fine start | narrowed; cites ys:i497-498 |
+| [questions/q0383.md](questions/q0383.md) | question q383 | The old text of the servants' fine start | parked; cites ys:i497-498 |
 | [questions/q0384.md](questions/q0384.md) | question q384 | «དཀར་ནག་བསྔོ་མེད», «རྦད་ཁམ», «སྤང་གནས་ཀྱི་རྩིས་ལོག་མིན་པ» | answered; cites ys:i496, ys:i497-498, ys:i498-499 |
-| [questions/q0385.md](questions/q0385.md) | question q385 | The do gcig of the trigram repetition | narrowed; cites ys:i513-514, wb.2:p86-90, wb.2:p504-512 |
-| [questions/q0386.md](questions/q0386.md) | question q386 | «ཡི་བམ» and «འབྱུང་ཆུང» in reply 152 | narrowed; cites ys:i513-514 |
+| [questions/q0385.md](questions/q0385.md) | question q385 | The do gcig of the trigram repetition | parked; cites ys:i513-514, wb.2:p86-90, wb.2:p504-512 |
+| [questions/q0386.md](questions/q0386.md) | question q386 | «ཡི་བམ» and «འབྱུང་ཆུང» in reply 152 | parked; cites ys:i513-514 |
 | [questions/q0387.md](questions/q0387.md) | question q387 | «སྟོངས», an empty aspect, in reply 148 | answered; cites ys:i506-508 |
 | [questions/q0388.md](questions/q0388.md) | question q388 | Reply 111's verdict pebble and «ངན་ཐ་ཆད» | answered; cites ys:i467-468 |
 | [questions/q0389.md](questions/q0389.md) | question q389 | The illness's first four pebbles: the regent's trigram elements or the notes' life force | answered; cites ys:i491, wb.2:p497, wb.1:p435 |
 | [questions/q0390.md](questions/q0390.md) | question q390 | The Vaiḍūrya line on the moment's trigram: year or month, and the later dates | narrowed; cites ys.2:i016-017 |
-| [questions/q0391.md](questions/q0391.md) | question q391 | The meaning of «རྟ་ཞག་སྔོན་པོ» and «ཐེ་ཁྱིམ་བཙུན་མོ» | narrowed; cites wb.1:p460, wb.1:p462 |
+| [questions/q0391.md](questions/q0391.md) | question q391 | The meaning of «རྟ་ཞག་སྔོན་པོ» and «ཐེ་ཁྱིམ་བཙུན་མོ» | parked; cites wb.1:p460, wb.1:p462 |
 | [questions/q0392.md](questions/q0392.md) | question q392 | Does a middling life reckoning bar the match | narrowed; cites ys:i467-468, wb.1:p349 |
 | [questions/q0393.md](questions/q0393.md) | question q393 | «སྲོག་མ་མ་གུད་པ» in the five doors of bad luck | answered; cites wb.2:p483 |
-| [questions/q0394.md](questions/q0394.md) | question q394 | Whether «མཐུན་གསུམ་རང་དང་ལྔ་འཛོམ་ན» counts the sick person's own triad | narrowed; cites wb.1:p445 |
+| [questions/q0394.md](questions/q0394.md) | question q394 | Whether «མཐུན་གསུམ་རང་དང་ལྔ་འཛོམ་ན» counts the sick person's own triad | parked; cites wb.1:p445 |
 | [questions/q0395.md](questions/q0395.md) | question q395 | Where the day of falling ill turns at night | answered; cites wb.1:p428-429 |
 | [questions/q0396.md](questions/q0396.md) | question q396 | A white enemy pebble in the karma reckoning: good or bad | answered; cites ut:p153-155, wb.1:p329-331, wb.2:p483 |
-| [questions/q0397.md](questions/q0397.md) | question q397 | The son text that lays a trigram pebble in the household round | narrowed; cites lt:p20-25 |
-| [questions/q0398.md](questions/q0398.md) | question q398 | The Spor thang sheet of seven members: fold, leftovers and colours | narrowed; cites kd.3:p726, wb.2:p490-491 |
+| [questions/q0397.md](questions/q0397.md) | question q397 | The son text that lays a trigram pebble in the household round | parked; cites lt:p20-25 |
+| [questions/q0398.md](questions/q0398.md) | question q398 | The Spor thang sheet of seven members: fold, leftovers and colours | parked; cites kd.3:p726, wb.2:p490-491 |
 | [questions/q0399.md](questions/q0399.md) | question q399 | «བཙས་པ་སྲོག་རླུང» in question 134: the life-wind or the life force and wind-horse | answered; cites ys:i099, wb.2:p497 |
-| [questions/q0400.md](questions/q0400.md) | question q400 | «དཔྱད་འགོག་བྱེད་དུ» in reply 134 | narrowed; cites ys:i491-492 |
-| [questions/q0401.md](questions/q0401.md) | question q401 | What spirits and conditions add to a split of a third and two thirds | narrowed; cites wb.1:p438 |
+| [questions/q0400.md](questions/q0400.md) | question q400 | «དཔྱད་འགོག་བྱེད་དུ» in reply 134 | parked; cites ys:i491-492 |
+| [questions/q0401.md](questions/q0401.md) | question q401 | What spirits and conditions add to a split of a third and two thirds | parked; cites wb.1:p438 |
 | [questions/q0402.md](questions/q0402.md) | question q402 | What «བཞི་བརྒྱ་དོན་བཞི» counts among the earth lords' comings | answered; cites wb.2:p175-176, wb.2:p175b |
 | [questions/q0403.md](questions/q0403.md) | question q403 | The measure of the digging rite's earth figure | answered; cites wb.2:p387 |
 | [questions/q0404.md](questions/q0404.md) | question q404 | Two rites of the day's twelve for the dead, p. 225 | answered; cites wb.2:p224-225 |
 | [questions/q0405.md](questions/q0405.md) | question q405 | «སྤྲ་ཁྱིམ» at the door's right against the black times | answered; cites wb.2:p236-237, wb.2:p236c |
 | [questions/q0406.md](questions/q0406.md) | question q406 | «སྐྱས», «སྦ་ཕྱར», «ཤྭ་རགས» and «སེན» in ch. 34's list of works | answered; cites wb.2:p378-384 |
-| [questions/q0407.md](questions/q0407.md) | question q407 | Are the Taikhang reproduction and the Zhol print two impressions of different blocks? | narrowed; cites wb.2:p9b, wb.2:p17c |
+| [questions/q0407.md](questions/q0407.md) | question q407 | Are the Taikhang reproduction and the Zhol print two impressions of different blocks? | parked; cites wb.2:p9b, wb.2:p17c |
 | [questions/q0408.md](questions/q0408.md) | question q408 | Does «ཁྱད་པར་དུ» in ch. 34's closing verse rank the person's rise and decline above the rest? | answered; cites wb.2:p428b |
 | [questions/q0409.md](questions/q0409.md) | question q409 | Is the departure's «ཁྱད་པར་དམིགས་ཀྱིས་བསལ་བ» the weighing's dmigs bsal, leading over the day? | answered; cites wb.1:p373-375, wb.2:p376 |
 | [questions/q0410.md](questions/q0410.md) | question q410 | Does the slight source of the date's earth lords not in ch. 31 touch their prohibitions too? | answered; cites wb.2:p377 |
 | [questions/q0411.md](questions/q0411.md) | question q411 | Is the place shunned in the fierce rites the seat one would face? | answered; cites wb.2:p427b |
 | [questions/q0412.md](questions/q0412.md) | question q412 | Does ch. 23's rule of joining good and bad «ཐམས་ཅད་ཀུན་ལ» reach the earth lords? | answered; cites wb.1:p370 |
-| [questions/q0413.md](questions/q0413.md) | question q413 | What are KP's «འགྲོ་བདེ་གཉིས», and does screening a bad planet-mansion meeting leave its result? | narrowed; cites kp:i14 |
+| [questions/q0413.md](questions/q0413.md) | question q413 | What are KP's «འགྲོ་བདེ་གཉིས», and does screening a bad planet-mansion meeting leave its result? | parked; cites kp:i14 |
 | [questions/q0414.md](questions/q0414.md) | question q414 | Are the earth lords' screenings after KP's weighing applied whatever the weighing gives? | answered; cites kp:i14 |
 | [questions/q0415.md](questions/q0415.md) | question q415 | Does the supplement set the sky dog above the other nine checks of a bride's going? | answered; cites kd.3:p641-642 |
 | [questions/q0416.md](questions/q0416.md) | question q416 | DZ «སྣ་ཚོགས་བྱ» or KD's «སྣ་ཆོག་བྱ», the nose rite: which is meant? | answered; cites dz:i045 |
 | [questions/q0417.md](questions/q0417.md) | question q417 | Do Kham's reckoners hold the earth lords chief over the day's factors for a corpse and a bride? | answered; cites — |
-| [questions/q0418.md](questions/q0418.md) | question q418 | Is the serpent's place for the first stroke reckoned by the day's mansion or by the season? | narrowed; cites bsb:p435-436, sdp:p238-241 |
+| [questions/q0418.md](questions/q0418.md) | question q418 | Is the serpent's place for the first stroke reckoned by the day's mansion or by the season? | parked; cites bsb:p435-436, sdp:p238-241 |
 | [questions/q0419.md](questions/q0419.md) | question q419 | What is «འཇུག་ཕོད» in Sādhuputra's ground rite? | answered; cites sdp:p238-241 |
-| [questions/q0420.md](questions/q0420.md) | question q420 | Which mewa fights the nine squares of the three mewa joined? | narrowed; cites wb.2:p165 |
-| [questions/q0421.md](questions/q0421.md) | question q421 | Where does earth stand in one's own place? | narrowed; cites wb.2:p167-168 |
-| [questions/q0422.md](questions/q0422.md) | question q422 | How are the thirteen gates counted? | narrowed; cites wb.2:p170-171 |
+| [questions/q0420.md](questions/q0420.md) | question q420 | Which mewa fights the nine squares of the three mewa joined? | parked; cites wb.2:p165 |
+| [questions/q0421.md](questions/q0421.md) | question q421 | Where does earth stand in one's own place? | parked; cites wb.2:p167-168 |
+| [questions/q0422.md](questions/q0422.md) | question q422 | How are the thirteen gates counted? | parked; cites wb.2:p170-171 |
 | [questions/q0423.md](questions/q0423.md) | question q423 | How are the moment's small examinations of the asker combined? | answered; cites wb.2:p168-169, wb.2:p169-170, wb.2:p170 |
 | [questions/q0424.md](questions/q0424.md) | question q424 | Whose aspects fight the landed year of the moment's counts, and what do the notes' «ཡར་གསུམ་སོགས» count? | narrowed; cites wb.2:p171-172, wb.2:p537-538 |
 | [questions/q0425.md](questions/q0425.md) | question q425 | How far does the count of the sixty-year pairs and of the ogre's and demon's seven run? | narrowed; cites wb.2:p171-172, wb.2:p537-538 |
-| [questions/q0426.md](questions/q0426.md) | question q426 | Which six fight in the notes' 360 starting points? | narrowed; cites wb.2:p537-538 |
-| [questions/q0427.md](questions/q0427.md) | question q427 | Is a place's verdict laid where the cutting and the rise and decline agree? | narrowed; cites wb.2:p166, wb.2:p167-168 |
-| [questions/q0428.md](questions/q0428.md) | question q428 | What do differences of one, two and seven and more read in the illness's nine classes? | narrowed; cites wb.1:p425, wb.2:p496 |
-| [questions/q0429.md](questions/q0429.md) | question q429 | Whose are the year and the three of the group «ལོ་ཟླ་ཞག་གསུམ་གྱི་གསུམ» in p. 503's twenty? | narrowed; cites wb.2:p502, wb.2:p503 |
+| [questions/q0426.md](questions/q0426.md) | question q426 | Which six fight in the notes' 360 starting points? | parked; cites wb.2:p537-538 |
+| [questions/q0427.md](questions/q0427.md) | question q427 | Is a place's verdict laid where the cutting and the rise and decline agree? | parked; cites wb.2:p166, wb.2:p167-168 |
+| [questions/q0428.md](questions/q0428.md) | question q428 | What do differences of one, two and seven and more read in the illness's nine classes? | parked; cites wb.1:p425, wb.2:p496 |
+| [questions/q0429.md](questions/q0429.md) | question q429 | Whose are the year and the three of the group «ལོ་ཟླ་ཞག་གསུམ་གྱི་གསུམ» in p. 503's twenty? | parked; cites wb.2:p502, wb.2:p503 |
 | [questions/q0430.md](questions/q0430.md) | question q430 | Is «སྐྱས» (work 24) gifts alone, or also the bride's dowry | answered; cites wb.2:p378 |
 | [questions/q0431.md](questions/q0431.md) | question q431 | How long is one mtho of the digging rite's figure | answered; cites wb.2:p387 |
-| [questions/q0432.md](questions/q0432.md) | question q432 | What is the sun's klung (ཉི་མའི་ཀླུང) in Langging's list | narrowed; cites wb.2:p186b |
-| [questions/q0433.md](questions/q0433.md) | question q433 | Where the black hal khyi's five mothers and five sons sit | open; cites wb.2:p185b |
+| [questions/q0432.md](questions/q0432.md) | question q432 | What is the sun's klung (ཉི་མའི་ཀླུང) in Langging's list | parked; cites wb.2:p186b |
+| [questions/q0433.md](questions/q0433.md) | question q433 | Where the black hal khyi's five mothers and five sons sit | parked; cites wb.2:p185b |
 | [questions/q0434.md](questions/q0434.md) | question q434 | Does Langging's list put the dragon year on the dog or the mouse | answered; cites wb.2:p186b, wb.2:p186d |
 | [questions/q0435.md](questions/q0435.md) | question q435 | What is «ཉེར་ཐམ» in Zhechen Gyaltsab's sums of the meadow's ornament | answered; cites zg:p300-301 |
-| [questions/q0436.md](questions/q0436.md) | question q436 | Does the 9th hair date's result «ན་ཆུང་མོད་འགྱུར» count as a gain or a warning | narrowed; cites wb.2:p378 |
-| [questions/q0437.md](questions/q0437.md) | question q437 | Does work 17's first syllable on p. 378 carry a subjoined ra, and what are «ཕྱར» and «ཕྱ་ཐེར» | narrowed; cites wb.2:p378 |
-| [questions/q0438.md](questions/q0438.md) | question q438 | How many finger-breadths is one mtho at the digging figure's navel (p. 387) | narrowed; cites wb.2:p387 |
-| [questions/q0439.md](questions/q0439.md) | question q439 | What is the «ཡོ» of the rat day's «ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན» (p. 224), and whose is the «འདྲེན» | narrowed; cites wb.2:p224c |
+| [questions/q0436.md](questions/q0436.md) | question q436 | Does the 9th hair date's result «ན་ཆུང་མོད་འགྱུར» count as a gain or a warning | parked; cites wb.2:p378 |
+| [questions/q0437.md](questions/q0437.md) | question q437 | Does work 17's first syllable on p. 378 carry a subjoined ra, and what are «ཕྱར» and «ཕྱ་ཐེར» | parked; cites wb.2:p378 |
+| [questions/q0438.md](questions/q0438.md) | question q438 | How many finger-breadths is one mtho at the digging figure's navel (p. 387) | parked; cites wb.2:p387 |
+| [questions/q0439.md](questions/q0439.md) | question q439 | What is the «ཡོ» of the rat day's «ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན» (p. 224), and whose is the «འདྲེན» | parked; cites wb.2:p224c |
 | [questions/q0440.md](questions/q0440.md) | question q440 | Which first portion does «སྦྲང་མ་ཕུད་གཏོར་ཡོལ་བས་སྒྲིབ» scatter, and what does the cloth screen | answered; cites wb.2:p224c |
-| [questions/q0441.md](questions/q0441.md) | question q441 | Why is a tent drawn at the door's right against the black times (p. 236) | open; cites wb.2:p236c |
+| [questions/q0441.md](questions/q0441.md) | question q441 | Why is a tent drawn at the door's right against the black times (p. 236) | parked; cites wb.2:p236c |
 | [questions/q0442.md](questions/q0442.md) | question q442 | Does «ཉི་དུས» in Wangkhyi's lines mean the daytime hours of the animal's day or its double-hour | answered; cites wb.2:p210c, wb.2:p210a |
-| [questions/q0443.md](questions/q0443.md) | question q443 | Which animal does the «དུར» of «དུར་གྱི་སྟེང» name for each of the four first months of the seasons | narrowed; cites wb.2:p219c |
-| [questions/q0444.md](questions/q0444.md) | question q444 | Does the light-clearer's «དུར» follow the element of the month's animal or the triads of ch. 23 | narrowed; cites wb.2:p219c |
-| [questions/q0445.md](questions/q0445.md) | question q445 | Must Wangkhyi's animal day and animal hour fall together | open; cites wb.2:p210a |
-| [questions/q0446.md](questions/q0446.md) | question q446 | What is «ཡོ» («ཁ་ཡོ») in the rat day's «ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན» and what is served or led from it | narrowed; cites wb.1:p133, wb.2:p224b |
+| [questions/q0443.md](questions/q0443.md) | question q443 | Which animal does the «དུར» of «དུར་གྱི་སྟེང» name for each of the four first months of the seasons | parked; cites wb.2:p219c |
+| [questions/q0444.md](questions/q0444.md) | question q444 | Does the light-clearer's «དུར» follow the element of the month's animal or the triads of ch. 23 | parked; cites wb.2:p219c |
+| [questions/q0445.md](questions/q0445.md) | question q445 | Must Wangkhyi's animal day and animal hour fall together | parked; cites wb.2:p210a |
+| [questions/q0446.md](questions/q0446.md) | question q446 | What is «ཡོ» («ཁ་ཡོ») in the rat day's «ཐེམ་བུར་མི་འཚག་ཡོ་ནས་འདྲེན» and what is served or led from it | parked; cites wb.1:p133, wb.2:p224b |
 | [questions/q0447.md](questions/q0447.md) | question q447 | What does «སྦྲང་མ» stand for in «སྦྲང་མ་ཕུད་གཏོར» on p. 224 | answered; cites wb.2:p224b |
-| [questions/q0448.md](questions/q0448.md) | question q448 | Does a reckoner's own gloss say whether Wangkhyi's «ཉི་མ་དུས་ཚོད» is met only when day and hour are both the animal's, or by either | narrowed; cites wb.2:p210d |
+| [questions/q0448.md](questions/q0448.md) | question q448 | Does a reckoner's own gloss say whether Wangkhyi's «ཉི་མ་དུས་ཚོད» is met only when day and hour are both the animal's, or by either | parked; cites wb.2:p210d |
 | [questions/q0449.md](questions/q0449.md) | question q449 | Which planet or node is «ཕུང» in «བྱ་གླང་སྦྲུལ་གསུམ་ཕུང་དར་ཚེས» on p. 313 | answered; cites wb.2:p313 |
 | [questions/q0450.md](questions/q0450.md) | question q450 | Who is «ཆུ་བདག» in «ཉི་མ་ཤར་དགེ་ཆུ་བདག་ངན» on p. 313 and which planet stands on which of the eight points | answered; cites wb.2:p313 |
 | [questions/q0451.md](questions/q0451.md) | question q451 | What does «མ་རྒྱབ་གྲོགས་མདུན་གཏད་པ་གཅེས» ask for on p. 313 | answered; cites wb.2:p313 |
 | [questions/q0452.md](questions/q0452.md) | question q452 | Is the mansion verses' ransom noun «རྗེན་ཕྱེ» or «རྫེན» in print | answered; cites wb.2:p313b |
 | [questions/q0453.md](questions/q0453.md) | question q453 | Do the third triad's «ཕུང» and the editors' note on Bharaṇī (p. 329) rest on a nameable source | answered; cites wb.2:p313, wb.2:p328-329 |
-| [questions/q0454.md](questions/q0454.md) | question q454 | Do the Kālacakra seed letters on the joints and the Phugpa Khadbon list of p. 303–304 agree date by date | narrowed; cites wb.2:p303-304 |
+| [questions/q0454.md](questions/q0454.md) | question q454 | Do the Kālacakra seed letters on the joints and the Phugpa Khadbon list of p. 303–304 agree date by date | parked; cites wb.2:p303-304 |
 | [questions/q0455.md](questions/q0455.md) | question q455 | Which planet and mansion meet which vowel letter in p. 305's four meetings | answered; cites wb.2:p305 |
 | [questions/q0456.md](questions/q0456.md) | question q456 | Which digits do pp. 335–336's day-combinations and pp. 341–342's tables carry | answered; cites wb.2:p335-336, wb.2:p341-342 |
 | [questions/q0457.md](questions/q0457.md) | question q457 | Does p. 349's verdict on the yogas count the 27 yogas or a shorter list | answered; cites wb.2:p349-350 |
 | [questions/q0458.md](questions/q0458.md) | question q458 | Which line is missing for Sesame-pounding among the eleven karaṇas of pp. 349–350 | answered; cites wb.2:p349-350 |
-| [questions/q0459.md](questions/q0459.md) | question q459 | How is the la-knower's animal chosen in the lower table of WB vol. 1 p. 133 | narrowed; cites wb.1:p133c |
+| [questions/q0459.md](questions/q0459.md) | question q459 | How is the la-knower's animal chosen in the lower table of WB vol. 1 p. 133 | parked; cites wb.1:p133c |
 | [questions/q0460.md](questions/q0460.md) | question q460 | What are the «གཉན»-kind last names ending each cell of the upper table of WB vol. 1 p. 133 | answered; cites wb.1:p133b |
-| [questions/q0461.md](questions/q0461.md) | question q461 | Which side is the hearth god's in each cell of the upper table of WB vol. 1 p. 133 | narrowed; cites wb.1:p133b |
-| [questions/q0462.md](questions/q0462.md) | question q462 | Which numerals and direction of counting does the outer door table of ch. 32 p. 287 carry | narrowed; cites wb.2:p287 |
+| [questions/q0461.md](questions/q0461.md) | question q461 | Which side is the hearth god's in each cell of the upper table of WB vol. 1 p. 133 | parked; cites wb.1:p133b |
+| [questions/q0462.md](questions/q0462.md) | question q462 | Which numerals and direction of counting does the outer door table of ch. 32 p. 287 carry | parked; cites wb.2:p287 |
 | [questions/q0463.md](questions/q0463.md) | question q463 | What are «མཇུག་མ་གླང་ཆེན་རྟ་མ་ཉེ» on p. 282 and the ninth part of Lto-'phye | answered; cites wb.2:p282 |
 | [questions/q0464.md](questions/q0464.md) | question q464 | What are «བུད་མེད་བུས་པ» on p. 283 and «ཁྱི་སྤྱང་བྲང་ཤུལ» on p. 294 | answered; cites wb.2:p283-285, wb.2:p291-294 |
-| [questions/q0465.md](questions/q0465.md) | question q465 | Which earth lords of the date follow the Black Moon on pp. 361–363, and in what order | narrowed; cites wb.2:p362-363 |
+| [questions/q0465.md](questions/q0465.md) | question q465 | Which earth lords of the date follow the Black Moon on pp. 361–363, and in what order | parked; cites wb.2:p362-363 |
 | [questions/q0466.md](questions/q0466.md) | question q466 | Does the machine's order of hours against animals on pp. 360–361 hold on the scan | answered; cites wb.2:p360-361, wb.2:p358-359 |
 | [questions/q0467.md](questions/q0467.md) | question q467 | Are the sky doors of pp. 367–368 fixed to dates or to days of the week, and who are the riders and skulls | answered; cites wb.2:p366-368 |
 | [questions/q0468.md](questions/q0468.md) | question q468 | Which names do the year's, month's, day's and hour's earth lords carry in p. 370's invocations | answered; cites wb.2:p370 |
-| [questions/q0469.md](questions/q0469.md) | question q469 | Is the east line's «དང་» of the door table on p. 287 the first place cut short, and from which side are the places counted | narrowed; cites wb.2:p287 |
-| [questions/q0470.md](questions/q0470.md) | question q470 | Which places do the nine numbers 17–25 after the hal khyi's mothers and sons count on p. 185 | narrowed; cites wb.2:p185e |
-| [questions/q0471.md](questions/q0471.md) | question q471 | Does work 17's stack on p. 378 carry a subjoined ra, and what are «ཕྱར» and «ཕྱ་ཐེར» when KP's contents list has «སྦྲ་དང་ཕྱ་ཐེར་འཚེམ་པ» | narrowed; cites wb.2:p378 |
+| [questions/q0469.md](questions/q0469.md) | question q469 | Is the east line's «དང་» of the door table on p. 287 the first place cut short, and from which side are the places counted | parked; cites wb.2:p287 |
+| [questions/q0470.md](questions/q0470.md) | question q470 | Which places do the nine numbers 17–25 after the hal khyi's mothers and sons count on p. 185 | parked; cites wb.2:p185e |
+| [questions/q0471.md](questions/q0471.md) | question q471 | Does work 17's stack on p. 378 carry a subjoined ra, and what are «ཕྱར» and «ཕྱ་ཐེར» when KP's contents list has «སྦྲ་དང་ཕྱ་ཐེར་འཚེམ་པ» | parked; cites wb.2:p378 |
 | [questions/q0472.md](questions/q0472.md) | question q472 | What is «ཨ་འཐས» in ch. 34's closing verse (p. 428) | answered; cites wb.2:p428c |
-| [questions/q0473.md](questions/q0473.md) | question q473 | Which works of ch. 34 carry the «དམར་ནག» kinds set down «གུད་སྦས་ལས་སོ་སོའི་ཐད་དུ», and is «ས་རོད་ཡའི་རྒྱུད» the Svarodaya | narrowed; cites wb.2:p428c |
+| [questions/q0473.md](questions/q0473.md) | question q473 | Which works of ch. 34 carry the «དམར་ནག» kinds set down «གུད་སྦས་ལས་སོ་སོའི་ཐད་དུ», and is «ས་རོད་ཡའི་རྒྱུད» the Svarodaya | parked; cites wb.2:p428c |
 | [questions/q0474.md](questions/q0474.md) | question q474 | Which syllable has dropped from the black pebble's power verse «ནག་ནང་བརྗེ་གྲོང་སྤྲང་བྱེད» on p. 23, and does «བརྗེ» name a kind of religious person | answered; cites wb.2:p23-25, wb.2:p23d |
 | [questions/q0475.md](questions/q0475.md) | question q475 | Is «གོས་ལེགས་ཚོང་ལེགས» on p. 24 a slip for «གྲོས་ལེགས» | answered; cites wb.2:p23-25, wb.2:p24b |
 | [questions/q0476.md](questions/q0476.md) | question q476 | Do the Four Tantras' chapter counts on p. 442 join the next page's first line | answered; cites wb.2:p442, wb.2:p443 |
@@ -2450,61 +2450,61 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0485.md](questions/q0485.md) | question q485 | Which old text gives the 歳殺's branch by the year | answered; cites — |
 | [questions/q0486.md](questions/q0486.md) | question q486 | Is the 黄幡 the grave of the year's triad or of the year branch's own agent | answered; cites — |
 | [questions/q0487.md](questions/q0487.md) | question q487 | The 歳刑 in a whole quarter or in one branch | answered; cites — |
-| [questions/q0488.md](questions/q0488.md) | question q488 | How wide is each god's direction on the printed 方位吉凶図 | narrowed; cites — |
-| [questions/q0489.md](questions/q0489.md) | question q489 | The 歳破 and livestock: forbidden or good | narrowed; cites — |
+| [questions/q0488.md](questions/q0488.md) | question q488 | How wide is each god's direction on the printed 方位吉凶図 | parked; cites — |
+| [questions/q0489.md](questions/q0489.md) | question q489 | The 歳破 and livestock: forbidden or good | parked; cites — |
 | [questions/q0490.md](questions/q0490.md) | question q490 | Does the printed almanac keep the 大將軍's five-day outings | answered; cites — |
 | [questions/q0491.md](questions/q0491.md) | question q491 | Where does the year of the 八将神 begin | answered; cites — |
-| [questions/q0492.md](questions/q0492.md) | question q492 | 日遊 in the house: seventeen days and the 戊・己 days, or sixteen | narrowed; cites — |
-| [questions/q0493.md](questions/q0493.md) | question q493 | Is 日遊神's course outside the house reckoned in Japan | narrowed; cites mdz:i2543210 |
+| [questions/q0492.md](questions/q0492.md) | question q492 | 日遊 in the house: seventeen days and the 戊・己 days, or sixteen | parked; cites — |
+| [questions/q0493.md](questions/q0493.md) | question q493 | Is 日遊神's course outside the house reckoned in Japan | parked; cites mdz:i2543210 |
 | [questions/q0494.md](questions/q0494.md) | question q494 | 天一's five-day count from 乙卯 or 庚戌 against six days in the corners | answered; cites — |
 | [questions/q0495.md](questions/q0495.md) | question q495 | The sense of the 拾芥抄's «天一太白自大將軍王相八卦忌方重可忌避» | answered; cites — |
-| [questions/q0496.md](questions/q0496.md) | question q496 | Does today's printed almanac show 天一神's daily direction and 日遊神 | open; cites — |
+| [questions/q0496.md](questions/q0496.md) | question q496 | Does today's printed almanac show 天一神's daily direction and 日遊神 | parked; cites — |
 | [questions/q0497.md](questions/q0497.md) | question q497 | Which of the 簠簋内伝's two 金神 year tables did the Edo almanac follow | answered; cites mdz:i2543902 |
 | [questions/q0498.md](questions/q0498.md) | question q498 | Is koyomi8's 戊癸 = 午未申酉 a slip for 子丑申酉 | answered; cites — |
-| [questions/q0499.md](questions/q0499.md) | question q499 | When the 金神's two 遊行 meet on one day, which wins | narrowed; cites — |
+| [questions/q0499.md](questions/q0499.md) | question q499 | When the 金神's two 遊行 meet on one day, which wins | parked; cites — |
 | [questions/q0500.md](questions/q0500.md) | question q500 | Are all outer directions free on the 戊寅 days of the 金神 in the centre | answered; cites — |
 | [questions/q0501.md](questions/q0501.md) | question q501 | What is the 「假名暦略註」 the 古事類苑 quotes | answered; cites — |
-| [questions/q0502.md](questions/q0502.md) | question q502 | Which 金神 table, 遊行 and 間日 does the paper 高島暦 print | open; cites — |
+| [questions/q0502.md](questions/q0502.md) | question q502 | Which 金神 table, 遊行 and 間日 does the paper 高島暦 print | parked; cites — |
 | [questions/q0503.md](questions/q0503.md) | question q503 | «ཏ་ལ་ལམ་དུ་བསྒྱུར་བ་འདྲ» on p. 453: the palm or another word | answered; cites wb.2:p453 |
 | [questions/q0504.md](questions/q0504.md) | question q504 | «རྟོགས་དཀའ་གུད་རྡུལ་ཀུན» on p. 448: which word, and what is «གུད» | answered; cites wb.2:p448 |
-| [questions/q0505.md](questions/q0505.md) | question q505 | Which root tantra is the «མཱུ་ལ་ཏནྟྲ» of p. 450 | narrowed; cites wb.2:p450 |
+| [questions/q0505.md](questions/q0505.md) | question q505 | Which root tantra is the «མཱུ་ལ་ཏནྟྲ» of p. 450 | parked; cites wb.2:p450 |
 | [questions/q0506.md](questions/q0506.md) | question q506 | The black nine-eye's sky years on p. 16: «མི་སྟག» and «ས་ཡོས» | answered; cites wb.2:p16 |
 | [questions/q0507.md](questions/q0507.md) | question q507 | The stack «བརྗེ» or «བནྡེ» on p. 23 and p. 17: a monk's set or the spiritual friend's | answered; cites wb.2:p23c, wb.2:p23d |
 | [questions/q0508.md](questions/q0508.md) | question q508 | «མི་སྟག» and «ས་ཡོས» on p. 16 on the Zhol print and the Taikhang; the wood pig's «ཤིང་བྱ» | answered; cites wb.2:p16c, wb.2:p16d |
 | [questions/q0509.md](questions/q0509.md) | question q509 | The stacks of p. 54 ll. 27–28: «བརྗེའི་རོ» under yellow | answered; cites wb.2:p48 |
-| [questions/q0510.md](questions/q0510.md) | question q510 | Which mewa does each class label of p. 70's verse take | narrowed; cites wb.2:p71a |
-| [questions/q0511.md](questions/q0511.md) | question q511 | Is the four executioners' door of p. 53 the great cut-off place's | narrowed; cites wb.2:p50a |
+| [questions/q0510.md](questions/q0510.md) | question q510 | Which mewa does each class label of p. 70's verse take | parked; cites wb.2:p71a |
+| [questions/q0511.md](questions/q0511.md) | question q511 | Is the four executioners' door of p. 53 the great cut-off place's | parked; cites wb.2:p50a |
 | [questions/q0512.md](questions/q0512.md) | question q512 | The la board's count on WB p. 45 against the claim dead-la-pebbles-layout | answered; cites wb.2:p47 |
 | [questions/q0513.md](questions/q0513.md) | question q513 | The secret obstacle's «མ་སྤར»: which own trigrams take li and which kham | answered; cites wb.1:p390 |
 | [questions/q0514.md](questions/q0514.md) | question q514 | «ཐེག» in «ངོ་ཐེག» (WB vol. 1, p. 381) | answered; cites wb.1:p381 |
-| [questions/q0515.md](questions/q0515.md) | question q515 | The light-clearer's grave in the tiger, snake, monkey and pig months: which of ox, sheep, dragon, dog | narrowed; cites wb.2:p224d |
-| [questions/q0516.md](questions/q0516.md) | question q516 | The la-knower's animals in the second table of p. 133: tiger, pig, monkey, snake | narrowed; cites wb.2:p224d |
-| [questions/q0517.md](questions/q0517.md) | question q517 | The hal khyi's five mothers and five sons as the five elements' pairs | narrowed; cites wb.2:p224d |
+| [questions/q0515.md](questions/q0515.md) | question q515 | The light-clearer's grave in the tiger, snake, monkey and pig months: which of ox, sheep, dragon, dog | parked; cites wb.2:p224d |
+| [questions/q0516.md](questions/q0516.md) | question q516 | The la-knower's animals in the second table of p. 133: tiger, pig, monkey, snake | parked; cites wb.2:p224d |
+| [questions/q0517.md](questions/q0517.md) | question q517 | The hal khyi's five mothers and five sons as the five elements' pairs | parked; cites wb.2:p224d |
 | [questions/q0518.md](questions/q0518.md) | question q518 | The body's friend «བེ་ལུག» or «བུ་ལུག» on the Zhol block | answered; cites wb.1:p334 |
 | [questions/q0519.md](questions/q0519.md) | question q519 | «ཀླུང་གི་དུར་ཕུགས» or «ཀླུང་གི་དུར་ལུགས» on p. 335 | answered; cites wb.1:p334 |
 | [questions/q0520.md](questions/q0520.md) | question q520 | Item 15 of the forty of the birth wind: «ང་བཞི» (54) for fifty | answered; cites wb.1:p342 |
-| [questions/q0521.md](questions/q0521.md) | question q521 | Does a bad but not utterly bad life reckoning bar the match (reply 111) | narrowed; cites wb.1:p351b |
+| [questions/q0521.md](questions/q0521.md) | question q521 | Does a bad but not utterly bad life reckoning bar the match (reply 111) | parked; cites wb.1:p351b |
 | [questions/q0522.md](questions/q0522.md) | question q522 | «སྲོག་མ་མ་གུད་པ» and the «ངན་དྲུག» of the notes p. 484 | answered; cites wb.1:p351b |
-| [questions/q0523.md](questions/q0523.md) | question q523 | «སྐར་འབྲས» on p. 351: the planets' and mansions' results or the match's | narrowed; cites wb.1:p351b |
-| [questions/q0524.md](questions/q0524.md) | question q524 | A manual that gives the dead's speckled life, body, power and luck | narrowed; cites wb.2:p46 |
-| [questions/q0525.md](questions/q0525.md) | question q525 | The manuscript's numbered cells 13–30 and the nine mewa's harms | narrowed; cites wb.2:p46 |
+| [questions/q0523.md](questions/q0523.md) | question q523 | «སྐར་འབྲས» on p. 351: the planets' and mansions' results or the match's | parked; cites wb.1:p351b |
+| [questions/q0524.md](questions/q0524.md) | question q524 | A manual that gives the dead's speckled life, body, power and luck | parked; cites wb.2:p46 |
+| [questions/q0525.md](questions/q0525.md) | question q525 | The manuscript's numbered cells 13–30 and the nine mewa's harms | parked; cites wb.2:p46 |
 | [questions/q0526.md](questions/q0526.md) | question q526 | Which water bird year dates The Precious Key, and who is Prajñāmaṇi | answered; cites wb.2:p46 |
-| [questions/q0527.md](questions/q0527.md) | question q527 | The Brahmā lineage's count of the steelyard's rope | narrowed; cites wb.2:p165e |
+| [questions/q0527.md](questions/q0527.md) | question q527 | The Brahmā lineage's count of the steelyard's rope | parked; cites wb.2:p165e |
 | [questions/q0528.md](questions/q0528.md) | question q528 | Is «ལྟས་ངན་བབས» on p. 171 the third gate's bad omen | answered; cites wb.2:p165e |
-| [questions/q0529.md](questions/q0529.md) | question q529 | Does UT's chase over the fifteen places read the notes' «ཡར་གསུམ་སོགས» | narrowed; cites wb.2:p144e |
-| [questions/q0530.md](questions/q0530.md) | question q530 | Does today's 高島暦 shade the 歳刑's quarter or its one branch; the Edo wheel's sectors | narrowed; cites — |
+| [questions/q0529.md](questions/q0529.md) | question q529 | Does UT's chase over the fifteen places read the notes' «ཡར་གསུམ་སོགས» | parked; cites wb.2:p144e |
+| [questions/q0530.md](questions/q0530.md) | question q530 | Does today's 高島暦 shade the 歳刑's quarter or its one branch; the Edo wheel's sectors | parked; cites — |
 | [questions/q0531.md](questions/q0531.md) | question q531 | The 拾芥抄's 天一太白 sentence: «more strictly than» by the tradition itself | answered; cites — |
-| [questions/q0532.md](questions/q0532.md) | question q532 | The dates of the 簠簋内伝's 八将神 table and the 拾芥抄's 金神七殺方 | narrowed; cites — |
-| [questions/q0533.md](questions/q0533.md) | question q533 | Livestock at the 歳破 in the 暦林問答集 against the 簠簋内伝 and the kana almanacs | narrowed; cites — |
+| [questions/q0532.md](questions/q0532.md) | question q532 | The dates of the 簠簋内伝's 八将神 table and the 拾芥抄's 金神七殺方 | parked; cites — |
+| [questions/q0533.md](questions/q0533.md) | question q533 | Livestock at the 歳破 in the 暦林問答集 against the 簠簋内伝 and the kana almanacs | parked; cites — |
 | [questions/q0534.md](questions/q0534.md) | question q534 | The five-day 天一 from 庚戌 in the Meiji 大雑書 | answered; cites — |
-| [questions/q0535.md](questions/q0535.md) | question q535 | Does the Mentsikhang's book 6 hold the Lamp of the Magic of Deciding as its third part | open; cites — |
-| [questions/q0536.md](questions/q0536.md) | question q536 | Does the Little Red Tiger-Head's chapter 10 or 17 lay the deciding pebble | open; cites — |
-| [questions/q0537.md](questions/q0537.md) | question q537 | Does the oldest copy of the Moonbeams write «སྟངས་གཅོད» in the count of the 24 pebbles | narrowed; cites — |
-| [questions/q0538.md](questions/q0538.md) | question q538 | When were the sheets drawn | open; cites — |
-| [questions/q0539.md](questions/q0539.md) | question q539 | Which three of the five topics of the root were divided into four (p. 249) | narrowed; cites — |
-| [questions/q0540.md](questions/q0540.md) | question q540 | «བརྩི་བྱ་གཅོད་འདྲལ་འགྱེད་པ» on p. 257: a leaping count or a cutting and scattering | narrowed; cites — |
+| [questions/q0535.md](questions/q0535.md) | question q535 | Does the Mentsikhang's book 6 hold the Lamp of the Magic of Deciding as its third part | parked; cites — |
+| [questions/q0536.md](questions/q0536.md) | question q536 | Does the Little Red Tiger-Head's chapter 10 or 17 lay the deciding pebble | parked; cites — |
+| [questions/q0537.md](questions/q0537.md) | question q537 | Does the oldest copy of the Moonbeams write «སྟངས་གཅོད» in the count of the 24 pebbles | parked; cites — |
+| [questions/q0538.md](questions/q0538.md) | question q538 | When were the sheets drawn | parked; cites — |
+| [questions/q0539.md](questions/q0539.md) | question q539 | Which three of the five topics of the root were divided into four (p. 249) | parked; cites — |
+| [questions/q0540.md](questions/q0540.md) | question q540 | «བརྩི་བྱ་གཅོད་འདྲལ་འགྱེད་པ» on p. 257: a leaping count or a cutting and scattering | parked; cites — |
 | [questions/q0541.md](questions/q0541.md) | question q541 | The two letters before «ཕོ་ལོ་ཟིན» on p. 257 and the outer and inner circuits' counts | answered; cites wb.1:p257 |
-| [questions/q0542.md](questions/q0542.md) | question q542 | Why does the older system's sum say 440 when its parts make 442 | narrowed; cites — |
+| [questions/q0542.md](questions/q0542.md) | question q542 | Why does the older system's sum say 440 when its parts make 442 | parked; cites — |
 | [questions/q0543.md](questions/q0543.md) | question q543 | Does the colophon's «དམར་ནག་སོགས་ཆེས་ཟབ» mean the red-black verdicts of the reckonings | answered; cites — |
 | [questions/q0544.md](questions/q0544.md) | question q544 | What is «ཕྱ་ཐེར» in KP's «སྦྲ་དང་ཕྱ་ཐེར་འཚེམ་པ» | narrowed; cites — |
 | [questions/q0545.md](questions/q0545.md) | question q545 | The saying «ཏ་ལ་ལམ་དུ་བསྒྱུར་བ», the palm turned into a road | answered; cites — |
@@ -2514,61 +2514,61 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0549.md](questions/q0549.md) | question q549 | Is the lintel's verb on p. 294 «སྦས», hidden | answered; cites — |
 | [questions/q0550.md](questions/q0550.md) | question q550 | What reckoning brings the Black Moon and the lords after it to a given day | answered; cites — |
 | [questions/q0551.md](questions/q0551.md) | question q551 | Which Sanskrit yogas are WB's good «self-born three, five, seven and two, eight, six» | answered; cites — |
-| [questions/q0552.md](questions/q0552.md) | question q552 | The colour words in the cells of the seven members' round on KD vol. 3 p. 726 and at 19 | open; cites — |
-| [questions/q0553.md](questions/q0553.md) | question q553 | Why does the second column of the first group on KD vol. 3 p. 724 carry one black pebble | open; cites — |
-| [questions/q0554.md](questions/q0554.md) | question q554 | Is KD's Chinese title the one Kun dga' rig 'dzin's register entry means | narrowed; cites — |
-| [questions/q0555.md](questions/q0555.md) | question q555 | The second and third result names «ཀླུང» and «ཀྱཱིས» on Mipham's print | narrowed; cites — |
+| [questions/q0552.md](questions/q0552.md) | question q552 | The colour words in the cells of the seven members' round on KD vol. 3 p. 726 and at 19 | parked; cites — |
+| [questions/q0553.md](questions/q0553.md) | question q553 | Why does the second column of the first group on KD vol. 3 p. 724 carry one black pebble | parked; cites — |
+| [questions/q0554.md](questions/q0554.md) | question q554 | Is KD's Chinese title the one Kun dga' rig 'dzin's register entry means | parked; cites — |
+| [questions/q0555.md](questions/q0555.md) | question q555 | The second and third result names «ཀླུང» and «ཀྱཱིས» on Mipham's print | parked; cites — |
 | [questions/q0556.md](questions/q0556.md) | question q556 | The hand reckoning's word after the year's count: «རྒྱན་ཀྭང» or «ཐུན་ཀུང» | answered; cites — |
 | [questions/q0557.md](questions/q0557.md) | question q557 | «གནས་སྐྱུག» or «གནས་སྒྱུག» in the notes p. 526 and «ཟླ་བའི་སྣང» on p. 484 | answered; cites — |
-| [questions/q0558.md](questions/q0558.md) | question q558 | The Bhutan collection's month wheels and the old couple's course | narrowed; cites wb.2:p215 |
+| [questions/q0558.md](questions/q0558.md) | question q558 | The Bhutan collection's month wheels and the old couple's course | parked; cites wb.2:p215 |
 | [questions/q0559.md](questions/q0559.md) | question q559 | The gtong shes cited on p. 224 for the hours' avoidances | answered; cites wb.2:p224 |
-| [questions/q0560.md](questions/q0560.md) | question q560 | The day's lo for the rejected lords Pi ling, 'Khor chung and Byi lam | narrowed; cites wb.2:p225 |
-| [questions/q0561.md](questions/q0561.md) | question q561 | p. 104's «ཤི་འགྲམས་སྒབ» under the Zhol block's smudge | narrowed; cites wb.2:p104 |
+| [questions/q0560.md](questions/q0560.md) | question q560 | The day's lo for the rejected lords Pi ling, 'Khor chung and Byi lam | parked; cites wb.2:p225 |
+| [questions/q0561.md](questions/q0561.md) | question q561 | p. 104's «ཤི་འགྲམས་སྒབ» under the Zhol block's smudge | parked; cites wb.2:p104 |
 | [questions/q0562.md](questions/q0562.md) | question q562 | The Gser thang reprint's blot in p. 331's «བོང་བུ་?བ་མི་འཕེལ» | answered; cites wb.1:p331 |
 | [questions/q0563.md](questions/q0563.md) | question q563 | The five columns of a meadow's ornament group | answered; cites wb.2:p22 |
-| [questions/q0564.md](questions/q0564.md) | question q564 | The limbs' verdict in Sprugtön's reckoning | narrowed; cites wb.2:p23 |
-| [questions/q0565.md](questions/q0565.md) | question q565 | Revatī among p. 348's very bad and accomplishing mansions | narrowed; cites wb.1:p348 |
+| [questions/q0564.md](questions/q0564.md) | question q564 | The limbs' verdict in Sprugtön's reckoning | parked; cites wb.2:p23 |
+| [questions/q0565.md](questions/q0565.md) | question q565 | Revatī among p. 348's very bad and accomplishing mansions | parked; cites wb.1:p348 |
 | [questions/q0566.md](questions/q0566.md) | question q566 | p. 349's «དྭ་ཟླ་རུས་ཁམས་ཟླ་བ་ན»: the clan element's months and the executioner year | answered; cites wb.1:p349 |
-| [questions/q0567.md](questions/q0567.md) | question q567 | The tenth examination's «རྡེལ་དོན་གཉིས» of the strikes | narrowed; cites wb.2:p48 |
-| [questions/q0568.md](questions/q0568.md) | question q568 | Mipham's reading of the twelfth's day, hour and Rahu as identifying counts | narrowed; cites wb.2:p50 |
-| [questions/q0569.md](questions/q0569.md) | question q569 | The hour's sky dog 43 in the twelfth's and fourteenth's blocks | open; cites wb.2:p50, wb.2:p51 |
-| [questions/q0570.md](questions/q0570.md) | question q570 | Which course gives each date its one direction in KP's square for Rāhu | narrowed; cites kp:i078 |
+| [questions/q0567.md](questions/q0567.md) | question q567 | The tenth examination's «རྡེལ་དོན་གཉིས» of the strikes | parked; cites wb.2:p48 |
+| [questions/q0568.md](questions/q0568.md) | question q568 | Mipham's reading of the twelfth's day, hour and Rahu as identifying counts | parked; cites wb.2:p50 |
+| [questions/q0569.md](questions/q0569.md) | question q569 | The hour's sky dog 43 in the twelfth's and fourteenth's blocks | parked; cites wb.2:p50, wb.2:p51 |
+| [questions/q0570.md](questions/q0570.md) | question q570 | Which course gives each date its one direction in KP's square for Rāhu | parked; cites kp:i078 |
 | [questions/q0571.md](questions/q0571.md) | question q571 | Work 14: the 14th, and the 21st to 25th as a run or two dates | answered; cites wb.2:p395 |
-| [questions/q0572.md](questions/q0572.md) | question q572 | The Zhol print's son line: «དཀར་ནག་ཟུང་དུ» or «དཀར་ན་གཟུང་དུ» | narrowed; cites wb.1:p380 |
+| [questions/q0572.md](questions/q0572.md) | question q572 | The Zhol print's son line: «དཀར་ནག་ཟུང་དུ» or «དཀར་ན་གཟུང་དུ» | parked; cites wb.1:p380 |
 | [questions/q0573.md](questions/q0573.md) | question q573 | The Moonbeams' son line: a half, or the etext's «བྱེད་མ» | answered; cites dz:i046 |
-| [questions/q0574.md](questions/q0574.md) | question q574 | A half in the Moonbeams' count of white and black | narrowed; cites dz:i047 |
-| [questions/q0575.md](questions/q0575.md) | question q575 | The Moonbeams' general, particular and special verdicts | narrowed; cites dz:i056, wb.2:p52-54, dz:i055-057 |
-| [questions/q0576.md](questions/q0576.md) | question q576 | The notes' «བཅོ་ལྔའོ» against fourteen | narrowed; cites wb.2:p517 |
+| [questions/q0574.md](questions/q0574.md) | question q574 | A half in the Moonbeams' count of white and black | parked; cites dz:i047 |
+| [questions/q0575.md](questions/q0575.md) | question q575 | The Moonbeams' general, particular and special verdicts | parked; cites dz:i056, wb.2:p52-54, dz:i055-057 |
+| [questions/q0576.md](questions/q0576.md) | question q576 | The notes' «བཅོ་ལྔའོ» against fourteen | parked; cites wb.2:p517 |
 | [questions/q0577.md](questions/q0577.md) | question q577 | The Taikhang leaf of the root verse «གནས་སྒྱུག་སྤར་ཁ་འཐབ་ན་ངན» | answered; cites wb.1:p362 |
-| [questions/q0578.md](questions/q0578.md) | question q578 | p. 381's «ངོ་ཐོག» or «ངོ་ཐེག» on the Zhol blocks | narrowed; cites wb.1:p381 |
-| [questions/q0579.md](questions/q0579.md) | question q579 | The daughter's secret obstacle named last with no symptoms | narrowed; cites wb.1:p390 |
+| [questions/q0578.md](questions/q0578.md) | question q578 | p. 381's «ངོ་ཐོག» or «ངོ་ཐེག» on the Zhol blocks | parked; cites wb.1:p381 |
+| [questions/q0579.md](questions/q0579.md) | question q579 | The daughter's secret obstacle named last with no symptoms | parked; cites wb.1:p390 |
 | [questions/q0580.md](questions/q0580.md) | question q580 | The hand reckoning's «ལཱུ་བཞིན» with a long-vowel sign | answered; cites wb.2:p538 |
-| [questions/q0581.md](questions/q0581.md) | question q581 | Which mark of the notes' worked table is the white | narrowed; cites wb.2:p475 |
-| [questions/q0582.md](questions/q0582.md) | question q582 | p. 331's «སྒབ» or «སྐབ» on a sharper impression | narrowed; cites wb.1:p331 |
-| [questions/q0583.md](questions/q0583.md) | question q583 | The Taikhang's «བེ་ལུགས་རུ་བལྟ» against «བེ་ལུག་ས་རུ་བལྟ» | narrowed; cites wb.1:p334 |
-| [questions/q0584.md](questions/q0584.md) | question q584 | «སྣང་པར་བཤད» or «སྣད་པར་བཤད» on p. 391 | narrowed; cites wb.1:p391 |
-| [questions/q0585.md](questions/q0585.md) | question q585 | The Zhol's «མི་ཆེན» and «བོན» on ch. 26's board | narrowed; cites wb.1:p472 |
-| [questions/q0586.md](questions/q0586.md) | question q586 | «སུམ་ཆ» in the notes' example and the spirits-and-conditions share | narrowed; cites wb.1:p438 |
-| [questions/q0587.md](questions/q0587.md) | question q587 | The first stack of «ཞྭ་བཞིན» on p. 435 | narrowed; cites wb.1:p435 |
-| [questions/q0588.md](questions/q0588.md) | question q588 | The first word of the fever of fire four and wind one on p. 435 | narrowed; cites wb.1:p435 |
-| [questions/q0589.md](questions/q0589.md) | question q589 | «སྐྱུག» or «སྒྱུག» after «གནས» on the Taikhang leaf | narrowed; cites wb.1:p362 |
+| [questions/q0581.md](questions/q0581.md) | question q581 | Which mark of the notes' worked table is the white | parked; cites wb.2:p475 |
+| [questions/q0582.md](questions/q0582.md) | question q582 | p. 331's «སྒབ» or «སྐབ» on a sharper impression | parked; cites wb.1:p331 |
+| [questions/q0583.md](questions/q0583.md) | question q583 | The Taikhang's «བེ་ལུགས་རུ་བལྟ» against «བེ་ལུག་ས་རུ་བལྟ» | parked; cites wb.1:p334 |
+| [questions/q0584.md](questions/q0584.md) | question q584 | «སྣང་པར་བཤད» or «སྣད་པར་བཤད» on p. 391 | parked; cites wb.1:p391 |
+| [questions/q0585.md](questions/q0585.md) | question q585 | The Zhol's «མི་ཆེན» and «བོན» on ch. 26's board | parked; cites wb.1:p472 |
+| [questions/q0586.md](questions/q0586.md) | question q586 | «སུམ་ཆ» in the notes' example and the spirits-and-conditions share | parked; cites wb.1:p438 |
+| [questions/q0587.md](questions/q0587.md) | question q587 | The first stack of «ཞྭ་བཞིན» on p. 435 | parked; cites wb.1:p435 |
+| [questions/q0588.md](questions/q0588.md) | question q588 | The first word of the fever of fire four and wind one on p. 435 | parked; cites wb.1:p435 |
+| [questions/q0589.md](questions/q0589.md) | question q589 | «སྐྱུག» or «སྒྱུག» after «གནས» on the Taikhang leaf | parked; cites wb.1:p362 |
 | [questions/q0590.md](questions/q0590.md) | question q590 | A leaf missing at the dog day on the Zhol print (img. 728–729)? | answered; cites wb.2:p70-72 |
-| [questions/q0591.md](questions/q0591.md) | question q591 | The Zhol's «ལོངས་པའི་ཉིན» against «ལངས་པའི་ཉིན» on p. 37 | narrowed; cites wb.2:p37 |
-| [questions/q0592.md](questions/q0592.md) | question q592 | The element of the one reckoned in each illness examination | narrowed; cites wb.1:p417-419 |
-| [questions/q0593.md](questions/q0593.md) | question q593 | The eight seed syllables of the pressing-down wheel on the Taikhang | narrowed; cites wb.2:p112-114 |
-| [questions/q0594.md](questions/q0594.md) | question q594 | Five places of «ཤི་སྒབ» or «ཤི་སྐབ» on the Taikhang | narrowed; cites wb.2:p104-105 |
-| [questions/q0595.md](questions/q0595.md) | question q595 | «རྨང» in «རྡེལ་སྨད་སྟོངས་ན་མོ་བརྒྱུད་རྨང» on p. 52 | narrowed; cites wb.2:p51-52 |
-| [questions/q0596.md](questions/q0596.md) | question q596 | «སྤོས་གྲི་རྒོད» and «གླང་ཐབས» in the copper vessel's blue mewa line | narrowed; cites wb.2:p54-55 |
-| [questions/q0597.md](questions/q0597.md) | question q597 | The la's wandering by the compass half, p. 16 | narrowed; cites wb.2:p16 |
-| [questions/q0598.md](questions/q0598.md) | question q598 | The mewa that fights the nine squares: the year's or four down | narrowed; cites wb.2:p165 |
+| [questions/q0591.md](questions/q0591.md) | question q591 | The Zhol's «ལོངས་པའི་ཉིན» against «ལངས་པའི་ཉིན» on p. 37 | parked; cites wb.2:p37 |
+| [questions/q0592.md](questions/q0592.md) | question q592 | The element of the one reckoned in each illness examination | parked; cites wb.1:p417-419 |
+| [questions/q0593.md](questions/q0593.md) | question q593 | The eight seed syllables of the pressing-down wheel on the Taikhang | parked; cites wb.2:p112-114 |
+| [questions/q0594.md](questions/q0594.md) | question q594 | Five places of «ཤི་སྒབ» or «ཤི་སྐབ» on the Taikhang | parked; cites wb.2:p104-105 |
+| [questions/q0595.md](questions/q0595.md) | question q595 | «རྨང» in «རྡེལ་སྨད་སྟོངས་ན་མོ་བརྒྱུད་རྨང» on p. 52 | parked; cites wb.2:p51-52 |
+| [questions/q0596.md](questions/q0596.md) | question q596 | «སྤོས་གྲི་རྒོད» and «གླང་ཐབས» in the copper vessel's blue mewa line | parked; cites wb.2:p54-55 |
+| [questions/q0597.md](questions/q0597.md) | question q597 | The la's wandering by the compass half, p. 16 | parked; cites wb.2:p16 |
+| [questions/q0598.md](questions/q0598.md) | question q598 | The mewa that fights the nine squares: the year's or four down | parked; cites wb.2:p165 |
 | [questions/q0599.md](questions/q0599.md) | question q599 | Earth in the own place's lists, p. 168 | answered; cites wb.2:p167-168, wb.2:p168-169 |
 | [questions/q0600.md](questions/q0600.md) | question q600 | «སྤར་ཁ» in reply 157 and «ལོ་ལ» or «ཟླ་ལ» | answered; cites ys.2:i016-017 |
 | [questions/q0601.md](questions/q0601.md) | question q601 | «ཡར» and «མར» in the plank-tree: later or earlier years | answered; cites dz:i052-055 |
 | [questions/q0602.md](questions/q0602.md) | question q602 | A print of WB p. 453 with the Moonbeams' order of the thirteenth and fourteenth pairs | answered; cites wb.1:p453-454 |
-| [questions/q0603.md](questions/q0603.md) | question q603 | «ཡི་བམ» in reply 152: a spelling of «ལི་ཁམ» or another word | narrowed; cites ys:i513-514 |
+| [questions/q0603.md](questions/q0603.md) | question q603 | «ཡི་བམ» in reply 152: a spelling of «ལི་ཁམ» or another word | parked; cites ys:i513-514 |
 | [questions/q0604.md](questions/q0604.md) | question q604 | The first syllable of «[?]ཁམ་མི་དགོས་ཞེ་ན» in reply 140 | answered; cites ys:i497-498 |
 | [questions/q0605.md](questions/q0605.md) | question q605 | The departure's singled-out lords: of the date, the year or the hour, barred or remedied | answered; cites wb.1:p373-375 |
-| [questions/q0606.md](questions/q0606.md) | question q606 | «བཅག» or «བཅུག» in the nose rite, and the nose of «སྣ་ཆོག» | narrowed; cites wb.1:p373-375 |
+| [questions/q0606.md](questions/q0606.md) | question q606 | «བཅག» or «བཅུག» in the nose rite, and the nose of «སྣ་ཆོག» | parked; cites wb.1:p373-375 |
 | [questions/q0607.md](questions/q0607.md) | question q607 | A Kālacakra or Sarvadurgati commentary naming the Sanskrit of «འཇུག་ཕོད» | answered; cites sdp:p238-241 |
 | [questions/q0608.md](questions/q0608.md) | question q608 | Ch. 32 p. 241 l. 1: «སྤོར་ཐང» or «སྤྱོར་ཐང» | answered; cites wb.2:p241 |
 | [questions/q0609.md](questions/q0609.md) | question q609 | «དབོ» in p. 305's fifth meeting: the mansion or the vowel O | answered; cites wb.2:p305 |
@@ -2576,80 +2576,80 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0611.md](questions/q0611.md) | question q611 | The six fang-holders under seven heads, pp. 305–306 | answered; cites wb.2:p305-307 |
 | [questions/q0612.md](questions/q0612.md) | question q612 | «ཆུབ» in the Chub day of pp. 335 and 341 | narrowed; cites wb.2:p335-336, wb.2:p341-342 |
 | [questions/q0613.md](questions/q0613.md) | question q613 | «ཕྱི་བསྐོར» in Glag bla's passage | answered; cites — |
-| [questions/q0614.md](questions/q0614.md) | question q614 | The father wheel and mother wheel of a wheel with rims | narrowed; cites — |
-| [questions/q0615.md](questions/q0615.md) | question q615 | «མགོ་མཇུག་ལོག» in the benefits texts | narrowed; cites — |
+| [questions/q0614.md](questions/q0614.md) | question q614 | The father wheel and mother wheel of a wheel with rims | parked; cites — |
+| [questions/q0615.md](questions/q0615.md) | question q615 | «མགོ་མཇུག་ལོག» in the benefits texts | parked; cites — |
 | [questions/q0616.md](questions/q0616.md) | question q616 | «འདུག་པར» or «གདུགས་ལྟར» in the Gangtok print | answered; cites — |
-| [questions/q0617.md](questions/q0617.md) | question q617 | «ཡབ་སྐོར་ཡུམ་སྐོར་མེད་པར་སྐོར་བ» in the wheel text under Karma Chagme | narrowed; cites — |
+| [questions/q0617.md](questions/q0617.md) | question q617 | «ཡབ་སྐོར་ཡུམ་སྐོར་མེད་པར་སྐོར་བ» in the wheel text under Karma Chagme | parked; cites — |
 | [questions/q0618.md](questions/q0618.md) | question q618 | The *Nges 'byed bla ma* Longchenpa quotes | answered; cites — |
-| [questions/q0619.md](questions/q0619.md) | question q619 | «བྱན་ཚང» on pp. 287 and 294 | narrowed; cites wb.2:p287, wb.2:p294 |
-| [questions/q0620.md](questions/q0620.md) | question q620 | «ས་དགའ་མ» on p. 288 | narrowed; cites wb.2:p288 |
-| [questions/q0621.md](questions/q0621.md) | question q621 | «སྨན་གཉིས» and «མ་དགུ» on p. 276 | narrowed; cites wb.2:p276 |
+| [questions/q0619.md](questions/q0619.md) | question q619 | «བྱན་ཚང» on pp. 287 and 294 | parked; cites wb.2:p287, wb.2:p294 |
+| [questions/q0620.md](questions/q0620.md) | question q620 | «ས་དགའ་མ» on p. 288 | parked; cites wb.2:p288 |
+| [questions/q0621.md](questions/q0621.md) | question q621 | «སྨན་གཉིས» and «མ་དགུ» on p. 276 | parked; cites wb.2:p276 |
 | [questions/q0622.md](questions/q0622.md) | question q622 | «མཛེས་ཅན་མིན་པའི་མི» on p. 278 | answered; cites wb.2:p278 |
-| [questions/q0623.md](questions/q0623.md) | question q623 | Today's paper 高島暦: the 金神's 遊行 as two lists or merged | narrowed; cites — |
-| [questions/q0624.md](questions/q0624.md) | question q624 | The 簠簋内伝's §6–§9: added by the print, or cut by the short copies | narrowed; cites — |
-| [questions/q0625.md](questions/q0625.md) | question q625 | Why the 暦林問答集 §11 adds horses and cattle to the 歳破 | narrowed; cites — |
-| [questions/q0626.md](questions/q0626.md) | question q626 | The source of the NDL exhibition's «家畜を求めるを吉» | narrowed; cites — |
-| [questions/q0627.md](questions/q0627.md) | question q627 | Who wrote the 假名暦略註 | narrowed; cites — |
+| [questions/q0623.md](questions/q0623.md) | question q623 | Today's paper 高島暦: the 金神's 遊行 as two lists or merged | parked; cites — |
+| [questions/q0624.md](questions/q0624.md) | question q624 | The 簠簋内伝's §6–§9: added by the print, or cut by the short copies | parked; cites — |
+| [questions/q0625.md](questions/q0625.md) | question q625 | Why the 暦林問答集 §11 adds horses and cattle to the 歳破 | parked; cites — |
+| [questions/q0626.md](questions/q0626.md) | question q626 | The source of the NDL exhibition's «家畜を求めるを吉» | parked; cites — |
+| [questions/q0627.md](questions/q0627.md) | question q627 | Who wrote the 假名暦略註 | parked; cites — |
 | [questions/q0628.md](questions/q0628.md) | question q628 | The date of the 簠簋内伝 and of the 拾芥抄's 金神七殺方 | answered; cites — |
-| [questions/q0629.md](questions/q0629.md) | question q629 | The stepped line round the 歳刑 on 1931's wheel | narrowed; cites — |
+| [questions/q0629.md](questions/q0629.md) | question q629 | The stepped line round the 歳刑 on 1931's wheel | parked; cites — |
 | [questions/q0630.md](questions/q0630.md) | question q630 | «རྗོན» on pp. 317 and 323: a spelling of «རྔོན» or another word | answered; cites wb.2:p317 |
 | [questions/q0631.md](questions/q0631.md) | question q631 | Bharaṇī's minor star on p. 314: «ཕུང་རྒྱབ་ཅན» or «ཕུང་རྒྱང་ཅན» | answered; cites wb.2:p314 |
-| [questions/q0632.md](questions/q0632.md) | question q632 | «རྒྱུག» in the notes' «སྤུད་པ་དགུ་རྒྱུག་དྲུག» | narrowed; cites wb.2:p517 |
+| [questions/q0632.md](questions/q0632.md) | question q632 | «རྒྱུག» in the notes' «སྤུད་པ་དགུ་རྒྱུག་དྲུག» | parked; cites wb.2:p517 |
 | [questions/q0633.md](questions/q0633.md) | question q633 | The goat's bladder on p. 106: lost by the Zhol or added by the 1996 print | answered; cites wb.2:p106 |
-| [questions/q0634.md](questions/q0634.md) | question q634 | The snake's «སྦོ་སྨད» on p. 122 | narrowed; cites wb.2:p122 |
-| [questions/q0635.md](questions/q0635.md) | question q635 | The seventh of the old: «ཕན་ངོན» or «བན་བོན» | narrowed; cites — |
+| [questions/q0634.md](questions/q0634.md) | question q634 | The snake's «སྦོ་སྨད» on p. 122 | parked; cites wb.2:p122 |
+| [questions/q0635.md](questions/q0635.md) | question q635 | The seventh of the old: «ཕན་ངོན» or «བན་བོན» | parked; cites — |
 | [questions/q0636.md](questions/q0636.md) | question q636 | Khon's block of the provisions without a seal | answered; cites wb.2:p129-132 |
 | [questions/q0637.md](questions/q0637.md) | question q637 | How gin and zon seal each other in the provisions | narrowed; cites wb.2:p129-132 |
-| [questions/q0638.md](questions/q0638.md) | question q638 | «དབུས» of «དབུས་ནག» in the old one sri'u, p. 80 | narrowed; cites — |
-| [questions/q0639.md](questions/q0639.md) | question q639 | The Zhol print's wavy marks against Mipham's counts, p. 517 | narrowed; cites wb.2:p517 |
-| [questions/q0640.md](questions/q0640.md) | question q640 | «གསུམ» in p. 70's labels and the notes' «ལྗང་དང་གསུམ» | narrowed; cites — |
+| [questions/q0638.md](questions/q0638.md) | question q638 | «དབུས» of «དབུས་ནག» in the old one sri'u, p. 80 | parked; cites — |
+| [questions/q0639.md](questions/q0639.md) | question q639 | The Zhol print's wavy marks against Mipham's counts, p. 517 | parked; cites wb.2:p517 |
+| [questions/q0640.md](questions/q0640.md) | question q640 | «གསུམ» in p. 70's labels and the notes' «ལྗང་དང་གསུམ» | parked; cites — |
 | [questions/q0641.md](questions/q0641.md) | question q641 | *Rta chung* of the sounding: gre or not | answered; cites — |
 | [questions/q0642.md](questions/q0642.md) | question q642 | The Bhutan digest's writer and date | answered; cites pk:i383-385 |
 | [questions/q0643.md](questions/q0643.md) | question q643 | The ko long of pp. 360 and 370 | answered; cites wb.2:p370 |
 | [questions/q0644.md](questions/q0644.md) | question q644 | The bstan ma and the the khyim beside the Sky Dog on p. 360 | answered; cites wb.2:p360-361 |
-| [questions/q0645.md](questions/q0645.md) | question q645 | «བསྐྱུར» or «བསྒྱུར» closing each ransom of the 28 verses | narrowed; cites wb.2:p323 |
+| [questions/q0645.md](questions/q0645.md) | question q645 | «བསྐྱུར» or «བསྒྱུར» closing each ransom of the 28 verses | parked; cites wb.2:p323 |
 | [questions/q0646.md](questions/q0646.md) | question q646 | «བརྩིག» or «འཛིག» in Mūla's good list, p. 323 | answered; cites wb.2:p323 |
 | [questions/q0647.md](questions/q0647.md) | question q647 | Revatī's minor star on p. 328: «དྲོ་ལོད» or «དྲོ་ཡོད» | answered; cites wb.2:p328 |
 | [questions/q0648.md](questions/q0648.md) | question q648 | «རུས་མཚན» in Viśākhā's verse, p. 322 | answered; cites wb.2:p322 |
-| [questions/q0649.md](questions/q0649.md) | question q649 | «ཆུ་ཀ་ལེན» in Jyeṣṭhā's good list, p. 323 | narrowed; cites wb.2:p323 |
+| [questions/q0649.md](questions/q0649.md) | question q649 | «ཆུ་ཀ་ལེན» in Jyeṣṭhā's good list, p. 323 | parked; cites wb.2:p323 |
 | [questions/q0650.md](questions/q0650.md) | question q650 | Aśvinī's numeral «༤» on p. 328 | answered; cites wb.2:p328-329, wb.2:p328 |
-| [questions/q0651.md](questions/q0651.md) | question q651 | The Moonbeams' order of the Tibetan thirteenth and fourteenth pairs: another print or its author's change | narrowed; cites wb.1:p453-454 |
-| [questions/q0652.md](questions/q0652.md) | question q652 | The kung of «ཐུན་ཀུང» in the hand reckoning | narrowed; cites wb.2:p538-539 |
+| [questions/q0651.md](questions/q0651.md) | question q651 | The Moonbeams' order of the Tibetan thirteenth and fourteenth pairs: another print or its author's change | parked; cites wb.1:p453-454 |
+| [questions/q0652.md](questions/q0652.md) | question q652 | The kung of «ཐུན་ཀུང» in the hand reckoning | parked; cites wb.2:p538-539 |
 | [questions/q0653.md](questions/q0653.md) | question q653 | Where the do gcig (དོ་གཅིག) is defined | answered; cites wb.1:p317, wb.2:p480 |
 | [questions/q0654.md](questions/q0654.md) | question q654 | The byi sker and the sa khyi of the rat day's wool-thread remedy | answered; cites wb.1:p445 |
 | [questions/q0655.md](questions/q0655.md) | question q655 | The Drigung verse work's author and its twelve-day list | answered; cites wb.1:p445 |
-| [questions/q0656.md](questions/q0656.md) | question q656 | The five topics of the Clear Lamp's root | narrowed; cites wb.1:p249 |
-| [questions/q0657.md](questions/q0657.md) | question q657 | The hand-written labels of the Lto-'phye woodcut on the Zhol print | narrowed; cites wb.2:p280 |
-| [questions/q0658.md](questions/q0658.md) | question q658 | Which text is the Mūlatantra of the astrological manuals | narrowed; cites wb.1:p450 |
+| [questions/q0656.md](questions/q0656.md) | question q656 | The five topics of the Clear Lamp's root | parked; cites wb.1:p249 |
+| [questions/q0657.md](questions/q0657.md) | question q657 | The hand-written labels of the Lto-'phye woodcut on the Zhol print | parked; cites wb.2:p280 |
+| [questions/q0658.md](questions/q0658.md) | question q658 | Which text is the Mūlatantra of the astrological manuals | parked; cites wb.1:p450 |
 | [questions/q0659.md](questions/q0659.md) | question q659 | The cycle number of the Precious Key's colophon | answered; cites — |
 | [questions/q0660.md](questions/q0660.md) | question q660 | Does MW1LT2427 hold the Moonbeams | answered; cites dz:i029-034 |
 | [questions/q0661.md](questions/q0661.md) | question q661 | The crab's house in p. 383's list | answered; cites wb.2:p378-384 |
 | [questions/q0662.md](questions/q0662.md) | question q662 | «སྒྲ» or «སྨྲ» in p. 380's lifespan verses | answered; cites wb.2:p378-384 |
 | [questions/q0663.md](questions/q0663.md) | question q663 | Is the thirty of Mipham's notes (WB vol. 2, p. 532) the starting points of ch. 27's small reckonings, so that the bare khams of p. 17 is the year-horse's element | answered; cites — |
-| [questions/q0664.md](questions/q0664.md) | question q664 | UT's keying of harms to the fifteen places: a restatement of WB p. 172's counts? | narrowed; cites — |
-| [questions/q0665.md](questions/q0665.md) | question q665 | Is Sprugtön's general verdict pebble outside the colophon's 75? | open; cites — |
+| [questions/q0664.md](questions/q0664.md) | question q664 | UT's keying of harms to the fifteen places: a restatement of WB p. 172's counts? | parked; cites — |
+| [questions/q0665.md](questions/q0665.md) | question q665 | Is Sprugtön's general verdict pebble outside the colophon's 75? | parked; cites — |
 | [questions/q0666.md](questions/q0666.md) | question q666 | WB vol. 1 p. 65: the true sun and the nearer node differ by one mansion at most? | answered; cites wb.1:p65, wb.1:p64-65 |
-| [questions/q0667.md](questions/q0667.md) | question q667 | Who dropped the 24th from the moxa dates of KL's six? | narrowed; cites — |
-| [questions/q0668.md](questions/q0668.md) | question q668 | Which clan stands after «རུས་མཚན» in Viśākhā's verse (WB vol. 2, p. 322) | narrowed; cites — |
+| [questions/q0667.md](questions/q0667.md) | question q667 | Who dropped the 24th from the moxa dates of KL's six? | parked; cites — |
+| [questions/q0668.md](questions/q0668.md) | question q668 | Which clan stands after «རུས་མཚན» in Viśākhā's verse (WB vol. 2, p. 322) | parked; cites — |
 | [questions/q0669.md](questions/q0669.md) | question q669 | Does the crab's house on p. 382 read «ཀཥྚ» or «ཀརྞ» | answered; cites wb.2:p378-384 |
-| [questions/q0670.md](questions/q0670.md) | question q670 | The manuscript I1LT0800's two series of cells: dates of death and the nine mewa? | open; cites — |
-| [questions/q0671.md](questions/q0671.md) | question q671 | The uncut lower parts of the life reckoning's short leaves: the colophon's «སྟོང་མང་»? | open; cites — |
+| [questions/q0670.md](questions/q0670.md) | question q670 | The manuscript I1LT0800's two series of cells: dates of death and the nine mewa? | parked; cites — |
+| [questions/q0671.md](questions/q0671.md) | question q671 | The uncut lower parts of the life reckoning's short leaves: the colophon's «སྟོང་མང་»? | parked; cites — |
 | [questions/q0672.md](questions/q0672.md) | question q672 | Is Prajñāmaṇi (པྲཛྙཱ་མ་ཎི) the Sanskrit form of Khyenrab Norbu's name? | answered; cites — |
-| [questions/q0673.md](questions/q0673.md) | question q673 | Does each round of the meadow's ornament have its own bands for the black side (KD vol. 3 pp. 723–724)? | open; cites — |
+| [questions/q0673.md](questions/q0673.md) | question q673 | Does each round of the meadow's ornament have its own bands for the black side (KD vol. 3 pp. 723–724)? | parked; cites — |
 | [questions/q0674.md](questions/q0674.md) | question q674 | Karkaṭa in the lifespan verses: Zhol «ཀ༷ཊ་ལ» and the reprint's «ཀཥྚ» | answered; cites wb.2:p378-384 |
 | [questions/q0675.md](questions/q0675.md) | question q675 | p. 435's «ཉྭ་བཞིན» in WB vol. 1 | answered; cites tmz:box6, wb.1:p435b |
 | [questions/q0676.md](questions/q0676.md) | question q676 | p. 185's winter solstice measure at the author's place | answered; cites — |
 | [questions/q0677.md](questions/q0677.md) | question q677 | The unit of p. 185's solstice measure and the 18 «སྐར་མ» | answered; cites — |
 | [questions/q0678.md](questions/q0678.md) | question q678 | p. 185's «རིག་བྱེད་མཁའ་མེ» and «སྐར་དྲུག་ཞེ་ལྔ» | answered; cites — |
-| [questions/q0679.md](questions/q0679.md) | question q679 | p. 187's fifth-place count: «བུ་གས» and the quarters' clearing | narrowed; cites — |
-| [questions/q0680.md](questions/q0680.md) | question q680 | p. 188's sign after «མཁའ་མེ་སྲང» and the four off-step cells of the sage's table | narrowed; cites — |
+| [questions/q0679.md](questions/q0679.md) | question q679 | p. 187's fifth-place count: «བུ་གས» and the quarters' clearing | parked; cites — |
+| [questions/q0680.md](questions/q0680.md) | question q680 | p. 188's sign after «མཁའ་མེ་སྲང» and the four off-step cells of the sage's table | parked; cites — |
 | [questions/q0681.md](questions/q0681.md) | question q681 | The skya of «སྐྱ་རྒྱལ» and «སྐྱ་འཕམ» (WB ch. 18) | answered; cites — |
 | [questions/q0682.md](questions/q0682.md) | question q682 | «ཞོད» and «གཤོངས» in the sixty years' results | answered; cites — |
 | [questions/q0683.md](questions/q0683.md) | question q683 | The seven kinds of conduct of p. 201: the four lists not given | answered; cites wb.1:p201 |
-| [questions/q0684.md](questions/q0684.md) | question q684 | «ཁ་ཚོན» and the speaker of p. 212's closing note | narrowed; cites — |
+| [questions/q0684.md](questions/q0684.md) | question q684 | «ཁ་ཚོན» and the speaker of p. 212's closing note | parked; cites — |
 | [questions/q0685.md](questions/q0685.md) | question q685 | «སད» and «སད་སེར» on the crops (pp. 199, 204, 209) | answered; cites — |
 | [questions/q0686.md](questions/q0686.md) | question q686 | The White one (དཀར་པོ) among the lords of the year, p. 199 | answered; cites — |
-| [questions/q0687.md](questions/q0687.md) | question q687 | The small stacked figures beside the line ends of pp. 190–196 | narrowed; cites — |
+| [questions/q0687.md](questions/q0687.md) | question q687 | The small stacked figures beside the line ends of pp. 190–196 | parked; cites — |
 | [questions/q0688.md](questions/q0688.md) | question q688 | «ཚད་ནད» and «མཇུག» in ch. 17's colophon | answered; cites — |
 | [questions/q0689.md](questions/q0689.md) | question q689 | The constant «མེ་ཚེས་ལག་པ»: 2,152 or 2,153 | answered; cites wb.1:p196 |
 | [questions/q0690.md](questions/q0690.md) | question q690 | The circle of the great thousand on p. 213, its full value | answered; cites wb.1:p213 |
@@ -2657,98 +2657,98 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0692.md](questions/q0692.md) | question q692 | Srong btsan's coming to the kingship, p. 23: 1048 or 1058 | answered; cites wb.1:p23 |
 | [questions/q0693.md](questions/q0693.md) | question q693 | The reductions between 601 and 578 on p. 24 | answered; cites wb.1:p24 |
 | [questions/q0694.md](questions/q0694.md) | question q694 | The figures 298 and 288 of p. 27 (Chos 'khor rgyal) | answered; cites wb.1:p27 |
-| [questions/q0695.md](questions/q0695.md) | question q695 | «དོ་རའི་གར་མཁན» and «འདྲེན་བྱེད་གཡོས» in p. 22's verse | narrowed; cites — |
+| [questions/q0695.md](questions/q0695.md) | question q695 | «དོ་རའི་གར་མཁན» and «འདྲེན་བྱེད་གཡོས» in p. 22's verse | parked; cites — |
 | [questions/q0696.md](questions/q0696.md) | question q696 | The units «དབྱུ་གུ», «སྲང», «དབུགས», «ཆ» and the divisor «བགོད་བྱེད» (pp. 29–32) | answered; cites — |
 | [questions/q0697.md](questions/q0697.md) | question q697 | The twelve houses' number pairs on p. 36 | answered; cites — |
 | [questions/q0698.md](questions/q0698.md) | question q698 | The length of the day sign by sign, p. 51 | answered; cites — |
 | [questions/q0699.md](questions/q0699.md) | question q699 | The thirty parts given to the planets, p. 55 | answered; cites — |
 | [questions/q0700.md](questions/q0700.md) | question q700 | The Sanskrit term of ch. 8 for the instant union of times | answered; cites — |
 | [questions/q0701.md](questions/q0701.md) | question q701 | «ཐིག་ཡོན» in the purified month's multiplier, p. 37 | answered; cites wb.1:p37 |
-| [questions/q0702.md](questions/q0702.md) | question q702 | The dotted syllables of pp. 70, 72 and 75 | narrowed; cites — |
+| [questions/q0702.md](questions/q0702.md) | question q702 | The dotted syllables of pp. 70, 72 and 75 | parked; cites — |
 | [questions/q0703.md](questions/q0703.md) | question q703 | «བསྐལ་ལི» (bskal li) of p. 70 | answered; cites tmz:box9, wb.1:p70, wb.1:p72 |
 | [questions/q0704.md](questions/q0704.md) | question q704 | The planet names of pp. 76–77 and the Fierce three and Peaceful two | answered; cites tmz:box9, wb.1:p38, wb.1:p76, wb.1:p77 |
 | [questions/q0705.md](questions/q0705.md) | question q705 | The pairs of houses of the six summarised meanings (pp. 70–71) | answered; cites wb.1:p70, wb.1:p71 |
-| [questions/q0706.md](questions/q0706.md) | question q706 | «ཀུན་མཁྱེན་རིན་ཆེན་མཚན» and «རྟ་ལྡང / རྟ་ལྗང» of p. 70's homage | narrowed; cites — |
+| [questions/q0706.md](questions/q0706.md) | question q706 | «ཀུན་མཁྱེན་རིན་ཆེན་མཚན» and «རྟ་ལྡང / རྟ་ལྗང» of p. 70's homage | parked; cites — |
 | [questions/q0707.md](questions/q0707.md) | question q707 | The year Aṅgiras: ཨདྒིར or ཨངྒིར (entry 9, p. 206) | answered; cites wb.1:p206 |
 | [questions/q0708.md](questions/q0708.md) | question q708 | Printed year-name variants against ch. 13's list (entries 39, 43, 58–60) | answered; cites wb.1:p208, wb.1:p209 |
-| [questions/q0709.md](questions/q0709.md) | question q709 | ཁྲེའུར and ཁོལ་བུར over the epidemics | narrowed; cites — |
-| [questions/q0710.md](questions/q0710.md) | question q710 | ནམ་སྟོད and ནམ་སྨད with ཐན and ཞོད | narrowed; cites — |
+| [questions/q0709.md](questions/q0709.md) | question q709 | ཁྲེའུར and ཁོལ་བུར over the epidemics | parked; cites — |
+| [questions/q0710.md](questions/q0710.md) | question q710 | ནམ་སྟོད and ནམ་སྨད with ཐན and ཞོད | parked; cites — |
 | [questions/q0711.md](questions/q0711.md) | question q711 | ནམ་གཞུག in entries 21, 31 and 51 | answered; cites tmz:box6, wb.1:p207, wb.1:p208 |
-| [questions/q0712.md](questions/q0712.md) | question q712 | The clauses on water, wind and the frost of entries 14, 42, 50 and the sheep year | narrowed; cites — |
+| [questions/q0712.md](questions/q0712.md) | question q712 | The clauses on water, wind and the frost of entries 14, 42, 50 and the sheep year | parked; cites — |
 | [questions/q0713.md](questions/q0713.md) | question q713 | ཐང་ཞིང and རི་ཞིང: plain and mountain field | answered; cites tmz:box6 |
 | [questions/q0714.md](questions/q0714.md) | question q714 | The key's lines on women, children and the fields (p. 210) | answered; cites wb.1:p210 |
 | [questions/q0715.md](questions/q0715.md) | question q715 | ལྟོ་ཡི་ཕྱོགས་སུ for ལྷོ་ཡི་ཕྱོགས་སུ (entry 27) | answered; cites — |
 | [questions/q0716.md](questions/q0716.md) | question q716 | ཚོམ་རྐུན (entry 51) and ཆོམ་རྐུན: one word? | answered; cites tmz:box6, wb.1:p211 |
 | [questions/q0717.md](questions/q0717.md) | question q717 | The two spellings of hail, ལྷགས and ལྟགས | answered; cites tmz:box6, wb.1:p210 |
-| [questions/q0718.md](questions/q0718.md) | question q718 | The unsettled clauses of Little Tiger-Ear entries 44–60 | narrowed; cites — |
-| [questions/q0719.md](questions/q0719.md) | question q719 | ད་བོར among the nine sme ba (the eight, white) | narrowed; cites — |
+| [questions/q0718.md](questions/q0718.md) | question q718 | The unsettled clauses of Little Tiger-Ear entries 44–60 | parked; cites — |
+| [questions/q0719.md](questions/q0719.md) | question q719 | ད་བོར among the nine sme ba (the eight, white) | parked; cites — |
 | [questions/q0720.md](questions/q0720.md) | question q720 | «ཁ་དམར་མ་ལྡོག» on p. 92 | answered; cites tmz:box9, wb.1:p92 |
-| [questions/q0721.md](questions/q0721.md) | question q721 | The six mansions of the strongest harms on p. 98 | narrowed; cites wb.1:p98 |
+| [questions/q0721.md](questions/q0721.md) | question q721 | The six mansions of the strongest harms on p. 98 | parked; cites wb.1:p98 |
 | [questions/q0722.md](questions/q0722.md) | question q722 | The eight near planets of p. 99 | answered; cites kd.3:p242-243, tmz:box9, wb.1:p99 |
 | [questions/q0723.md](questions/q0723.md) | question q723 | The seven-star enjoyment's rule on p. 102 | answered; cites kd.3:p476-477, wb.1:p102 |
 | [questions/q0724.md](questions/q0724.md) | question q724 | The author's name at the close of ch. 12: རྙིང་ནོར or སྙིང་ནོར | answered; cites — |
 | [questions/q0725.md](questions/q0725.md) | question q725 | The code-numbers of ch. 11 pp. 87–90 digit by digit | answered; cites wb.1:p87, wb.1:p88, wb.1:p89 |
-| [questions/q0726.md](questions/q0726.md) | question q726 | Columns 12–14 of the sixty-years table (pp. 105, 107, 109) | narrowed; cites — |
-| [questions/q0727.md](questions/q0727.md) | question q727 | Where the year's three sme ba (columns 9–11) are used | narrowed; cites wb.1:p105 |
+| [questions/q0726.md](questions/q0726.md) | question q726 | Columns 12–14 of the sixty-years table (pp. 105, 107, 109) | parked; cites — |
+| [questions/q0727.md](questions/q0727.md) | question q727 | Where the year's three sme ba (columns 9–11) are used | parked; cites wb.1:p105 |
 | [questions/q0728.md](questions/q0728.md) | question q728 | The strip table of pp. 122–125 and དུས་འདེབས after gshed po | answered; cites wb.2:p191 |
-| [questions/q0729.md](questions/q0729.md) | question q729 | The figure sheets of pp. 127 and 129–132 | narrowed; cites — |
+| [questions/q0729.md](questions/q0729.md) | question q729 | The figure sheets of pp. 127 and 129–132 | parked; cites — |
 | [questions/q0730.md](questions/q0730.md) | question q730 | The numeral in box 1 of the model almanac's 11th month | answered; cites kd.1:p495a |
 | [questions/q0731.md](questions/q0731.md) | question q731 | Nagarjuna's birth year on p. 23: 2167 or the first digit | answered; cites wb.1:p23 |
-| [questions/q0732.md](questions/q0732.md) | question q732 | The print's figure slips (2587, 1048, 278) in other editions of the Pad dkar zhal lung | open; cites — |
+| [questions/q0732.md](questions/q0732.md) | question q732 | The print's figure slips (2587, 1048, 278) in other editions of the Pad dkar zhal lung | parked; cites — |
 | [questions/q0733.md](questions/q0733.md) | question q733 | «ཀླུ་བརྒྱད» or «གླུ་བརྒྱད» in the digging rite of p. 387 | answered; cites — |
-| [questions/q0734.md](questions/q0734.md) | question q734 | What the 24 charts of pp. 136–147 place, and the cells' lists | narrowed; cites — |
-| [questions/q0735.md](questions/q0735.md) | question q735 | The order of the twelve strip charts, Zhol against the 1996 print | narrowed; cites — |
+| [questions/q0734.md](questions/q0734.md) | question q734 | What the 24 charts of pp. 136–147 place, and the cells' lists | parked; cites — |
+| [questions/q0735.md](questions/q0735.md) | question q735 | The order of the twelve strip charts, Zhol against the 1996 print | parked; cites — |
 | [questions/q0736.md](questions/q0736.md) | question q736 | The 1st month head's weekday numerals in the model almanac | answered; cites wb.1:p157 |
 | [questions/q0737.md](questions/q0737.md) | question q737 | The 7th month head's weekday line | answered; cites wb.1:p167b |
 | [questions/q0738.md](questions/q0738.md) | question q738 | The 10th month head's three stacked figures after dar | answered; cites wb.1:p171b |
 | [questions/q0739.md](questions/q0739.md) | question q739 | The 7th month's note on the rishi in the sky east | answered; cites wb.1:p187, wb.1:p167c |
 | [questions/q0740.md](questions/q0740.md) | question q740 | The weekday lines of the 2nd, 3rd and 6th month heads | answered; cites — |
-| [questions/q0741.md](questions/q0741.md) | question q741 | The 2nd head's last two lines (p. 159): «byed pa'i nyi skar» and the thunder phrase | narrowed; cites — |
+| [questions/q0741.md](questions/q0741.md) | question q741 | The 2nd head's last two lines (p. 159): «byed pa'i nyi skar» and the thunder phrase | parked; cites — |
 | [questions/q0742.md](questions/q0742.md) | question q742 | The bracketed numerals of the great number-names, p. 20 | answered; cites wb.1:p20-21 |
 | [questions/q0743.md](questions/q0743.md) | question q743 | The mantra after «dus 'khor lo'r» on p. 14 | answered; cites wb.1:p14 |
 | [questions/q0744.md](questions/q0744.md) | question q744 | The asterism's motion on p. 14: 1620 and 301 | answered; cites wb.1:p14, wb.1:p191 |
 | [questions/q0745.md](questions/q0745.md) | question q745 | The black-month lines of p. 183 | answered; cites tmz:box9, wb.1:p183 |
-| [questions/q0746.md](questions/q0746.md) | question q746 | The Sanskritised month, mansion and yoga spellings of pp. 16 and 19 | narrowed; cites — |
+| [questions/q0746.md](questions/q0746.md) | question q746 | The Sanskritised month, mansion and yoga spellings of pp. 16 and 19 | parked; cites — |
 | [questions/q0747.md](questions/q0747.md) | question q747 | Does the Zhol print or the 1996 edition write «ཀྱང» and «ཁུངས» where the Gser thang reprint has «ཀུང» (pp. 329–330: «གྲོགས་ཀུང་དར», «ལུགས་ཀུང་ཡོད་མོད་ཏུང») and «ཁུང» («ལུང་ཁུང་དབེན»), or is the reprint's spelling the older one? | answered; cites wb.2:p329-330 |
 | [questions/q0748.md](questions/q0748.md) | question q748 | Does WB's «ས་རོད་ཡའི་རྒྱུད» (the Svarodaya) in the ch. 34 colophon name the Tanjur treatise on life-reckoning results (Derge, «སྭ་རོད་ཡ») or a tantra of that name, and which of ch. 34's kinds of works come from it? | answered; cites wb.2:p428c |
-| [questions/q0749.md](questions/q0749.md) | question q749 | Is the «ཕྱ་ཐེར» of work 17 in ch. 34 (a sewn tent-like shelter in the manuals) the same word as «ཕྱར», spelled two ways, or a second article sewn beside the tent? | narrowed; cites wb.2:p378-384 |
+| [questions/q0749.md](questions/q0749.md) | question q749 | Is the «ཕྱ་ཐེར» of work 17 in ch. 34 (a sewn tent-like shelter in the manuals) the same word as «ཕྱར», spelled two ways, or a second article sewn beside the tent? | parked; cites wb.2:p378-384 |
 | [questions/q0750.md](questions/q0750.md) | question q750 | Which Zhol leaf holds the dwa passage of p. 106 («དྭ་ལ་གང་ཤི་སྙིང་འགྲམས…»), and does it carry the two lines with «ལྷང་ཕུག»? | answered; cites wb.2:p129-130, wb.2:p106 |
 | [questions/q0751.md](questions/q0751.md) | question q751 | How does the end of the first line under the drawing on ch. 12 p. 95 («སྐྱིད་སྡུག་ནས་བརྩམས་ཞེས་བཤད་པོ») read: ཞེས་བཤད་པ and the next line's first syllable, and is སྡུག or དུག the right syllable? | answered; cites wb.1:p95 |
-| [questions/q0752.md](questions/q0752.md) | question q752 | What do columns 12 and 14 of the sixty-years table (WB vol. 1, pp. 105, 107, 109) count? Column 12's words (སེ་ཞིག, ཁ་རལ, ཁ་ཡག, འཆང་ཚོང, འདུག་ཁུར) and column 14's number-words with ལྡན (merged cells in years 2, 16, 25, 28) are not explained on these pages. | narrowed; cites wb.1:p105b |
-| [questions/q0753.md](questions/q0753.md) | question q753 | In the mother-goddesses table (WB vol. 1, p. 129), do the right block's row 5 and row 6's middle cell (དཔལ་མོ where its counterparts read དབང་མོ) hold misprints? What are the numerals under each name, and what is the lobed label's second line? | narrowed; cites wb.1:p129 |
+| [questions/q0752.md](questions/q0752.md) | question q752 | What do columns 12 and 14 of the sixty-years table (WB vol. 1, pp. 105, 107, 109) count? Column 12's words (སེ་ཞིག, ཁ་རལ, ཁ་ཡག, འཆང་ཚོང, འདུག་ཁུར) and column 14's number-words with ལྡན (merged cells in years 2, 16, 25, 28) are not explained on these pages. | parked; cites wb.1:p105b |
+| [questions/q0753.md](questions/q0753.md) | question q753 | In the mother-goddesses table (WB vol. 1, p. 129), do the right block's row 5 and row 6's middle cell (དཔལ་མོ where its counterparts read དབང་མོ) hold misprints? What are the numerals under each name, and what is the lobed label's second line? | parked; cites wb.1:p129 |
 | [questions/q0754.md](questions/q0754.md) | question q754 | The figure after «འབྱུང་ཆུས» on WB p. 30 (line «སྐར་མཚམས་ཆུ་ཚོད་འབྱུང་ཆུས(?)སྦྱངས»): the print's figure is damaged, the number words give 54, the machine read 55. | answered; cites wb.1:p30 |
 | [questions/q0755.md](questions/q0755.md) | question q755 | «ཚེས་བསྲེས་མ་ནུས(༡༤)བགོ» on WB p. 30: is the word «མ་ནུས» or «ཡིད» (14, as the same verse has on p. 31)? | answered; cites wb.1:p30 |
 | [questions/q0756.md](questions/q0756.md) | question q756 | The figure after «དེ་ལ་འཁོར་ཕྱེད» on WB p. 34 is damaged in the print: a half wheel (27) is 13½, which is no whole figure; what does the line give? | answered; cites wb.1:p34 |
-| [questions/q0757.md](questions/q0757.md) | question q757 | The figure after «ཟླ་བ» before «རི་དབང་༥༧་དབྱུག» in the houses of WB p. 36: «(༡)» or «༡༡»? | narrowed; cites wb.1:p36 |
+| [questions/q0757.md](questions/q0757.md) | question q757 | The figure after «ཟླ་བ» before «རི་དབང་༥༧་དབྱུག» in the houses of WB p. 36: «(༡)» or «༡༡»? | parked; cites wb.1:p36 |
 | [questions/q0758.md](questions/q0758.md) | question q758 | WB p. 244 l. 2, the place-name in «ན་ཀོང་ལྗན་ལྗིན་ཀླུ་ཡི་གནས»: is the first word ལྗན (Yigdzin-1) or ལྡན (MITRA)? A heavy stack on the reprint; another print would settle it. | answered; cites wb.2:p244, tmz:box9, wb.2:p245 |
 | [questions/q0759.md](questions/q0759.md) | question q759 | WB p. 245, «གཅོང་» or «གཙོང་» (lines 2 and 18, «ནག་སྟུག་པ་གཅོང་ཅན་མང་», «ཅན་གཅོང་དང་དམུ་ཆུ»): the hook of ཅ/ཙ is lost under the vowel on the reprint; which word is meant? | answered; cites wb.2:p245, tmz:box9 |
 | [questions/q0760.md](questions/q0760.md) | question q760 | WB p. 243 l. 3, «འཁྲུག་སྲིད་པའི་ས»: is it སྲིད (Yigdzin-1) or སྒྲིད (MITRA)? A heavy stack on the reprint. | answered; cites wb.2:p243, tmz:box9 |
-| [questions/q0761.md](questions/q0761.md) | question q761 | WB p. 245 l. 1, the damaged line round «ཐལ་སྐྱ་བསེ་རགས་གནོད» (Yigdzin-1 ཐལ/བསེ, MITRA ཕ/པས): what does an undamaged print read? | narrowed; cites wb.2:p245, tmz:box9 |
-| [questions/q0762.md](questions/q0762.md) | question q762 | WB p. 34, the first two syllables of the first verse gloss («གོ་ཌཱ་བ་ལྡོག་པའི་མཛེས་པ་བསྔགས་པ»): «གོ་ཌཱ» or «ཀོ་དྲ»? The print is heavy there. | narrowed; cites wb.1:p34 |
+| [questions/q0761.md](questions/q0761.md) | question q761 | WB p. 245 l. 1, the damaged line round «ཐལ་སྐྱ་བསེ་རགས་གནོད» (Yigdzin-1 ཐལ/བསེ, MITRA ཕ/པས): what does an undamaged print read? | parked; cites wb.2:p245, tmz:box9 |
+| [questions/q0762.md](questions/q0762.md) | question q762 | WB p. 34, the first two syllables of the first verse gloss («གོ་ཌཱ་བ་ལྡོག་པའི་མཛེས་པ་བསྔགས་པ»): «གོ་ཌཱ» or «ཀོ་དྲ»? The print is heavy there. | parked; cites wb.1:p34 |
 | [questions/q0763.md](questions/q0763.md) | question q763 | WB p. 36 colophon, the book title «བཻ་ཌཱུར་དཀར་པོའི་དོ་ཤལ» is underdotted in the print: are the vowel signs of «བཻ་ཌཱུར» as read, or another spelling? | answered; cites wb.1:p36, wb.1:p32 |
-| [questions/q0764.md](questions/q0764.md) | question q764 | WB p. 247 print line 4: «ས་རྦད་ཐུ་བཅད་འདྲ» (Yigdzin-1) or «ས་ཐད་ཐུ་བཅད་འདྲ» (MITRA)? The heavy glyph is not settled and neither gives a clear sense. | narrowed; cites wb.2:p247 |
-| [questions/q0765.md](questions/q0765.md) | question q765 | WB p. 249 print line 1: «བྱ་ཟེ་གློ་སྙིང» and «ཁྲག་ཟོ་ནམ་མཁའ་ནས» (Yigdzin-1) or «བྱ་རྩེ» and «ཁྲག་ཐོ» (MITRA)? The top strokes of ཟ, ཙ and ཐ cannot be told apart. | narrowed; cites wb.2:p249 |
-| [questions/q0766.md](questions/q0766.md) | question q766 | WB p. 250: «ཁ་སྨྲས» or «ཁ་སྤྲས», and «གློ་གཅོང» or «བློ་གཙང» (print line 23)? The first letter and the ཅ/ཙ hook are not settled; and does «རྭ» (p. 250 l. 21, p. 252 l. 18) carry a wa-zur (Yigdzin-1) or not (MITRA «ར»)? | narrowed; cites wb.2:p250 |
-| [questions/q0767.md](questions/q0767.md) | question q767 | WB p. 40: the stacked figure after «victor, hand, eye, two, two» (number-words 222224, glyphs not matching), the figure after «mind», and the two seven-glyph figures after «mtshams» (number-words 676405) are not readable on the reprint: what do the 1996 print or the Zhol print give? | narrowed; cites wb.1:p40 |
+| [questions/q0764.md](questions/q0764.md) | question q764 | WB p. 247 print line 4: «ས་རྦད་ཐུ་བཅད་འདྲ» (Yigdzin-1) or «ས་ཐད་ཐུ་བཅད་འདྲ» (MITRA)? The heavy glyph is not settled and neither gives a clear sense. | parked; cites wb.2:p247 |
+| [questions/q0765.md](questions/q0765.md) | question q765 | WB p. 249 print line 1: «བྱ་ཟེ་གློ་སྙིང» and «ཁྲག་ཟོ་ནམ་མཁའ་ནས» (Yigdzin-1) or «བྱ་རྩེ» and «ཁྲག་ཐོ» (MITRA)? The top strokes of ཟ, ཙ and ཐ cannot be told apart. | parked; cites wb.2:p249 |
+| [questions/q0766.md](questions/q0766.md) | question q766 | WB p. 250: «ཁ་སྨྲས» or «ཁ་སྤྲས», and «གློ་གཅོང» or «བློ་གཙང» (print line 23)? The first letter and the ཅ/ཙ hook are not settled; and does «རྭ» (p. 250 l. 21, p. 252 l. 18) carry a wa-zur (Yigdzin-1) or not (MITRA «ར»)? | parked; cites wb.2:p250 |
+| [questions/q0767.md](questions/q0767.md) | question q767 | WB p. 40: the stacked figure after «victor, hand, eye, two, two» (number-words 222224, glyphs not matching), the figure after «mind», and the two seven-glyph figures after «mtshams» (number-words 676405) are not readable on the reprint: what do the 1996 print or the Zhol print give? | parked; cites wb.1:p40 |
 | [questions/q0768.md](questions/q0768.md) | question q768 | WB p. 52: is the Crab's own srang measure 360 (as the print's glyphs read on p. 52) or 340 (as p. 53's table reads)? Which glyph reading is right? | answered; cites wb.1:p52 |
 | [questions/q0769.md](questions/q0769.md) | question q769 | WB p. 52: what is the exact spelling of the Sanskrit word printed «ཏཏྐལ» (is its second letter ཏྐ?), and of the Crab's name («ཀཎྜར», «ཀརྚ་ཊ», «ཀརྐ», «ཀརྞ» in one stacked-letter form)? | answered; cites wb.1:p52 |
 | [questions/q0770.md](questions/q0770.md) | question q770 | The planets' and sun's mean-motion word on p. 32: dhruva, «རྒྱུ་བ» or «རླུ་བ» | answered; cites wb.1:p32 |
-| [questions/q0771.md](questions/q0771.md) | question q771 | The figure after «འཁོར་ཕྱེད» on p. 32, line 3 of the verse | narrowed; cites wb.1:p32 |
+| [questions/q0771.md](questions/q0771.md) | question q771 | The figure after «འཁོར་ཕྱེད» on p. 32, line 3 of the verse | parked; cites wb.1:p32 |
 | [questions/q0772.md](questions/q0772.md) | question q772 | p. 411: «འཆོལ» or «འཚོལ», «ཐུར་མ» or «ཟུར་མ» | answered; cites wb.2:p411 |
 | [questions/q0773.md](questions/q0773.md) | question q773 | The unit of the eclipse tables' figures on pp. 60–62 and the four courses | answered; cites wb.1:p60, wb.1:p61, wb.1:p62, wb.1:p58-59 |
-| [questions/q0774.md](questions/q0774.md) | question q774 | The chu srang figures of p. 62: holding, release, pressing | narrowed; cites wb.1:p62 |
-| [questions/q0775.md](questions/q0775.md) | question q775 | The long figure closing p. 10 | narrowed; cites wb.1:p10-11, wb.1:p10 |
+| [questions/q0774.md](questions/q0774.md) | question q774 | The chu srang figures of p. 62: holding, release, pressing | parked; cites wb.1:p62 |
+| [questions/q0775.md](questions/q0775.md) | question q775 | The long figure closing p. 10 | parked; cites wb.1:p10-11, wb.1:p10 |
 | [questions/q0776.md](questions/q0776.md) | question q776 | The figures beside the houses on p. 13 | answered; cites wb.1:p12-13, wb.1:p13 |
 | [questions/q0777.md](questions/q0777.md) | question q777 | p. 205: «རྐུ་འཕྲོག» or «སྐུ་འཕྲོག» | answered; cites wb.1:p205 |
-| [questions/q0778.md](questions/q0778.md) | question q778 | Ch. 6 p. 40 line 1: the stack ༡༡ over ༡༡ | narrowed; cites wb.1:p40 |
+| [questions/q0778.md](questions/q0778.md) | question q778 | Ch. 6 p. 40 line 1: the stack ༡༡ over ༡༡ | parked; cites wb.1:p40 |
 | [questions/q0779.md](questions/q0779.md) | question q779 | Ch. 6 p. 41: the stacked pairs of figures | answered; cites wb.1:p41 |
 | [questions/q0780.md](questions/q0780.md) | question q780 | Ch. 3 p. 24 line 9: the year name «ཛ་ཆེན་ལོ» | answered; cites wb.1:p24 |
 | [questions/q0781.md](questions/q0781.md) | question q781 | Ch. 3 p. 23 line 12: Nāgārjuna's year prints (༧༡༦༧) and (༢༩༤) | answered; cites wb.1:p23 |
 | [questions/q0782.md](questions/q0782.md) | question q782 | Ch. 3 p. 24: figures (༩༣), (༥༤), (༧༩༠), (༦༩༠), (༦༠༧) against the chain | answered; cites wb.1:p24 |
-| [questions/q0783.md](questions/q0783.md) | question q783 | Ch. 3 p. 27 line 26: the stack in «བིགས» | narrowed; cites wb.1:p27 |
+| [questions/q0783.md](questions/q0783.md) | question q783 | Ch. 3 p. 27 line 26: the stack in «བིགས» | parked; cites wb.1:p27 |
 | [questions/q0784.md](questions/q0784.md) | question q784 | Written sources on reading dreams, and whether any ties them to the calendar | answered; cites wb.2:p144, wb.2:p144e |
 | [questions/q0785.md](questions/q0785.md) | question q785 | What does the slash inside each cell of the 大雑書 table 夢を見て語らざる日 divide? | answered; cites mdz:p11, mdz:i772010 |
-| [questions/q0786.md](questions/q0786.md) | question q786 | Does EB9's 大雑書 or 夢占吉凶秘伝書 name a date, a day of the cycle or a season for a dream beyond the 万代大雑書? | narrowed; cites eb9:p1-378, mdz:p5, mdz:p11, mdz:i898153 |
+| [questions/q0786.md](questions/q0786.md) | question q786 | Does EB9's 大雑書 or 夢占吉凶秘伝書 name a date, a day of the cycle or a season for a dream beyond the 万代大雑書? | parked; cites eb9:p1-378, mdz:p5, mdz:p11, mdz:i898153 |
 | [questions/q0787.md](questions/q0787.md) | question q787 | What is the critical text of the 山家集 poem on the first dream, and its headnote? | answered; cites skf:p1, skf:p3 |
 | [questions/q0788.md](questions/q0788.md) | question q788 | Is the Edo 初夢 night of 2 January counted by the lunar first month or by the Gregorian calendar? | answered; cites nip:p1 |
 | [questions/q0789.md](questions/q0789.md) | question q789 | In the Four Tantras' ch. 2 line on the boy's dream, is ཡང light or also, and is དག clear or a plural? | answered; cites st:p21, st:p350-351c |
@@ -2758,27 +2758,27 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0793.md](questions/q0793.md) | question q793 | Which work ends on TDR printed p. 343, and does the registry's TDR begin at the title two thirds down the page? | answered; cites tdr:p343-344 |
 | [questions/q0794.md](questions/q0794.md) | question q794 | Does the Śramaṇā text's «yar ngo'i dus bzang po» mean any day of the waxing half, or does the tradition name one? | answered; cites srm.6:p386-389 |
 | [questions/q0795.md](questions/q0795.md) | question q795 | What are «Dpal rno bkra» and «ma mar mo» in the GNC heading and the mantra-water rite? | answered; cites gnc.1:p557-558 |
-| [questions/q0796.md](questions/q0796.md) | question q796 | Is Ngag dbang at the end of the Svapnohana's remedy Vāgīśvarakīrti, whose Deceiving Death stands before it on p. 268? | narrowed; cites svo:p271, svo:p268 |
-| [questions/q0797.md](questions/q0797.md) | question q797 | Ten of what is «བཅུ་ཡི་བར» for the white snake seizing the right hand? | narrowed; cites svo:p270 |
-| [questions/q0798.md](questions/q0798.md) | question q798 | How are the four watches (ཐུན) of the Svapnohana bounded: four equal parts of the night, or the monastic watches? | narrowed; cites svo:p268 |
-| [questions/q0799.md](questions/q0799.md) | question q799 | Does «དེ་ཡིས་དེ་དུས་སྙིང་སྡུག་འཐོབ» in the Svapnohana mean getting what is dear to the heart, or sorrow? | narrowed; cites svo:p270 |
+| [questions/q0796.md](questions/q0796.md) | question q796 | Is Ngag dbang at the end of the Svapnohana's remedy Vāgīśvarakīrti, whose Deceiving Death stands before it on p. 268? | parked; cites svo:p271, svo:p268 |
+| [questions/q0797.md](questions/q0797.md) | question q797 | Ten of what is «བཅུ་ཡི་བར» for the white snake seizing the right hand? | parked; cites svo:p270 |
+| [questions/q0798.md](questions/q0798.md) | question q798 | How are the four watches (ཐུན) of the Svapnohana bounded: four equal parts of the night, or the monastic watches? | parked; cites svo:p268 |
+| [questions/q0799.md](questions/q0799.md) | question q799 | Does «དེ་ཡིས་དེ་དུས་སྙིང་སྡུག་འཐོབ» in the Svapnohana mean getting what is dear to the heart, or sorrow? | parked; cites svo:p270 |
 | [questions/q0800.md](questions/q0800.md) | question q800 | What is the animal «བླ་མོ» in «རྟ་བླ་མོ་དང་ལྟོ་འཕྱེ་དང་», and what is the clause «བགྲོད་མིན་ལ་ཞུགས་ཤིས་པའོ»? | answered; cites svo:p270, svo:p268 |
 | [questions/q0801.md](questions/q0801.md) | question q801 | Is «བཻ་རང་གི་དུས་ཚོད» in KCM p. 682 a mistake for a named watch or day, or the text's own phrase? | answered; cites kcm:p679-682, kcm:p474 |
-| [questions/q0802.md](questions/q0802.md) | question q802 | Is «པདྨ་དཀར» at the end of SKP's second text Padma dkar po of the 'Brug pa, and whose 'third of Vairocana' does it follow? | narrowed; cites skp:p50-55 |
+| [questions/q0802.md](questions/q0802.md) | question q802 | Is «པདྨ་དཀར» at the end of SKP's second text Padma dkar po of the 'Brug pa, and whose 'third of Vairocana' does it follow? | parked; cites skp:p50-55 |
 | [questions/q0803.md](questions/q0803.md) | question q803 | Is the Sakya Paṇḍita attribution on SKP's first text right, given its colophon names Kun dga' rgyal mtshan dpal bzang po? | answered; cites skp:p40-50 |
-| [questions/q0804.md](questions/q0804.md) | question q804 | What are the three words «རམ་རུག་སྦང་གཡེར» among the gossip goods in LGD's bad list? | narrowed; cites lgd:p968-969 |
+| [questions/q0804.md](questions/q0804.md) | question q804 | What are the three words «རམ་རུག་སྦང་གཡེར» among the gossip goods in LGD's bad list? | parked; cites lgd:p968-969 |
 | [questions/q0805.md](questions/q0805.md) | question q805 | Which demon is «མཉམ་པོར་འོང་བའི་བདུད» among the causes of dreams in LGD? | answered; cites lgd:p970 |
 | [questions/q0806.md](questions/q0806.md) | question q806 | Does the tradition fix LGD's dusk, midnight and early dawn by hours or by the watches of the Svapnohana? | answered; cites lgd:p966-967, svo:p268, svo:p271q |
-| [questions/q0807.md](questions/q0807.md) | question q807 | What is the string of seed syllables after «Om» in the first line of LGD p. 962? | narrowed; cites lgd:p961-966 |
+| [questions/q0807.md](questions/q0807.md) | question q807 | What is the string of seed syllables after «Om» in the first line of LGD p. 962? | parked; cites lgd:p961-966 |
 | [questions/q0808.md](questions/q0808.md) | question q808 | Where does Klong rdol bla ma's own text on examining the omens of dreams, the source of KBS's verses, stand in his collected works? | answered; cites kbs:p68-70, rst:p1-8, rst:p17-20 |
 | [questions/q0809.md](questions/q0809.md) | question q809 | What is the dream part of MDP (printed pp. 134–137), and who composed it: an old text or the collectors' own? | answered; cites mdp:p134-138, mdp:p137b |
 | [questions/q0810.md](questions/q0810.md) | question q810 | Which three watches does WB vol. 1 p. 17 mean by the night's name «ཐུན་གསུམ་ཀུ་མུད་བཞད་རྣམས», against four watches by night on p. 101 and vol. 2 p. 403? | answered; cites wb.1:p17b, wb.1:p101, wb.2:p403, wb.1:p17c, wb.1:p101b |
 | [questions/q0811.md](questions/q0811.md) | question q811 | Is «ཉིན་མཚན་ཐུན་བརྒྱད» one division of the day and night into eight watches, or the day's and night's lengths each divided by eight? | answered; cites wb.2:p403, wb.1:p134-135, wb.2:p403d |
-| [questions/q0812.md](questions/q0812.md) | question q812 | Are the four watches of the night in WB vol. 1 p. 101 equal, and what is the unit of their planets' stretches (ཆུ་ཚོད 5, 4, 6, 3, 7, 4, 1)? | narrowed; cites wb.1:p101 |
+| [questions/q0812.md](questions/q0812.md) | question q812 | Are the four watches of the night in WB vol. 1 p. 101 equal, and what is the unit of their planets' stretches (ཆུ་ཚོད 5, 4, 6, 3, 7, 4, 1)? | parked; cites wb.1:p101 |
 | [questions/q0813.md](questions/q0813.md) | question q813 | What does the clause «བགྲོད་མིན» in SVO's second verse limit? | answered; cites svo:p268, agp:p282, agp:p280-281 |
-| [questions/q0814.md](questions/q0814.md) | question q814 | What does the word before «a snake, a water creature seized» in SVO p. 270 («བླ་མོ») read, and is «བཅུ་ཡི་བར» in days? | narrowed; cites svo:p270 |
+| [questions/q0814.md](questions/q0814.md) | question q814 | What does the word before «a snake, a water creature seized» in SVO p. 270 («བླ་མོ») read, and is «བཅུ་ཡི་བར» in days? | parked; cites svo:p270 |
 | [questions/q0815.md](questions/q0815.md) | question q815 | Is the SVI sign «བྱ་ཤར་ཏེ་རུ» (a bird sent as messenger, Amoghasiddhi's family) a bird, and is it a fortunate sign? | answered; cites svi:p261, svi:p261b |
-| [questions/q0816.md](questions/q0816.md) | question q816 | What are the first words of LGD's «རམ་རུག་སྦང་གཡེར», the goods of gossip among the bad signs? | narrowed; cites lgd:p968-969 |
+| [questions/q0816.md](questions/q0816.md) | question q816 | What are the first words of LGD's «རམ་རུག་སྦང་གཡེར», the goods of gossip among the bad signs? | parked; cites lgd:p968-969 |
 | [questions/q0817.md](questions/q0817.md) | question q817 | Which creatures does ST ch. 81 name among the dreams of the nāga spirits' illness, and what are the mantra and the ingredient «བ་ར» of ch. 91's thread? | answered; cites st:p350-351, st:p493, st:p350-351c |
 | [questions/q0818.md](questions/q0818.md) | question q818 | Does ST ch. 2's dream of a man mean the pregnant woman sees a man, or sees clearly? | answered; cites st:p21, st:p350-351c |
 | [questions/q0819.md](questions/q0819.md) | question q819 | What is the first syllable of «?་རང་གི་དུས་ཚོད» on p. 682 of the magic mirror, and does the phrase fix a watch of the night? | answered; cites kcm:p679-682, kcm:p474 |
@@ -2787,8 +2787,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0822.md](questions/q0822.md) | question q822 | ཕྱུ in ST ch. 91 «མོ་ཕྱུ་རིམ་གྲོ་རྟེན་འབྲེལ»: what is the second of the four remedies? | answered; cites st:p493 |
 | [questions/q0823.md](questions/q0823.md) | question q823 | ST ch. 2 «རྨི་ལམ་དག་ན»: is དག the plural marker or 'clear'? | answered; cites st:p21 |
 | [questions/q0824.md](questions/q0824.md) | question q824 | Are the two bracketed remedies of ST ch. 91 (the thread; the milk of cattle and goats) interlinear notes that entered the Serthang text? | answered; cites st:p493, st:p493b, st:p493d |
-| [questions/q0825.md](questions/q0825.md) | question q825 | Which animal or thing is the «ལ་མོ» of the Svapnohana, and is «བླ་མོ» a mistake for it? | narrowed; cites svo:p271b |
-| [questions/q0826.md](questions/q0826.md) | question q826 | What are the goods of gossip called ram rug and, after it, spang g.yeng / sbang g.yer / sbang ma, in the Lama Gongdü's list (མི་ཁའི་རྫས)? | narrowed; cites lgd.42:p969b |
+| [questions/q0825.md](questions/q0825.md) | question q825 | Which animal or thing is the «ལ་མོ» of the Svapnohana, and is «བླ་མོ» a mistake for it? | parked; cites svo:p271b |
+| [questions/q0826.md](questions/q0826.md) | question q826 | What are the goods of gossip called ram rug and, after it, spang g.yeng / sbang g.yer / sbang ma, in the Lama Gongdü's list (མི་ཁའི་རྫས)? | parked; cites lgd.42:p969b |
 | [questions/q0827.md](questions/q0827.md) | question q827 | Are the «རྨི་ལམ་རྩུབ» and «རྨི་ལམ་ཟ་ཟི་མང་བ» of WB ch. 25 and 27 dreams of the images listed as bad in ch. 30 p. 144, or only restless sleep? | answered; cites wb.1:p428b, wb.1:p431, wb.1:p428c |
 | [questions/q0828.md](questions/q0828.md) | question q828 | On the Gser thang reprint p. 144 l. 13, the glyph after «མ་ཧེ» is ink-filled: is it «རྟ» (horse) or another animal? | answered; cites wb.2:p144, wb.2:p144r |
 | [questions/q0829.md](questions/q0829.md) | question q829 | In the treatment of the unripe fever (st:p185-186) what is the medicine «བིག་པན» (ཐིག་པན in the etext), named with ash and beer, and which letter does the print have? | answered; cites st:p185-186 |
@@ -2798,106 +2798,106 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0833.md](questions/q0833.md) | question q833 | Is the Svapnohana's fourth-watch line «ཐུན་བཞི་ཟླ་བ་ཕྱེད་བར་དུ» absent in the Narthang prints and the Co ne print too, or only in Peking? | answered; cites svo:p271d, svo:p271h |
 | [questions/q0834.md](questions/q0834.md) | question q834 | What is the Sanskrit title of the Svapnohana on the Peking print (img. 315 line 1)? | answered; cites svo:p271d, svo:p271a |
 | [questions/q0835.md](questions/q0835.md) | question q835 | Does the Peking print's «བྱ་ཤིང་ཏེ…ཕོ་ཉར་གཏོང» in Advayavajra's Amoghasiddhi signs, against the Derge etext's «བྱ་ཤར་ཏེ་རུ», name a bird, and what is its last syllable? | answered; cites svi:p309-312, svi:p310b |
-| [questions/q0836.md](questions/q0836.md) | question q836 | In the examination of dreams, Peking shows «ཐ་མར་རྨི་ལམ་བརྟགས་པ་ལ་ཉལ» with an extra པ; the Derge etext has «བརྟགས་ལ་ཉལ»: which is the text? | narrowed; cites svi:p309-312, svo:p271v |
+| [questions/q0836.md](questions/q0836.md) | question q836 | In the examination of dreams, Peking shows «ཐ་མར་རྨི་ལམ་བརྟགས་པ་ལ་ཉལ» with an extra པ; the Derge etext has «བརྟགས་ལ་ཉལ»: which is the text? | parked; cites svi:p309-312, svo:p271v |
 | [questions/q0837.md](questions/q0837.md) | question q837 | Which is the third syllable of «ཛ་ཏ་པ/ཀ་ཡི་ཕྲེང་བ» (the jātaka garland)? | answered; cites svi:p309-312, svi:p289-291b |
-| [questions/q0838.md](questions/q0838.md) | question q838 | In the Palri print's mixed kind the last clause reads «སྤེལ་ཞིང་མ་བྱེད་ན་ཆོ་འཕྲུལ་དུ་ཤེས་པར་བྱའོ», where the Rin chen gter mdzod has «མ་ཤེས་ན»: does «མ་བྱེད་ན» mean the mixed dream is not to be followed, or is it a misspelling? | narrowed; cites lgd.42:p966-971b |
-| [questions/q0839.md](questions/q0839.md) | question q839 | In the middling yogin's line the Palri print reads «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག་པར་བྱས་ཏེ» against «རང་གཞན་ལ་ཉེ་བརྟགས་པར་བྱས་ཏེ» in the Rin chen gter mdzod: which is the better reading? | narrowed; cites lgd.42:p966-971b |
-| [questions/q0840.md](questions/q0840.md) | question q840 | What are «རམ་རུག» (ram rug) and «སྦང» (sbang) in the Lama Gongdü's goods of gossip, and is the dream phrase one three-word name or two items? | narrowed; cites lgd.42:p969b |
-| [questions/q0841.md](questions/q0841.md) | question q841 | In the Sbas-yul manuscript and the Ngodrup and Sherab Drimay print the phrase begins «རི་ཏུག»/«རྟ་ཏུག» and ends «ཁྱེར»/«ཕྱེར»: the same list item under a different hand, or a different item? | narrowed; cites lgd.42:p969b |
-| [questions/q0842.md](questions/q0842.md) | question q842 | Does Scheuermann's chapter name a Sanskrit original or a parallel text for the Svapnohana, and does it say how Tibetan readers used the work? | open; cites sch:p161-180 |
-| [questions/q0843.md](questions/q0843.md) | question q843 | Rin spungs pa's ch. 7 verse reads «རྨི་ལམ་མི་ཟད་པ» where Byang pa, Khro ru and the 'Bri gung quote «རྨི་ལམ་མི་བཟང་བ»: which does the Serthang print have? | narrowed; cites st:p507 |
+| [questions/q0838.md](questions/q0838.md) | question q838 | In the Palri print's mixed kind the last clause reads «སྤེལ་ཞིང་མ་བྱེད་ན་ཆོ་འཕྲུལ་དུ་ཤེས་པར་བྱའོ», where the Rin chen gter mdzod has «མ་ཤེས་ན»: does «མ་བྱེད་ན» mean the mixed dream is not to be followed, or is it a misspelling? | parked; cites lgd.42:p966-971b |
+| [questions/q0839.md](questions/q0839.md) | question q839 | In the middling yogin's line the Palri print reads «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག་པར་བྱས་ཏེ» against «རང་གཞན་ལ་ཉེ་བརྟགས་པར་བྱས་ཏེ» in the Rin chen gter mdzod: which is the better reading? | parked; cites lgd.42:p966-971b |
+| [questions/q0840.md](questions/q0840.md) | question q840 | What are «རམ་རུག» (ram rug) and «སྦང» (sbang) in the Lama Gongdü's goods of gossip, and is the dream phrase one three-word name or two items? | parked; cites lgd.42:p969b |
+| [questions/q0841.md](questions/q0841.md) | question q841 | In the Sbas-yul manuscript and the Ngodrup and Sherab Drimay print the phrase begins «རི་ཏུག»/«རྟ་ཏུག» and ends «ཁྱེར»/«ཕྱེར»: the same list item under a different hand, or a different item? | parked; cites lgd.42:p969b |
+| [questions/q0842.md](questions/q0842.md) | question q842 | Does Scheuermann's chapter name a Sanskrit original or a parallel text for the Svapnohana, and does it say how Tibetan readers used the work? | parked; cites sch:p161-180 |
+| [questions/q0843.md](questions/q0843.md) | question q843 | Rin spungs pa's ch. 7 verse reads «རྨི་ལམ་མི་ཟད་པ» where Byang pa, Khro ru and the 'Bri gung quote «རྨི་ལམ་མི་བཟང་བ»: which does the Serthang print have? | parked; cites st:p507 |
 | [questions/q0844.md](questions/q0844.md) | question q844 | In ch. 81 two later witnesses read «ལྷས་ཚོར་ངུས་ཏེ» and the Serthang scan and most others «ལྷས་ཚོར་དུས་ཏེ»: is ངུས a reading of the Bhutan print and the 2005 Lhan thabs, or a fault of the etext, and what does ལྷས་ mean? | answered; cites st:p350-351, mnb:p267, lth:p325 |
 | [questions/q0845.md](questions/q0845.md) | question q845 | Khro ru glosses the creatures of ch. 81 with «རྟ་བླ» and «གྲོག་མ», and Sde srid's verse has «རྟ་བླ» where the Four Tantras have «འབུ་སྦྲང»: what is the rta bla? | answered; cites st:p350-351 |
 | [questions/q0846.md](questions/q0846.md) | question q846 | The 'Bri gung glosses the dreams of water, trees and the green meadow as «གཏད་དུ་ཚུད་པ» (Khro ru «བཏད་དུ་ཚུད་པ»): a pledge, a trust, or a different word? | answered; cites st:p350-351 |
-| [questions/q0847.md](questions/q0847.md) | question q847 | Padma rdo rje quotes the whole Svapnohana on about pp. 17–26 of his book: what does the sentence that introduces it say about its source and author, and does he gloss the watches after it? | narrowed; cites svo:p271f |
+| [questions/q0847.md](questions/q0847.md) | question q847 | Padma rdo rje quotes the whole Svapnohana on about pp. 17–26 of his book: what does the sentence that introduces it say about its source and author, and does he gloss the watches after it? | parked; cites svo:p271f |
 | [questions/q0848.md](questions/q0848.md) | question q848 | Bya mdo Klu byams rgyal's «tho rengs gsum cha phyis 'byung gsal byed yin»: what do «gsum cha phyis» and «gsal byed» mean, and from what text does he take it? | answered; cites svo:p271f |
 | [questions/q0849.md](questions/q0849.md) | question q849 | Does the Four Tantras' own text carry «mtshan stod rmi lam brjed nges 'bras bu med; tho rangs mthong dang gsal na 'bras bu 'byin», in which chapter, and does a Tibetan commentary read «mtshan stod» as the first part of the night? | answered; cites svo:p271f, st:p44, gt:i42 |
-| [questions/q0850.md](questions/q0850.md) | question q850 | The Serthang scan (I3CN5038) has no image of the page between img. 43 (ch. 6) and img. 45 (ch. 7), and its img. 44 and img. 46 are the same page: is the missing page (the opening of ch. 7 with the distant signs and the bad-dream verse) on another BDRC scan of the Serthang print, and does it read «རྨི་ལམ་མི་བཟང་བ» as the Drathang print? | open; cites st:p44 |
+| [questions/q0850.md](questions/q0850.md) | question q850 | The Serthang scan (I3CN5038) has no image of the page between img. 43 (ch. 6) and img. 45 (ch. 7), and its img. 44 and img. 46 are the same page: is the missing page (the opening of ch. 7 with the distant signs and the bad-dream verse) on another BDRC scan of the Serthang print, and does it read «རྨི་ལམ་མི་བཟང་བ» as the Drathang print? | parked; cites st:p44 |
 | [questions/q0851.md](questions/q0851.md) | question q851 | In ch. 91 what is ཕྱྭ (phywa) in the pair «མོ་ཕྱྭ» that heads the remedies of the spirit: a divination, the fortune of the sick, or an offering? | answered; cites st:p493 |
 | [questions/q0852.md](questions/q0852.md) | question q852 | Which text is Negelein's 'b' (the verse he prints as b 5–6)? | answered; cites svo:p271f, neg:p14-16 |
-| [questions/q0853.md](questions/q0853.md) | question q853 | Is the series year, eight months, three months, half a month, ten days at dawn, shared by the Svapnohana and the Brahmavaivartapurāṇa, older than the Purāṇa, and which older Indian dream text has it? | narrowed; cites svo:p271f |
+| [questions/q0853.md](questions/q0853.md) | question q853 | Is the series year, eight months, three months, half a month, ten days at dawn, shared by the Svapnohana and the Brahmavaivartapurāṇa, older than the Purāṇa, and which older Indian dream text has it? | parked; cites svo:p271f |
 | [questions/q0854.md](questions/q0854.md) | question q854 | In the Kālaprakāśikā ch. XLII v. 66 does the Sanskrit give a half-month for the fourth watch besides the twelve days at dawn that Iyer's English has? | answered; cites svo:p271f, skd:p470-471 |
 | [questions/q0855.md](questions/q0855.md) | question q855 | In the Bṛhadyātrā 16.10 which part of the night and which humour go with which of the three seasons? | answered; cites svo:p271f |
-| [questions/q0856.md](questions/q0856.md) | question q856 | In the Aṅgavijjā the bright 'beginning and root' is the forenoon in ch. 42 and the afternoon in ch. 41: which is the original reading? | narrowed; cites svo:p271f |
+| [questions/q0856.md](questions/q0856.md) | question q856 | In the Aṅgavijjā the bright 'beginning and root' is the forenoon in ch. 42 and the afternoon in ch. 41: which is the original reading? | parked; cites svo:p271f |
 | [questions/q0857.md](questions/q0857.md) | question q857 | What is the 'bro pa's tax in the Drathang line «བྲོ་པའི་ཁྲལ་འདེད་བག་མ་ལན་པ»? | answered; cites gt:i42-43 |
 | [questions/q0858.md](questions/q0858.md) | question q858 | Which animal is the rnga mo of line 3 (Byang pa and Rin spungs pa རྔ་མོང, Khro ru ཇ་མོ, glossed jo mo, the female dzo)? | answered; cites gt:i42-43 |
 | [questions/q0859.md](questions/q0859.md) | question q859 | What is meant by the «rme can» (རྨེ་ཅན; Byang pa and the Drikung རྗེ་ཅན) that rings the dreamer with crows and hungry ghosts? | answered; cites gt:i42-43 |
-| [questions/q0860.md](questions/q0860.md) | question q860 | Byang pa's line has the dead drinking water (ཆུ) and dancing with fiends (སྲིན་པོ) where the Drathang has beer (ཆང) and the dead (གཤིན་པོ): his print or his own change? | narrowed; cites gt:i42-43 |
-| [questions/q0861.md](questions/q0861.md) | question q861 | Is there another scan of the Serthang print, or another print whose leaf can be opened, on which the two lines of the dream by night can be read by eye? | narrowed; cites gt:i42 |
+| [questions/q0860.md](questions/q0860.md) | question q860 | Byang pa's line has the dead drinking water (ཆུ) and dancing with fiends (སྲིན་པོ) where the Drathang has beer (ཆང) and the dead (གཤིན་པོ): his print or his own change? | parked; cites gt:i42-43 |
+| [questions/q0861.md](questions/q0861.md) | question q861 | Is there another scan of the Serthang print, or another print whose leaf can be opened, on which the two lines of the dream by night can be read by eye? | parked; cites gt:i42 |
 | [questions/q0862.md](questions/q0862.md) | question q862 | The Yu thog, Grwa thang and Peking etexts read «བརྗེད་ངས» in the first line and other etexts «བརྗེད་ངེས»: which does the Serthang print have on p. 31 or 32? | answered; cites gt:i42 |
 | [questions/q0863.md](questions/q0863.md) | question q863 | Does «མཚན་སྟོད» mean the first part of the night up to midnight (Byang pa, 'Bum nag gsal sgron) or dusk with midnight alike (Khro ru), and is the part from midnight to dawn named anywhere in the Four Tantras' tradition? | answered; cites gt:i42, svo:p271p |
-| [questions/q0864.md](questions/q0864.md) | question q864 | Does the Co ne Svapnohana (vol. 28, 133b3–135a3, img. 270–273) read «བགྲོད་མིན» or «བཟློག་མིན», «འགྲོན་བུ» or «འགྲོན་དུ», «བཅུ་ཡི་བར» or «བཅུ་པི་བར», «ག་ཡ་ཏྲི» or «གས་ཏྲི», and does its fourth-watch line end «ཟླ་ཕྱེད་པར་དུ» or «ཟླ་ཕྱེད་བར་དུ»? | narrowed; cites svo:p271g |
+| [questions/q0864.md](questions/q0864.md) | question q864 | Does the Co ne Svapnohana (vol. 28, 133b3–135a3, img. 270–273) read «བགྲོད་མིན» or «བཟློག་མིན», «འགྲོན་བུ» or «འགྲོན་དུ», «བཅུ་ཡི་བར» or «བཅུ་པི་བར», «ག་ཡ་ཏྲི» or «གས་ཏྲི», and does its fourth-watch line end «ཟླ་ཕྱེད་པར་དུ» or «ཟླ་ཕྱེད་བར་དུ»? | parked; cites svo:p271g |
 | [questions/q0865.md](questions/q0865.md) | question q865 | What do the watch lines and «ལ་མོ»/«བླ་མོ» of Advayavajra's Svapnekṣā read in the Co ne (vol. 49, 130a1–130b7, img. 263–264)? | answered; cites svo:p271g, svi:p263 |
-| [questions/q0866.md](questions/q0866.md) | question q866 | Which book is the puṇyakāṇḍa of the Kāṇva branch in which the Brahmavaivarta says the good dream is set out? | open; cites skd:p470-471 |
+| [questions/q0866.md](questions/q0866.md) | question q866 | Which book is the puṇyakāṇḍa of the Kāṇva branch in which the Brahmavaivarta says the good dream is set out? | parked; cites skd:p470-471 |
 | [questions/q0867.md](questions/q0867.md) | question q867 | Is the Vāgbhaṭa Śārīrasthāna 6 passage in the Śabdakalpadruma the Aṣṭāṅgahṛdaya's, and what does its line on the early night and the cows' path say in an edition? | answered; cites skd:p471-472 |
 | [questions/q0868.md](questions/q0868.md) | question q868 | Does the Bṛhaspati Svapnādhyāya (Penn Ms. Coll. 390 item 1871; Negelein's i, Leipzig 1178) read three fortnights and a month as Negelein prints it, or eight months, three months, half a month? | answered; cites neg:p14-16, pn1871:i4 |
-| [questions/q0869.md](questions/q0869.md) | question q869 | Is the Brahmavaivarta's dream chapter older than the Svapnohana's Tibetan translation of about 1200, and does Scheuermann name a Sanskrit parallel? | open; cites svo:p271f |
-| [questions/q0870.md](questions/q0870.md) | question q870 | In the Co ne Svapnohana the fourth-watch line stands after «ཐུན་གཉིས/གསུམ་གྱི་བར»: does it read «ཐུན་བཞི་ཟླ་བ་ཕྱེད་བར་དུ» as the Narthang prints, «ཟླ་བ་ཕྱེད་པར་དུ» or «ཟླ་ཕྱེད་པར་དུ», and is the third watch's line there «ཐུན་གསུམ་ཟླ་བ་གསུམ་གྱི་བར» or the shorter «ཐུན་གཉིས་གསུམ་གྱི་བར»? | narrowed; cites svo:p271g |
+| [questions/q0869.md](questions/q0869.md) | question q869 | Is the Brahmavaivarta's dream chapter older than the Svapnohana's Tibetan translation of about 1200, and does Scheuermann name a Sanskrit parallel? | parked; cites svo:p271f |
+| [questions/q0870.md](questions/q0870.md) | question q870 | In the Co ne Svapnohana the fourth-watch line stands after «ཐུན་གཉིས/གསུམ་གྱི་བར»: does it read «ཐུན་བཞི་ཟླ་བ་ཕྱེད་བར་དུ» as the Narthang prints, «ཟླ་བ་ཕྱེད་པར་དུ» or «ཟླ་ཕྱེད་པར་དུ», and is the third watch's line there «ཐུན་གསུམ་ཟླ་བ་གསུམ་གྱི་བར» or the shorter «ཐུན་གཉིས་གསུམ་གྱི་བར»? | parked; cites svo:p271g |
 | [questions/q0871.md](questions/q0871.md) | question q871 | The Penn, Srinagar and Ramtek manuscripts of Bṛhaspati's Svapnādhyāya give the fourth watch a month (māsaikena), the Brahmavaivarta and the Svapnohana half a month, the Odia print a month and a half glossed fifteen days: which reading is older, and could ardhamāsena be a correction of māsena? | answered; cites svo:p271f, pn1871:i4 |
-| [questions/q0872.md](questions/q0872.md) | question q872 | In Negelein's manuscript i (Leipzig 1178) 'dvitīye cāṣṭame māse triyāme ca tripakṣake' has three fortnights for the third watch: does the Leipzig manuscript itself read tripakṣake, or is it Negelein's emendation of trimāsake? | narrowed; cites neg:p14-16 |
-| [questions/q0873.md](questions/q0873.md) | question q873 | Does the Co ne print's fourth-watch line of the Svapnohana end «པར་དུ» or «པར་བྱ»? | open; cites svo:p271h |
-| [questions/q0874.md](questions/q0874.md) | question q874 | Is the first segment of the Svapnohana's second-watch line «བརྒྱད་པ་ལ» (Narthang, Peking) or «བརྒྱད་བར་ལ» (Derge etext) the older reading, and which does the Dpe bsdur ma's collation give? | narrowed; cites svo:p271h |
-| [questions/q0875.md](questions/q0875.md) | question q875 | Is the string of six ornamental glyphs after the page-opening Om in the first line of LGD p. 962 (and p. 526 of the Palri print) a string of seed syllables, a mantra in ornamental letters or an invocation, and in plain letters what does it read? | narrowed; cites lgd:p962 |
+| [questions/q0872.md](questions/q0872.md) | question q872 | In Negelein's manuscript i (Leipzig 1178) 'dvitīye cāṣṭame māse triyāme ca tripakṣake' has three fortnights for the third watch: does the Leipzig manuscript itself read tripakṣake, or is it Negelein's emendation of trimāsake? | parked; cites neg:p14-16 |
+| [questions/q0873.md](questions/q0873.md) | question q873 | Does the Co ne print's fourth-watch line of the Svapnohana end «པར་དུ» or «པར་བྱ»? | parked; cites svo:p271h |
+| [questions/q0874.md](questions/q0874.md) | question q874 | Is the first segment of the Svapnohana's second-watch line «བརྒྱད་པ་ལ» (Narthang, Peking) or «བརྒྱད་བར་ལ» (Derge etext) the older reading, and which does the Dpe bsdur ma's collation give? | parked; cites svo:p271h |
+| [questions/q0875.md](questions/q0875.md) | question q875 | Is the string of six ornamental glyphs after the page-opening Om in the first line of LGD p. 962 (and p. 526 of the Palri print) a string of seed syllables, a mantra in ornamental letters or an invocation, and in plain letters what does it read? | parked; cites lgd:p962 |
 | [questions/q0876.md](questions/q0876.md) | question q876 | Is «མཉམ་པོར་འོང་བའི་བདུད» the demon of self-clinging that Chöd teaches as the co-born demon (ལྷན་ཅིག་སྐྱེས་པའི་བདུད), or an attendant adversary of the person set beside «ལྷན་ཅིག་སྐྱེས་པའི་ལྷ»? | answered; cites lgd:p970 |
 | [questions/q0877.md](questions/q0877.md) | question q877 | Who is the monk Sgra tshad pa (དགེ་སློང་སྒྲ་ཚད་པ) whose notes close MDP's rebirth-seeing rite on p. 137, and is the Rga lo of its lineage the translator Rga lo tsā ba? | answered; cites mdp:p137b |
 | [questions/q0878.md](questions/q0878.md) | question q878 | Is the section numbered «gsum» at the head of the other TDR print's p. 337 (printed p. 309) the third of a series of dream-examination sets in the 'Brong rtse be'u bum, and what do the earlier numbered sections hold? | answered; cites tdr:p337-345e |
 | [questions/q0879.md](questions/q0879.md) | question q879 | The etext heading names Śramaṇā, Śākyamuni and Tārā as three (gsum), yet the lion-faced dakini's rite after White Tārā is numbered «bzhi pa»: is it the fourth of the same set of four rites or a new section whose number was carried on? | answered; cites tdr:p343h |
 | [questions/q0880.md](questions/q0880.md) | question q880 | What is «Dpal rno bkra», and why is this part of the Gnam chos so called? | answered; cites gnc.1:p558h |
-| [questions/q0881.md](questions/q0881.md) | question q881 | Who or what is the «dmar mo» (the Red One, a red woman) whose cremation ashes are used in the rite on GNC p. 558? | narrowed; cites gnc.1:p558h |
+| [questions/q0881.md](questions/q0881.md) | question q881 | Who or what is the «dmar mo» (the Red One, a red woman) whose cremation ashes are used in the rite on GNC p. 558? | parked; cites gnc.1:p558h |
 | [questions/q0882.md](questions/q0882.md) | question q882 | Is the colophon of SKP's first text (p. 50, «ཤཱཀྱའི་དགེ་སློང་ …»), read only by machine, really «ཀུན་དགའ་རྒྱལ་མཚན་དཔལ་བཟང་པོ»? | answered; cites skp:p55h |
-| [questions/q0883.md](questions/q0883.md) | question q883 | Is «པདྨ་དཀར» at the end of SKP's second text (p. 55) the name Padma dkar po, and which text is «well explained»? | narrowed; cites skp:p55h |
+| [questions/q0883.md](questions/q0883.md) | question q883 | Is «པདྨ་དཀར» at the end of SKP's second text (p. 55) the name Padma dkar po, and which text is «well explained»? | parked; cites skp:p55h |
 | [questions/q0884.md](questions/q0884.md) | question q884 | Does «ཟ་ཟི» in «རྨི་ལམ་ཟ་ཟི་མང་བ» (WB vol. 1 p. 431) have a meaning of its own (confused, restless, repeated) in the reckoners' or physicians' usage, or is it a doubled sound with the sense «many dreams» only? | answered; cites wb.1:p431b |
-| [questions/q0885.md](questions/q0885.md) | question q885 | What does «ལྷས་ཚོར་དུས་ཏེ» (ch. 81, the last clause of the dream list) say: is ལྷས་ཚོར་ «the time of feeling the god (spirit)» or «when the time of feeling comes»? | narrowed; cites st:p350-351 |
-| [questions/q0886.md](questions/q0886.md) | question q886 | Does the Zhol print's སྦལ་ལྗོངས་ (a ས after ལྗོང) in ch. 81 stand on the scan, and what do the Derge and the Chag-po-ri copy read there? | narrowed; cites st:p350-351 |
-| [questions/q0887.md](questions/q0887.md) | question q887 | Does the Serthang print (printed pp. 31–32, the leaf absent from the pool's scan I3CN5038) read «བརྗེད་ངས» as all eight other prints do, or «བརྗེད་ངེས»? | narrowed; cites gt:i42 |
+| [questions/q0885.md](questions/q0885.md) | question q885 | What does «ལྷས་ཚོར་དུས་ཏེ» (ch. 81, the last clause of the dream list) say: is ལྷས་ཚོར་ «the time of feeling the god (spirit)» or «when the time of feeling comes»? | parked; cites st:p350-351 |
+| [questions/q0886.md](questions/q0886.md) | question q886 | Does the Zhol print's སྦལ་ལྗོངས་ (a ས after ལྗོང) in ch. 81 stand on the scan, and what do the Derge and the Chag-po-ri copy read there? | parked; cites st:p350-351 |
+| [questions/q0887.md](questions/q0887.md) | question q887 | Does the Serthang print (printed pp. 31–32, the leaf absent from the pool's scan I3CN5038) read «བརྗེད་ངས» as all eight other prints do, or «བརྗེད་ངེས»? | parked; cites gt:i42 |
 | [questions/q0888.md](questions/q0888.md) | question q888 | Does any commentary of the Four Tantras' tradition give the stretch of the night from midnight to dawn a name or a rule of its own, as the three-thirds rule of LGD and RST does, or is it simply the approach of «ཐོ་རངས»? | answered; cites gt:i42 |
 | [questions/q0889.md](questions/q0889.md) | question q889 | Is the third syllable of the Gāyatrī's first word in the Svapnohana «ཏྲི» (Peking) or «ཏྲེ» (Yigdzin-1 on the Narthang strip), and is the word the Sanskrit gāyatrī rendered «ག་ཡ་ཏྲི»? | answered; cites svo:p271i, svo:p271b |
-| [questions/q0890.md](questions/q0890.md) | question q890 | What is the Sanskrit title of the Svapnohana, «སྭ…བྣ/པྣ…ཨུ་ཧཱ་ནཱ»: which stacks stand second and third on the Narthang manuscript (img. 284 line 2) and in the Peking print, and is it svapnoha or svapnoddhāra? | narrowed; cites svo:p271i |
-| [questions/q0891.md](questions/q0891.md) | question q891 | Does the cows' line of the Aṣṭāṅgahṛdaya (Śārīrasthāna 6.63) read gosarge in the older manuscripts too, or gomārge as in some prints (the Śabdakalpadruma's gomarge)? | narrowed; cites skd:p471-472 |
-| [questions/q0892.md](questions/q0892.md) | question q892 | Is the afternoon for the bright beginning in the Aṅgavijjā ch. 41 a scribe's slip for the forenoon, as the lists of chs. 42 and 53 suggest, or a variant of the text itself? | narrowed; cites svo:p271f |
+| [questions/q0890.md](questions/q0890.md) | question q890 | What is the Sanskrit title of the Svapnohana, «སྭ…བྣ/པྣ…ཨུ་ཧཱ་ནཱ»: which stacks stand second and third on the Narthang manuscript (img. 284 line 2) and in the Peking print, and is it svapnoha or svapnoddhāra? | parked; cites svo:p271i |
+| [questions/q0891.md](questions/q0891.md) | question q891 | Does the cows' line of the Aṣṭāṅgahṛdaya (Śārīrasthāna 6.63) read gosarge in the older manuscripts too, or gomārge as in some prints (the Śabdakalpadruma's gomarge)? | parked; cites skd:p471-472 |
+| [questions/q0892.md](questions/q0892.md) | question q892 | Is the afternoon for the bright beginning in the Aṅgavijjā ch. 41 a scribe's slip for the forenoon, as the lists of chs. 42 and 53 suggest, or a variant of the text itself? | parked; cites svo:p271f |
 | [questions/q0893.md](questions/q0893.md) | question q893 | Is the last letter of «ལྷས་ཚོར» in ch. 81 on the Chag-po-ri print (I1KG13487 img. 426, line 6) a ར or a ང (Yigdzin-1 reads ལྷས་ཚོང)? | answered; cites st:p350-351, st:p350-351b |
-| [questions/q0894.md](questions/q0894.md) | question q894 | Is the Serthang print's own book (the Larung Gar typeset edition of the Four Tantras, 611 pages) held complete in a library whose scan BDRC lacks, so that printed pp. 31–32 could be read for «བརྗེད་ངས» and «མི་བཟང་བ»? | open; cites gt:i42 |
+| [questions/q0894.md](questions/q0894.md) | question q894 | Is the Serthang print's own book (the Larung Gar typeset edition of the Four Tantras, 611 pages) held complete in a library whose scan BDRC lacks, so that printed pp. 31–32 could be read for «བརྗེད་ངས» and «མི་བཟང་བ»? | parked; cites gt:i42 |
 | [questions/q0895.md](questions/q0895.md) | question q895 | On the 1996 print p. 144 l. 13 the last syllable of the riding animals is too small to tell «རྟ» from «ཧ» by eye: is a scan of the 1996 print at higher resolution to be had? | answered; cites wb.2:p144r |
 | [questions/q0896.md](questions/q0896.md) | question q896 | In ch. 91's remedies for a spirit that leads the sleeper away in his dream, what does ཕྱྭ (phywa) mean beside མོ (mo, divination)? | answered; cites st:p493, st:p350-351c |
-| [questions/q0897.md](questions/q0897.md) | question q897 | On a sharper scan of the Zhol print img. 675 line 6 (or the Chag-po-ri print), what do the small letters after «མོ་ཕྱྭ་རིམ་གྲ» say, and do they agree with the Serthang's two bracketed remedies word for word? | narrowed; cites st:p493 |
-| [questions/q0898.md](questions/q0898.md) | question q898 | On the Narthang manuscript's Amoghasiddhi line (I2KG212330 img. 290, end of line 2), what is the lower sign of the second syllable and what follows «ཏེ»: is the bird «བྱ་ཤིང་ཏེའུ» as Peking's machine reading and the Dpe bsdur ma note's «ཤང་ཏེའུ», or does the manuscript carry a fourth syllable as the Derge etext's «རུ»? | open; cites svi:p289-291b |
-| [questions/q0899.md](questions/q0899.md) | question q899 | The Narthang manuscript and the Peking print share «ཛ་ཏ་པ» and «སྭ་པ་ནེ་ཀྵ» against the Derge etext: is the Derge etext's «ཛཱ་ཏ་ཀ» (jātaka) a correction by the Derge editors, or does the Sanskrit of the Peking line stand for another word (jātapa)? | narrowed; cites svi:p289-291b |
+| [questions/q0897.md](questions/q0897.md) | question q897 | On a sharper scan of the Zhol print img. 675 line 6 (or the Chag-po-ri print), what do the small letters after «མོ་ཕྱྭ་རིམ་གྲ» say, and do they agree with the Serthang's two bracketed remedies word for word? | parked; cites st:p493 |
+| [questions/q0898.md](questions/q0898.md) | question q898 | On the Narthang manuscript's Amoghasiddhi line (I2KG212330 img. 290, end of line 2), what is the lower sign of the second syllable and what follows «ཏེ»: is the bird «བྱ་ཤིང་ཏེའུ» as Peking's machine reading and the Dpe bsdur ma note's «ཤང་ཏེའུ», or does the manuscript carry a fourth syllable as the Derge etext's «རུ»? | parked; cites svi:p289-291b |
+| [questions/q0899.md](questions/q0899.md) | question q899 | The Narthang manuscript and the Peking print share «ཛ་ཏ་པ» and «སྭ་པ་ནེ་ཀྵ» against the Derge etext: is the Derge etext's «ཛཱ་ཏ་ཀ» (jātaka) a correction by the Derge editors, or does the Sanskrit of the Peking line stand for another word (jātapa)? | parked; cites svi:p289-291b |
 | [questions/q0900.md](questions/q0900.md) | question q900 | Does the Blue Beryl's commentary on the Explanatory Tantra (Vaidūrya sngon po, part 2) say anything on the Four Tantras' own two night lines beyond the Moonbeams' gloss read at etext p. 209 (BDRC I1PD411)? | answered; cites gt:i42 |
 | [questions/q0901.md](questions/q0901.md) | question q901 | Is Bya mdo Klu byams rgyal's quotation of «gsum cha phyis 'byung gsal byed yin» beside the Four Tantras' two lines (BDRC MW8LS18598, search snippet only) a joining of two rules of the same night, as the modern Tibetan books do, or does he read them as one? | answered; cites gt:i42 |
 | [questions/q0902.md](questions/q0902.md) | question q902 | In the Blue Beryl's ch. 7 the first part of the night is up to midnight on the Eight Limbs' verse (etext p. 209) and dusk with midnight alike on the Four Tantras' verse (p. 216): is this one rule read twice, or two different spans? | answered; cites gt:i42 |
 | [questions/q0903.md](questions/q0903.md) | question q903 | Does the Moonbeams' gloss of the Eight Limbs' «རྨི་ལམ་སྐྱེས་པ་མཐོང» (a man and an elephant) belong to ch. 2's line, or only to the Eight Limbs' text that the Blue Beryl quotes beside it? | answered; cites st:p21 |
 | [questions/q0904.md](questions/q0904.md) | question q904 | Where the Moonbeams on the Heart of Medicine (Aṣṭāṅgahṛdaya, Body ch. 6) read «མི་ཟད་རྨི་ལམ་» in the verse Rin spungs pa quotes, do the Derge and Peking-type Tengyur etexts (MW23703_4312, MW1PD95844_3549) spell it so too, and does Byang pa's lemma of the Four Tantras' line 17 follow the Tantra or the Moonbeams? | answered; cites gt:i42 |
 | [questions/q0905.md](questions/q0905.md) | question q905 | Is the Drikung dka' mchan's wording «མི་བཟང་བ» at p. 80 a lemma of the verse or only the commentator's gloss? | answered; cites gt:i42 |
-| [questions/q0906.md](questions/q0906.md) | question q906 | On the Derge, Narthang and Peking prints, is the bird of Amoghasiddhi's signs «བྱ་ཤར་ཏེ་རུ», «བྱ་ཤིང་ཏེའུ» or «བྱ་ཤང་ཏེའུ», and is it a bird sent as messenger or something else? | narrowed; cites svi:p310 |
+| [questions/q0906.md](questions/q0906.md) | question q906 | On the Derge, Narthang and Peking prints, is the bird of Amoghasiddhi's signs «བྱ་ཤར་ཏེ་རུ», «བྱ་ཤིང་ཏེའུ» or «བྱ་ཤང་ཏེའུ», and is it a bird sent as messenger or something else? | parked; cites svi:p310 |
 | [questions/q0907.md](questions/q0907.md) | question q907 | «བགྲོད་མིན་ལ་ཞུགས་ཤིས་པའོ» closes a list of ill signs: does it say that entering a path not to be walked is auspicious, or that the signs just listed are auspicious when one is not walking, and is there a commentary on the Svapnohana that glosses it? | answered; cites svo:p271k |
-| [questions/q0908.md](questions/q0908.md) | question q908 | LGD p. 970 names «ལྷན་ཅིག་སྐྱེས་པའི་ལྷ» and «མཉམ་པོར་འོང་བའི་བདུད» among the causes of a confused dream; the Chöd texts gloss the second as one's own co-born ignorance and self-clinging (ལས་གདོན, las gdon), the sermon on death as the keeper of the black pebbles: which does LGD's author mean, or does he not distinguish them? | narrowed; cites lgd:p970 |
-| [questions/q0909.md](questions/q0909.md) | question q909 | What is «རམ་རུག» (ram rug) in the rites' lists: the plant ram bu or ram pa by a spelling by ear, or a separate item, and what does «ཞབས» in «ཞབས་རམ་རུག» of the Rin chen gter mdzod's second text add? | narrowed; cites lgd.42:p969b |
-| [questions/q0910.md](questions/q0910.md) | question q910 | Does the Blue Beryl's printed page read ལྷས or ལྟས in the closing clause of ch. 81's dream list, and ནེའུ་གསིང as its etext has it? | open; cites st:p350-351 |
+| [questions/q0908.md](questions/q0908.md) | question q908 | LGD p. 970 names «ལྷན་ཅིག་སྐྱེས་པའི་ལྷ» and «མཉམ་པོར་འོང་བའི་བདུད» among the causes of a confused dream; the Chöd texts gloss the second as one's own co-born ignorance and self-clinging (ལས་གདོན, las gdon), the sermon on death as the keeper of the black pebbles: which does LGD's author mean, or does he not distinguish them? | parked; cites lgd:p970 |
+| [questions/q0909.md](questions/q0909.md) | question q909 | What is «རམ་རུག» (ram rug) in the rites' lists: the plant ram bu or ram pa by a spelling by ear, or a separate item, and what does «ཞབས» in «ཞབས་རམ་རུག» of the Rin chen gter mdzod's second text add? | parked; cites lgd.42:p969b |
+| [questions/q0910.md](questions/q0910.md) | question q910 | Does the Blue Beryl's printed page read ལྷས or ལྟས in the closing clause of ch. 81's dream list, and ནེའུ་གསིང as its etext has it? | parked; cites st:p350-351 |
 | [questions/q0911.md](questions/q0911.md) | question q911 | Is the Blue Beryl's gloss of ch. 81's dream list the same text as Khro ru's, and which came first? | answered; cites st:p350-351 |
-| [questions/q0912.md](questions/q0912.md) | question q912 | On the Narthang manuscript (I2KG212330 img. 290, end of line 2) is the bird «བྱ་ཤང་ཏེའུ» as the Dpe bsdur ma note gives it, or «བྱ་ཤང་ཤང་ཏེའུ» with the full name? | narrowed; cites svi:p310b |
-| [questions/q0913.md](questions/q0913.md) | question q913 | Is the sign of Amoghasiddhi's family «ཤང་ཤང་ཏེའུ» (shang shang te'u, the jīvajīvaka bird of the lists), and what does a bird of that name sent as a messenger (ཕོ་ཉར་གཏོང) foretell in the commentaries of the tradition? | narrowed; cites svi:p310b, svi:p261b |
-| [questions/q0914.md](questions/q0914.md) | question q914 | What exactly do the notes say on the Derge (img. 605 last line, img. 606 first line) and the Chag-po-ri (img. 603 first line) prints, letter by letter, and does the Chag-po-ri set the whole run in smaller type? | narrowed; cites st:p493b |
+| [questions/q0912.md](questions/q0912.md) | question q912 | On the Narthang manuscript (I2KG212330 img. 290, end of line 2) is the bird «བྱ་ཤང་ཏེའུ» as the Dpe bsdur ma note gives it, or «བྱ་ཤང་ཤང་ཏེའུ» with the full name? | parked; cites svi:p310b |
+| [questions/q0913.md](questions/q0913.md) | question q913 | Is the sign of Amoghasiddhi's family «ཤང་ཤང་ཏེའུ» (shang shang te'u, the jīvajīvaka bird of the lists), and what does a bird of that name sent as a messenger (ཕོ་ཉར་གཏོང) foretell in the commentaries of the tradition? | parked; cites svi:p310b, svi:p261b |
+| [questions/q0914.md](questions/q0914.md) | question q914 | What exactly do the notes say on the Derge (img. 605 last line, img. 606 first line) and the Chag-po-ri (img. 603 first line) prints, letter by letter, and does the Chag-po-ri set the whole run in smaller type? | parked; cites st:p493b |
 | [questions/q0915.md](questions/q0915.md) | question q915 | What is བ་ར (ba ra) in «བ་རའི་འོ་མ», a milk of which animal, and why is the milk with dung rubbed on the soles for a spirit's dream? | answered; cites st:p493b, st:p493c |
-| [questions/q0916.md](questions/q0916.md) | question q916 | Does the 星槎ラボ 延宝2 大ざつしよ, the earliest print, or any other 万代大雑書 print set out the table 夢を見て語らざる日 with a legend for the slash? | narrowed; cites mdz:p11 |
+| [questions/q0916.md](questions/q0916.md) | question q916 | Does the 星槎ラボ 延宝2 大ざつしよ, the earliest print, or any other 万代大雑書 print set out the table 夢を見て語らざる日 with a legend for the slash? | parked; cites mdz:p11 |
 | [questions/q0917.md](questions/q0917.md) | question q917 | In which Edo source is the 初夢 night fixed at 2 January, and is it counted by the lunar months of the Edo calendar, the only one in use until 1872? | narrowed; cites nip:p1 |
 | [questions/q0918.md](questions/q0918.md) | question q918 | On the Derge print the word before «ལྟོ་འཕྱེ» reads «བླ་མོ» by the two loops of its stack, against the plain ལ of the Peking and the Narthang prints: is the subjoined ླ a real variant of the Derge tradition, and does a reader of the tradition know the word as «རྟ་བླ་མོ» (the centipede) in a list of creatures? | answered; cites svo:p271l |
-| [questions/q0919.md](questions/q0919.md) | question q919 | In Puṇyavijaya's ch. 41 (p. 185 line 28), do the manuscripts Haṃ and Ta read «avaraṇhesu» for the bright beginning as the print has it, and do the others read «puvvaṇhesu» without the editor noting it? | narrowed; cites agv:p185 |
-| [questions/q0920.md](questions/q0920.md) | question q920 | Does the Leipzig manuscript 1178 read «tripakṣake», «trimāsake» or another word for the third watch, and the Ramtek M 856 «trimāsake»? | narrowed; cites rmk:i2b |
-| [questions/q0921.md](questions/q0921.md) | question q921 | Do the older manuscripts of the Aṣṭāṅgahṛdaya all read «gosarge» at 6.63, and is the Saṅgraha's «sadyaḥ» against the Hṛdaya's «tadahaḥ» a difference of the two works or of their copies? | narrowed; cites ahr:p436 |
-| [questions/q0922.md](questions/q0922.md) | question q922 | What does the Moonbeams' «མཚན་སྟོད་ཕྱེད་པ་ཡན་ཆད» mean: up to the half of the first part of the night, or up to the half (midnight) of the night? | narrowed; cites st:p31-32b |
-| [questions/q0923.md](questions/q0923.md) | question q923 | Which tantra do Rang byung rdo rje and Kong sprul mean by «rgyud rnams las», and the Blue Beryl and Zur mkhar ba by «རྒྱུད་ནས་མང་དུ་གསུངས་པ», for the verse «སྲོད་ལ་བད་ཀན་ཤས་ཆེ་སྟེ། ནམ་ཕྱེད་དུས་སུ་མཁྲིས་པར་བརྗོད། ཐོ་རངས་རླུང་གི་དུས་ཉིད་དེ»? | narrowed; cites st:p31-32c |
-| [questions/q0924.md](questions/q0924.md) | question q924 | Do the two editions of Byang pa's commentary (MW27496, the Si khron print of 2001, and MW15590, the Mi rigs dpe skrun khang first printing) differ on the page in the Moonbeams' line (མི་བཟང་ against མི་བཟད), and which is the author's own? | narrowed; cites st:p30-31, st:p30-31b |
+| [questions/q0919.md](questions/q0919.md) | question q919 | In Puṇyavijaya's ch. 41 (p. 185 line 28), do the manuscripts Haṃ and Ta read «avaraṇhesu» for the bright beginning as the print has it, and do the others read «puvvaṇhesu» without the editor noting it? | parked; cites agv:p185 |
+| [questions/q0920.md](questions/q0920.md) | question q920 | Does the Leipzig manuscript 1178 read «tripakṣake», «trimāsake» or another word for the third watch, and the Ramtek M 856 «trimāsake»? | parked; cites rmk:i2b |
+| [questions/q0921.md](questions/q0921.md) | question q921 | Do the older manuscripts of the Aṣṭāṅgahṛdaya all read «gosarge» at 6.63, and is the Saṅgraha's «sadyaḥ» against the Hṛdaya's «tadahaḥ» a difference of the two works or of their copies? | parked; cites ahr:p436 |
+| [questions/q0922.md](questions/q0922.md) | question q922 | What does the Moonbeams' «མཚན་སྟོད་ཕྱེད་པ་ཡན་ཆད» mean: up to the half of the first part of the night, or up to the half (midnight) of the night? | parked; cites st:p31-32b |
+| [questions/q0923.md](questions/q0923.md) | question q923 | Which tantra do Rang byung rdo rje and Kong sprul mean by «rgyud rnams las», and the Blue Beryl and Zur mkhar ba by «རྒྱུད་ནས་མང་དུ་གསུངས་པ», for the verse «སྲོད་ལ་བད་ཀན་ཤས་ཆེ་སྟེ། ནམ་ཕྱེད་དུས་སུ་མཁྲིས་པར་བརྗོད། ཐོ་རངས་རླུང་གི་དུས་ཉིད་དེ»? | parked; cites st:p31-32c |
+| [questions/q0924.md](questions/q0924.md) | question q924 | Do the two editions of Byang pa's commentary (MW27496, the Si khron print of 2001, and MW15590, the Mi rigs dpe skrun khang first printing) differ on the page in the Moonbeams' line (མི་བཟང་ against མི་བཟད), and which is the author's own? | parked; cites st:p30-31, st:p30-31b |
 | [questions/q0925.md](questions/q0925.md) | question q925 | Does Bya mdo Klu byams rgyal join the Klong rdol line and the Four Tantras' first line into one rule (dusk and midnight without fruit, dawn with), or only set them side by side as two authorities? | answered; cites st:p31-32c, st:p31-32d |
-| [questions/q0926.md](questions/q0926.md) | question q926 | In the Co ne print the second watch's first segment machine-reads «བརྒྱད་པར་» with a ར and the fourth watch's «ཕྱེད་པར་» likewise: is «པར» a variant of the Co ne tradition, and does the Dpe bsdur ma note it? | narrowed; cites svo:p271m |
-| [questions/q0927.md](questions/q0927.md) | question q927 | The Co ne's third watch line reads «ཐུན་གཉིས་གསུམ་གྱི་བར» (no «ཟླ་བ», «གཉིས» for «གསུམ»): is it the scribe's slip or the print's own text? | narrowed; cites svo:p271m |
-| [questions/q0928.md](questions/q0928.md) | question q928 | Does the Sanskrit of Nīlakaṇṭha's Ācāramayūkha (Negelein's q, Benares 1876 with Rāmanātha's Hindi commentary) read the fourth watch «māsena phalada» and the dawn «daśāhena» in a printed Sanskrit edition, as the Romanian translation's text layer shows? | open; cites neg:p14-17 |
-| [questions/q0929.md](questions/q0929.md) | question q929 | Can a reader of the manuscript hand confirm the colophon of SKP's first text (p. 50, lines 3–4) as «ཤཱཀྱའི་དགེ་སློང་ཀུན་དགའ་རྒྱལ་མཚན་དཔལ་བཟང་པོ» and tell «གསུམ་པ» from «གསུངས་པ» in the second text's opening line? | open; cites skp:p50 |
-| [questions/q0930.md](questions/q0930.md) | question q930 | Is «ལེགས་པར་བཤད་པ་པདྨ་དཀར» at the end of SKP's second text a title or the signature of a person, and does the second text close so in the Mongolian copy NLM9419 and in MDP's copy (p. 138 ff.), whose end was not read? | open; cites skp:p55 |
+| [questions/q0926.md](questions/q0926.md) | question q926 | In the Co ne print the second watch's first segment machine-reads «བརྒྱད་པར་» with a ར and the fourth watch's «ཕྱེད་པར་» likewise: is «པར» a variant of the Co ne tradition, and does the Dpe bsdur ma note it? | parked; cites svo:p271m |
+| [questions/q0927.md](questions/q0927.md) | question q927 | The Co ne's third watch line reads «ཐུན་གཉིས་གསུམ་གྱི་བར» (no «ཟླ་བ», «གཉིས» for «གསུམ»): is it the scribe's slip or the print's own text? | parked; cites svo:p271m |
+| [questions/q0928.md](questions/q0928.md) | question q928 | Does the Sanskrit of Nīlakaṇṭha's Ācāramayūkha (Negelein's q, Benares 1876 with Rāmanātha's Hindi commentary) read the fourth watch «māsena phalada» and the dawn «daśāhena» in a printed Sanskrit edition, as the Romanian translation's text layer shows? | parked; cites neg:p14-17 |
+| [questions/q0929.md](questions/q0929.md) | question q929 | Can a reader of the manuscript hand confirm the colophon of SKP's first text (p. 50, lines 3–4) as «ཤཱཀྱའི་དགེ་སློང་ཀུན་དགའ་རྒྱལ་མཚན་དཔལ་བཟང་པོ» and tell «གསུམ་པ» from «གསུངས་པ» in the second text's opening line? | parked; cites skp:p50 |
+| [questions/q0930.md](questions/q0930.md) | question q930 | Is «ལེགས་པར་བཤད་པ་པདྨ་དཀར» at the end of SKP's second text a title or the signature of a person, and does the second text close so in the Mongolian copy NLM9419 and in MDP's copy (p. 138 ff.), whose end was not read? | parked; cites skp:p55 |
 | [questions/q0931.md](questions/q0931.md) | question q931 | Is the «Rga lo» of the lineage on MDP p. 135 the translator Rga lo tsā ba, or a misreading of «G.yag sde lo tsā ba» (Bsod nams bzang po), whom three Sa skya lineages name as the teacher of Ze dmar ba Sangs rgyas ye shes? | answered; cites mdp:p135 |
 | [questions/q0932.md](questions/q0932.md) | question q932 | Is the monk Sgra tshad pa of MDP p. 137 Rin chen rnam rgyal, Bu ston's pupil and biographer, whom BDRC's records call «dge slong sgra tshad pa»? | answered; cites mdp:p137b, bsr:p825-828 |
-| [questions/q0933.md](questions/q0933.md) | question q933 | Who wrote or compiled the three dream examinations of the third section (Śramaṇā, Śākyamuni, Tārā) in the 'Brong rtse be'u bum? | narrowed; cites tdr:p21e |
+| [questions/q0933.md](questions/q0933.md) | question q933 | Who wrote or compiled the three dream examinations of the third section (Śramaṇā, Śākyamuni, Tārā) in the 'Brong rtse be'u bum? | parked; cites tdr:p21e |
 | [questions/q0934.md](questions/q0934.md) | question q934 | On the Kazi print (I6132 img. 559) and the Zhe chen and Ngodrup hands, is the letter after «མ» in the mixed kind's last clause ཕ or བ, that is «མ་ཕྱེད་ན» or «མ་བྱེད་ན»? | narrowed; cites lgd.42:p966-971c |
-| [questions/q0935.md](questions/q0935.md) | question q935 | In the middling yogin's line did the Lama Gongdü read «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» (Palri and Kazi) or «རང་གཞན་ལ་ཉེ་བརྟགས» (the Rin chen gter mdzod and Shechen)? | open; cites lgd.42:p966-971c |
+| [questions/q0935.md](questions/q0935.md) | question q935 | In the middling yogin's line did the Lama Gongdü read «རང་བཞིན་གྱིས་ལ་ཉེ་བརྟག» (Palri and Kazi) or «རང་གཞན་ལ་ཉེ་བརྟགས» (the Rin chen gter mdzod and Shechen)? | parked; cites lgd.42:p966-971c |
 | [questions/q0936.md](questions/q0936.md) | question q936 | The Four Tantras' line about the spirit entering has the same «རྨི་ལམ་ཟ་ཟི་མང»; Khro ru adds a rite there (I5622 p. 341) and treats it as the spirit's sign, against the fever places (I5621 p. 120): is the dream the sick one's symptom or the spirit's sign, and does the Tantra mean one by both lines? | answered; cites st:p183, st:p350-351 |
 | [questions/q0937.md](questions/q0937.md) | question q937 | Is ཟ་ཟི་ནི་ཉག་ཉོག in the Lhan thabs's life-wind chapter the same word as in the fevers, or a term in a list? | answered; cites st:p183, lth:p53 |
 | [questions/q0938.md](questions/q0938.md) | question q938 | Who wrote the Sakya Vinaya treatise that places the dawn against the night's watches, and is its last clause on the nine parts the etext's error? | answered; cites svo:p271p |
@@ -2906,76 +2906,76 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q0941.md](questions/q0941.md) | question q941 | Is «ཐུན་གསུམ» the Tibetan of Sanskrit triyāmā, and is it in the Amarakośa? | answered; cites svo:p271p |
 | [questions/q0942.md](questions/q0942.md) | question q942 | On KCM img. 691 line 5 does the fruit of the rite end «…སྲིད་གསུམ་མཐོང་» (the three existences seen) or does the line name something else («ཁམས་སུ་མཆོད»)? | answered; cites kcm:p474 |
 | [questions/q0943.md](questions/q0943.md) | question q943 | SKP's line «ཁ་ནས་སོ་ནི་འབུད་གྱུར་ན» (p. 50), read as vomiting, reads letter by letter 'if teeth are thrown out of the mouth': which is it, and does it then match WB's «སོ་གོག» (teeth falling)? | narrowed; cites wb.2:p144l |
-| [questions/q0944.md](questions/q0944.md) | question q944 | Does WB's dream list come from the stock of dream images that Klong rdol's verses (given from the Chöd collection of Ma gcig) and the 'Bri gung method also draw on, or from a text not yet in the pool? | narrowed; cites wb.2:p144l |
+| [questions/q0944.md](questions/q0944.md) | question q944 | Does WB's dream list come from the stock of dream images that Klong rdol's verses (given from the Chöd collection of Ma gcig) and the 'Bri gung method also draw on, or from a text not yet in the pool? | parked; cites wb.2:p144l |
 | [questions/q0945.md](questions/q0945.md) | question q945 | How does the night's name ཐུན་གསུམ་པ relate to the Mahāvyutpatti's third watch of five? | answered; cites svo:p271q, wb.1:p17c |
 | [questions/q0946.md](questions/q0946.md) | question q946 | Are the Dbyangs 'char's eight half-watches of the day-and-night equal? | answered; cites svo:p271r |
 | [questions/q0947.md](questions/q0947.md) | question q947 | Who wrote the Rnam dpyod blo gros spyan stong bkra ba, and which Dbyangs 'char verse does it quote? | answered; cites svo:p271r |
 | [questions/q0948.md](questions/q0948.md) | question q948 | Does the Derge, Chag-po-ri or Drathang print of ch. 81's verse on the ways of entering carry a clause on the dream in the second way's line, as the commentaries' glosses do, or is the Serthang's bare list of five the Tantra's text? | answered; cites st:p352, st:p352c, st:p352d |
-| [questions/q0949.md](questions/q0949.md) | question q949 | Did Sde srid build his gloss of the five ways of entering on the 'Bri gung dka' mchan, whose verse-lines carry the same clauses in the same order, or on a source both used? | narrowed; cites st:p352b |
-| [questions/q0950.md](questions/q0950.md) | question q950 | Does the Blue Beryl's printed page (the Dpe tshogs print, p. 1148 for the dream list) read ལྷས or ལྟས in «ལྟས་ཚོར་བའི་དུས», as Khro ru's page reads ལྷས? | open; cites st:p352b |
-| [questions/q0951.md](questions/q0951.md) | question q951 | Does the Dpe bsdur ma's base text read «བརྒྱད་པར་ལ» and «ཕྱེད་པར་དུ» (with པ) in the second and the fourth watch lines, as entries 4 and 6 of printed p. 1301 imply, or «བརྒྱད་བར་ལ» and «ཕྱེད་བར་དུ» as the OCR gives them? | narrowed; cites svo:p271u |
-| [questions/q0952.md](questions/q0952.md) | question q952 | Does the Dpe bsdur ma name the Co ne in every place where the Co ne differs from the Derge base (its siglum is in about 120 entries of vol. 14), so that its silence at the watch lines, «བགྲོད་མིན», «འགྲོན་བུ», «རྟ་བླ་མོ» and the Gāyatrī means the Co ne agrees with the base? | open; cites svo:p271u, svo:i38-50 |
+| [questions/q0949.md](questions/q0949.md) | question q949 | Did Sde srid build his gloss of the five ways of entering on the 'Bri gung dka' mchan, whose verse-lines carry the same clauses in the same order, or on a source both used? | parked; cites st:p352b |
+| [questions/q0950.md](questions/q0950.md) | question q950 | Does the Blue Beryl's printed page (the Dpe tshogs print, p. 1148 for the dream list) read ལྷས or ལྟས in «ལྟས་ཚོར་བའི་དུས», as Khro ru's page reads ལྷས? | parked; cites st:p352b |
+| [questions/q0951.md](questions/q0951.md) | question q951 | Does the Dpe bsdur ma's base text read «བརྒྱད་པར་ལ» and «ཕྱེད་པར་དུ» (with པ) in the second and the fourth watch lines, as entries 4 and 6 of printed p. 1301 imply, or «བརྒྱད་བར་ལ» and «ཕྱེད་བར་དུ» as the OCR gives them? | parked; cites svo:p271u |
+| [questions/q0952.md](questions/q0952.md) | question q952 | Does the Dpe bsdur ma name the Co ne in every place where the Co ne differs from the Derge base (its siglum is in about 120 entries of vol. 14), so that its silence at the watch lines, «བགྲོད་མིན», «འགྲོན་བུ», «རྟ་བླ་མོ» and the Gāyatrī means the Co ne agrees with the base? | parked; cites svo:p271u, svo:i38-50 |
 | [questions/q0953.md](questions/q0953.md) | question q953 | In the Svapnekṣā did the editors replace «ཤར་ཏེ་རུ» or «བྱ་ཤར་ཏེ་རུ» by «ཤང་ཏེའུ» for the Narthang (and by «ཤིང་ཏེའུ» for the Peking)? (the lemma of entry 4 of printed p. 355) | answered; cites svo:p271v, svi:p310b |
-| [questions/q0954.md](questions/q0954.md) | question q954 | The Mongolian manuscript has no author's name in the part that survives, is undated, and the catalogue gives no date for its volume of the Dga' ldan Byang rtse college's collection: is the text older than Klong rdol bla ma (1719–1794), and is the Mother's Chöd collection a real book that holds these verses or only the authority the verses name? | narrowed; cites gdm:i88-93 |
-| [questions/q0955.md](questions/q0955.md) | question q955 | The manuscript and KBS read «སུམ་ཆར» and «ཐོ་རངས་དུས་ཀྱི་ནམ་གྱི་གསུམ་ཆ་ལ», RST «གསུམ་ཆ» and «ཐོ་རངས་ཁ་ཡིན་ནམ་གྱི་གསུམ་ཆ་ལ»: which is the earlier wording, and which print did the KBS article use? | narrowed; cites gdm:i88-93 |
-| [questions/q0956.md](questions/q0956.md) | question q956 | The unsaddled donkey, «རྟ་བོང་རྒ་མེད་ཞོན» in the manuscript (machine) against «སྒ་མེད» in RST, KBS and WB: is the manuscript's first letter «རྒ» (old age) or «སྒ» (a saddle)? | narrowed; cites gdm:i88-93 |
+| [questions/q0954.md](questions/q0954.md) | question q954 | The Mongolian manuscript has no author's name in the part that survives, is undated, and the catalogue gives no date for its volume of the Dga' ldan Byang rtse college's collection: is the text older than Klong rdol bla ma (1719–1794), and is the Mother's Chöd collection a real book that holds these verses or only the authority the verses name? | parked; cites gdm:i88-93 |
+| [questions/q0955.md](questions/q0955.md) | question q955 | The manuscript and KBS read «སུམ་ཆར» and «ཐོ་རངས་དུས་ཀྱི་ནམ་གྱི་གསུམ་ཆ་ལ», RST «གསུམ་ཆ» and «ཐོ་རངས་ཁ་ཡིན་ནམ་གྱི་གསུམ་ཆ་ལ»: which is the earlier wording, and which print did the KBS article use? | parked; cites gdm:i88-93 |
+| [questions/q0956.md](questions/q0956.md) | question q956 | The unsaddled donkey, «རྟ་བོང་རྒ་མེད་ཞོན» in the manuscript (machine) against «སྒ་མེད» in RST, KBS and WB: is the manuscript's first letter «རྒ» (old age) or «སྒ» (a saddle)? | parked; cites gdm:i88-93 |
 | [questions/q0957.md](questions/q0957.md) | question q957 | In the Gtsang sman text the physician's dawn dream is the first of thirteen examinations of the sick (etext p. 263): does this arrangement, and the rule that the physician declines the case after a bad dream, rest on the Four Tantras' own chapter on examining the sick or on the Siddhasāra's chapter 5? | answered; cites gsm:p263-264, sds:p75-77 |
 | [questions/q0958.md](questions/q0958.md) | question q958 | The Siddhasāra's chapter 5 ends «འཆི་ལྟས་ཀྱི་ལེའུ་སྟེ་དྲུག་ལྔ །པ་རྫོགས་སོ།» (etext p. 77, where both numerals stand), while the contents number the chapter fifth: is sixth the older count, a chapter having been split, or a slip of the print? | answered; cites sds:p75-77 |
-| [questions/q0959.md](questions/q0959.md) | question q959 | What do the first small-type note's letters read on the Derge print of ch. 91 (img. 605, last line, after «རྟེན་འབྲེལ་བ»): «རང་རེ་འོས་ས་སྦྱར་བ», a milk, or a third wording, on a sharper image of the Derge than the BDRC microfilm? | narrowed; cites st:p493d |
+| [questions/q0959.md](questions/q0959.md) | question q959 | What do the first small-type note's letters read on the Derge print of ch. 91 (img. 605, last line, after «རྟེན་འབྲེལ་བ»): «རང་རེ་འོས་ས་སྦྱར་བ», a milk, or a third wording, on a sharper image of the Derge than the BDRC microfilm? | parked; cites st:p493d |
 | [questions/q0960.md](questions/q0960.md) | question q960 | Does the Drathang print of ch. 81 carry a clause on the dream in the second way's line, as the Serthang, Derge and Chag-po-ri do not? | answered; cites st:p352c, st:p350-351c |
-| [questions/q0961.md](questions/q0961.md) | question q961 | On the Peking print (I1KG13215 img. 310 line 1) the Svapnekṣā's last part of the night reads either «ཐ་མར་རྨི་ལམ་བཏབ་ལ་ཉལ» (the Dpe bsdur ma's Peking and Narthang entry, and eight of eight Yigdzin-1 runs) or «ཐ་མར་རྨི་ལམ་བརྟགས་པ་ལ་ཉལ» (the eye on three readings): is there a sharper image of this leaf, or a reader of the Peking's hand who can say how many syllables stand between «ལམ» and «ལ»? | narrowed; cites svo:p271w |
-| [questions/q0962.md](questions/q0962.md) | question q962 | Does the Dpe bsdur ma, in the Svapnohana's third watch line, leave «བར» against «བར་དུ» unrecorded because the Peking and the Narthang differ from the base there, or because the base reads «བར་དུ» too? | narrowed; cites svo:p271w |
+| [questions/q0961.md](questions/q0961.md) | question q961 | On the Peking print (I1KG13215 img. 310 line 1) the Svapnekṣā's last part of the night reads either «ཐ་མར་རྨི་ལམ་བཏབ་ལ་ཉལ» (the Dpe bsdur ma's Peking and Narthang entry, and eight of eight Yigdzin-1 runs) or «ཐ་མར་རྨི་ལམ་བརྟགས་པ་ལ་ཉལ» (the eye on three readings): is there a sharper image of this leaf, or a reader of the Peking's hand who can say how many syllables stand between «ལམ» and «ལ»? | parked; cites svo:p271w |
+| [questions/q0962.md](questions/q0962.md) | question q962 | Does the Dpe bsdur ma, in the Svapnohana's third watch line, leave «བར» against «བར་དུ» unrecorded because the Peking and the Narthang differ from the base there, or because the base reads «བར་དུ» too? | parked; cites svo:p271w |
 | [questions/q0963.md](questions/q0963.md) | question q963 | Bu ston's text ends with a lineage that names «Jam gsar» and a lo tsā ba whom the machine reads «རྒ་ལོ»; which masters are meant, and is the rite the one BDRC's title «རྨི་ལམ་བརྟག་པ» means, the first syllable of the title line on img. 833 «རྟག» or «བརྟག»? | answered; cites bsr:p825-828 |
 | [questions/q0964.md](questions/q0964.md) | question q964 | In the Tsong kha pa passage the first three parts of the night are called uncertain and the fourth taken, with a verse of the Mañjuśrī root tantra giving phlegm, bile and wind: is this the division by which the Tibetan medical dream texts (SDS, GSM) judge a dream, or a tantric one only? | answered; cites tkg:i385-388, gt:i42, gsm:p263-264, sds:p75-77, rrd.17:p352-355, rrd.18:p285-286 |
-| [questions/q0965.md](questions/q0965.md) | question q965 | Which colours of light go with humans and demi-gods in Bu ston's rite (the machine reads green for humans and yellow for demi-gods)? | narrowed; cites bsr:p825-828 |
+| [questions/q0965.md](questions/q0965.md) | question q965 | Which colours of light go with humans and demi-gods in Bu ston's rite (the machine reads green for humans and yellow for demi-gods)? | parked; cites bsr:p825-828 |
 | [questions/q0966.md](questions/q0966.md) | question q966 | In WB vol. 2 p. 403, are the eight watches (ཐུན་བརྒྱད) of the day-and-night the eight half-watches of the day together with the eight of the night (sixteen in all), as the later books count the Dbyangs 'char's half-watches, or eight in all? | answered; cites svo:p271w, wb.2:p403d |
 | [questions/q0967.md](questions/q0967.md) | question q967 | Which text is the «Dbyangs 'char text» (དབྱངས་འཆར་གཞུང) that the Rnam dpyod quotes (the Rgyus 'grel Mchog dga' is a commentary on it): is the verse in it, or in a commentary? | answered; cites svo:p271x, svo:p271w, svo:p271z |
 | [questions/q0968.md](questions/q0968.md) | question q968 | The Kun 'dus chen mo, from the Mchog dga', gives each of the eight half-watches four chu tshod; eight times four is thirty-two and the day-time at an equinox has thirty: is the four a round figure, or are the half-watches of the Mchog dga' reckoned otherwise? | answered; cites svo:p271y |
-| [questions/q0969.md](questions/q0969.md) | question q969 | The copy in W1NLM9044 part 30 writes the number of the thirds of the night as a numeral and ends with Klong rdol bla ma's colophon and a second writer's («ཅེས་པ་འདི་སྔ་སུམ་པ་མཁན་པོས་བྲིས་པའོ»): who is the writer of the second colophon, and does the numeral stand for «སུམ» or «གསུམ»? | open; cites gdn:i262 |
-| [questions/q0970.md](questions/q0970.md) | question q970 | The unsaddled donkey is «སྒ་མེད» in KBS, RST, WB and (by eye) GDR but «རྒ་མེད» in the machine reading of GDM and GDN: is the scribe's letter a ra-head or a sa-head, and does a reader of the hand know the contraction? | narrowed; cites gdn:i252-254, gdr:i151-157 |
-| [questions/q0971.md](questions/q0971.md) | question q971 | Is the green of the six lights ལྗང་ཁུ (Zhol par khang print) or ལྡང་ཁུ (the Delhi print's machine reading), and what are the first-verse mantra's syllables in Bu ston's rite? | narrowed; cites bsr:p599-603, bsr:p617-621 |
-| [questions/q0972.md](questions/q0972.md) | question q972 | Do the square brackets at the end of the Siddhasāra's fevers chapter on the print (etext p. 77, the «ལྔ») stand on the page as at pp. 72 and 89, and which order of chapters 4 and 5 (signs of death fourth, as the opening list, or fevers fourth, as the contents) is older? | open; cites sds:p72-73, sds:p27 |
-| [questions/q0973.md](questions/q0973.md) | question q973 | How does the Moonbeams read the good messenger «ya mtshan can» in the Four Tantras' ch. 7, and from what source does Gtsang sman take the physician's dawn dream as the first of his examinations? | narrowed; cites gt:i41, gsm:p263-264 |
-| [questions/q0974.md](questions/q0974.md) | question q974 | In the lama's remark in the dream verses (cbl:p236-238) the etext reads «འོ་ཡུག་པ་གཤིན་རྗེ་དུས་མཚན་ནག་མོ་ཡིན་གསུང་སྐད» after the saying that the black girl's binding is the sign of the time of death's arrival: who or what is the «འོ་ཡུག་པ», and is the remark the old annotator's or Mkhyen brtse's? | narrowed; cites cbl:p236-238 |
+| [questions/q0969.md](questions/q0969.md) | question q969 | The copy in W1NLM9044 part 30 writes the number of the thirds of the night as a numeral and ends with Klong rdol bla ma's colophon and a second writer's («ཅེས་པ་འདི་སྔ་སུམ་པ་མཁན་པོས་བྲིས་པའོ»): who is the writer of the second colophon, and does the numeral stand for «སུམ» or «གསུམ»? | parked; cites gdn:i262 |
+| [questions/q0970.md](questions/q0970.md) | question q970 | The unsaddled donkey is «སྒ་མེད» in KBS, RST, WB and (by eye) GDR but «རྒ་མེད» in the machine reading of GDM and GDN: is the scribe's letter a ra-head or a sa-head, and does a reader of the hand know the contraction? | parked; cites gdn:i252-254, gdr:i151-157 |
+| [questions/q0971.md](questions/q0971.md) | question q971 | Is the green of the six lights ལྗང་ཁུ (Zhol par khang print) or ལྡང་ཁུ (the Delhi print's machine reading), and what are the first-verse mantra's syllables in Bu ston's rite? | parked; cites bsr:p599-603, bsr:p617-621 |
+| [questions/q0972.md](questions/q0972.md) | question q972 | Do the square brackets at the end of the Siddhasāra's fevers chapter on the print (etext p. 77, the «ལྔ») stand on the page as at pp. 72 and 89, and which order of chapters 4 and 5 (signs of death fourth, as the opening list, or fevers fourth, as the contents) is older? | parked; cites sds:p72-73, sds:p27 |
+| [questions/q0973.md](questions/q0973.md) | question q973 | How does the Moonbeams read the good messenger «ya mtshan can» in the Four Tantras' ch. 7, and from what source does Gtsang sman take the physician's dawn dream as the first of his examinations? | parked; cites gt:i41, gsm:p263-264 |
+| [questions/q0974.md](questions/q0974.md) | question q974 | In the lama's remark in the dream verses (cbl:p236-238) the etext reads «འོ་ཡུག་པ་གཤིན་རྗེ་དུས་མཚན་ནག་མོ་ཡིན་གསུང་སྐད» after the saying that the black girl's binding is the sign of the time of death's arrival: who or what is the «འོ་ཡུག་པ», and is the remark the old annotator's or Mkhyen brtse's? | parked; cites cbl:p236-238 |
 | [questions/q0975.md](questions/q0975.md) | question q975 | In the verse on the outer signs the Derge reads «ལོ་བརྒྱད» (eight years) and CBL «ལོ་ནི་བརྒྱར» (a hundred years): which is the Indian reading, and which print of the Derge blocks has which? | answered; cites cbs:p247-249 |
 | [questions/q0976.md](questions/q0976.md) | question q976 | In the list of the works the treatise rests on (cbs:p267-268, cbl:p278-279) which works are the «བླ་གབ», the «དུས་ཀྱི་ཕྱི་མ» and the «དུས་ཕྲེང་བ», and is the Fifty on Life the Nāgārjuna work that CBL says it is? | answered; cites cbs:p267-268, cbl:p278-279 |
-| [questions/q0977.md](questions/q0977.md) | question q977 | Are WB's eight watches on p. 403 («ཉིན་མཚན་ཐུན་བརྒྱད») eight of the day and night together, or eight of the day with a further eight of the night? Its division line reads «ཉིན་ཚད», its first line «ཉིན་མཚན». | narrowed; cites wb.2:p403c |
-| [questions/q0978.md](questions/q0978.md) | question q978 | On p. 375, the summer's first stretch «དབྱར་གསུམ་ཉི་གོང[?]་ནམ་ཕྱེད་བར»: is the second word «ཉི་གོང» as Yigdzin-1 has it, or «ཉི་ནུབ» as in spring and autumn? | narrowed; cites wb.1:p375 |
+| [questions/q0977.md](questions/q0977.md) | question q977 | Are WB's eight watches on p. 403 («ཉིན་མཚན་ཐུན་བརྒྱད») eight of the day and night together, or eight of the day with a further eight of the night? Its division line reads «ཉིན་ཚད», its first line «ཉིན་མཚན». | parked; cites wb.2:p403c |
+| [questions/q0978.md](questions/q0978.md) | question q978 | On p. 375, the summer's first stretch «དབྱར་གསུམ་ཉི་གོང[?]་ནམ་ཕྱེད་བར»: is the second word «ཉི་གོང» as Yigdzin-1 has it, or «ཉི་ནུབ» as in spring and autumn? | parked; cites wb.1:p375 |
 | [questions/q0979.md](questions/q0979.md) | question q979 | On p. 403, line 5, «མིག་དམར་འཇོག[?]»: is the last letter ཇ (the earlier passages) or ཛ (Yigdzin-1)? | answered; cites wb.2:p403c, wb.2:p403 |
-| [questions/q0980.md](questions/q0980.md) | question q980 | Which reign or era is «སྲིད་གསལ» in the dated colophon of the 10th text of W1NLM9044 (the ninth year, an ox year, fifteenth of the month Sa ga), and who is the mantra-madman Padma 'od zer? | narrowed; cites gdn:i175 |
-| [questions/q0981.md](questions/q0981.md) | question q981 | Is the writer of the copies, Blo bzang karma bkra shis of the Red-Hat family (GDM's volume, 2nd text) or Blo bzang nyi ma (GDR's volume), the same hand as the dream text's, and can a reader of Mongolian manuscript hands date the three volumes by paper and hand? | narrowed; cites gdm:i82, gdr:i37 |
+| [questions/q0980.md](questions/q0980.md) | question q980 | Which reign or era is «སྲིད་གསལ» in the dated colophon of the 10th text of W1NLM9044 (the ninth year, an ox year, fifteenth of the month Sa ga), and who is the mantra-madman Padma 'od zer? | parked; cites gdn:i175 |
+| [questions/q0981.md](questions/q0981.md) | question q981 | Is the writer of the copies, Blo bzang karma bkra shis of the Red-Hat family (GDM's volume, 2nd text) or Blo bzang nyi ma (GDR's volume), the same hand as the dream text's, and can a reader of Mongolian manuscript hands date the three volumes by paper and hand? | parked; cites gdm:i82, gdr:i37 |
 | [questions/q0982.md](questions/q0982.md) | question q982 | In the Sha za brtsegs pa'i rgyud's ninth section the signs of nearness (black man, black dog, raven, tiger, thunder) stand under the title «the chapter of the dream signs»: are they dreams of the practitioner at the approach, and are the lines after «ཐོག་འཚག་ཉེ་བའི་མཚན་མའོ» a second group, signs of the work succeeding? | answered; cites szb:i463, szb:i463b |
 | [questions/q0983.md](questions/q0983.md) | question q983 | Does Dbang chen dgyes rab rdo rje follow a text for the dream step (he cites the Mantra Stages, «སྔགས་རིམ་ཆེན་མོ»), and does the Vairocana initiation tradition name signs a teacher reads in the pupils' dawn dreams? | answered; cites dgd:i80-82, snr:p349 |
 | [questions/q0984.md](questions/q0984.md) | question q984 | Is the 夢合長者鑑, a dream book listed at forty sen in the publisher's list of the 万代大雑書三世相 (Suzuki Kiemon, 1886), set out in the NDL or any library, and does it carry the table of the days on which a dream is not told with a legend for the slash, or a 初夢 night? | answered; cites mdz:i190 |
-| [questions/q0985.md](questions/q0985.md) | question q985 | On the Derge print (I1344 img. 248–249) are the letters of «དྲི་དམར», «ལོ་བརྒྱད» and «ཀོ་པི་ད་ར» (Yigdzin-1 «ཀོ་བི་དར») those of the Derge etext, or does the eye's pa/ba and da/ra reading differ on a sharper image? | narrowed; cites cbs:p248-249s |
-| [questions/q0986.md](questions/q0986.md) | question q986 | Does the Dbyangs 'char verse, the Gso rig gces btus piece and WB vol. 2 p. 403's «ཆུ་སྲང་བཞི་རེ» use the same 56¼-chu-srang unit as the Mchog dga'? | narrowed; cites svo:p271z |
+| [questions/q0985.md](questions/q0985.md) | question q985 | On the Derge print (I1344 img. 248–249) are the letters of «དྲི་དམར», «ལོ་བརྒྱད» and «ཀོ་པི་ད་ར» (Yigdzin-1 «ཀོ་བི་དར») those of the Derge etext, or does the eye's pa/ba and da/ra reading differ on a sharper image? | parked; cites cbs:p248-249s |
+| [questions/q0986.md](questions/q0986.md) | question q986 | Does the Dbyangs 'char verse, the Gso rig gces btus piece and WB vol. 2 p. 403's «ཆུ་སྲང་བཞི་རེ» use the same 56¼-chu-srang unit as the Mchog dga'? | parked; cites svo:p271z |
 | [questions/q0987.md](questions/q0987.md) | question q987 | The Kun 'dus chen mo etext's spellings «ཐུན་ཕྱིད», «བརྒྱུད» for eight and «ང་དྲུག»: are they the print's, and what follows «ཆུ་ཚོད་རེ་བཞིར» where the etext cuts off before the number? | answered; cites svo:p271z, svo:i626 |
 | [questions/q0988.md](questions/q0988.md) | question q988 | What does the Blue Beryl's clause on Drukpa yogis and Khri srong lde btsan's communities say among those of like kind to the good messenger, broken in the etext, and does the Drikung dka' mchan comment on the verse? | answered; cites gt:i41b, gt:i41c |
 | [questions/q0989.md](questions/q0989.md) | question q989 | What are «རྦད་མགོ» and «དྲྭ་ཕད» among the Drukpa realised ones' marks in the Blue Beryl's clause on those of like kind to the good messenger? | answered; cites gt:i41c, tmz:box7 |
 | [questions/q0990.md](questions/q0990.md) | question q990 | The 夢合延寿袋大成 (1814, 夢占道人), the 夢合判断大成 (1830) and the 清明秘鈔夢判事 (1862), dream books listed in the catalogue without a digitised copy at the NDL, may be held open at another library (Waseda, the University of Tokyo, a university's collection): does any of them set out the table of the days on which a dream is not told, with a legend for the slash, or a 初夢 night and its calendar? | answered; cites mdz:i899567, mdz:i15617 |
 | [questions/q0991.md](questions/q0991.md) | question q991 | On the Mchog dga' print (img. 626, MW1NLM5184) is the last word of «ཆུ་ཚོད་རེ་བཞི་བར་བྱེད་དགོས་སོ» «བཞི་བར» or «བཞིར», and what is meant by each day-and-night must be made re bzhi bar without a number? | answered; cites svo:i626, svo:p271z |
-| [questions/q0992.md](questions/q0992.md) | question q992 | Do images 7–74 of the 夢合延寿袋大成 (NDL pid 2533938), the Kyoto, Kyushu and Tohoku copies, or the 夢合長寿鑑絵抄, 夢合長寿宝 and 夢合早占大成 set out the table of the days on which a dream is not told with a legend for the slash, or a 初夢 night and its calendar? | narrowed; cites mdz:i899567 |
-| [questions/q0993.md](questions/q0993.md) | question q993 | On the Co ne print the second stack of the Svapnohana's Sanskrit title, the end of the fourth watch's line («བར་དུ» as in every other witness, or «པར་དུ»/«པར་བྱ» as the machine reads) and the five words of q864 can be read only from a Co ne image sharper than BDRC's bitonal 2055 px frame; does a reader who holds the Co ne volume (rgyud sha, vol. 28, 133b3–135a3) read them? | narrowed; cites svo:p271a |
+| [questions/q0992.md](questions/q0992.md) | question q992 | Do images 7–74 of the 夢合延寿袋大成 (NDL pid 2533938), the Kyoto, Kyushu and Tohoku copies, or the 夢合長寿鑑絵抄, 夢合長寿宝 and 夢合早占大成 set out the table of the days on which a dream is not told with a legend for the slash, or a 初夢 night and its calendar? | parked; cites mdz:i899567 |
+| [questions/q0993.md](questions/q0993.md) | question q993 | On the Co ne print the second stack of the Svapnohana's Sanskrit title, the end of the fourth watch's line («བར་དུ» as in every other witness, or «པར་དུ»/«པར་བྱ» as the machine reads) and the five words of q864 can be read only from a Co ne image sharper than BDRC's bitonal 2055 px frame; does a reader who holds the Co ne volume (rgyud sha, vol. 28, 133b3–135a3) read them? | parked; cites svo:p271a |
 | [questions/q0994.md](questions/q0994.md) | question q994 | The Svapnohana's title stands as «སྭ…ཨུ་ཧཱ་ནཱ» on the Peking and the Narthang with a box-headed second stack («པྣ» or «བྣ»); is the Sanskrit svapnoha or svapnoddhāra, and does a Sanskritist know the work under a name that fixes the stack? | answered; cites svo:p271a |
-| [questions/q0995.md](questions/q0995.md) | question q995 | Does a hand note between the lines or in the margin of the Drathang print of ch. 81 (GT I4CZ327131 img. 463) carry a dream clause in the second way's line? The notes do not resolve at 2658 px. | open; cites st:p350-351c |
-| [questions/q0996.md](questions/q0996.md) | question q996 | In the glossary to Sde srid's Supplement (I5609 img. 526, line 2, «འདིར་ལྷས/ལྟས་ཚོར་བའི་དུས་དང་») is the stack under the ལ a ྷ or a ྟ? The print is bilevel and Yigdzin-1 reads ལྷས on one copy and ལྟས on the other. | narrowed; cites st:p352d |
-| [questions/q0997.md](questions/q0997.md) | question q997 | Is the Brahmavaivarta's v. 2 of Kṛṣṇajanmakhaṇḍa 73 «tathaiva» or «tatraiva» in the manuscripts of the Kṛṣṇajanmakhaṇḍa? | narrowed; cites bvp:p660 |
-| [questions/q0998.md](questions/q0998.md) | question q998 | Do Svapnādhyāya copies older than the 18th century, if any exist, read a month, half a month or three fortnights for the fourth watch? | narrowed; cites pn1871:i4 |
-| [questions/q0999.md](questions/q0999.md) | question q999 | What are the last words of Item 687's marginal line «yāme caturthe māsaikaṃ …» (Penn Ms. Coll. first leaf), and is the month a corrector's own wording or taken from another manuscript? | narrowed; cites pn1871:i4 |
+| [questions/q0995.md](questions/q0995.md) | question q995 | Does a hand note between the lines or in the margin of the Drathang print of ch. 81 (GT I4CZ327131 img. 463) carry a dream clause in the second way's line? The notes do not resolve at 2658 px. | parked; cites st:p350-351c |
+| [questions/q0996.md](questions/q0996.md) | question q996 | In the glossary to Sde srid's Supplement (I5609 img. 526, line 2, «འདིར་ལྷས/ལྟས་ཚོར་བའི་དུས་དང་») is the stack under the ལ a ྷ or a ྟ? The print is bilevel and Yigdzin-1 reads ལྷས on one copy and ལྟས on the other. | parked; cites st:p352d |
+| [questions/q0997.md](questions/q0997.md) | question q997 | Is the Brahmavaivarta's v. 2 of Kṛṣṇajanmakhaṇḍa 73 «tathaiva» or «tatraiva» in the manuscripts of the Kṛṣṇajanmakhaṇḍa? | parked; cites bvp:p660 |
+| [questions/q0998.md](questions/q0998.md) | question q998 | Do Svapnādhyāya copies older than the 18th century, if any exist, read a month, half a month or three fortnights for the fourth watch? | parked; cites pn1871:i4 |
+| [questions/q0999.md](questions/q0999.md) | question q999 | What are the last words of Item 687's marginal line «yāme caturthe māsaikaṃ …» (Penn Ms. Coll. first leaf), and is the month a corrector's own wording or taken from another manuscript? | parked; cites pn1871:i4 |
 | [questions/q1000.md](questions/q1000.md) | question q1000 | The 雑書夢合 / 三世相小鑑 (Koizumi DIG-ORMK-02344, image 27) and the 清明秘鈔夢判事 (image 34) each carry a table of day branches in seal-script heads with a cell of cursive under each; read the cells letter by letter at 3000 px: is each cell the charm for a bad dream seen on that day, the same in both books, and does either carry the days on which a dream is not told? | answered; cites mdz:i2533938, mdz:i15617 |
 | [questions/q1001.md](questions/q1001.md) | question q1001 | Does the 東都歳事記 (1838) entry for the second day of the first month (the canvases after 16 of the Ochanomizu copy, DIG-OCHA-00706, or the Hiroshima, Tsukuba or Kokubunken copies) name the 初夢, and does the 歳時記栞草's source 紀事 fix the night at New Year's Eve? | answered; cites mdz:i2533938, mdz:i76425418, mdz:i87533211 |
 | [questions/q1002.md](questions/q1002.md) | question q1002 | Do the 東都歳事記's and the 歳時記栞草's wordings of the 初夢 entry, and the 江戸歳事記 reprints of the 1890s, all keep the eve-to-dawn night, and from which year does a 2 January night appear in print? | narrowed; cites mdz:i2533938, mdz:i8369317 |
-| [questions/q1003.md](questions/q1003.md) | question q1003 | What sentence introduces Padma rdo rje's quotation of the Svapnohana (his pp. 16–17, etext chars about 18600–21345), and does he name the Tengyur, the translator or an author there? | narrowed; cites svo:i736 |
+| [questions/q1003.md](questions/q1003.md) | question q1003 | What sentence introduces Padma rdo rje's quotation of the Svapnohana (his pp. 16–17, etext chars about 18600–21345), and does he name the Tengyur, the translator or an author there? | parked; cites svo:i736 |
 | [questions/q1004.md](questions/q1004.md) | question q1004 | Does the Narthang Tengyur catalogue (Bstan pa chos 'gyur ro cog gi dkar chag tshangs pa'i dbyangs, vol. 225 of the Tibet House manuscript, I2KG212509; the etext is unreadable, the entry probably near etext pp. 168 and 200) list the Svapnohana, and with what words for its maker? | answered; cites svo:i736, svo:i77 |
 | [questions/q1005.md](questions/q1005.md) | question q1005 | The Shechen etext opens four Lama Gongdü texts of vol. 42 (the dream text and three others) with a run of 6 to 8 placeholder marks before «namo guru deva ḍākinī hūṃ»; is the ornamental string before the homage one fixed opening of the cycle's texts, written with as many glyphs as the text needs, and what is it? | answered; cites lgd.42:p962b, dds.54:p1-2 |
-| [questions/q1006.md](questions/q1006.md) | question q1006 | In the rite of killing of the oath-bound great man (Rin chen gter mdzod vol. 38) the god «who comes alongside» and the demon «born together» are the two attendants of the enemy; is this the use LGD p. 970 follows, so that «མཉམ་པོར་འོང་བའི་བདུད» is the person's attendant demon and not Chöd's self-clinging? | narrowed; cites lgd.42:p962b |
+| [questions/q1006.md](questions/q1006.md) | question q1006 | In the rite of killing of the oath-bound great man (Rin chen gter mdzod vol. 38) the god «who comes alongside» and the demon «born together» are the two attendants of the enemy; is this the use LGD p. 970 follows, so that «མཉམ་པོར་འོང་བའི་བདུད» is the person's attendant demon and not Chöd's self-clinging? | parked; cites lgd.42:p962b |
 | [questions/q1007.md](questions/q1007.md) | question q1007 | The third Karmapa's verses (after Marpa) call the dream of midnight (ནམ་ཕྱེད) the power of spirits, LGD's «གུང» the time of the afflictions: are the two the same part of the night under two characterisations, or do the traditions differ? | answered; cites lgd.42:p962b, rrd.5:p57-59 |
-| [questions/q1008.md](questions/q1008.md) | question q1008 | Does the 19-line text of PT 55 (Crescenzi and Torricelli 1995, Chen 2017) give any time of the dream (watch of the night, month, day) or only the good/bad division and the three remedies? The abstracts are silent. | open; cites — |
+| [questions/q1008.md](questions/q1008.md) | question q1008 | Does the 19-line text of PT 55 (Crescenzi and Torricelli 1995, Chen 2017) give any time of the dream (watch of the night, month, day) or only the good/bad division and the three remedies? The abstracts are silent. | parked; cites — |
 | [questions/q1009.md](questions/q1009.md) | question q1009 | Which view of the 13 that IDP gives for PT 55 holds the dream text (the 19 lines below the diagram), and can it be read at a higher resolution (Gallica, or the BnF's own viewer) than IDP's 1024 px? | answered; cites — |
-| [questions/q1010.md](questions/q1010.md) | question q1010 | Which 'O yug pa (འོ་ཡུག་པ) is meant in the remark of the dream verses (cbl:p236-238), and does a Sakya record give this saying under his name? | narrowed; cites cbl:p237s |
-| [questions/q1011.md](questions/q1011.md) | question q1011 | In the Dpe bsdur ma vol. 46 (I1PD95891, printed p. 1096-1097) is «གཤིན་རྗེའི་ཆུང་མ» the verse or a small-letter gloss run into it? The scan was not reached (images 1098-1099 returned nothing). | narrowed; cites cbl:p237s |
+| [questions/q1010.md](questions/q1010.md) | question q1010 | Which 'O yug pa (འོ་ཡུག་པ) is meant in the remark of the dream verses (cbl:p236-238), and does a Sakya record give this saying under his name? | parked; cites cbl:p237s |
+| [questions/q1011.md](questions/q1011.md) | question q1011 | In the Dpe bsdur ma vol. 46 (I1PD95891, printed p. 1096-1097) is «གཤིན་རྗེའི་ཆུང་མ» the verse or a small-letter gloss run into it? The scan was not reached (images 1098-1099 returned nothing). | parked; cites cbl:p237s |
 | [questions/q1012.md](questions/q1012.md) | question q1012 | Which Vairocana-specific preparation text (the Vairocanābhisambodhi or its commentaries) names signs that a teacher reads in the pupils' dawn dreams? | answered; cites cbl:p237s, vab:p329-330, vab:p494-495 |
-| [questions/q1013.md](questions/q1013.md) | question q1013 | Who is the lama of the Śramaṇā rite of the 'Brong rtse be'u bum's dream set, and are the Śākyamuni and Tārā rites in any collected works? | narrowed; cites cbl:p237s |
+| [questions/q1013.md](questions/q1013.md) | question q1013 | Who is the lama of the Śramaṇā rite of the 'Brong rtse be'u bum's dream set, and are the Śākyamuni and Tārā rites in any collected works? | parked; cites cbl:p237s |
 | [questions/q1014.md](questions/q1014.md) | question q1014 | The 雑書夢合／三世相小鑑's table (mdz:i234427) and the 万代大雑書古今大成's (mdz:p11) agree in the twelve columns legible; is the slash of the one print present in the other, and which cells of the second month and of the eighth to tenth months read the same (the cells read here in part)? | answered; cites mdz:i234427 |
 | [questions/q1015.md](questions/q1015.md) | question q1015 | In the 清明秘鈔夢判事's ten cells (mdz:i65134) what are the second lines of each cell (the place and manner of sending the dream away), and why do 子 and 丑 have no cell? | answered; cites mdz:i65134, mdz:i15617 |
 | [questions/q1016.md](questions/q1016.md) | question q1016 | What is the work 紀事 that the 歳時記栞草 cites for the 初夢, and does the 栞草's nearby entry 鶏旦 (the dawn of the first day) fix anything about the night? | answered; cites mdz:i7333115, mdz:i87533211, mdz:i87533240 |
@@ -2990,81 +2990,81 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1025.md](questions/q1025.md) | question q1025 | In the opening of Mipham's notes on WB (wb.2:p474) «དུས་ཁམས» is printed where the sense wants «རུས་ཁམས» (clan element); is it a misprint? | answered; cites wb.2:p474 |
 | [questions/q1026.md](questions/q1026.md) | question q1026 | Does the Narthang Tengyur catalogue (I2KG212509, vol. 225) list the Svapnohana anywhere, and where? Images 3-140 and the rest were not read; the entry is absent from the Black Lord run (images 202-206) where the Derge and Jo nang order would put it. | answered; cites svo:i197, svo:i77 |
 | [questions/q1027.md](questions/q1027.md) | question q1027 | Are the «two condensed meanings» of the Deceiving Death by Ngag dbang grags pa in the Narthang catalogue (svo:i197) the 360-verse work that stands before the Svapnohana in the Derge? The line names no verse count. | answered; cites svo:i197, svo:i77 |
-| [questions/q1028.md](questions/q1028.md) | question q1028 | What do the two groups of day branches in each month of the table of the days a dream is not told mean (the gap or slash before the last group: mdz:p11, mdz:i234427b, the 萬歳大雑書日用寳 image 121)? No print gives a legend. | narrowed; cites mdz:i234427b, mdz:i897744 |
-| [questions/q1029.md](questions/q1029.md) | question q1029 | Do the 嘉永大雑書三世相 prints (Kokubunken 200024108, 300132222) and the 大雜書三世相 copies of Nagoya and Tohoku (100339325, 100445829, 100445244), and the other eleven 三世相小鑑 prints, carry the same leaf? | narrowed; cites mdz:i234427b |
+| [questions/q1028.md](questions/q1028.md) | question q1028 | What do the two groups of day branches in each month of the table of the days a dream is not told mean (the gap or slash before the last group: mdz:p11, mdz:i234427b, the 萬歳大雑書日用寳 image 121)? No print gives a legend. | parked; cites mdz:i234427b, mdz:i897744 |
+| [questions/q1029.md](questions/q1029.md) | question q1029 | Do the 嘉永大雑書三世相 prints (Kokubunken 200024108, 300132222) and the 大雜書三世相 copies of Nagoya and Tohoku (100339325, 100445829, 100445244), and the other eleven 三世相小鑑 prints, carry the same leaf? | parked; cites mdz:i234427b |
 | [questions/q1030.md](questions/q1030.md) | question q1030 | Is the list of figures after «the marks of a true dream» (the twelve houses, elephant, god, monkey, asura, siddha, gandharva, yakṣa; mmk.1:p403-404, mmk.2:p152-153) the content of the fourth watch's dream, or a separate statement; and what is the Tibetan «སྡིག་པ» for, where the zodiac has Scorpio? | answered; cites mmk.1:p403-404 |
 | [questions/q1031.md](questions/q1031.md) | question q1031 | How does the Sngags rim chen mo's «the first three watches are not certain, so the fourth is used» come from the root tantra's verse: is it Tsong kha pa's inference from the three humours and «true», or does a commentary on the Mañjuśrīmūlakalpa say it? | answered; cites mmk.1:p397-399 |
-| [questions/q1032.md](questions/q1032.md) | question q1032 | What do the lines «རྨི་ལམ་ཞེས་བྱ་ཡོད་པ་སྤངས། བྱ་བ་དུས་ཀྱི་རིམ་པ་ཉིད། དེ་ཉིད་གཟིགས་པས་བསྟན་པ་ཡིན» (Toh 543 pp. 400-401) mean: is the dream «given up» in every way, and what is «the order of the times of the act»? | narrowed; cites mmk.1:p400-401 |
-| [questions/q1033.md](questions/q1033.md) | question q1033 | Does the Tibetan tradition hold a dream seen on the night of the tenth or fifteenth lunar day to be better, truer or more worth telling than one on another night? Nine of the thirteen hits of «ཚེས་བཅུའི་ནུབ་མོ་རྨི་ལམ» and «ཚེས་བཅོ་ལྔའི་ནུབ་མོ་རྨི་ལམ» are visions on those nights, mostly of Orgyan or a dākinī; no sentence states a rule. | narrowed; cites dds.1:p523, tsl.27:i221, tsl.27:i225 |
-| [questions/q1034.md](questions/q1034.md) | question q1034 | What is «མར་ངོའི་རྨི་ལམ་མང་དུས་སུ། ཞག་དགུའི་བར་དུ་གཏང་བར་བྱ» in the rite for conceiving a boy? Is «རྨི་ལམ» the dream or a misreading, and what is given for nine days? One print has «མ་དུས་», the other «མང་དུས་». | narrowed; cites dds.12:p439, dds.12:p148 |
+| [questions/q1032.md](questions/q1032.md) | question q1032 | What do the lines «རྨི་ལམ་ཞེས་བྱ་ཡོད་པ་སྤངས། བྱ་བ་དུས་ཀྱི་རིམ་པ་ཉིད། དེ་ཉིད་གཟིགས་པས་བསྟན་པ་ཡིན» (Toh 543 pp. 400-401) mean: is the dream «given up» in every way, and what is «the order of the times of the act»? | parked; cites mmk.1:p400-401 |
+| [questions/q1033.md](questions/q1033.md) | question q1033 | Does the Tibetan tradition hold a dream seen on the night of the tenth or fifteenth lunar day to be better, truer or more worth telling than one on another night? Nine of the thirteen hits of «ཚེས་བཅུའི་ནུབ་མོ་རྨི་ལམ» and «ཚེས་བཅོ་ལྔའི་ནུབ་མོ་རྨི་ལམ» are visions on those nights, mostly of Orgyan or a dākinī; no sentence states a rule. | parked; cites dds.1:p523, tsl.27:i221, tsl.27:i225 |
+| [questions/q1034.md](questions/q1034.md) | question q1034 | What is «མར་ངོའི་རྨི་ལམ་མང་དུས་སུ། ཞག་དགུའི་བར་དུ་གཏང་བར་བྱ» in the rite for conceiving a boy? Is «རྨི་ལམ» the dream or a misreading, and what is given for nine days? One print has «མ་དུས་», the other «མང་དུས་». | parked; cites dds.12:p439, dds.12:p148 |
 | [questions/q1035.md](questions/q1035.md) | question q1035 | Why is the twelfth month of the Catuṣpīṭha and Vajradākatantra list called «རྨི་ལམ་གྱི་ཟླ་བ» (the Dream month)? Is it the Pleiades month (smin drug zla ba), as a modern dictionary's snippet says, and does the name say anything about dreams? | answered; cites dds.10:p38, dds.26:p119-120 |
 | [questions/q1036.md](questions/q1036.md) | question q1036 | Which text and author is the death-sign teaching «ནམ་ཕྱེད་ཀྱི་རྨི་ལམ་བརྟག་པ» (the midnight dream, with the Gya skag mountain and the naked donkey rider)? BDRC puts it under the Gdams ngag mdzod, under Mar pa Chos kyi blo gros, and in a Lho brag pa collection. | answered; cites dds.9:p173, dds.9:p173-174 |
-| [questions/q1037.md](questions/q1037.md) | question q1037 | In Rtsa gsum gling pa's life (tsl.30:i87), is the «Monkey month» (སྤྲེལ་ཟླ) the ninth lunar month (monkey-year animal) or a month named by another reckoning? The page gives the tenth day but no year. | narrowed; cites tsl.30:i86-88, wb.1:p163 |
-| [questions/q1038.md](questions/q1038.md) | question q1038 | In the passage about conception dreams (tsl.30:i38) what do «སུན་ཀ» and, in the diviner's words, «ལན་འདུག» mean? Is the reading «a harm» and «the place has a debt» right? | narrowed; cites tsl.30:i36-38 |
+| [questions/q1037.md](questions/q1037.md) | question q1037 | In Rtsa gsum gling pa's life (tsl.30:i87), is the «Monkey month» (སྤྲེལ་ཟླ) the ninth lunar month (monkey-year animal) or a month named by another reckoning? The page gives the tenth day but no year. | parked; cites tsl.30:i86-88, wb.1:p163 |
+| [questions/q1038.md](questions/q1038.md) | question q1038 | In the passage about conception dreams (tsl.30:i38) what do «སུན་ཀ» and, in the diviner's words, «ལན་འདུག» mean? Is the reading «a harm» and «the place has a debt» right? | parked; cites tsl.30:i36-38 |
 | [questions/q1039.md](questions/q1039.md) | question q1039 | In vol. 30 i139, what does «བཅུ་གསུམ་རང་ལོ་སྐག་ཐོག་ལ» mean (the age-thirteen term with «སྐག»)? Is it a technical year or term, or a scribal mistake? | answered; cites tsl.30:i138-140, tsl.30:i193-194, tsl.30:i505 |
 | [questions/q1040.md](questions/q1040.md) | question q1040 | Is the tenth day on which Rtsa gsum gling pa's goddess-sister fixes his start of Dharma, and the ninth day of the Heruka dream, tied to the lunar-day series of the tenth (Guru's day) in the lineage, or only the date of that one dream? | answered; cites tsl.30:i86-88, tsl.27:i221, tsl.27:i225, tsl.30:i240, tsl.30:i277, tsl.30:i287, tsl.30:i661 |
 | [questions/q1041.md](questions/q1041.md) | question q1041 | Is the verse list at tsl.27:i203-205 Rtsa gsum gling pa's own treasure text (the Gsang ba zil gnon) quoted by the compiler, or the compiler's verse? | answered; cites tsl.27:i203-205, tsl.27:i190-211 |
-| [questions/q1042.md](questions/q1042.md) | question q1042 | From what is the night counted for the thirty parts of the Mchog dga's dream rule (dusk is the only start that fits «dawn» for thirty), why is a part of the junction that holds the moment of the question read as a part of the night, and which night does a question about a dream mean? | narrowed; cites kd.3:p179-180 |
-| [questions/q1043.md](questions/q1043.md) | question q1043 | In the thirty-part chart (kd.3:p129-130) the Kun 'dus etext prints the left row of numbers for the equal houses as 5, 5, 8, 7, 5 although it says «reversed». Is it 5, 7, 8, 5, 5? The author's example (27 = Mars) fits the reversed stretches. | narrowed; cites kd.3:p129-130 |
+| [questions/q1042.md](questions/q1042.md) | question q1042 | From what is the night counted for the thirty parts of the Mchog dga's dream rule (dusk is the only start that fits «dawn» for thirty), why is a part of the junction that holds the moment of the question read as a part of the night, and which night does a question about a dream mean? | parked; cites kd.3:p179-180 |
+| [questions/q1043.md](questions/q1043.md) | question q1043 | In the thirty-part chart (kd.3:p129-130) the Kun 'dus etext prints the left row of numbers for the equal houses as 5, 5, 8, 7, 5 although it says «reversed». Is it 5, 7, 8, 5, 5? The author's example (27 = Mars) fits the reversed stretches. | parked; cites kd.3:p129-130 |
 | [questions/q1044.md](questions/q1044.md) | question q1044 | Are the «staff» (dbyu gu, kd.3:p140) and the «water-hour» (chu tshod, pp. 141-143) the same third place of the five places in the Mchog dga'? | answered; cites kd.3:p125-126, kd.3:p32, kd.3:p120, kd.3:p121, kd.3:p122 |
 | [questions/q1045.md](questions/q1045.md) | question q1045 | The 国文研 print (bid 200013909) and the Ebara volume bind the 夢人に咄さぬ日 table with a colophon that names a Kyoto bookseller; is the street line 京綾小路ふやゝ町西入 or 京松原通冨小路西入 (the cursive of the three glyphs after 綾小路 or 松原通)? | answered; cites mdz:i426556 |
 | [questions/q1046.md](questions/q1046.md) | question q1046 | The 六甲の夢うらなひ of the 夢合長寿鑑絵抄 (image 27) gives a meaning to a dream for each of the sixty days; do its articles for the days of the table (the days named by branch in mdz:p11, e.g. 未 申 戌 in the first month) speak of keeping the dream silent, and what are its sixty articles in full? | answered; cites mdz:i426556, mdz:i426556b |
 | [questions/q1047.md](questions/q1047.md) | question q1047 | Does the Derge's «སྡིག་པ» at the eighth place of the list of houses (mmk.1:p403) render a Sanskrit word other than «vṛścika» (the lists in ch. 1 and ch. 18 have «vṛścika»), and is «སྦལ་པ» (frog) for «karkaṭa» (crab) a variant or a slip? | answered; cites mmk.1:p403-404, mmk.1:p246, mmk.1:p429, mmk.2:p19 |
-| [questions/q1048.md](questions/q1048.md) | question q1048 | In the lines «བྱ་བ་དུས་ཀྱི་རིམ་པ་ཉིད» (mmk.1:p400-401) is the Sanskrit's word «krama» (order) or «sama» (equal), and does «རྨི་ལམ་ཞེས་བྱ་ཡོད་པ་སྤངས» mean all dreams are set aside or only the «dream-named» kind? | narrowed; cites mmk.1:p400-401 |
-| [questions/q1049.md](questions/q1049.md) | question q1049 | Is the Sakya explanation that the first watch is mixed with the day, the midnight watches are deep sleep and the dawn watch is clear (Kun dga' rin chen; Rgyud sde kun btus pp. 460-461) older than him, for instance in a Sakya or Indian commentary on the Mañjuśrīmūlakalpa? | open; cites mmk.1:p397-399 |
+| [questions/q1048.md](questions/q1048.md) | question q1048 | In the lines «བྱ་བ་དུས་ཀྱི་རིམ་པ་ཉིད» (mmk.1:p400-401) is the Sanskrit's word «krama» (order) or «sama» (equal), and does «རྨི་ལམ་ཞེས་བྱ་ཡོད་པ་སྤངས» mean all dreams are set aside or only the «dream-named» kind? | parked; cites mmk.1:p400-401 |
+| [questions/q1049.md](questions/q1049.md) | question q1049 | Is the Sakya explanation that the first watch is mixed with the day, the midnight watches are deep sleep and the dawn watch is clear (Kun dga' rin chen; Rgyud sde kun btus pp. 460-461) older than him, for instance in a Sakya or Indian commentary on the Mañjuśrīmūlakalpa? | parked; cites mmk.1:p397-399 |
 | [questions/q1050.md](questions/q1050.md) | question q1050 | In ch. 18 of the Mañjuśrī root tantra a watch is «four chu tshod» and also «four yud tsam» while the day has «thirty yud tsam» (pp. 438-439); how are these counted, and is the dream verse's fourth watch the one between midnight and dawn, given that the omens count three watches, midnight, dawn and sunrise (pp. 436-437)? | answered; cites mmk.1:p397-399, mmk.1:p438a |
 | [questions/q1051.md](questions/q1051.md) | question q1051 | The 六甲の夢うらなひ takes the same lines for every dream of a day and is no list of dream objects; is it a rendering of a known older day-table for the sixty days (Chinese 六十甲子 dream tables, Japanese 夢占 of the 大雑書), and which one does the 夢合長寿鑑絵抄 follow? | answered; cites mdz:i426556b |
 | [questions/q1052.md](questions/q1052.md) | question q1052 | P.3908's rule of silence (ch. 23) is for a bad dream seen in the night; does any Chinese or Japanese text read as a rule for dreams «good and bad alike» on listed days, as the Edo table's closing line does (善悪ともに語らず), or is the Edo rule a Japanese widening of the bad-dream rule? | answered; cites cdb:i13-16, mdz:i772010 |
-| [questions/q1053.md](questions/q1053.md) | question q1053 | P.3908 numbers the chapter of the 建除 days 廿一 and has no chapter of the ten stems; a modern reference list gives a chapter 十干日得夢章 as 21 and the 建除 as 22. Does another manuscript of the book (S.5900 holds only the preface and chapter 1) have a ten-stem chapter, or is that reference's list an error? | narrowed; cites cdb:i13-16 |
+| [questions/q1053.md](questions/q1053.md) | question q1053 | P.3908 numbers the chapter of the 建除 days 廿一 and has no chapter of the ten stems; a modern reference list gives a chapter 十干日得夢章 as 21 and the 建除 as 22. Does another manuscript of the book (S.5900 holds only the preface and chapter 1) have a ten-stem chapter, or is that reference's list an error? | parked; cites cdb:i13-16 |
 | [questions/q1054.md](questions/q1054.md) | question q1054 | In the Yongle dadian's day entries the dream line carries the words 牛黄, 廨 or 欄 or 倉囷, and 不將 after the omen; what do they name, and what are the books 雷英發編『萬曆錦囊拾遺備用』 and 呂茂明編『陰陽備用選擇成書』 and their dates, given that the volume is of 1408 and the title names a Wanli? | answered; cites cdb:box1 |
 | [questions/q1055.md](questions/q1055.md) | question q1055 | The measure of ch. 18 gives a watch as four chu tshod and as four yud tsam and the day-and-night as thirty yud tsam; is the tantra's chu tshod the same length as its yud tsam (one thirty-second of the day-and-night, as in the Hevajra and Kālacakra books' 32 water-hours), and is «four» a rounding of the 3¾ of thirty over eight? | answered; cites mmk.1:p438a, mmk.1:p438-439 |
 | [questions/q1056.md](questions/q1056.md) | question q1056 | What are the Sanskrit names behind the twelve yud tsam of the day on p. 438 (དཀར, བྱམས་ལྡན, མིག་དམར, དྲག་བུ, དབང་ཆེན, དག་པ, བྱི་བཞིན, ལེགས་མཛེས, འཁོར, འཁོར་བར་བྱེད་པ, དགེ་བ་སྦྱིན, ཟླ་བ་མཆོག་སྦྱིན་པ), and do they belong to a list of muhūrta names? | answered; cites mmk.1:p438a |
 | [questions/q1057.md](questions/q1057.md) | question q1057 | The Derge has the measure of time and the earthquakes by watch; the Sanskrit edition (as far as its OCR shows) has neither: does the Sanskrit of another print or of part 2 carry them, or is this a different recension? | answered; cites mmk.2:p179-181, mmk.2:p158-160 |
 | [questions/q1058.md](questions/q1058.md) | question q1058 | Does the «middle watch» (བར་མའི་ཐུན) of the earthquake omens and of the births mean the second watch, or the middle of the night; and is the fourth watch of the dream verse named anywhere in the tantra? | answered; cites mmk.1:p435-436 |
-| [questions/q1059.md](questions/q1059.md) | question q1059 | The Sngags rim chen mo says Mar me mdzad bzang po (Dīpaṃkarabhadra) says the Ender of Obstructors (བགེགས་མཐར་བྱེད) destroys the obstructors of a bad dream; his Guhyasamāja rite in 450 verses (Derge etext VE23703_1358, pp. 155-156) has «ལས་ཀུན་བྱེད་པ» and «ཐབས་སྦྱོར»; does Tsong kha pa read these as the Ender of Obstructors, or does he cite another work or another reading? | narrowed; cites mmb:p155-156 |
-| [questions/q1060.md](questions/q1060.md) | question q1060 | Does the Sngags rim chen mo's copy of Dārikapa's verse really read «ལྟས་དག་མཐོང་ན་སྤངས་ནས་ནི» and «ནང་པར་ང་ལ་རབ་ཏུ་ཟློས», where both Tengyur prints read «ལངས་ནས་ནི» and (Derge) «ནང་པར་དེ་ལའང་»; which is the sense, «having given up (the work)» or «on rising»? | narrowed; cites trt:p418-419 |
-| [questions/q1061.md](questions/q1061.md) | question q1061 | On the scan of the Derge Kanjur's Common Tantra (I1KG9222, image 295), does the line read «ཤར་ཕྱོགས་སྔས་ལྟས» (the etext) or «སྔས་བལྟས» (the Sngags rim chen mo)? | narrowed; cites sct:p295-297 |
+| [questions/q1059.md](questions/q1059.md) | question q1059 | The Sngags rim chen mo says Mar me mdzad bzang po (Dīpaṃkarabhadra) says the Ender of Obstructors (བགེགས་མཐར་བྱེད) destroys the obstructors of a bad dream; his Guhyasamāja rite in 450 verses (Derge etext VE23703_1358, pp. 155-156) has «ལས་ཀུན་བྱེད་པ» and «ཐབས་སྦྱོར»; does Tsong kha pa read these as the Ender of Obstructors, or does he cite another work or another reading? | parked; cites mmb:p155-156 |
+| [questions/q1060.md](questions/q1060.md) | question q1060 | Does the Sngags rim chen mo's copy of Dārikapa's verse really read «ལྟས་དག་མཐོང་ན་སྤངས་ནས་ནི» and «ནང་པར་ང་ལ་རབ་ཏུ་ཟློས», where both Tengyur prints read «ལངས་ནས་ནི» and (Derge) «ནང་པར་དེ་ལའང་»; which is the sense, «having given up (the work)» or «on rising»? | parked; cites trt:p418-419 |
+| [questions/q1061.md](questions/q1061.md) | question q1061 | On the scan of the Derge Kanjur's Common Tantra (I1KG9222, image 295), does the line read «ཤར་ཕྱོགས་སྔས་ལྟས» (the etext) or «སྔས་བལྟས» (the Sngags rim chen mo)? | parked; cites sct:p295-297 |
 | [questions/q1062.md](questions/q1062.md) | question q1062 | Is the Garland of the Sngags rim chen mo the Vajrāvalī of Abhayākaragupta, as the matching wording of the whirling-mantra rite and of «ཐེག་པ་ཆེན་པོ་ཉིད་རྒྱུད་ནས་མཆོག་ཏུ་ཆེར་འབྱུང་བ» suggests, and what does the Derge print of the Vajrāvalī read at the line the OCR gives as «ཨ་རི་ལ་ལྷུང་བ» (the Sngags rim chen mo: «རི་ལས་ལྷུང་བ», falling from a mountain)? | answered; cites vjv:p230-231, vjv:p230-231b |
 | [questions/q1063.md](questions/q1063.md) | question q1063 | In Klu'i byang chub's line «མི་དགེ་དགེ་ནི་རྨི་ལམ་བདག །མེད་པའི་གཏམ་གྱིས་རྣམ་པར་སྦྱང་», is the sense «the dream, whether non-virtuous or virtuous, purify it by the talk of selflessness», as the Sngags rim chen mo's «བདག་མེད་པའི་དོན་བསམས་ནས་སྦྱང་བར་བཤད» takes it? | answered; cites nbv:p273-274 |
-| [questions/q1064.md](questions/q1064.md) | question q1064 | Who wrote the companion method on the death signs (the midnight dream, «'pho ba spyi rtol ma'i lhan thabs») that ends the Lho brag pa transference text in the Gdams ngag mdzod, the Bka' brgyud sngags mdzod and Marpa's collected works, and the history of the four sheets before it, which says «I» (བདག) of a holder who received them alone: is the «I» a named disciple of the lineage, and does any Kagyu catalogue give the author of the history and of the companion methods? | narrowed; cites dds.9:p173-174 |
+| [questions/q1064.md](questions/q1064.md) | question q1064 | Who wrote the companion method on the death signs (the midnight dream, «'pho ba spyi rtol ma'i lhan thabs») that ends the Lho brag pa transference text in the Gdams ngag mdzod, the Bka' brgyud sngags mdzod and Marpa's collected works, and the history of the four sheets before it, which says «I» (བདག) of a holder who received them alone: is the «I» a named disciple of the lineage, and does any Kagyu catalogue give the author of the history and of the companion methods? | parked; cites dds.9:p173-174 |
 | [questions/q1065.md](questions/q1065.md) | question q1065 | The dream verse «gang zhig gi ni rmi lam mthar …» is in the Derge Kanjur's Saṃvarodaya, ch. 19 (dds.25:p580-582); is the Sanskrit of the Śrī Mahāsaṃvarodaya (the verses on «Time-Night», dus mtshan, and the six months) the same in the Sanskrit and the other Tibetan translations (Peking, Narthang, the Dpe bsdur ma), and is «dus mtshan» there «kālarātri»? | answered; cites dds.25:p580-582, dds.25:p580-583 |
 | [questions/q1066.md](questions/q1066.md) | question q1066 | In the Hevajra rite of Marpa's collected works the dream verses (the donkey, monkey, ant-hill, the black girl «Time-Night», the months) stand as the bad signs of the empowerment's dream: are they the Hevajra Tantra's own words, the Sdom 'byung's, or the rite's compiler's, and what is its author's name? | answered; cites dds.19:p53-55 |
-| [questions/q1067.md](questions/q1067.md) | question q1067 | Why does the Gdams ngag mdzod's teaching name the midnight dream (ནམ་ཕྱེད) as the place of the death-sign images, when the Vajrāvalī rite says the middle watches give no dream, the Karmapa's saying (after Marpa) makes the midnight dream the power of spirits, and the Four Tantras name only the early night and dawn: is nam phyed there «the midnight dream» or a way of saying «the night's dream»? | narrowed; cites dds.9:p173-174, tmz:box5 |
-| [questions/q1068.md](questions/q1068.md) | question q1068 | In Tilopa's Tika and the Ras chung collection the red-nosed monkey going east gives death «at the early morning of the next day» (nang par snga dro nyid du 'chi), and in 'Jig rten mgon po's questions «after three days»: which of the two is the older reading, and is «after three days» (zhag gsum nas) the Ras chung «next dawn» miscopied or a different count? | narrowed; cites dds.15:p119-121 |
-| [questions/q1069.md](questions/q1069.md) | question q1069 | Does the Vajrāvalī manual of Sa bzang 'Phags pa gzhon nu blo gros, of Mnga' ris Rab 'byams pa Tshul khrims 'od zer or of Mkhas grub Dpal ldan rdo rje pa, the sources Nam mkha' dpal bzang names for his manual, give the reason that the first watch is mixed with the day, the middle two are deep sleep and the last is clear, or the rule of the last watch at all? | narrowed; cites rsk:p459-461 |
-| [questions/q1070.md](questions/q1070.md) | question q1070 | Which work in the second volume of Kun dga' rin chen's collected works (BDRC MW1KG4326, etext volume VE1KG4326_009, hit at character 14273) holds his wording of the reason for the last watch, and is it earlier than Nam mkha' dpal bzang's manual of 1581 (a reader with the volume's scan)? | narrowed; cites rsk:p459-461 |
+| [questions/q1067.md](questions/q1067.md) | question q1067 | Why does the Gdams ngag mdzod's teaching name the midnight dream (ནམ་ཕྱེད) as the place of the death-sign images, when the Vajrāvalī rite says the middle watches give no dream, the Karmapa's saying (after Marpa) makes the midnight dream the power of spirits, and the Four Tantras name only the early night and dawn: is nam phyed there «the midnight dream» or a way of saying «the night's dream»? | parked; cites dds.9:p173-174, tmz:box5 |
+| [questions/q1068.md](questions/q1068.md) | question q1068 | In Tilopa's Tika and the Ras chung collection the red-nosed monkey going east gives death «at the early morning of the next day» (nang par snga dro nyid du 'chi), and in 'Jig rten mgon po's questions «after three days»: which of the two is the older reading, and is «after three days» (zhag gsum nas) the Ras chung «next dawn» miscopied or a different count? | parked; cites dds.15:p119-121 |
+| [questions/q1069.md](questions/q1069.md) | question q1069 | Does the Vajrāvalī manual of Sa bzang 'Phags pa gzhon nu blo gros, of Mnga' ris Rab 'byams pa Tshul khrims 'od zer or of Mkhas grub Dpal ldan rdo rje pa, the sources Nam mkha' dpal bzang names for his manual, give the reason that the first watch is mixed with the day, the middle two are deep sleep and the last is clear, or the rule of the last watch at all? | parked; cites rsk:p459-461 |
+| [questions/q1070.md](questions/q1070.md) | question q1070 | Which work in the second volume of Kun dga' rin chen's collected works (BDRC MW1KG4326, etext volume VE1KG4326_009, hit at character 14273) holds his wording of the reason for the last watch, and is it earlier than Nam mkha' dpal bzang's manual of 1581 (a reader with the volume's scan)? | parked; cites rsk:p459-461 |
 | [questions/q1071.md](questions/q1071.md) | question q1071 | Is the wording «the first three of the night made four parts are not certain, so the examination is in the fourth» of the Drukpa manuals (Yon tan 'od dam bstan 'dzin don kun grub; Mkhas dbang Sangs rgyas rdo rje, who names Padma dkar po and Lha rtse ba Ngag dbang bzang po as his teachers) taken from Tsong kha pa's Sngags rim chen mo or from a Drukpa manual older than both, for instance one of Padma dkar po's? | answered; cites dkb:p163-164, snr:p367-371 |
 | [questions/q1072.md](questions/q1072.md) | question q1072 | When the Sakya manual says that in the second and third watches «no dream comes», does it mean that no dream is dreamed, or that none is to be counted, given that the root tantra describes dreams of bile and wind for them? | answered; cites rsk:p459-461 |
-| [questions/q1073.md](questions/q1073.md) | question q1073 | Where the Derge print itself has «མེ་དང་ཁྲག» or «མེད་དང་ཁྲག» and «རྨི་བ་ཡིན» or «རྨི་ལམ་ཡིན» (dyc:p121-122, dyc:i121-122), would a scan of the Derge block print at more than the 2008 px BDRC serves, or another Derge scan, say? The Narthang and Peking prints read «མེ» and «རྨི་བ». | narrowed; cites dyc:i121-122 |
-| [questions/q1074.md](questions/q1074.md) | question q1074 | Who are the «རྒྱ་བལ་ཁ་ཅིག» (some of the Chinese and Nepalese) of the Mchog dga', whose lines give Saturn «bad company and climbing hills» in the dream (kd.3:p177-179)? No print of the root has the lines; BDRC's exact-phrase search finds them in the Kun 'dus chen mo only. | narrowed; cites dyc:i121-122 |
-| [questions/q1075.md](questions/q1075.md) | question q1075 | Does the Mchog dga' take its lines on Saturn in the tenth and eleventh place (kd.3:p187) and on Saturn with Ketu (kd.3:p315) from a book of its own reckoning? They are in no text of the root. | open; cites dyc:i121-122 |
-| [questions/q1076.md](questions/q1076.md) | question q1076 | Do the interlinear glosses of the Narthang, Peking and Gser bris ma prints, which open at the dream verses with a note on whether the instant (tattāla) or the nine-part is looked at (dycn:i127-128), come from the same hand as the Mchog dga's discussion of the field lord (kd.3:p177-179)? | open; cites dyc:i121-122 |
+| [questions/q1073.md](questions/q1073.md) | question q1073 | Where the Derge print itself has «མེ་དང་ཁྲག» or «མེད་དང་ཁྲག» and «རྨི་བ་ཡིན» or «རྨི་ལམ་ཡིན» (dyc:p121-122, dyc:i121-122), would a scan of the Derge block print at more than the 2008 px BDRC serves, or another Derge scan, say? The Narthang and Peking prints read «མེ» and «རྨི་བ». | parked; cites dyc:i121-122 |
+| [questions/q1074.md](questions/q1074.md) | question q1074 | Who are the «རྒྱ་བལ་ཁ་ཅིག» (some of the Chinese and Nepalese) of the Mchog dga', whose lines give Saturn «bad company and climbing hills» in the dream (kd.3:p177-179)? No print of the root has the lines; BDRC's exact-phrase search finds them in the Kun 'dus chen mo only. | parked; cites dyc:i121-122 |
+| [questions/q1075.md](questions/q1075.md) | question q1075 | Does the Mchog dga' take its lines on Saturn in the tenth and eleventh place (kd.3:p187) and on Saturn with Ketu (kd.3:p315) from a book of its own reckoning? They are in no text of the root. | parked; cites dyc:i121-122 |
+| [questions/q1076.md](questions/q1076.md) | question q1076 | Do the interlinear glosses of the Narthang, Peking and Gser bris ma prints, which open at the dream verses with a note on whether the instant (tattāla) or the nine-part is looked at (dycn:i127-128), come from the same hand as the Mchog dga's discussion of the field lord (kd.3:p177-179)? | parked; cites dyc:i121-122 |
 | [questions/q1077.md](questions/q1077.md) | question q1077 | The Edo 六甲の夢うらなひ gives each of the sixty days a cell of one quarter, one person and one outcome, and no Chinese table read has that shape; does a Japanese 大雑書, 夢合 or 暦注 text before the 夢合長寿鑑絵抄 carry the same sixty cells? | answered; cites cdb:box1 |
-| [questions/q1078.md](questions/q1078.md) | question q1078 | The Yongle dadian's day lines for 甲子 to 癸卯 and 壬戌 to 癸亥 are lost with the volumes; is the book 雷英發編萬曆錦囊拾遺備用 or the Yuan 新編萬曆錦囊星家總括 (the day part, 日纂) held in a library with an open scan readable at size? | narrowed; cites cdb:box1 |
-| [questions/q1079.md](questions/q1079.md) | question q1079 | In the Yongle dadian's lines the word 不將 stands after 牛黃's place on every day, yet 選擇要略 says 壬子 and 癸丑 have no 不將; is the Yongle line's 不將 the marriage term or a word of the ox-yellow note? | narrowed; cites cdb:box1 |
+| [questions/q1078.md](questions/q1078.md) | question q1078 | The Yongle dadian's day lines for 甲子 to 癸卯 and 壬戌 to 癸亥 are lost with the volumes; is the book 雷英發編萬曆錦囊拾遺備用 or the Yuan 新編萬曆錦囊星家總括 (the day part, 日纂) held in a library with an open scan readable at size? | parked; cites cdb:box1 |
+| [questions/q1079.md](questions/q1079.md) | question q1079 | In the Yongle dadian's lines the word 不將 stands after 牛黃's place on every day, yet 選擇要略 says 壬子 and 癸丑 have no 不將; is the Yongle line's 不將 the marriage term or a word of the ox-yellow note? | parked; cites cdb:box1 |
 | [questions/q1080.md](questions/q1080.md) | question q1080 | What does «བྱེས་སུ» (byes su) mean in «རྨི་ལམ་བྱེས་སུ་ཉལ་བ་རྨི» (he dreams of lying down «byes su»; kd.3:p647-648, WB vol. 1 p. 381)? WB's verses use it also in «བྱེས་སུ་འཁྱམས» and «བྱེས་སུ་ཤི་བ» (wandering, dying «byes su»), and no gloss has been found. | answered; cites kd.3:p647-648 |
 | [questions/q1081.md](questions/q1081.md) | question q1081 | What is «ཙབ་ཙུབ» (tsab tsub) in «རྨི་ལམ་ཙབ་ཙུབ་ཤིན་ཏུ་མང» (the five yellow of birth, kd.3:p597, WB vol. 1 pp. 290-291)? The pool's «རྨི་ལམ་རྩུབ» (rough) and «ཟ་ཟི» (confused) do not gloss it. | answered; cites kd.3:p597 |
-| [questions/q1082.md](questions/q1082.md) | question q1082 | In the entries of the hour's elements, do the lines on the asker's bed, pillow and burnt food, with «the dream is troubled; the father and the forefathers; of five or three brothers a death by the knife; the god a white man on a white horse» (kd.3:p588-589; WB vol. 2 p. 160), tell of the asker's own last night before coming, as the diviner's patter of a pebble asking, or of the sleep of a sick one? | open; cites kd.3:p588-589 |
-| [questions/q1083.md](questions/q1083.md) | question q1083 | Is there a text the Kagyu call the Mañjuśrī root tantra, other than Toh 543, that contains the three-part verse «srod la bad kan shas che ste / nam phyed dus su mkhris par brjod / tho rangs rlung gi dus nyid de»? | narrowed; cites rrd.13:p286-289 |
+| [questions/q1082.md](questions/q1082.md) | question q1082 | In the entries of the hour's elements, do the lines on the asker's bed, pillow and burnt food, with «the dream is troubled; the father and the forefathers; of five or three brothers a death by the knife; the god a white man on a white horse» (kd.3:p588-589; WB vol. 2 p. 160), tell of the asker's own last night before coming, as the diviner's patter of a pebble asking, or of the sleep of a sick one? | parked; cites kd.3:p588-589 |
+| [questions/q1083.md](questions/q1083.md) | question q1083 | Is there a text the Kagyu call the Mañjuśrī root tantra, other than Toh 543, that contains the three-part verse «srod la bad kan shas che ste / nam phyed dus su mkhris par brjod / tho rangs rlung gi dus nyid de»? | parked; cites rrd.13:p286-289 |
 | [questions/q1084.md](questions/q1084.md) | question q1084 | Is Marpa's saying (dusk dream habit, midnight the power of spirits, dawn true) in a work or oral teaching of Marpa, Mi la ras pa or Sgam po pa, and is «gdon dbang» there the spirits' power? | answered; cites rrd.5:p57-59, rrd.23:p102-104, rrd.23:p296-298, lgd.38:p7 |
-| [questions/q1085.md](questions/q1085.md) | question q1085 | What time of day is the «gro kha» in the third Karmapa's six sessions, and is «gung» in his session list the middle of the night or a longer part? | narrowed; cites rrd.5:p111-112 |
-| [questions/q1086.md](questions/q1086.md) | question q1086 | Is «mtshan brtas» in «tho rangs mtshan brtas 'di ltar byung» (the third Karmapa) a spelling of «mtshan brtags/rtags», and does it mean the following dream or a separate omen? | narrowed; cites rrd.5:p57-59 |
+| [questions/q1085.md](questions/q1085.md) | question q1085 | What time of day is the «gro kha» in the third Karmapa's six sessions, and is «gung» in his session list the middle of the night or a longer part? | parked; cites rrd.5:p111-112 |
+| [questions/q1086.md](questions/q1086.md) | question q1086 | Is «mtshan brtas» in «tho rangs mtshan brtas 'di ltar byung» (the third Karmapa) a spelling of «mtshan brtags/rtags», and does it mean the following dream or a separate omen? | parked; cites rrd.5:p57-59 |
 | [questions/q1087.md](questions/q1087.md) | question q1087 | Does the Tibet House manuscript catalogue (I2KG212509) carry the printed Tshangs pa'i dbyangs entries, and list the Examination of Dreams at all? | answered; cites svo:i197, svo:i77, svo:i472-473 |
-| [questions/q1088.md](questions/q1088.md) | question q1088 | Is the stack in the Peking print's Sanskrit title of the Svapnohana པྣ or བྣཱ (BDRC's record gives swap+na, the Derge colophon བྣཱ)? | narrowed; cites svo:i197 |
+| [questions/q1088.md](questions/q1088.md) | question q1088 | Is the stack in the Peking print's Sanskrit title of the Svapnohana པྣ or བྣཱ (BDRC's record gives swap+na, the Derge colophon བྣཱ)? | parked; cites svo:i197 |
 | [questions/q1089.md](questions/q1089.md) | question q1089 | What does the verb གདོན mean in the remedy durations of the Kanjur Svapnanirdeśa-parivarta (Toh 48, etext p. 417: «four years» for the fourth stage)? | answered; cites svo:i197 |
-| [questions/q1090.md](questions/q1090.md) | question q1090 | Is ལྟ་བ in the Derge title རྨི་ལམ་ལྟ་བ་ངན་པ་རྣམ་པར་ཟློག་པ the dream «view», or a spelling of ལྟས «sign»? | narrowed; cites svo:i197 |
+| [questions/q1090.md](questions/q1090.md) | question q1090 | Is ལྟ་བ in the Derge title རྨི་ལམ་ལྟ་བ་ངན་པ་རྣམ་པར་ཟློག་པ the dream «view», or a spelling of ལྟས «sign»? | parked; cites svo:i197 |
 | [questions/q1091.md](questions/q1091.md) | question q1091 | What is དུས་དྲུག in the Showing of dreams rite (Dpe bsdur ma I1PD95882 pp. 660-661): six periods of the day and night, or six times of reciting? | answered; cites svo:i197 |
-| [questions/q1092.md](questions/q1092.md) | question q1092 | Tsuda's Sanskrit of the Saṃvarodaya 19-23 ends «yamadarśanam» («to the sight of Yama») where the Derge Kanjur, the fourth Zhwa dmar's treatise and the Deceiving Death (cbs:p247-249) have «lto bar» («belly»): is «gshin rje'i lto bar» a misreading of an earlier «lta bar» in all the prints, or is the belly of Yama a reading a commentator of the tradition knows (and which Tibetan commentary on the Sdom 'byung explains the line)? | narrowed; cites dds.25:p580-583 |
+| [questions/q1092.md](questions/q1092.md) | question q1092 | Tsuda's Sanskrit of the Saṃvarodaya 19-23 ends «yamadarśanam» («to the sight of Yama») where the Derge Kanjur, the fourth Zhwa dmar's treatise and the Deceiving Death (cbs:p247-249) have «lto bar» («belly»): is «gshin rje'i lto bar» a misreading of an earlier «lta bar» in all the prints, or is the belly of Yama a reading a commentator of the tradition knows (and which Tibetan commentary on the Sdom 'byung explains the line)? | parked; cites dds.25:p580-583 |
 | [questions/q1093.md](questions/q1093.md) | question q1093 | In the Deceiving Death the verse of the black girl «bound» (bu mo nag mo rab khros nas / gang zhig bcings pas 'chi ba ni / de ni dus mtshan yin zhes bya / zhag bdun nas 'chi byed yin) has no match in the Sanskrit of the Saṃvarodaya 19; is there a Sanskrit of the Deceiving Death 1 (Schneider's edition, Vienna 2010) with this verse, and does it use kālarātri or another word for «dus mtshan» there? | answered; cites dds.25:p580-583, cbs:p247-249 |
-| [questions/q1094.md](questions/q1094.md) | question q1094 | Rngog's exposition says the black girl «dus mtshan» is «Yama's mother (or consort), yum», and the etext prints «dus mtshams»: is this «dus mtshan» and does any teacher of the tradition say why her sign is seven days? | narrowed; cites dds.27:p41-44 |
+| [questions/q1094.md](questions/q1094.md) | question q1094 | Rngog's exposition says the black girl «dus mtshan» is «Yama's mother (or consort), yum», and the etext prints «dus mtshams»: is this «dus mtshan» and does any teacher of the tradition say why her sign is seven days? | parked; cites dds.27:p41-44 |
 | [questions/q1095.md](questions/q1095.md) | question q1095 | Verse 2 of the Saṃvarodaya's chapter (Sanskrit trayadivasāt … pañcatvaṃ gacchate) reads in the Tibetan «lnga yi gong du 'gro bar 'gyur» («before five»): did a Tibetan commentator take «five» as five days, and do the commentaries explain the verse as «after three days, in dying», as the Deceiving Death puts it? | answered; cites dds.25:p580-583, dds.16:p11-13 |
 | [questions/q1096.md](questions/q1096.md) | question q1096 | Who is «the great siddha Gling» (གྲུབ་ཐོབ་ཆེན་པོ་གླིང) who is credited with the history, the guidance and the two oral explanations of the four sheets: Gling ras Padma rdo rje of the Drukpa lineage (the chain puts Gling after Bde legs rin chen and before Rgya ras, Dbon ras and Rgod tshang pa), and is the «I» of the history Gling? | answered; cites dds.19:p97-102, dds.42:p165-166, dds.43:p138-139 |
-| [questions/q1097.md](questions/q1097.md) | question q1097 | Is the «history of the four sheets» that Tāranātha calls «a new piece bearing the name four sheets, now everywhere» the Lho brag pa history read here, or a different text, and is the content of the four sheets as Hevajra, Guhyasamāja, Mahāmāyā and the Four Seats an older or a younger reading than the Net-eyed wheel, Breakthrough, Cutting the bardo and Great Seal? | narrowed; cites dds.41:p106-108 |
+| [questions/q1097.md](questions/q1097.md) | question q1097 | Is the «history of the four sheets» that Tāranātha calls «a new piece bearing the name four sheets, now everywhere» the Lho brag pa history read here, or a different text, and is the content of the four sheets as Hevajra, Guhyasamāja, Mahāmāyā and the Four Seats an older or a younger reading than the Net-eyed wheel, Breakthrough, Cutting the bardo and Great Seal? | parked; cites dds.41:p106-108 |
 | [questions/q1098.md](questions/q1098.md) | question q1098 | Who made the catalogue of Marpa's collected works («Rje btsun Mar pa'i rnam thar dang gsung 'bum dkar chag») in eleven sections in the 2010 Vārāṇasī edition of Dpa' bo Gtsug lag phreng ba's life of Marpa, and why does it list the root verses and commentaries of the four sheets but no history and no companion method? | answered; cites dds.44:p19-20, dds.44:p21 |
 | [questions/q1099.md](questions/q1099.md) | question q1099 | In the history's sentence on the other three sheets, is the reading «they were given» (the Marpa volume, the Bka' brgyud sngags mdzod) or «they were not given» (མ་གནང, the Shechen print, the Dpal spungs volume) the right one, and does the history mean that Mtshur ston kept the three back from the brothers' line? | answered; cites dds.19:p99-100, dds.19:p97-102, dds.42:p165-166 |
-| [questions/q1100.md](questions/q1100.md) | question q1100 | The Breakthrough's companion method on the death signs (the midnight dream, the donkey going south, the red flower on the Gya skag mountain): does any Kagyu or Gdams ngag text outside the four sheets' prints give it, with an author, under another title? | narrowed; cites dds.9:p173-174 |
+| [questions/q1100.md](questions/q1100.md) | question q1100 | The Breakthrough's companion method on the death signs (the midnight dream, the donkey going south, the red flower on the Gya skag mountain): does any Kagyu or Gdams ngag text outside the four sheets' prints give it, with an author, under another title? | parked; cites dds.9:p173-174 |
 | [questions/q1101.md](questions/q1101.md) | question q1101 | In the Cakrasaṃvara commentary of 'Jigs med dga' byed (VE23703_1333 p. 573) what is «ཆུ་ཚོད་ལྔ་པའི་ཐུན་མཚམས» (the session of the fifth chu tshod) after «མཚན་མོ་ཕྱེད» (midnight): the fifth of the six watches of the night, the fifth hour of the water-clock of the night, or the last session before the early morning; and is «རྨི་ལམ་དགེ་བ་བལྟ་བ» an instruction to dream or to watch for a dream? | answered; cites svo:i572-573, svo:i521-523, svo:i525, svo:i538 |
-| [questions/q1102.md](questions/q1102.md) | question q1102 | In the Mahākāla commentary of Dpal rta dbyangs (Derge Tengyur vol. 28 p. 378) what does «ནམ་མཁའི་མཐར་ནི་རྨི་ལམ་བརྟགས» («at the end of the sky the dream is examined») name: the dawn, a place in the visualisation, or the end of the meditation on space? | narrowed; cites svo:p378 |
+| [questions/q1102.md](questions/q1102.md) | question q1102 | In the Mahākāla commentary of Dpal rta dbyangs (Derge Tengyur vol. 28 p. 378) what does «ནམ་མཁའི་མཐར་ནི་རྨི་ལམ་བརྟགས» («at the end of the sky the dream is examined») name: the dawn, a place in the visualisation, or the end of the meditation on space? | parked; cites svo:p378 |
 | [questions/q1103.md](questions/q1103.md) | question q1103 | In the rites that say «ནང་པར་སྔ་བར་རྨི་ལམ་ཟློས་ཤིག» (Derge Tengyur vol. 28 p. 446; also VE23703_1340 p. 110 and 1351 p. 43) is «ཟློས» «tell back» or «dream again», the other rites having «སྨྲོས» and «བོས»? | answered; cites svo:p446-447 |
 | [questions/q1104.md](questions/q1104.md) | question q1104 | In the Guhyasamāja commentary of Rgyal bas byin (VE23703_1355 p. 533) is the etext's «ཡེ་ཤེས་ཀྱོ་བ» a corruption of «ཡེ་ཤེས་ལྕགས་ཀྱུ» (the wisdom iron hook), which the gloss explains next? | answered; cites svo:i533 |
 | [questions/q1105.md](questions/q1105.md) | question q1105 | Is the clear light of experience at the border of sleep (Karma chags med) the same experience as the Gdams ngag mdzod's, and in which order of the three clear lights does it stand | answered; cites rrd.19:p118-119, rrd.21:p19 |
@@ -3073,60 +3073,60 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1108.md](questions/q1108.md) | question q1108 | Whose are the works behind rrd.21:p19 and rrd.22:p38-39 | answered; cites rrd.21:p19, rrd.22:p38-39, rrd.21:p40-41, rrd.22:p1-2 |
 | [questions/q1109.md](questions/q1109.md) | question q1109 | Is Marpa's saying on the midnight dream an oral saying handed down through the Karmapas, and is «gdon dbang» the reading they teach | answered; cites rrd.5:p57-59, dds.19:p187-189, rrd.23:p102-104, rrd.23:p296-298 |
 | [questions/q1110.md](questions/q1110.md) | question q1110 | In Marpa's inner-heat manual, is the spirit of the horse, dog or woman dream a certain class, and is the cure tied to a watch | answered; cites dds.19:p187-189 |
-| [questions/q1111.md](questions/q1111.md) | question q1111 | What are གནམ་ཐེ་དཀར་པོ and ཞེ་ཐག་པ་ནས་སྦྱིན in Marpa's inner-heat manual | narrowed; cites dds.19:p187-189, tmz:box3 |
+| [questions/q1111.md](questions/q1111.md) | question q1111 | What are གནམ་ཐེ་དཀར་པོ and ཞེ་ཐག་པ་ནས་སྦྱིན in Marpa's inner-heat manual | parked; cites dds.19:p187-189, tmz:box3 |
 | [questions/q1112.md](questions/q1112.md) | question q1112 | Does ཟ་ཟི (za zi) in Rtsa gsum gling pa's verse life name the half-asleep condition or only the dimness of the sight | answered; cites tsl.30:i102-103, tmz:box4 |
 | [questions/q1113.md](questions/q1113.md) | question q1113 | Are vol. 27's waking and sleeping instructions the compiler's prose or the treasure's own text | answered; cites tsl.30:i98, tsl.27:i132-134 |
-| [questions/q1114.md](questions/q1114.md) | question q1114 | Does the tradition read «the emanation of Māra» in Marpa's song as a dream sent by a demon, a deception of the sleeper's mind, or as spirits, and is the Karmapa's gdon dbang a gloss of the line | narrowed; cites rrd.23:p102-104, rrd.5:p57-59 |
+| [questions/q1114.md](questions/q1114.md) | question q1114 | Does the tradition read «the emanation of Māra» in Marpa's song as a dream sent by a demon, a deception of the sleeper's mind, or as spirits, and is the Karmapa's gdon dbang a gloss of the line | parked; cites rrd.23:p102-104, rrd.5:p57-59 |
 | [questions/q1115.md](questions/q1115.md) | question q1115 | In the preamble of Marpa's song is the speaker Marpa or Pen ta pa, and who is Pen ta pa | answered; cites rrd.23:p296-298, rrd.23:p262, rrd.23:p292 |
 | [questions/q1116.md](questions/q1116.md) | question q1116 | What does ས་ནི་སྲོས་ནས་ནམ་ཕྱེད་བར་ mean in Marpa's dream-practice verses, and what text is it | answered; cites rrd.25:p60-61, tmz:box2, wb.1:p17b |
 | [questions/q1117.md](questions/q1117.md) | question q1117 | In the life of Rig 'dzin Chos kyi grags pa is the earlier dream of dusk the vidyā-king in the dusk session, and does nam gung mean the midnight session | answered; cites dds.49:p110-112 |
 | [questions/q1118.md](questions/q1118.md) | question q1118 | In the Yu thog instruction are the kings, planets and nāgas classes of gdon tamed by Hayagrīva, Vajrapāṇi and Nāgarakṣa, and is the dream of spirits the dream where any shows as an animal | answered; cites dds.47:p293-295 |
 | [questions/q1119.md](questions/q1119.md) | question q1119 | Are the male and female spirit dreams of lying postures in 'Jig rten mgon po the same as the spirit dreams that lose the drop in Marpa's inner-heat manual | answered; cites dds.24:p190-191, dds.19:p187-189 |
-| [questions/q1120.md](questions/q1120.md) | question q1120 | Does the stack under ལ in line 2 of Lung rigs bstan dar's glossary read ྷ or ྟ in the clause on the time of feeling | narrowed; cites st:p350-351d |
-| [questions/q1121.md](questions/q1121.md) | question q1121 | Do the Blue Beryl's printed page and chapter etexts read ལྟས་ཚོར་བའི་དུས, and is it the Blue Beryl's own text or an editor's | narrowed; cites st:p350-351d |
+| [questions/q1120.md](questions/q1120.md) | question q1120 | Does the stack under ལ in line 2 of Lung rigs bstan dar's glossary read ྷ or ྟ in the clause on the time of feeling | parked; cites st:p350-351d |
+| [questions/q1121.md](questions/q1121.md) | question q1121 | Do the Blue Beryl's printed page and chapter etexts read ལྟས་ཚོར་བའི་དུས, and is it the Blue Beryl's own text or an editor's | parked; cites st:p350-351d |
 | [questions/q1122.md](questions/q1122.md) | question q1122 | Is Paṇḍa pa (Pen ta pa, Piṇḍa pa) of Gtsug lag phreng ba's Life the Nepalese teacher known elsewhere, and why is he seated at the head of the assembly | answered; cites rrd.26:p88-90, dds.44:p15 |
 | [questions/q1123.md](questions/q1123.md) | question q1123 | Is the dream of habit in Paṇḍa pa's question the dream of the previous night or the dream of the evening in the song's rule | answered; cites rrd.26:p88-90, rrd.27:p102-105, rrd.26:p87 |
-| [questions/q1124.md](questions/q1124.md) | question q1124 | From what moment are the water-hours counted in the Cakrasaṃvara commentary De kho na nyid mkhas pa, and does the first watch begin at midnight | narrowed; cites svo:i521-523, svo:i525 |
-| [questions/q1125.md](questions/q1125.md) | question q1125 | Is the middle watch of the Mañjuśrī root tantra's omens a watch between the second and third, or the stretch around midnight, and does a commentary gloss it | narrowed; cites mmk.1:p435-436 |
+| [questions/q1124.md](questions/q1124.md) | question q1124 | From what moment are the water-hours counted in the Cakrasaṃvara commentary De kho na nyid mkhas pa, and does the first watch begin at midnight | parked; cites svo:i521-523, svo:i525 |
+| [questions/q1125.md](questions/q1125.md) | question q1125 | Is the middle watch of the Mañjuśrī root tantra's omens a watch between the second and third, or the stretch around midnight, and does a commentary gloss it | parked; cites mmk.1:p435-436 |
 | [questions/q1126.md](questions/q1126.md) | question q1126 | Is ཚིག་པ་ཟ in the hour entries «eats burnt food» or «is scorched, pained» | answered; cites kd.3:p588-589b |
 | [questions/q1127.md](questions/q1127.md) | question q1127 | Is ཙབ་ཙུབ in the dream line said of the dreams' number and haste only, or is it a kind of dream a reader names | answered; cites kd.3:p597b |
-| [questions/q1128.md](questions/q1128.md) | question q1128 | From which Edo or early Meiji book on does a 初夢 of 2 January stand in print | narrowed; cites mdz:i54254 |
-| [questions/q1129.md](questions/q1129.md) | question q1129 | Does a reader of the cursive confirm every cell of the Kokubunken table's hentaigana, in particular the first and second glyph of the first, third, eleventh and twelfth months | narrowed; cites mdz:i54254 |
-| [questions/q1130.md](questions/q1130.md) | question q1130 | Who is the lama of the Śramaṇā rite in the be'u bum's dream set, is he in the Paṇ chen Śākyaśrī's line, and does Tāranātha's section come from the same source | narrowed; cites tdr:p337-342e, ttn:p137-138, lcg:p26 |
-| [questions/q1131.md](questions/q1131.md) | question q1131 | Are the be'u bum's Śākyamuni and White Tārā rites taken from the tradition of the Sgrub thabs kun btus, and which text names their compiler | narrowed; cites tdr:p337-342e |
-| [questions/q1132.md](questions/q1132.md) | question q1132 | Is ལྟ་བ in the Derge title of the Turning back of the bad dream a variant of ལྟས | narrowed; cites svo:i197 |
-| [questions/q1133.md](questions/q1133.md) | question q1133 | Why is the Pleiades month called the Dream month | narrowed; cites svo:p395a |
-| [questions/q1134.md](questions/q1134.md) | question q1134 | What is རྨི་ལམ in the mar ngo line of the pregnancy rite, and what does the second print read | narrowed; cites svo:p446b |
-| [questions/q1135.md](questions/q1135.md) | question q1135 | Does ནམ་མཁའི་མཐར in Dpal rta dbyangs name dawn, a place or the end of a meditation | narrowed; cites svo:p378b |
+| [questions/q1128.md](questions/q1128.md) | question q1128 | From which Edo or early Meiji book on does a 初夢 of 2 January stand in print | parked; cites mdz:i54254 |
+| [questions/q1129.md](questions/q1129.md) | question q1129 | Does a reader of the cursive confirm every cell of the Kokubunken table's hentaigana, in particular the first and second glyph of the first, third, eleventh and twelfth months | parked; cites mdz:i54254 |
+| [questions/q1130.md](questions/q1130.md) | question q1130 | Who is the lama of the Śramaṇā rite in the be'u bum's dream set, is he in the Paṇ chen Śākyaśrī's line, and does Tāranātha's section come from the same source | parked; cites tdr:p337-342e, ttn:p137-138, lcg:p26 |
+| [questions/q1131.md](questions/q1131.md) | question q1131 | Are the be'u bum's Śākyamuni and White Tārā rites taken from the tradition of the Sgrub thabs kun btus, and which text names their compiler | parked; cites tdr:p337-342e |
+| [questions/q1132.md](questions/q1132.md) | question q1132 | Is ལྟ་བ in the Derge title of the Turning back of the bad dream a variant of ལྟས | parked; cites svo:i197 |
+| [questions/q1133.md](questions/q1133.md) | question q1133 | Why is the Pleiades month called the Dream month | parked; cites svo:p395a |
+| [questions/q1134.md](questions/q1134.md) | question q1134 | What is རྨི་ལམ in the mar ngo line of the pregnancy rite, and what does the second print read | parked; cites svo:p446b |
+| [questions/q1135.md](questions/q1135.md) | question q1135 | Does ནམ་མཁའི་མཐར in Dpal rta dbyangs name dawn, a place or the end of a meditation | parked; cites svo:p378b |
 | [questions/q1136.md](questions/q1136.md) | question q1136 | Does the Sanskrit page of the Mañjuśrīmūlakalpa read kramaś or samaś | answered; cites svo:i329-330 |
-| [questions/q1137.md](questions/q1137.md) | question q1137 | Is the first syllable of the title of Bu ston's Examination of Dreams in the 2008 Dpal brtsegs print (img. 833) རྟག or བརྟག on a sharper image | narrowed; cites bsr:p825-828b |
+| [questions/q1137.md](questions/q1137.md) | question q1137 | Is the first syllable of the title of Bu ston's Examination of Dreams in the 2008 Dpal brtsegs print (img. 833) རྟག or བརྟག on a sharper image | parked; cites bsr:p825-828b |
 | [questions/q1138.md](questions/q1138.md) | question q1138 | Do རབ་ཚེས and ཟླ་ཚེས in Mipham's colophon stand for a rab byung number or a fixed phrase, and which fire-horse is meant | answered; cites mph.25:i460b, tmz:box8 |
-| [questions/q1139.md](questions/q1139.md) | question q1139 | Is བཤོར in the Sha za brtsegs pa'i rgyud's «རི་དགས་བཤོར་དང་ཤ་ཁྲག་སྟེར» a word of the text, and does རྨི་ལྟས in the colophon mean the practitioner's dreams | narrowed; cites szb:i463b |
-| [questions/q1140.md](questions/q1140.md) | question q1140 | Is the boxed item of the Tokyo Gakugei Daizassho (1780, image 24, beginning with the character for dream) the charm for a bad dream, and does it say anything of a day on which the dream is not told | narrowed; cites mdz:i100408974 |
-| [questions/q1141.md](questions/q1141.md) | question q1141 | Does Tsong kha pa's bgegs mthar byed for Mar me mdzad bzang po's bad-dream remedy come from another work of his than the 450-verse rite | narrowed; cites tgb:p360-361 |
-| [questions/q1142.md](questions/q1142.md) | question q1142 | Is མཚན་བརྟས in the Karmapa's verse a copyist's spelling of མཚན་བརྟགས or མཚན་རྟགས, and does a print of his collected works read it so | narrowed; cites rrd.5:p57-59 |
+| [questions/q1139.md](questions/q1139.md) | question q1139 | Is བཤོར in the Sha za brtsegs pa'i rgyud's «རི་དགས་བཤོར་དང་ཤ་ཁྲག་སྟེར» a word of the text, and does རྨི་ལྟས in the colophon mean the practitioner's dreams | parked; cites szb:i463b |
+| [questions/q1140.md](questions/q1140.md) | question q1140 | Is the boxed item of the Tokyo Gakugei Daizassho (1780, image 24, beginning with the character for dream) the charm for a bad dream, and does it say anything of a day on which the dream is not told | parked; cites mdz:i100408974 |
+| [questions/q1141.md](questions/q1141.md) | question q1141 | Does Tsong kha pa's bgegs mthar byed for Mar me mdzad bzang po's bad-dream remedy come from another work of his than the 450-verse rite | parked; cites tgb:p360-361 |
+| [questions/q1142.md](questions/q1142.md) | question q1142 | Is མཚན་བརྟས in the Karmapa's verse a copyist's spelling of མཚན་བརྟགས or མཚན་རྟགས, and does a print of his collected works read it so | parked; cites rrd.5:p57-59 |
 | [questions/q1143.md](questions/q1143.md) | question q1143 | Is the entry for the Examination of Dreams in the Narthang catalogue's images 3–140 or 207–288 | answered; cites svo:i39, svo:i77 |
 | [questions/q1144.md](questions/q1144.md) | question q1144 | Is the writer of Rtsa gsum gling pa vol. 27's Gzer bu commentary (Orgyan gsang sngags bstan 'dzin Nam sgo chen sprul) the volume's compiler Mkhan chen Dpal ldan shes rab, and what does རབ་གནས before ཆུ་ལུག་ལོ mean | answered; cites tsl.27:i132-134, tsl.27:i40, tsl.27:i591 |
-| [questions/q1145.md](questions/q1145.md) | question q1145 | Which water-bird year does the colophon of the Nyang Sems sde pra khrid in Gdams ngag mdzod vol. 1 mean, and is the beggar Nam mkha' rdo rje the Nyang-tradition master | narrowed; cites rrd.22:p1-2 |
+| [questions/q1145.md](questions/q1145.md) | question q1145 | Which water-bird year does the colophon of the Nyang Sems sde pra khrid in Gdams ngag mdzod vol. 1 mean, and is the beggar Nam mkha' rdo rje the Nyang-tradition master | parked; cites rrd.22:p1-2 |
 | [questions/q1146.md](questions/q1146.md) | question q1146 | Is the entry for the Examination of Dreams in the Narthang catalogue's tantra images 3–140, or in the even images 208–238 that the model returned empty | answered; cites svo:i239, svo:i77 |
 | [questions/q1147.md](questions/q1147.md) | question q1147 | Is the vidyā-king of the dusk session Nāgarakṣa, and is དཔའ་བོ་རྐྱང་སྒྲུབ in the life a name or a hero's single-deity practice | answered; cites dds.49:p110-112, dds.50:p6-8 |
-| [questions/q1148.md](questions/q1148.md) | question q1148 | Is the animal chain of the Yu thog instruction the spirits' own forms in the dream or a training of any dream | narrowed; cites dds.47:p293-295, dds.52:p19-20 |
-| [questions/q1149.md](questions/q1149.md) | question q1149 | Does the Cakrasaṃvara commentary put the first of eight watches at midnight, and from what moment are the sixty water-hours counted | narrowed; cites svo:i525, dds.51:p707-708 |
-| [questions/q1150.md](questions/q1150.md) | question q1150 | What is the string of six to eight forms between the opening Om and the homage in seven Lama Gongdü texts of Rin chen gter mdzod vol. 42, and why do the four texts of vol. 7 have none | narrowed; cites dds.54:p1-2, dds.53:p1-2 |
-| [questions/q1151.md](questions/q1151.md) | question q1151 | Does Karma chags med take «the midnight dream is the display of gods and spirits» from Marpa's line on Māra's emanation, and does ལྷ་འདྲེ there mean the gdon of the Karmapa's gdon dbang | narrowed; cites rrd.19:p271, rrd.23:p102-104 |
+| [questions/q1148.md](questions/q1148.md) | question q1148 | Is the animal chain of the Yu thog instruction the spirits' own forms in the dream or a training of any dream | parked; cites dds.47:p293-295, dds.52:p19-20 |
+| [questions/q1149.md](questions/q1149.md) | question q1149 | Does the Cakrasaṃvara commentary put the first of eight watches at midnight, and from what moment are the sixty water-hours counted | parked; cites svo:i525, dds.51:p707-708 |
+| [questions/q1150.md](questions/q1150.md) | question q1150 | What is the string of six to eight forms between the opening Om and the homage in seven Lama Gongdü texts of Rin chen gter mdzod vol. 42, and why do the four texts of vol. 7 have none | parked; cites dds.54:p1-2, dds.53:p1-2 |
+| [questions/q1151.md](questions/q1151.md) | question q1151 | Does Karma chags med take «the midnight dream is the display of gods and spirits» from Marpa's line on Māra's emanation, and does ལྷ་འདྲེ there mean the gdon of the Karmapa's gdon dbang | parked; cites rrd.19:p271, rrd.23:p102-104 |
 | [questions/q1152.md](questions/q1152.md) | question q1152 | Does the tradition take the Karmapa's bile of the midnight dream (rrd.7:p102) and his power of the spirits (rrd.5:p57-59) as one teaching said two ways or as two sayings | answered; cites rrd.7:p100-103, rrd.5:p57-59, rrd.23:p102-104, rrd.18:p285-286, rrd.17:p352-355 |
 | [questions/q1153.md](questions/q1153.md) | question q1153 | In Karma chags med's verses on the hours, are Māra's obstacles from evening to midnight the reason the midnight dream is not Māra's, or only hours of recitation | answered; cites rrd.19:p328, rrd.19:p271, rrd.23:p102-104 |
 | [questions/q1154.md](questions/q1154.md) | question q1154 | In the Narthang catalogue entry on img. 77 does the Padmadra practice by Dpal ye shes (translated by Sumanaśrī and Rin chen grub) belong to the next work rather than to the Examination of Dreams | answered; cites svo:i77, svo:i736, svo:i472-473, svo:p271j |
 | [questions/q1155.md](questions/q1155.md) | question q1155 | Is the Dream Tārā practice of img. 75 the work whose text stands in this file's first passage | answered; cites svo:i75, svo:p177-179 |
 | [questions/q1156.md](questions/q1156.md) | question q1156 | What stands in the line of WB vol. 1 p. 19 (img. 26, line 7 or 8) that names the mansion of Jyeṣṭhā, where the machine reads «མོ་དུ་འདོད»? | answered; cites wb.1:p19 |
-| [questions/q1157.md](questions/q1157.md) | question q1157 | Are the second and fourth band labels of WB vol. 1 p. 44 (img. 51) Mercury and Venus, and is the Venus word «པ་སངས»? | narrowed; cites — |
-| [questions/q1158.md](questions/q1158.md) | question q1158 | Is there a legend or parallel table, in another print or in Mipham's notes, that gives the constants of WB vol. 1 pp. 44–47 as numbers, so that the table digits can be checked? | narrowed; cites — |
+| [questions/q1157.md](questions/q1157.md) | question q1157 | Are the second and fourth band labels of WB vol. 1 p. 44 (img. 51) Mercury and Venus, and is the Venus word «པ་སངས»? | parked; cites — |
+| [questions/q1158.md](questions/q1158.md) | question q1158 | Is there a legend or parallel table, in another print or in Mipham's notes, that gives the constants of WB vol. 1 pp. 44–47 as numbers, so that the table digits can be checked? | parked; cites — |
 | [questions/q1159.md](questions/q1159.md) | question q1159 | Does the numeral under the trigram letter in box 5 of the model almanac (WB vol. 1 p. 156 reads 1 or 7; p. 165 differs) run by the day's place in a cycle that the tradition states, so that the cells need not be read one by one? | answered; cites kd.1:p495a |
 | [questions/q1160.md](questions/q1160.md) | question q1160 | On the 9th month head of the model almanac (WB vol. 1 p. 170, 1996 print img. 180), at the end of the dated avoidances the print has, before «west» (nub), a five and a syllable that looks like lha at 6x, in the order five, lha, west; the machine wrote lha, five, west. Is the syllable a stray of the printing or a word? | answered; cites wb.1:p170b, wb.1:p170c, wb.1:p154g |
 | [questions/q1161.md](questions/q1161.md) | question q1161 | The 11th month head (WB vol. 1 p. 154, reprint img. 161), printed lines 6 and 7: the dated entries (the 10th and the clauses of the 20s) are not read letter by letter; read them at 4x or more and set them against RD2's table of the 11th month's avoidances. | answered; cites wb.1:p154g, wb.1:p155 |
-| [questions/q1162.md](questions/q1162.md) | question q1162 | What does «རྐྱང་ལྷགས» (rkyang lhags) mean in the closing note of the 7th month head of the model almanac (WB vol. 1 p. 167): the doing reckoning takes the ninth of the sun's mansion-places and seven chu tshod, and whatever stands there in this month and the next, a rkyang lhags is born? | narrowed; cites — |
-| [questions/q1163.md](questions/q1163.md) | question q1163 | Does the cursive hand of the Zhol print's strip charts (WB vol. 1, Zhol img. 151 and the other eleven) become legible at 6x in one-cell strips, so that the twelve strip charts can be matched cell for cell to pp. 142–147 of the 1996 etext? | narrowed; cites — |
-| [questions/q1164.md](questions/q1164.md) | question q1164 | What do the cells of the strip charts of WB vol. 1 pp. 142–147 stand for (the nine sme ba, the earth lords of ch. 14, the sun's course named in the heading row), and by what rule is one cell filled and its neighbour left empty? | narrowed; cites — |
+| [questions/q1162.md](questions/q1162.md) | question q1162 | What does «རྐྱང་ལྷགས» (rkyang lhags) mean in the closing note of the 7th month head of the model almanac (WB vol. 1 p. 167): the doing reckoning takes the ninth of the sun's mansion-places and seven chu tshod, and whatever stands there in this month and the next, a rkyang lhags is born? | parked; cites — |
+| [questions/q1163.md](questions/q1163.md) | question q1163 | Does the cursive hand of the Zhol print's strip charts (WB vol. 1, Zhol img. 151 and the other eleven) become legible at 6x in one-cell strips, so that the twelve strip charts can be matched cell for cell to pp. 142–147 of the 1996 etext? | parked; cites — |
+| [questions/q1164.md](questions/q1164.md) | question q1164 | What do the cells of the strip charts of WB vol. 1 pp. 142–147 stand for (the nine sme ba, the earth lords of ch. 14, the sun's course named in the heading row), and by what rule is one cell filled and its neighbour left empty? | parked; cites — |
 | [questions/q1165.md](questions/q1165.md) | question q1165 | Does a published astrology text define «སྐག», spelled so, as the keg obstacle year and give the own-year returns (ages 13 and 25) as its dates? Only the keg spelling is verified in a published work (tsl.30:i139). | answered; cites tsl.30:i138-140, tsl.30:i193-194, tsl.28:i612 |
 | [questions/q1166.md](questions/q1166.md) | question q1166 | Does the dākinī in the dream of Rtsa gsum gling pa's life (tsl.30:i87) count months as the WB model almanac does (monkey month = Hor 5, wb.1:p163), or as the Phugpa count; do the vol. 30 dates with the author's birth year fix the year of the dream? | answered; cites tsl.30:i86-88, wb.1:p163, tsl.28:i72, tsl.30:i661 |
 | [questions/q1167.md](questions/q1167.md) | question q1167 | What is «མིང་པོའི་ཚོགས་འཁོར» in tsl.30:i287 (the gathering of the Ming po): a place, a lineage or a gathering name? | answered; cites tsl.30:i287 |
@@ -3134,10 +3134,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1169.md](questions/q1169.md) | question q1169 | TSL vol. 28 (BDRC I1PD108816) is not in the tsl rows of sources.yaml; its colophons and prayers (the «ལོ་ཟླ་ཞག་དུས་སྐག་རིགས» lines at pp. 612-637, the early-autumn tenth at pp. 72 and 79) are cited only in claim bodies, not as passages; it needs a registry row and passages. | answered; cites tsl.28:i72, tsl.28:i79, tsl.28:i612 |
 | [questions/q1170.md](questions/q1170.md) | question q1170 | Where does the Gaṇapati Śāstrī edition's chapter 15 of the Mañjuśrīmūlakalpa end, and does its printed pp. 158-160 carry «kṣaṇamātraṃ tathonmeṣa-nimeṣaṃ cāpi acchaṭam» (the Tibetan se gol) as the TSS 70 text layer suggests? A page image would settle the page and the reading. | answered; cites mmk.2:p159, mmk.2:p165-166 |
 | [questions/q1171.md](questions/q1171.md) | question q1171 | Why does the Derge translation of the Mañjuśrīmūlakalpa use «སྦལ་པ» (frog) for the crab sign throughout (ch. 1, 15, 18; mmk.1:p246, p429)? Is it an older Tibetan name for Cancer, as WB's period name «སྤལ་བ / སྦལ་བ» suggests? | answered; cites mmk.1:p246, mmk.1:p429, tmz:box6 |
-| [questions/q1172.md](questions/q1172.md) | question q1172 | On the Kun 'dus print's page of the thirty-part chart (kd.3, printed p. 129) which numbers stand in the left column of the grid for the equal houses: 5, 5, 8, 7, 5 top to bottom or 5, 7, 8, 5, 5 (q1043)? | narrowed; cites — |
+| [questions/q1172.md](questions/q1172.md) | question q1172 | On the Kun 'dus print's page of the thirty-part chart (kd.3, printed p. 129) which numbers stand in the left column of the grid for the equal houses: 5, 5, 8, 7, 5 top to bottom or 5, 7, 8, 5, 5 (q1043)? | parked; cites — |
 | [questions/q1173.md](questions/q1173.md) | question q1173 | Does the 栞草's section け hold an entry 鶏旦, and does it name the 紀事 or any other source for the dawn and the night of the 初夢? | answered; cites mdz:i87533240, mdz:i87533211 |
-| [questions/q1174.md](questions/q1174.md) | question q1174 | In the Tohoku 夢判事 (THKK-22631, image 35) and the Koizumi copy, are the cursive middles of the ten cells' second lines («墨ゆく…») the same words? A reader of cursive kana is needed. | narrowed; cites — |
-| [questions/q1175.md](questions/q1175.md) | question q1175 | Do the 夢合延寿袋大成 copies of Tohoku (22629, 22653) and the Edo-Tokyo Museum (11383, 天保6) and the 夢合延寿袋絵抄's running text hold any wording on a day or a night for telling a dream, in the 悪夢の伝 or 夢祭り sections? | narrowed; cites — |
+| [questions/q1174.md](questions/q1174.md) | question q1174 | In the Tohoku 夢判事 (THKK-22631, image 35) and the Koizumi copy, are the cursive middles of the ten cells' second lines («墨ゆく…») the same words? A reader of cursive kana is needed. | parked; cites — |
+| [questions/q1175.md](questions/q1175.md) | question q1175 | Do the 夢合延寿袋大成 copies of Tohoku (22629, 22653) and the Edo-Tokyo Museum (11383, 天保6) and the 夢合延寿袋絵抄's running text hold any wording on a day or a night for telling a dream, in the 悪夢の伝 or 夢祭り sections? | parked; cites — |
 | [questions/q1176.md](questions/q1176.md) | question q1176 | Do Mipham's own print of the notes (I2029) and the Chengdu Collected Works print (I1PD34647) read «དུས་ཁམས» or «རུས་ཁམས» at the notes' first sentence (WB vol. 2 p. 474; img. 530-531 of I1PD34647 is the opening folio)? | answered; cites — |
 | [questions/q1177.md](questions/q1177.md) | question q1177 | The Secret Subduer's recitation instruction (Gter chos vol. 27, etext pp. 190-211) is listed in the volume's contents as printed pp. 183-204, but image minus 11 gives pp. 179-200: which numbering is right for citing it? | answered; cites tsl.27:i190-211 |
 | [questions/q1178.md](questions/q1178.md) | question q1178 | Who is the Mentsikhang head teacher Dbyangs can dgyes pa of the Precious Key's colophon (pk:i383-385), and is he a second man beside Prajñāmaṇi? The colophon's «འམ» (or) is unsettled. | answered; cites pk:i383-385 |
@@ -3146,130 +3146,130 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1181.md](questions/q1181.md) | question q1181 | Is the printed figure after «གཟུགས་མེ» and «མཁའ་ཡོན» on WB vol. 1 p. 185 really (༧) and (༡༠), and do they match any misprint slip? The number words give 31 and 30 chu tshod (q676). | answered; cites wb.1:p185 |
 | [questions/q1182.md](questions/q1182.md) | question q1182 | Is the «སྲང» before «ཀཊའི» in the p. 51 verse on the length of the day really «གླང» (Taurus)? | answered; cites wb.1:p51 |
 | [questions/q1183.md](questions/q1183.md) | question q1183 | In the Do shal commentary and the Sgo bzhi mdzod lnga'i yang bcud skar rtsis, is the number-word «དོན» in «ཞག་པོ་སུམ་བརྒྱ་དོན་གཅིག» (WB ch. 2) glossed as 70? Is there a word-numeral list with «དོན» = 7? | answered; cites wb.1:p14, wb.2:p3 |
-| [questions/q1184.md](questions/q1184.md) | question q1184 | What is the long way of the Abridged Tantra that multiplies the cut surplus by 8280 (མཁའ་ནོར་མིག་ཀླུ) in the eclipse tables (WB ch. 9 p. 60), and what does the 8280 measure? | narrowed; cites wb.1:p60, wb.1:p66 |
-| [questions/q1185.md](questions/q1185.md) | question q1185 | Does a commentary on WB ch. 9 p. 62 state how the 30 chu srang of the fast course is split between holding and release, and whether pressing (མནན་ཡུན) is the middle or the whole of the covering? | narrowed; cites wb.1:p62 |
-| [questions/q1186.md](questions/q1186.md) | question q1186 | Does Rin chen rnam rgyal's collected works, or the catalogue of them, list a «zin bris» (སྒྲ་ཚད་པའི་ཟིན་བྲིས) on the rebirth-seeing rite of the MDP (q932)? | narrowed; cites — |
-| [questions/q1187.md](questions/q1187.md) | question q1187 | Which work on the the'u spirits says what gnam the dkar po (གནམ་ཐེ་དཀར་པོ) does to a sleeper, and why is a white thread tied round the waist the means of holding it (Marpa's inner-heat manual, q1111)? | narrowed; cites — |
+| [questions/q1184.md](questions/q1184.md) | question q1184 | What is the long way of the Abridged Tantra that multiplies the cut surplus by 8280 (མཁའ་ནོར་མིག་ཀླུ) in the eclipse tables (WB ch. 9 p. 60), and what does the 8280 measure? | parked; cites wb.1:p60, wb.1:p66 |
+| [questions/q1185.md](questions/q1185.md) | question q1185 | Does a commentary on WB ch. 9 p. 62 state how the 30 chu srang of the fast course is split between holding and release, and whether pressing (མནན་ཡུན) is the middle or the whole of the covering? | parked; cites wb.1:p62 |
+| [questions/q1186.md](questions/q1186.md) | question q1186 | Does Rin chen rnam rgyal's collected works, or the catalogue of them, list a «zin bris» (སྒྲ་ཚད་པའི་ཟིན་བྲིས) on the rebirth-seeing rite of the MDP (q932)? | parked; cites — |
+| [questions/q1187.md](questions/q1187.md) | question q1187 | Which work on the the'u spirits says what gnam the dkar po (གནམ་ཐེ་དཀར་པོ) does to a sleeper, and why is a white thread tied round the waist the means of holding it (Marpa's inner-heat manual, q1111)? | parked; cites — |
 | [questions/q1188.md](questions/q1188.md) | question q1188 | The Tshig mdzod chen mo makes nam phyed the rat's double-hour, and the Bod yig tshig gter rgya mtsho the ox's: which is meant in the teaching on the death-sign images, and does it change what the midnight dream covers (q1067)? | answered; cites tmz:box8 |
-| [questions/q1189.md](questions/q1189.md) | question q1189 | Do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa (not Śāstrī's print) read kramaś or samaś in verse 15.46, and which did the Tibetan translators have for «རིམ་པ»? | narrowed; cites — |
-| [questions/q1190.md](questions/q1190.md) | question q1190 | Can the Peking vol. 28 img. 315 title of the Svapnohana (I1KG13197) be read at a higher resolution than the 3200 px the server gives, from the restricted scan on archive.org under the owner's lending login (པྣ or བྣཱ, q1088)? | narrowed; cites — |
-| [questions/q1191.md](questions/q1191.md) | question q1191 | Does MW20396 p. 164 (the Kaḥ thog history that enumerates Nam mkha' rdo rje's sems sde pra khrid, BDRC person P7962) date him or the Nyang-tradition instruction (q1145)? | narrowed; cites — |
-| [questions/q1192.md](questions/q1192.md) | question q1192 | Does a Kagyu catalogue (a dkar chag of the Bka' brgyud sngags mdzod or the Lho brag pa collection) name the writer of the history of the four sheets (dds.40:p207-209, q1064)? | narrowed; cites — |
+| [questions/q1189.md](questions/q1189.md) | question q1189 | Do the Sanskrit manuscripts of the Mañjuśrīmūlakalpa (not Śāstrī's print) read kramaś or samaś in verse 15.46, and which did the Tibetan translators have for «རིམ་པ»? | parked; cites — |
+| [questions/q1190.md](questions/q1190.md) | question q1190 | Can the Peking vol. 28 img. 315 title of the Svapnohana (I1KG13197) be read at a higher resolution than the 3200 px the server gives, from the restricted scan on archive.org under the owner's lending login (པྣ or བྣཱ, q1088)? | parked; cites — |
+| [questions/q1191.md](questions/q1191.md) | question q1191 | Does MW20396 p. 164 (the Kaḥ thog history that enumerates Nam mkha' rdo rje's sems sde pra khrid, BDRC person P7962) date him or the Nyang-tradition instruction (q1145)? | parked; cites — |
+| [questions/q1192.md](questions/q1192.md) | question q1192 | Does a Kagyu catalogue (a dkar chag of the Bka' brgyud sngags mdzod or the Lho brag pa collection) name the writer of the history of the four sheets (dds.40:p207-209, q1064)? | parked; cites — |
 | [questions/q1193.md](questions/q1193.md) | question q1193 | Do the Vajrāvalī empowerment manuals (Drukpa, Sangs rgyas rdo rje) take Mar me mdzad bzang po's bgegs mthar byed remedy (dkb:p163-164) from the Sngags rim chen mo, or is there an earlier witness (q1141)? | answered; cites dkb:p163-164, snr:p370 |
-| [questions/q1194.md](questions/q1194.md) | question q1194 | What does p. 164 of MW20396 say about the Nyin dgon pa Nam mkha' rdo rje, and does the colophon of q1145 belong to P6025 (17th-18th c., Nyin dgon bya bral ba) or P7962 (14th c.)? | narrowed; cites — |
-| [questions/q1195.md](questions/q1195.md) | question q1195 | Is BDRC's person record P7962 (Kaḥ thog Nam mkha' rdo rje) a duplicate of P6025 (Nyin dgon bya bral ba Nam mkha' rdo rje)? | narrowed; cites — |
+| [questions/q1194.md](questions/q1194.md) | question q1194 | What does p. 164 of MW20396 say about the Nyin dgon pa Nam mkha' rdo rje, and does the colophon of q1145 belong to P6025 (17th-18th c., Nyin dgon bya bral ba) or P7962 (14th c.)? | parked; cites — |
+| [questions/q1195.md](questions/q1195.md) | question q1195 | Is BDRC's person record P7962 (Kaḥ thog Nam mkha' rdo rje) a duplicate of P6025 (Nyin dgon bya bral ba Nam mkha' rdo rje)? | parked; cites — |
 | [questions/q1196.md](questions/q1196.md) | question q1196 | Which of the first works of MW1KG4326 (Kun dga' rin chen, vol. 2: the Arapacana sādhana pp. 9-22 or the Mol gtam pp. 23-38) holds the last-watch passage at etext character 14273 (q1070)? | answered; cites — |
 | [questions/q1197.md](questions/q1197.md) | question q1197 | Which work of the Rgyud sde kun btus (MW2PD14777) carries the sentence «dbang bskur ba'i dus dpa' bo mkha' 'gro rnams kyis rgyud byin gyis brlabs nas lung ston par mdzad pas…», and is it a copy of Kun dga' rin chen's Phur pa dbang mtshams sbyor (VE1KG4326_009) or of an older Sakya initiation manual (q1070)? | answered; cites — |
-| [questions/q1198.md](questions/q1198.md) | question q1198 | Does the colophon of MW8LS19380 (the Nyin dgon Bya bral ba's sems sde pra khrid man ngag, 72 p.) give Dpal gnam steng ri khrod and a water-bird year? A reader with the scan is needed (q1145). | narrowed; cites — |
+| [questions/q1198.md](questions/q1198.md) | question q1198 | Does the colophon of MW8LS19380 (the Nyin dgon Bya bral ba's sems sde pra khrid man ngag, 72 p.) give Dpal gnam steng ri khrod and a water-bird year? A reader with the scan is needed (q1145). | parked; cites — |
 | [questions/q1199.md](questions/q1199.md) | question q1199 | On the Gser thang scan (WB vol. 1 ch. 13, img. 205–211) is the first glyph of entry 9's year name «ཨངྒིར» (Aṅgiras) a stack with nga under the head, not da (q707)? | answered; cites — |
 | [questions/q1200.md](questions/q1200.md) | question q1200 | On the scan of ch. 13 do entries 39, 43 and 58–60 read ཟིལ་གནོན (not ཐིལ), གདོང་ངན (not གདང་ངན), རྔ་ཆེན (not ཇ་ཆེན) and ཁྲག་སྐྱུག་པ (not ཁྲག་སྨྱུག་པ), as the prints' phrase searches favour (q708)? | answered; cites — |
 | [questions/q1201.md](questions/q1201.md) | question q1201 | On the scan of p. 207 line 7 does entry 27 read ལྷོ་ཡི་ཕྱོགས་སུ (not ལྟོ་ཡི), and on p. 211 does entry 51 read ཆོམ་རྐུན (not ཚོམ་རྐུན) and entry 50 ལྷགས (not ལྟགས) (q715–q717)? | answered; cites — |
 | [questions/q1202.md](questions/q1202.md) | question q1202 | KP label 117: «མཁར་སྒོ» (fortress) or «མཁའ་སྒོ» for the six-three sky door? | answered; cites kp:i114-116 |
 | [questions/q1203.md](questions/q1203.md) | question q1203 | KP label 118: «ཤིང་སྒོ» or «ཤིད་སྒོ» (funeral feast) for the nine-three sky door? | answered; cites kp:i117-118 |
-| [questions/q1204.md](questions/q1204.md) | question q1204 | KP year and month panels: which side of its cell does each name stand on? | narrowed; cites kp:i87 |
-| [questions/q1205.md](questions/q1205.md) | question q1205 | KP label 111: which animal for each of the east mansions (six mansions, five animals)? | narrowed; cites kp:i111-113 |
+| [questions/q1204.md](questions/q1204.md) | question q1204 | KP year and month panels: which side of its cell does each name stand on? | parked; cites kp:i87 |
+| [questions/q1205.md](questions/q1205.md) | question q1205 | KP label 111: which animal for each of the east mansions (six mansions, five animals)? | parked; cites kp:i111-113 |
 | [questions/q1206.md](questions/q1206.md) | question q1206 | KP label 107: is the first lord of the month named «ཐུག་ལྷ་གཱ་པ»? | answered; cites kp:i107-108 |
-| [questions/q1207.md](questions/q1207.md) | question q1207 | KD vol. 1 p. 493: the Dpal ldan effect reckoning's skipped date «༢ ༡ཆད»: the 21st, or the 2nd and the 1st? | narrowed; cites kd.1:p493b |
-| [questions/q1208.md](questions/q1208.md) | question q1208 | KP's year ring: are the life-spirit knowers 'inner' and 'secret' WB's three places of one lord? | narrowed; cites kp:i87b, wb.2:p177-189, kp:i88c, kp:i89b, kp:i90b |
-| [questions/q1209.md](questions/q1209.md) | question q1209 | KP §13–§15: the remaining panels of the year ring and the month charts, cell by cell | narrowed; cites kp:i88b, kp:i87b |
-| [questions/q1210.md](questions/q1210.md) | question q1210 | KP's year ring puts four lords in other places than WB's rules for the mouse year: another reckoning, or a slip? | narrowed; cites kp:i87b, wb.2:p177-189 |
-| [questions/q1211.md](questions/q1211.md) | question q1211 | KD vol. 3 p. 738: what is «thog 'don» in the trigram khen's bad list? | open; cites kd.3:p737-738 |
-| [questions/q1212.md](questions/q1212.md) | question q1212 | KD vol. 3 pp. 738-740: does the digest's order of the date's earth lords come from an earlier manual? | narrowed; cites kd.3:p738-740 |
-| [questions/q1213.md](questions/q1213.md) | question q1213 | KD vol. 3 p. 743: do the labels of the Lto-'phye figure read «སྟོན་འབྲིང་ཤར» on the east edge? | open; cites kd.3:p743-745 |
+| [questions/q1207.md](questions/q1207.md) | question q1207 | KD vol. 1 p. 493: the Dpal ldan effect reckoning's skipped date «༢ ༡ཆད»: the 21st, or the 2nd and the 1st? | parked; cites kd.1:p493b |
+| [questions/q1208.md](questions/q1208.md) | question q1208 | KP's year ring: are the life-spirit knowers 'inner' and 'secret' WB's three places of one lord? | parked; cites kp:i87b, wb.2:p177-189, kp:i88c, kp:i89b, kp:i90b |
+| [questions/q1209.md](questions/q1209.md) | question q1209 | KP §13–§15: the remaining panels of the year ring and the month charts, cell by cell | parked; cites kp:i88b, kp:i87b |
+| [questions/q1210.md](questions/q1210.md) | question q1210 | KP's year ring puts four lords in other places than WB's rules for the mouse year: another reckoning, or a slip? | parked; cites kp:i87b, wb.2:p177-189 |
+| [questions/q1211.md](questions/q1211.md) | question q1211 | KD vol. 3 p. 738: what is «thog 'don» in the trigram khen's bad list? | parked; cites kd.3:p737-738 |
+| [questions/q1212.md](questions/q1212.md) | question q1212 | KD vol. 3 pp. 738-740: does the digest's order of the date's earth lords come from an earlier manual? | parked; cites kd.3:p738-740 |
+| [questions/q1213.md](questions/q1213.md) | question q1213 | KD vol. 3 p. 743: do the labels of the Lto-'phye figure read «སྟོན་འབྲིང་ཤར» on the east edge? | parked; cites kd.3:p743-745 |
 | [questions/q1214.md](questions/q1214.md) | question q1214 | KD vol. 3 pp. 731-732: what are the «dag pa'i gza'» (pure planets) of the Kalacakra sets? | answered; cites kd.3:p731-732, wb.2:p341-342 |
-| [questions/q1215.md](questions/q1215.md) | question q1215 | KD vol. 1 p. 579: what are «མིག་དམར» and «རེའུ་དྲོས» in Manjushri's birth time? | narrowed; cites kd.1:p579 |
+| [questions/q1215.md](questions/q1215.md) | question q1215 | KD vol. 1 p. 579: what are «མིག་དམར» and «རེའུ་དྲོས» in Manjushri's birth time? | parked; cites kd.1:p579 |
 | [questions/q1216.md](questions/q1216.md) | question q1216 | KD vol. 1 p. 627: does the elements table of the harmful spirit classes agree with WB's, and from what text does Nor brang take it? | answered; cites kd.1:p627-628, kd.1:p632-634, wb.1:p242-243 |
 | [questions/q1217.md](questions/q1217.md) | question q1217 | KD vol. 1 p. 634: do the counts of the black reckoning's circuits agree with the source they follow? | answered; cites kd.1:p632-634, wb.1:p242-243 |
 | [questions/q1218.md](questions/q1218.md) | question q1218 | KD vol. 1 p. 633: which fifteenth-circuit text is the three-headed earth lord's helping gto, and does it hold a rule for the date's earth lords? | answered; cites kd.1:p632-634, wb.1:p242-243, wb.1:p468-469 |
-| [questions/q1219.md](questions/q1219.md) | question q1219 | KD: which of the old or new Chinese reckoning do the trigram, mewa and earth-lord pages of the Phugpa almanac derive from? | open; cites kd.1:p549 |
-| [questions/q1220.md](questions/q1220.md) | question q1220 | KP box 63: do «ཀིང་ ཧལྱི་» in the bad half stand for WB's «ཀ་ཁྱུང་ཀི་ཀང་པི་ལིང་དང་ཧལ་ཁྱི»? | narrowed; cites kp:box61 |
-| [questions/q1221.md](questions/q1221.md) | question q1221 | KP box 57: is the lone «ཉི» after «དབུལ» short for «ཉི་ནག», or WB's «དབུལ་པོ་ལག»? | narrowed; cites kp:box57 |
-| [questions/q1222.md](questions/q1222.md) | question q1222 | KP box 60: what is «ཉི་ནུབ» (the sun's setting) before Rahu, which WB's councils lacks? | narrowed; cites kp:box57 |
+| [questions/q1219.md](questions/q1219.md) | question q1219 | KD: which of the old or new Chinese reckoning do the trigram, mewa and earth-lord pages of the Phugpa almanac derive from? | parked; cites kd.1:p549 |
+| [questions/q1220.md](questions/q1220.md) | question q1220 | KP box 63: do «ཀིང་ ཧལྱི་» in the bad half stand for WB's «ཀ་ཁྱུང་ཀི་ཀང་པི་ལིང་དང་ཧལ་ཁྱི»? | parked; cites kp:box61 |
+| [questions/q1221.md](questions/q1221.md) | question q1221 | KP box 57: is the lone «ཉི» after «དབུལ» short for «ཉི་ནག», or WB's «དབུལ་པོ་ལག»? | parked; cites kp:box57 |
+| [questions/q1222.md](questions/q1222.md) | question q1222 | KP box 60: what is «ཉི་ནུབ» (the sun's setting) before Rahu, which WB's councils lacks? | parked; cites kp:box57 |
 | [questions/q1223.md](questions/q1223.md) | question q1223 | KP box 56: is the order Lady, Khrag sgor, Tsa mundi, Vishnu a difference from WB, and the spellings «ཁྲག་སྒོར»/«ཙ་མུནྡི» against WB's «ཁྲག་ཟོར»/«ཙཱ་མུཀྟྲི»? | answered; cites kp:box56 |
-| [questions/q1224.md](questions/q1224.md) | question q1224 | KP's last four boxes run fierce, control, pacify, life and wealth; WB runs life and wealth, control, destructive, pacifying: why? | open; cites kp:box61 |
-| [questions/q1225.md](questions/q1225.md) | question q1225 | KP month panels: which cell of a panel stands for which animal's corner? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
-| [questions/q1226.md](questions/q1226.md) | question q1226 | KP month panels: does each seat the six sky-line gods (WB lords 23–28) and the six black ones of the shadow by WB's month animal pairs? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1224.md](questions/q1224.md) | question q1224 | KP's last four boxes run fierce, control, pacify, life and wealth; WB runs life and wealth, control, destructive, pacifying: why? | parked; cites kp:box61 |
+| [questions/q1225.md](questions/q1225.md) | question q1225 | KP month panels: which cell of a panel stands for which animal's corner? | parked; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1226.md](questions/q1226.md) | question q1226 | KP month panels: does each seat the six sky-line gods (WB lords 23–28) and the six black ones of the shadow by WB's month animal pairs? | parked; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
 | [questions/q1227.md](questions/q1227.md) | question q1227 | KP month panels: what does «བབ» (bab) at the end of many cells mean? | answered; cites kp:i91-96b, wb.2:p224-225 |
-| [questions/q1228.md](questions/q1228.md) | question q1228 | KP month panels: where are Ga-pa in the snake, rat and ox panels and Grum-bu in the snake, sheep, dog, rat and ox panels? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
-| [questions/q1229.md](questions/q1229.md) | question q1229 | KP month panels: does the sheep (summer 3) panel carry the ox's time of day facing south, as WB's Wang-khyi has it? | narrowed; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
-| [questions/q1230.md](questions/q1230.md) | question q1230 | KP month panels: what do the signs ++ and ×× after cells mean, and is the first wide cell (head sign) a lord of WB's list? | narrowed; cites kp:i91-96b |
+| [questions/q1228.md](questions/q1228.md) | question q1228 | KP month panels: where are Ga-pa in the snake, rat and ox panels and Grum-bu in the snake, sheep, dog, rat and ox panels? | parked; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1229.md](questions/q1229.md) | question q1229 | KP month panels: does the sheep (summer 3) panel carry the ox's time of day facing south, as WB's Wang-khyi has it? | parked; cites kp:i91-96b, kp:i94c, kp:i95c, kp:i96c |
+| [questions/q1230.md](questions/q1230.md) | question q1230 | KP month panels: what do the signs ++ and ×× after cells mean, and is the first wide cell (head sign) a lord of WB's list? | parked; cites kp:i91-96b |
 | [questions/q1231.md](questions/q1231.md) | question q1231 | KP box 13's last line: «གདོང་ཐུག» or «གདོང་མ་ཐུག» as in WB? | answered; cites kp:i29 |
-| [questions/q1232.md](questions/q1232.md) | question q1232 | KP box 12: is «སའི་འཕུང་བྱེད» the same lord as WB's «ས་ཕུང་ནག་པོ», and «ཉི་ནུབ» the same as WB's «ཉི་ནག»? | narrowed; cites kp:i27 |
+| [questions/q1232.md](questions/q1232.md) | question q1232 | KP box 12: is «སའི་འཕུང་བྱེད» the same lord as WB's «ས་ཕུང་ནག་པོ», and «ཉི་ནུབ» the same as WB's «ཉི་ནག»? | parked; cites kp:i27 |
 | [questions/q1233.md](questions/q1233.md) | question q1233 | KP box 10: why does its run replace WB's (sky dog, the nine gods' earth, the queen) with the se, tsang kun, se byi, se shar, kungs myul and others? | answered; cites kp:i26, wb.2:p96-97 |
 | [questions/q1234.md](questions/q1234.md) | question q1234 | KP box 10: is «ཀིང་ཟོར» one name or two (it follows «ཉི་མ་བྱ་ཡོས»)? | answered; cites kp:i26, kp:i32 |
 | [questions/q1235.md](questions/q1235.md) | question q1235 | KP box 34: which half does the last line «བདུད་རྩི་ཐུན་མཚམས་གཟའ་སྐར་ཆུ་ཕྲད་སོགས» belong to? | answered; cites kp:i41 |
-| [questions/q1236.md](questions/q1236.md) | question q1236 | KP box 42: does «བག་མའི་ལོ་ལག་ཙ་ཀྲ» stand for WB's «གདགས་ཀྱི་ལྷ་དྲུག», and does KP name an earth lord WB lacks? | narrowed; cites kp:i46-57 |
+| [questions/q1236.md](questions/q1236.md) | question q1236 | KP box 42: does «བག་མའི་ལོ་ལག་ཙ་ཀྲ» stand for WB's «གདགས་ཀྱི་ལྷ་དྲུག», and does KP name an earth lord WB lacks? | parked; cites kp:i46-57 |
 | [questions/q1237.md](questions/q1237.md) | question q1237 | KP box 35: is «སྲོག་ཚེས» WB's «སྲེག་ཚེས», and is «གདོང་འཕུང་བྱེད» one earth lord or two words? | answered; cites kp:i41 |
 | [questions/q1238.md](questions/q1238.md) | question q1238 | KP boxes 37 and 38 name no earth lord; do WB's works 34 (bathing) and 35 (divination) name any? | answered; cites kp:i46-57 |
-| [questions/q1239.md](questions/q1239.md) | question q1239 | KP box 21: is «ཉི་ལུས» WB work 9's «ཉི་ཆེན་མོ», and how does «དུར་ཞུགས» stand against WB's «དུར་ཞུགས་མེད»? | narrowed; cites kp:i34 |
+| [questions/q1239.md](questions/q1239.md) | question q1239 | KP box 21: is «ཉི་ལུས» WB work 9's «ཉི་ཆེན་མོ», and how does «དུར་ཞུགས» stand against WB's «དུར་ཞུགས་མེད»? | parked; cites kp:i34 |
 | [questions/q1240.md](questions/q1240.md) | question q1240 | KP boxes 25, 20, 21, 17: is «དབུལ་ལག» the contraction of WB work 18's «དབུལ་པོ་ལག་སྟོང་» or an independent name? | answered; cites kp:i37, wb.2:p362-363 |
 | [questions/q1241.md](questions/q1241.md) | question q1241 | KP box 16: is «ཟླ་ཀླུང» WB's «ཟླ་[ཆུང]་ཕྱོགས» (one name with ཆུང/ཀླུང/རླུང)? | answered; cites kp:i31 |
 | [questions/q1242.md](questions/q1242.md) | question q1242 | KP box 22: does the print have «ཁྱིམ» after «ཐེ་སེ» (RD5 read «ཐེ་སེ་ཁྱིམ»), the queen Tekhyim? | answered; cites kp:i36b, wb.2:p96-97 |
-| [questions/q1243.md](questions/q1243.md) | question q1243 | KP boxes 17 and 20 drop WB's «ལྷ་ལྔ་འཚོག་པ» while box 10 keeps «ལྷ་ལྔ»: why? | narrowed; cites kp:i32 |
-| [questions/q1244.md](questions/q1244.md) | question q1244 | KP box 19: what is the short last line of two words under «སེ་བྱི»? | narrowed; cites kp:i33 |
-| [questions/q1245.md](questions/q1245.md) | question q1245 | KP box 47: is the first word of the last clause «ས་བདག» or «འཇོམས», and does WB work 44 have a matching clause about harsh earth lords? | narrowed; cites kp:i52s |
+| [questions/q1243.md](questions/q1243.md) | question q1243 | KP boxes 17 and 20 drop WB's «ལྷ་ལྔ་འཚོག་པ» while box 10 keeps «ལྷ་ལྔ»: why? | parked; cites kp:i32 |
+| [questions/q1244.md](questions/q1244.md) | question q1244 | KP box 19: what is the short last line of two words under «སེ་བྱི»? | parked; cites kp:i33 |
+| [questions/q1245.md](questions/q1245.md) | question q1245 | KP box 47: is the first word of the last clause «ས་བདག» or «འཇོམས», and does WB work 44 have a matching clause about harsh earth lords? | parked; cites kp:i52s |
 | [questions/q1246.md](questions/q1246.md) | question q1246 | KP box 49 against WB work 48 (consecration): does the elided part of WB's verse hold the run (nyi nag, naga planet, black woman, Vishti, destroyer, hal khyi, naked one), or is it from WB work 46? | answered; cites kp:i52s, wb.2:p419 |
 | [questions/q1247.md](questions/q1247.md) | question q1247 | KP box 48: is the last short line (a single word «ངན།») a separate line or the tail of the line above? | answered; cites kp:i52s |
-| [questions/q1248.md](questions/q1248.md) | question q1248 | KP box 35: is «བར» in «བིཥྚི་བར་འཕུང་བྱེད» the earth lord bar of the lists, and why does WB's work 33 lack it? | narrowed; cites kp:i41s |
-| [questions/q1249.md](questions/q1249.md) | question q1249 | KP box 34: what are the two syllables before «མི་འཕྲོད་ཉི་མ» in the bad half's last line, and what follows ཉི་མ་? | narrowed; cites kp:i41s |
-| [questions/q1250.md](questions/q1250.md) | question q1250 | KP boxes 52–55: where in WB or Mipham do the earth-lord runs at the foot of their bad halves come from? | narrowed; cites kp:i55s |
+| [questions/q1248.md](questions/q1248.md) | question q1248 | KP box 35: is «བར» in «བིཥྚི་བར་འཕུང་བྱེད» the earth lord bar of the lists, and why does WB's work 33 lack it? | parked; cites kp:i41s |
+| [questions/q1249.md](questions/q1249.md) | question q1249 | KP box 34: what are the two syllables before «མི་འཕྲོད་ཉི་མ» in the bad half's last line, and what follows ཉི་མ་? | parked; cites kp:i41s |
+| [questions/q1250.md](questions/q1250.md) | question q1250 | KP boxes 52–55: where in WB or Mipham do the earth-lord runs at the foot of their bad halves come from? | parked; cites kp:i55s |
 | [questions/q1251.md](questions/q1251.md) | question q1251 | KP box 55: is the clause «ཀླུ་བཟློག་པ» a remedy against the naga planet or a separate rite? | answered; cites kp:i55s, kd.3:p740-741, wb.1:p157 |
 | [questions/q1252.md](questions/q1252.md) | question q1252 | WB p. 70: the name «རྟ་ལྡང» (rta ldang / ljang) in the homage | answered; cites wb.1:p70 |
 | [questions/q1253.md](questions/q1253.md) | question q1253 | Mipham names Ratna gling pa's Tshes bcu bskul thabs once and joins a run of verses with «ཞེས་དང»: are all of them, the oath «བྱུང་ངོ་ཟླ་བའི་ཚེས་བཅུ་ལ༔ ང་ཉིད་འབྱོན་པའི་དབུ་བསྙུང་མཛད༔» and «འདི་ལྟར་ང་ཡི་ཚེས་བཅུ་ལ༔» among them, from that text? | answered; cites mph.127:i303-304 |
 | [questions/q1254.md](questions/q1254.md) | question q1254 | Which works are the Bla ma gsang 'dus them med and the Bla ma sgrub pa'i gnad yig that Mipham quotes on the tenth, and whose treasures are they? | answered; cites mph.127:i302, mph.127:i305 |
-| [questions/q1255.md](questions/q1255.md) | question q1255 | In «འཁོར་བར་ལྟུང་ན་ངེས་ཤེས་ཀྱིས༔ གློ་སྙིང་བྲང་གསུམ་ང་ལ་གཏོད༔», is the sense 'should he fall into saṃsāra, [blame me]: entrust yourself wholly to me with certainty'? | narrowed; cites mph.127:i303-304 |
+| [questions/q1255.md](questions/q1255.md) | question q1255 | In «འཁོར་བར་ལྟུང་ན་ངེས་ཤེས་ཀྱིས༔ གློ་སྙིང་བྲང་གསུམ་ང་ལ་གཏོད༔», is the sense 'should he fall into saṃsāra, [blame me]: entrust yourself wholly to me with certainty'? | parked; cites mph.127:i303-304 |
 | [questions/q1256.md](questions/q1256.md) | question q1256 | Does «སྤྱོད་ལྡན་གཏོར་མ་རིན་ཆེན་འབར་བ» name a particular torma of the tenth-day rite, and is it asked of lay people? | answered; cites mph.127:i305 |
 | [questions/q1257.md](questions/q1257.md) | question q1257 | Is the tenth of the waning half kept for the same reason as the waxing tenth in Nyingma texts, or only as the dākinī day? The promise texts read do not name it. | answered; cites mph.127:i303-304, jgl.8:p739-742 |
-| [questions/q1258.md](questions/q1258.md) | question q1258 | Which sūtra does Karma chags med's «མདོ་སྡེ་འཇིག་རྟེན་བསྟན་བཞག» name, and does it give the hundred thousandfold of the 8th, 14th and 15th, or only the Four Great Kings' inspection? | narrowed; cites rcz:p286-288, ljz:i41-47, skl:i210 |
-| [questions/q1259.md](questions/q1259.md) | question q1259 | Is the multiplier of the four great festivals a hundred koṭi («བྱེ་བ་བརྒྱ་འགྱུར») or a hundred million («ས་ཡ་ཕྲག་བརྒྱ»), and which sūtra or Vinaya sentence states either? | open; cites rcz:p286-288, dtn:i316, dgk:i491 |
-| [questions/q1260.md](questions/q1260.md) | question q1260 | Does Amitābha come on the 15th and Śākyamuni on the new moon, or the reverse, and who are Co ne Grags pa bshad sgrub's "some scholars"? | narrowed; cites rcz:p286-288, dtn:i316 |
+| [questions/q1258.md](questions/q1258.md) | question q1258 | Which sūtra does Karma chags med's «མདོ་སྡེ་འཇིག་རྟེན་བསྟན་བཞག» name, and does it give the hundred thousandfold of the 8th, 14th and 15th, or only the Four Great Kings' inspection? | parked; cites rcz:p286-288, ljz:i41-47, skl:i210 |
+| [questions/q1259.md](questions/q1259.md) | question q1259 | Is the multiplier of the four great festivals a hundred koṭi («བྱེ་བ་བརྒྱ་འགྱུར») or a hundred million («ས་ཡ་ཕྲག་བརྒྱ»), and which sūtra or Vinaya sentence states either? | parked; cites rcz:p286-288, dtn:i316, dgk:i491 |
+| [questions/q1260.md](questions/q1260.md) | question q1260 | Does Amitābha come on the 15th and Śākyamuni on the new moon, or the reverse, and who are Co ne Grags pa bshad sgrub's "some scholars"? | parked; cites rcz:p286-288, dtn:i316 |
 | [questions/q1261.md](questions/q1261.md) | question q1261 | Is Karma chags med's «ཟླ་བ་བྱེ་བ་བརྒྱ་འགྱུར» for a lunar eclipse a variant of the White Beryl's «བྱེ་བ་བདུན་འགྱུར» or another tradition? | answered; cites rcz:p286-288, wb.1:p62, dbl.2:p54-55, ckg.13:p19, skl:i210 |
-| [questions/q1262.md](questions/q1262.md) | question q1262 | What do «དོམ་བཏང», «དགུ་གསུམ» (the 9th, 19th and 29th?) and «ཨོ་རྒྱན་དགོངས་འདུས་སྐར་མཛོད་ལས། ཞལ་ནི་གང་འཆམ་བསྟན» mean in Karma chags med's verse on the days, and which treatise of Śākyaśrī identified the months? | narrowed; cites rcz:p286-288 |
+| [questions/q1262.md](questions/q1262.md) | question q1262 | What do «དོམ་བཏང», «དགུ་གསུམ» (the 9th, 19th and 29th?) and «ཨོ་རྒྱན་དགོངས་འདུས་སྐར་མཛོད་ལས། ཞལ་ནི་གང་འཆམ་བསྟན» mean in Karma chags med's verse on the days, and which treatise of Śākyaśrī identified the months? | parked; cites rcz:p286-288 |
 | [questions/q1263.md](questions/q1263.md) | question q1263 | Does the note «ཡར་ཡར་གྱི་ཚེས་དགུ་དང་བཅུ་གཅིག་མར་གྱི་ཉེར་དྲུག་དང་ཉེར་བཞིའོ» gloss Palden Lhamo's days as the 9th, 11th, 24th and 26th? | answered; cites rcz:p286-288, rczp:i415 |
-| [questions/q1264.md](questions/q1264.md) | question q1264 | WB vol. 1 p. 62 multiplies virtue a hundredfold on «དུས་བཟང་དཀྱུས་རྣམས» and does not list them: which days are the ordinary good occasions, the full moon, new moon and eighth, the festivals written at the month heads (p. 176), or both? | narrowed; cites wb.1:p62, wb.1:p63, wb.1:p174-178 |
+| [questions/q1264.md](questions/q1264.md) | question q1264 | WB vol. 1 p. 62 multiplies virtue a hundredfold on «དུས་བཟང་དཀྱུས་རྣམས» and does not list them: which days are the ordinary good occasions, the full moon, new moon and eighth, the festivals written at the month heads (p. 176), or both? | parked; cites wb.1:p62, wb.1:p63, wb.1:p174-178 |
 | [questions/q1265.md](questions/q1265.md) | question q1265 | In WB's bathing list, «སྨིན་དྲུག་མགོ་ཟླའི་ཚེས་བརྒྱད་ལ། །ཁྱད་པར་སྡིག་པ་འདག་པ་དང་། །རྒྱལ་རྟ་ཉེར་ལྔ་ཤེས་རབ་འཕེལ»: are «རྒྱལ་རྟ» the months of Rgyal and Rta (the 12th and 1st), so that bathing on their 25th increases wisdom, or mansions, and is the 8th of the 10th and 11th months a known day of cleansing? | answered; cites wb.2:p404 |
 | [questions/q1266.md](questions/q1266.md) | question q1266 | WB's model almanac calls the days of months 1, 3 and 9 «དུས་ཆེན» and those of months 4 and 6 «དུས་སྟོན»: a difference of rank, or only of wording? | answered; cites wb.1:p157, wb.1:p160b, wb.1:p162b, wb.1:p165c, wb.1:p170b, wb.1:p174-178, dgk:i491, bdc:i76, rcz:p286-288 |
-| [questions/q1267.md](questions/q1267.md) | question q1267 | In Pad rgyal gling pa's vajra restoring rite, are «ཡར་མར་དུས» the full and the new moon (the days of the monastic restoring rite), the tenth of each half, or the two halves at large? | narrowed; cites tsl.28:i232 |
+| [questions/q1267.md](questions/q1267.md) | question q1267 | In Pad rgyal gling pa's vajra restoring rite, are «ཡར་མར་དུས» the full and the new moon (the days of the monastic restoring rite), the tenth of each half, or the two halves at large? | parked; cites tsl.28:i232 |
 | [questions/q1268.md](questions/q1268.md) | question q1268 | In the treasure's verse on the day's course, are the lines beginning «ང་ཉིད», «བདག་ལ་གསོལ་བཏབ» and «དངོས་སུ་ལུང་བསྟན་ཚེས་བཅུར་དག་སྣང་མཇལ» the Guru's promises answering each practice line, and is the tenth tied to noon, or does the line only stand in the noon couplet? | answered; cites tsl.27:i221-222 |
 | [questions/q1269.md](questions/q1269.md) | question q1269 | In 'Jigs med gling pa's tenth-day prayer the birth is on the tenth of the sixth Hor month and the other eleven tenths are named by mansion month (Rgyal, Mchu, … Mgo): which Hor number does each mansion month take there, and is the sixth Hor month the monkey month of the treasure verses (q1166: monkey month = Tibetan 7 = Hor 5)? | answered; cites jgl.8:p739-742, mph.127:i302, mph.127:i305, wb.1:p154-171, zgp.13:p541, sgc:i208-214, zgp.13:p537-540 |
-| [questions/q1270.md](questions/q1270.md) | question q1270 | Rtsa gsum gling pa's prayer names only the tenth of the waxing half («ཡར་ངོ་ཚེས་བཅུ»): does his lineage keep the twenty-fifth as a feast day at all, and on what text? | narrowed; cites sgc:i207-208, tsl.30:i265, tsl.30:i287 |
+| [questions/q1270.md](questions/q1270.md) | question q1270 | Rtsa gsum gling pa's prayer names only the tenth of the waxing half («ཡར་ངོ་ཚེས་བཅུ»): does his lineage keep the twenty-fifth as a feast day at all, and on what text? | parked; cites sgc:i207-208, tsl.30:i265, tsl.30:i287 |
 | [questions/q1271.md](questions/q1271.md) | question q1271 | Which text is the confession with «ཉ་སྟོང་ཚེས་བརྒྱད་ལ་སོགས་དུས་ཀྱི་མཆོད་པ་ཆག» in the Sgo chen liturgy collection, and does "and the rest" include the tenth and the twenty-fifth? | answered; cites sgc:i589, sgc:i580, sgc:i590-591, sgc:i568 |
 | [questions/q1272.md](questions/q1272.md) | question q1272 | Lo chen Dharma shrI says householders take the one-day vow at «ཉ་སྟོང་ཚེས་བརྒྱད»: is "the eighth" the eighth of the waxing half only, or of each half (the 8th and the 23rd)? | answered; cites dpn:i55, dpn:i58, zgt.1:p445-446, zkt:p582, dtn:i316 |
-| [questions/q1273.md](questions/q1273.md) | question q1273 | The Lokaprajñapti names the 8th, 14th and 15th of the half-month: does any Nyingma author, the White Beryl or Mipham give the Four Great Kings' inspection as the reason for the lay fast days, and do they keep the 14th (and the 29th) beside the full and new moon? | narrowed; cites ljz:i41-47, dpn:i55 |
-| [questions/q1274.md](questions/q1274.md) | question q1274 | In the Lokaprajñapti's «ཅི་སྟེ་དེ་དག་གིས་སྐྱེན་པར་ཚོར་ན་ནི་དེ་དག་གནས་མཐོན་པོ་ལ་འགོད་དོ», who is set in the high or low station, the guardians posted at the crossroads or the people found there, and what does «སྐྱེན་པར་ཚོར» mean here? | narrowed; cites ljz:i41-47 |
+| [questions/q1273.md](questions/q1273.md) | question q1273 | The Lokaprajñapti names the 8th, 14th and 15th of the half-month: does any Nyingma author, the White Beryl or Mipham give the Four Great Kings' inspection as the reason for the lay fast days, and do they keep the 14th (and the 29th) beside the full and new moon? | parked; cites ljz:i41-47, dpn:i55 |
+| [questions/q1274.md](questions/q1274.md) | question q1274 | In the Lokaprajñapti's «ཅི་སྟེ་དེ་དག་གིས་སྐྱེན་པར་ཚོར་ན་ནི་དེ་དག་གནས་མཐོན་པོ་ལ་འགོད་དོ», who is set in the high or low station, the guardians posted at the crossroads or the people found there, and what does «སྐྱེན་པར་ཚོར» mean here? | parked; cites ljz:i41-47 |
 | [questions/q1275.md](questions/q1275.md) | question q1275 | The Treasury's verse on the one-day vow reads «ནམ་ནི་ལངས་བར་དུ» in Lo chen's print and «ནམ་ནི་ནང་པར་དུ» in the Derge etext of the commentary: which is the Derge blocks' reading? | answered; cites dpn:i58, akb:i364-365 |
 | [questions/q1276.md](questions/q1276.md) | question q1276 | The Derge etext of the Treasury commentary has «སྐྱེ་བོའི་རྗེས་སུ་མཐུན་པའི་ཕྱིར» for why the last three branches are ascetic observance, and «སྐྱོ་བའི་དྲན་པ» four lines on: is the first a slip for «སྐྱོ་བའི»? | answered; cites akb:i365-366 |
 | [questions/q1277.md](questions/q1277.md) | question q1277 | Which are the four roots of the one-day vow in Lo chen Dharma shrI's own list, and in what order? Only unchastity and false speech are named in the passages read. | answered; cites dpn:i70, akb:i365-366, dpn:i71 |
-| [questions/q1278.md](questions/q1278.md) | question q1278 | Whose are the numbered notes at the foot of the page in the Larung print (2006) of Klong chen pa's Phyogs bcu'i mun sel, among them note 1035, which counts the six times of the month as the 8th, 10th, 15th, 25th, 29th and the new moon? | open; cites lcb:p568 |
+| [questions/q1278.md](questions/q1278.md) | question q1278 | Whose are the numbered notes at the foot of the page in the Larung print (2006) of Klong chen pa's Phyogs bcu'i mun sel, among them note 1035, which counts the six times of the month as the 8th, 10th, 15th, 25th, 29th and the new moon? | parked; cites lcb:p568 |
 | [questions/q1279.md](questions/q1279.md) | question q1279 | What does «ར་བའི་དུས» mean in the Rngam glog's verse on reciting and offering without interruption, as Klong chen pa and Zhe chen rgyal tshab quote it? | answered; cites lcb:p568, zgt.11:p292 |
 | [questions/q1280.md](questions/q1280.md) | question q1280 | Where in the Cakrasaṃvara root tantra, the Yoginīsañcāra and Klong chen pa's works do the three quotations stand with which Dpal sprul shows that the feast on the tenth of both halves is taught in all tantras, the waxing tenth by day and the waning tenth by night? | answered; cites dpk.1:p380-381, lsv:p467, ysn:p79-80, nsg:p57-58, nsc:p271-272 |
 | [questions/q1281.md](questions/q1281.md) | question q1281 | Does a normative Nyingma text call the twenty-fifth the day of the dākinīs? The passages read give the waning tenth to the yidam or the dākinī (Zhe chen rgyal tshab) and to the feast (Dpal sprul); the Klong chen snying thig retreat rule that sets the dākinī's feast on the 25th is search-only on BDRC. | answered; cites zgt.13:p441, dpk.1:p380-381 |
-| [questions/q1282.md](questions/q1282.md) | question q1282 | Is the fulfilment offering of the twenty-ninth prescribed for lay people anywhere, or only attested as the practice of monasteries and of a master's own monthly round? | open; cites zgt.13:p441, ckg.2:p7 |
-| [questions/q1283.md](questions/q1283.md) | question q1283 | Zhe chen rgyal tshab quotes «བཅུ་བཞི་དང་ནི་བཅོ་ལྔ་དང་། །ཚེས་བརྒྱད་དང་ནི་གནམ་སྟོང་ལ» from the Sūtra Requested by a God and the Avadāna beside his own three days: does any Nyingma author tell lay people to keep the fourteenth as a fourth fast day, or is the verse quoted for the benefit only? | narrowed; cites zgt.1:p445-446, zgt.1:p442-443 |
-| [questions/q1284.md](questions/q1284.md) | question q1284 | Which sūtras are the «གནས་འཇོག་གི་མདོ» and the «གདགས་པའི་མདོ» that Zhe chen rgyal tshab cites for the benefits of the one-day vow, and is the second the Lokaprajñapti? | narrowed; cites zgt.1:p445-446, ljz:i41-47 |
-| [questions/q1285.md](questions/q1285.md) | question q1285 | Zhe chen rgyal tshab and Zhabs dkar give no month or day for the fasting practice beyond the full moon, new moon and eighth: which rite text fixes the fourth month and the pairs of days, and what is the «སྨྱུང་གནས་ཕན་ཡོན་ཆེན་མོ» he quotes? | narrowed; cites zgt.1:p446-450, zkt:p582 |
-| [questions/q1286.md](questions/q1286.md) | question q1286 | Karma chags med says the householder's one-day vow may not be taken before a support, Lo chen Dharma shrI that one who pledged the days beforehand may: which do Nyingma lay people follow? | narrowed; cites rcz:p150-151, dpn:i58 |
-| [questions/q1287.md](questions/q1287.md) | question q1287 | Who is Thub bstan chos kyi grags pa, author of the Tshe thar srog bslu'i phan yon (BDRC: D+hAr+ma kIr+ti Kun bzang bsod nams, Mi nyag Kun bsod), and when did he live? Until then only its rule-carrying sentences are quoted. | narrowed; cites tct:i351 |
+| [questions/q1282.md](questions/q1282.md) | question q1282 | Is the fulfilment offering of the twenty-ninth prescribed for lay people anywhere, or only attested as the practice of monasteries and of a master's own monthly round? | parked; cites zgt.13:p441, ckg.2:p7 |
+| [questions/q1283.md](questions/q1283.md) | question q1283 | Zhe chen rgyal tshab quotes «བཅུ་བཞི་དང་ནི་བཅོ་ལྔ་དང་། །ཚེས་བརྒྱད་དང་ནི་གནམ་སྟོང་ལ» from the Sūtra Requested by a God and the Avadāna beside his own three days: does any Nyingma author tell lay people to keep the fourteenth as a fourth fast day, or is the verse quoted for the benefit only? | parked; cites zgt.1:p445-446, zgt.1:p442-443 |
+| [questions/q1284.md](questions/q1284.md) | question q1284 | Which sūtras are the «གནས་འཇོག་གི་མདོ» and the «གདགས་པའི་མདོ» that Zhe chen rgyal tshab cites for the benefits of the one-day vow, and is the second the Lokaprajñapti? | parked; cites zgt.1:p445-446, ljz:i41-47 |
+| [questions/q1285.md](questions/q1285.md) | question q1285 | Zhe chen rgyal tshab and Zhabs dkar give no month or day for the fasting practice beyond the full moon, new moon and eighth: which rite text fixes the fourth month and the pairs of days, and what is the «སྨྱུང་གནས་ཕན་ཡོན་ཆེན་མོ» he quotes? | parked; cites zgt.1:p446-450, zkt:p582 |
+| [questions/q1286.md](questions/q1286.md) | question q1286 | Karma chags med says the householder's one-day vow may not be taken before a support, Lo chen Dharma shrI that one who pledged the days beforehand may: which do Nyingma lay people follow? | parked; cites rcz:p150-151, dpn:i58 |
+| [questions/q1287.md](questions/q1287.md) | question q1287 | Who is Thub bstan chos kyi grags pa, author of the Tshe thar srog bslu'i phan yon (BDRC: D+hAr+ma kIr+ti Kun bzang bsod nams, Mi nyag Kun bsod), and when did he live? Until then only its rule-carrying sentences are quoted. | parked; cites tct:i351 |
 | [questions/q1288.md](questions/q1288.md) | question q1288 | Zhe chen rgyal tshab settles the monkey month as the fifth Hor month for followers of the Phugpa: who holds the sixth Hor month, which 'Jigs med gling pa's prayer implies for the birth, and by which count? | answered; cites zgp.13:p541, jgl.8:p739-742 |
-| [questions/q1289.md](questions/q1289.md) | question q1289 | Is Zhe chen rgyal tshab's «མར་ངོའི་མཚན་མོ་དང་། ཡར་ངོའི་ཉིན་མོ» a rule that the waning tenth's rite is held at night and the waxing tenth's by day? | narrowed; cites zgp.13:p536-537 |
-| [questions/q1290.md](questions/q1290.md) | question q1290 | The Guru's names for the monkey, hare, snake, horse, dog, pig and mouse months differ between Kong sprul's prayer of the twelve tenths and Zhe chen rgyal tshab's summary, though both rest on Mgon po rin chen's treasure: which names does that treasure give? | narrowed; cites sgc:i208-214, zgp.13:p537-540, sgc:i214-215 |
+| [questions/q1289.md](questions/q1289.md) | question q1289 | Is Zhe chen rgyal tshab's «མར་ངོའི་མཚན་མོ་དང་། ཡར་ངོའི་ཉིན་མོ» a rule that the waning tenth's rite is held at night and the waxing tenth's by day? | parked; cites zgp.13:p536-537 |
+| [questions/q1290.md](questions/q1290.md) | question q1290 | The Guru's names for the monkey, hare, snake, horse, dog, pig and mouse months differ between Kong sprul's prayer of the twelve tenths and Zhe chen rgyal tshab's summary, though both rest on Mgon po rin chen's treasure: which names does that treasure give? | parked; cites sgc:i208-214, zgp.13:p537-540, sgc:i214-215 |
 | [questions/q1291.md](questions/q1291.md) | question q1291 | Does Dbyangs can dga' ba'i blo gros's «[གཉིས]་པའི་ཡར་ངོ་ཆོ་འཕྲུལ་ཆེ» place the great miracles in the waxing half of the second month, and by which count of months, when the same verse puts the birth in the month of mchu? | answered; cites dbl.2:p54-55, dpk.2:p138-140, dgk:i491 |
-| [questions/q1292.md](questions/q1292.md) | question q1292 | Which scripture is «ལུང་སིལ་བུ» in the Fifth Dalai Lama's «ལུང་སིལ་བུ་དང་མྱང་འདས་སོགས་ལས་གསུངས», and does it or the Nirvāṇa sūtra read «ས་ཡ་ཕྲག་བརྒྱ» or «བྱེ་བ་ཕྲག་བརྒྱ» for the four great festivals? | narrowed; cites bdc:i76, ckg.13:p19, dtn:i316 |
+| [questions/q1292.md](questions/q1292.md) | question q1292 | Which scripture is «ལུང་སིལ་བུ» in the Fifth Dalai Lama's «ལུང་སིལ་བུ་དང་མྱང་འདས་སོགས་ལས་གསུངས», and does it or the Nirvāṇa sūtra read «ས་ཡ་ཕྲག་བརྒྱ» or «བྱེ་བ་ཕྲག་བརྒྱ» for the four great festivals? | parked; cites bdc:i76, ckg.13:p19, dtn:i316 |
 | [questions/q1293.md](questions/q1293.md) | question q1293 | Is «འབུམ་ཚར་ཉི་ཤུ་བཏོན་པར་འགྱུར» twenty hundred-thousands of recitations of the Heart Sūtra or twenty recitations of the Hundred Thousand, and is the speaker «ཇོ་བོ་རྗེ་དཔོན་སློབ» (Rin chen gter mdzod) or «རྡོ་རྗེ་དཔོན་སློབ» (the Collected Works)? | answered; cites ckg.13:p19 |
-| [questions/q1294.md](questions/q1294.md) | question q1294 | Who wrote the Skar rtsis kyi lag len byed grub sgang dril ltar bkod pa, and which text of Atiśa gives a hundredfold for the full moon, new moon and eighth, a thousand for a lunar and ten thousand for a solar eclipse? | narrowed; cites skl:i210 |
+| [questions/q1294.md](questions/q1294.md) | question q1294 | Who wrote the Skar rtsis kyi lag len byed grub sgang dril ltar bkod pa, and which text of Atiśa gives a hundredfold for the full moon, new moon and eighth, a thousand for a lunar and ten thousand for a solar eclipse? | parked; cites skl:i210 |
 | [questions/q1295.md](questions/q1295.md) | question q1295 | Is Mipham's anniversary kept on the 29th or the 30th of the fourth month? The Rigpa students' calendar gives 4/29, Namdroling's page of 2018 4/30 (festivals.md). | answered; cites mrs:p117 |
-| [questions/q1296.md](questions/q1296.md) | question q1296 | Mipham rules that the three nya are the 8th, 14th and 15th, yet glosses the White Beryl's «ཉ་གསུམ» as full moon, new moon and eighth: which count does a lay practitioner's fast follow, and is the second only the White Beryl's usage for the reckoning of the dead? | narrowed; cites mgz.33:p180, wb.2:p504-512 |
+| [questions/q1296.md](questions/q1296.md) | question q1296 | Mipham rules that the three nya are the 8th, 14th and 15th, yet glosses the White Beryl's «ཉ་གསུམ» as full moon, new moon and eighth: which count does a lay practitioner's fast follow, and is the second only the White Beryl's usage for the reckoning of the dead? | parked; cites mgz.33:p180, wb.2:p504-512 |
 | [questions/q1297.md](questions/q1297.md) | question q1297 | Which tantra is the source of «ཚེས་བརྒྱད་བཅུ་བཞི་བཅོ་ལྔ་དང་། །ཆོ་འཕྲུལ་གྱི་ནི་ཟླ་ཕྱེད་ལ། །ཁྱད་པར་དུ་ཡང་མཆོད་པ་བྱ།», which Mipham quotes for the days of particular offering? | answered; cites mgz.23:p7-8 |
-| [questions/q1298.md](questions/q1298.md) | question q1298 | Are the householder's 8th and 14th in Mipham's Kālacakra commentary of both halves of the month (8, 14, 23, 29) or of the waxing half only? | open; cites mgz.27:p19-20 |
-| [questions/q1299.md](questions/q1299.md) | question q1299 | Which month is «རམ་ཟླ» in Rtsa gsum gling pa's life, whose fifteenth is called a good occasion? | narrowed; cites tsl.30:i417 |
-| [questions/q1300.md](questions/q1300.md) | question q1300 | Are «དགུ་གསུམ» in the torma-repelling manual the 9th, 19th and 29th, and who wrote the Gnam lcags thog rgod? | narrowed; cites tsl.28:i569 |
-| [questions/q1301.md](questions/q1301.md) | question q1301 | Who is the «གུ་ཧྱ» who signs the note on the tenth-day liturgy of Gnam lcags ri khrod, and is the liturgy Rig 'dzin Mi 'jigs rdo rje's? | narrowed; cites tsl.29:i109-110 |
+| [questions/q1298.md](questions/q1298.md) | question q1298 | Are the householder's 8th and 14th in Mipham's Kālacakra commentary of both halves of the month (8, 14, 23, 29) or of the waxing half only? | parked; cites mgz.27:p19-20 |
+| [questions/q1299.md](questions/q1299.md) | question q1299 | Which month is «རམ་ཟླ» in Rtsa gsum gling pa's life, whose fifteenth is called a good occasion? | parked; cites tsl.30:i417 |
+| [questions/q1300.md](questions/q1300.md) | question q1300 | Are «དགུ་གསུམ» in the torma-repelling manual the 9th, 19th and 29th, and who wrote the Gnam lcags thog rgod? | parked; cites tsl.28:i569 |
+| [questions/q1301.md](questions/q1301.md) | question q1301 | Who is the «གུ་ཧྱ» who signs the note on the tenth-day liturgy of Gnam lcags ri khrod, and is the liturgy Rig 'dzin Mi 'jigs rdo rje's? | parked; cites tsl.29:i109-110 |
 | [questions/q1302.md](questions/q1302.md) | question q1302 | Is «གནམ་གང» in Mipham's Sarasvatī instruction the new moon or the full moon? | answered; cites mgz.33:p166, dtn:i316 |
 | [questions/q1303.md](questions/q1303.md) | question q1303 | WB vol. 2 p. 176: the number printed after the east lord (Thesé), (༣), (༡) or (༢)? | answered; cites wb.2:p176b |
 | [questions/q1304.md](questions/q1304.md) | question q1304 | WB vol. 2 p. 225: the horse lord's line, «བང་བྱིན» or «བང་ཕྱིན», and «རྟས་སྤང» or «ནས་སྤང»? | answered; cites wb.2:p225b |
 | [questions/q1305.md](questions/q1305.md) | question q1305 | WB vol. 1 p. 77 line 8: the figure after «མཚམས་མིག», 26 or 24? | answered; cites wb.1:p77 |
 | [questions/q1306.md](questions/q1306.md) | question q1306 | WB vol. 1 p. 77 line 4: «རང» or «དང» before «དཀྱིལ་ཆར»? | answered; cites wb.1:p77 |
-| [questions/q1307.md](questions/q1307.md) | question q1307 | WB vol. 1 pp. 76–77: the stacked tiny figures at the line ends | narrowed; cites wb.1:p76, wb.1:p77 |
+| [questions/q1307.md](questions/q1307.md) | question q1307 | WB vol. 1 pp. 76–77: the stacked tiny figures at the line ends | parked; cites wb.1:p76, wb.1:p77 |
 | [questions/q1308.md](questions/q1308.md) | question q1308 | WB vol. 2 p. 233 lines 24–25: the gnyan's moving times, 28th or 27th? | answered; cites wb.2:p233b |
 | [questions/q1309.md](questions/q1309.md) | question q1309 | WB vol. 2 p. 237 line 13: «བཅོ» or «བཙོ»? | answered; cites wb.2:p237b, wb.2:p237c |
 | [questions/q1310.md](questions/q1310.md) | question q1310 | WB vol. 2 p. 236 line 19: the fourth item of Rāhu's reckoning, «བྱི» or «ཕྱི»? | answered; cites wb.2:p236d, dds.9:p173, sk.13:p258, tsl.28:i212-213 |
@@ -3278,11 +3278,11 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1313.md](questions/q1313.md) | question q1313 | WB vol. 2 p. 380: the bracketed numbers 0–9 after the mansions of the life-measure verses, what do they count? | answered; cites wb.2:p378-384, wb.2:p415-416 |
 | [questions/q1314.md](questions/q1314.md) | question q1314 | WB vol. 2 p. 409: the narrow sixth line between «བྲ་ཉེ་ལག» and «སྨིན་དྲུག་དང་», its words and the human family's mansions | answered; cites wb.2:p407-411 |
 | [questions/q1315.md](questions/q1315.md) | question q1315 | WB vol. 1 p. 19 line 8: the syllables naming the mansion of Jyeṣṭhā between «ཞེས་རྣམས» and «འདོད» | answered; cites wb.1:p19 |
-| [questions/q1316.md](questions/q1316.md) | question q1316 | WB vol. 1 p. 16 lines 15–18 and 22–28: the syllables and the letter rows | narrowed; cites wb.1:p16 |
+| [questions/q1316.md](questions/q1316.md) | question q1316 | WB vol. 1 p. 16 lines 15–18 and 22–28: the syllables and the letter rows | parked; cites wb.1:p16 |
 | [questions/q1317.md](questions/q1317.md) | question q1317 | WB ch. 10 p. 77 line 25: does the long figure after «ནོར་རི་མདའ་ཆུ་མེ་སྟོང་གཟུགས» have 13 or 14 glyphs? | answered; cites wb.1:p77 |
 | [questions/q1318.md](questions/q1318.md) | question q1318 | WB ch. 10 p. 74: does «མཚམས» in the figure after «དུས་མདའ་མཚམས་དབང» count 4 or 6? | answered; cites wb.1:p74, wb.1:p192 |
 | [questions/q1319.md](questions/q1319.md) | question q1319 | WB ch. 10 p. 74: is the last glyph of the figure after «བུག་མཁའ་མིག་བུག་ཡིད» ༩ or ༡ with a flick? | answered; cites wb.1:p74, wb.1:p192, wb.1:p196 |
-| [questions/q1320.md](questions/q1320.md) | question q1320 | WB ch. 10 pp. 72, 74–77: what do the small stacked figures hold? | narrowed; cites wb.1:p74 |
+| [questions/q1320.md](questions/q1320.md) | question q1320 | WB ch. 10 pp. 72, 74–77: what do the small stacked figures hold? | parked; cites wb.1:p74 |
 | [questions/q1321.md](questions/q1321.md) | question q1321 | WB ch. 10 p. 73 line 1: is the last syllable of «ཕྲོགས་བུ་ལོན» ལོན or ཡིན? | answered; cites wb.1:p73, wb.1:p72, wb.1:p76 |
 | [questions/q1322.md](questions/q1322.md) | question q1322 | WB ch. 13 p. 154: do the 11th head's day and night stacks (36 and 33 in the upper tier by the page's own digit forms) not make a day-and-night of 60, and which figure is another digit? | answered; cites wb.1:p154g, wb.1:p154b, wb.1:p51, wb.1:p52 |
 | [questions/q1323.md](questions/q1323.md) | question q1323 | WB ch. 13 p. 166: is the second upper figure of the 7th head's night-length stack a thin 3 (37 + 23 = 60) or an 8? | answered; cites wb.1:p166e, wb.1:p166d, wb.1:p51, wb.1:p52 |
@@ -3298,25 +3298,25 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1333.md](questions/q1333.md) | question q1333 | Which chapter of the Susiddhikara, and which Toh number and Derge folio, holds the offerings verse that Mipham's text quotes | answered; cites ssk:p351, ssk:p413-414 |
 | [questions/q1334.md](questions/q1334.md) | question q1334 | In which chapter of the Cakrasamvara root tantra are the lines mar gyi ngo yi tshes bcu dang..., and in which work of Klong chen pa are the lines nya dang gnam stong tshes brgyad nyi shu dgu... | answered; cites lsv:p467, ysn:p79-80, nsg:p57-58, nsc:p271-272 |
 | [questions/q1335.md](questions/q1335.md) | question q1335 | Does the line-4 sgab of WB p. 104 (Taikhang img. 160) carry a subjoined ra, so that the word is sgrab | answered; cites — |
-| [questions/q1336.md](questions/q1336.md) | question q1336 | Who revealed the pure-vision life of the Guru in the anthology Bka' thang phyogs bsgrigs (BKT), and which Padma bka' thang redaction is it based on | narrowed; cites — |
-| [questions/q1337.md](questions/q1337.md) | question q1337 | Does the Seven Chapters Prayer's 'waxing tenth' (yar ngo'i tshes bcu) exclude the waning tenth | narrowed; cites — |
+| [questions/q1336.md](questions/q1336.md) | question q1336 | Who revealed the pure-vision life of the Guru in the anthology Bka' thang phyogs bsgrigs (BKT), and which Padma bka' thang redaction is it based on | parked; cites — |
+| [questions/q1337.md](questions/q1337.md) | question q1337 | Does the Seven Chapters Prayer's 'waxing tenth' (yar ngo'i tshes bcu) exclude the waning tenth | parked; cites — |
 | [questions/q1338.md](questions/q1338.md) | question q1338 | Does sdom pa 'bog pa, said of the 11th in Dpal sprul's verse on the days' results (dpk.2:p138-140), mean giving, taking or laying down vows | answered; cites tmz:box10, dpk.2:p138-140 |
-| [questions/q1339.md](questions/q1339.md) | question q1339 | Is gnam stong in the Kun bzang bla ma'i zhal lung the new moon, as lcb:p568's note says, and is the six times (dus drug) of kzl:i315 the list of lcb:p568 | narrowed; cites — |
-| [questions/q1340.md](questions/q1340.md) | question q1340 | Which authority is behind Karma chags med's yar mar dgu dang bcu gcig for Palden Lhamo (a Kagyu protector text?) | open; cites — |
-| [questions/q1341.md](questions/q1341.md) | question q1341 | What does nam tshes la after nyer dgu in MRS p. 77 mean, and where does the Sngags kyi be bum fix the 15th and Mars-day for Sarasvati | narrowed; cites — |
+| [questions/q1339.md](questions/q1339.md) | question q1339 | Is gnam stong in the Kun bzang bla ma'i zhal lung the new moon, as lcb:p568's note says, and is the six times (dus drug) of kzl:i315 the list of lcb:p568 | parked; cites — |
+| [questions/q1340.md](questions/q1340.md) | question q1340 | Which authority is behind Karma chags med's yar mar dgu dang bcu gcig for Palden Lhamo (a Kagyu protector text?) | parked; cites — |
+| [questions/q1341.md](questions/q1341.md) | question q1341 | What does nam tshes la after nyer dgu in MRS p. 77 mean, and where does the Sngags kyi be bum fix the 15th and Mars-day for Sarasvati | parked; cites — |
 | [questions/q1342.md](questions/q1342.md) | question q1342 | Which place and author does the list in KSR pp. 367-368 belong to (Tsa 'dra Rin chen brag or Rdzong shod), and is the Sangs gling gnas chog on the 8th a known rite | answered; cites ksr:p367-368 |
 | [questions/q1343.md](questions/q1343.md) | question q1343 | What is nya stong brgyad gsum at bgs:i658 (the one-day fast of householders in 'Jigs med gling pa's own commentary Bden gnyis shing rta), and is sa chen bzhi a spelling of dus chen bzhi | answered; cites zgt.1:p445-446, zkt:p582, bgs:i658, dtn:i316 |
-| [questions/q1344.md](questions/q1344.md) | question q1344 | Which days are the six times (dus drug) of the Kun bzang bla ma'i zhal lung (kzl:i275) and of lcb:p568 | narrowed; cites — |
+| [questions/q1344.md](questions/q1344.md) | question q1344 | Which days are the six times (dus drug) of the Kun bzang bla ma'i zhal lung (kzl:i275) and of lcb:p568 | parked; cites — |
 | [questions/q1345.md](questions/q1345.md) | question q1345 | In mdb:p165 (the Mindroling rule-book's monthly list) which day precedes gcig la after the Rgyal tshab Drung pa tea-day, where the OCR has a gap | answered; cites mdb:p163-166 |
-| [questions/q1346.md](questions/q1346.md) | question q1346 | Does the Mindroling 25th (mdb:p163-166) count the waning tenth by the almanac or only as the 25th of the month | narrowed; cites — |
+| [questions/q1346.md](questions/q1346.md) | question q1346 | Does the Mindroling 25th (mdb:p163-166) count the waning tenth by the almanac or only as the 25th of the month | parked; cites — |
 | [questions/q1347.md](questions/q1347.md) | question q1347 | WB ch. 17 pp. 195, 213 and 215: three figures against their word-numerals | answered; cites wb.1:p215 |
 | [questions/q1348.md](questions/q1348.md) | question q1348 | WB ch. 3 p. 34 and ch. 7 p. 49: figures against their word-numerals (429/439, 3111/211, 741/746, 178, 488) | answered; cites — |
 | [questions/q1349.md](questions/q1349.md) | question q1349 | WB ch. 16 p. 185 ma nu (18 or 14) and vol. 2 p. 334's three digits | answered; cites — |
-| [questions/q1350.md](questions/q1350.md) | question q1350 | WB ch. 7 p. 49 'victor, fire-pair three' (4898?) and ch. 10 line 82 «དབང་ཉིད ༡༢༥»: figures not backed by their words | narrowed; cites — |
-| [questions/q1351.md](questions/q1351.md) | question q1351 | The date of PT 55 IX: late eighth century or 979 | narrowed; cites — |
-| [questions/q1352.md](questions/q1352.md) | question q1352 | Which emblem do painters put at the crown of each Tibetan calendar festival, if one is fixed? | open; cites — |
+| [questions/q1350.md](questions/q1350.md) | question q1350 | WB ch. 7 p. 49 'victor, fire-pair three' (4898?) and ch. 10 line 82 «དབང་ཉིད ༡༢༥»: figures not backed by their words | parked; cites — |
+| [questions/q1351.md](questions/q1351.md) | question q1351 | The date of PT 55 IX: late eighth century or 979 | parked; cites — |
+| [questions/q1352.md](questions/q1352.md) | question q1352 | Which emblem do painters put at the crown of each Tibetan calendar festival, if one is fixed? | parked; cites — |
 | [questions/q1353.md](questions/q1353.md) | question q1353 | Is Mayadevi's dream shown with a six-tusked elephant in a painted set of the twelve deeds? | answered; cites — |
-| [questions/q1354.md](questions/q1354.md) | question q1354 | What is the Tibetan name of the deer beside the Dharma wheel on the Jokhang's roof? | narrowed; cites — |
+| [questions/q1354.md](questions/q1354.md) | question q1354 | What is the Tibetan name of the deer beside the Dharma wheel on the Jokhang's roof? | parked; cites — |
 | [questions/q1355.md](questions/q1355.md) | question q1355 | Does a published description of the Kalacakra mandala give the elements as rings, and in which colours? | answered; cites — |
 | [questions/q1356.md](questions/q1356.md) | question q1356 | Is the sword on Tsongkhapa's lotus painted flaming in the Gelug tradition? | answered; cites — |
 | [questions/q1357.md](questions/q1357.md) | question q1357 | Is 端午's festival plant 菖蒲 the sweet flag or the garden iris, and which should the painting show? | answered; cites — |
@@ -3324,459 +3324,459 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1359.md](questions/q1359.md) | question q1359 | Is a basket, or snow, a published part of the 七草 picture? | answered; cites — |
 | [questions/q1360.md](questions/q1360.md) | question q1360 | Do the British Museum's three carp kites in Hiroshige's Surugadai print stand against Wikipedia's single black carp? | answered; cites — |
 | [questions/q1361.md](questions/q1361.md) | question q1361 | Does the model almanac's 11th month start on mewa 1 (p. 154 box 1)? | answered; cites wb.1:p154e |
-| [questions/q1362.md](questions/q1362.md) | question q1362 | ཕུང་རྒྱབ་ཅན (vol. 2 p. 314) against ཕུང་སྐྱབས་ཅན (vol. 1 p. 258) | narrowed; cites — |
-| [questions/q1363.md](questions/q1363.md) | question q1363 | The middle cells of the strip charts' sides (WB ch. 13 pp. 142-147) | narrowed; cites — |
-| [questions/q1364.md](questions/q1364.md) | question q1364 | The light-clearer's corner in the strip charts against the verse's grave, neighbour and slayer | narrowed; cites — |
-| [questions/q1365.md](questions/q1365.md) | question q1365 | The two boxes of the model almanac that break the mewa rule (p. 154 box 11, p. 161 box 19) | narrowed; cites — |
-| [questions/q1366.md](questions/q1366.md) | question q1366 | The begging verse's stack against the monk's own བནྡེ on Zhol img. 717 | narrowed; cites — |
-| [questions/q1367.md](questions/q1367.md) | question q1367 | Is there a published nishiki-e whose koma-e is round (a round window, 丸窓, or a circular inset), and where is it catalogued? | narrowed; cites — |
+| [questions/q1362.md](questions/q1362.md) | question q1362 | ཕུང་རྒྱབ་ཅན (vol. 2 p. 314) against ཕུང་སྐྱབས་ཅན (vol. 1 p. 258) | parked; cites — |
+| [questions/q1363.md](questions/q1363.md) | question q1363 | The middle cells of the strip charts' sides (WB ch. 13 pp. 142-147) | parked; cites — |
+| [questions/q1364.md](questions/q1364.md) | question q1364 | The light-clearer's corner in the strip charts against the verse's grave, neighbour and slayer | parked; cites — |
+| [questions/q1365.md](questions/q1365.md) | question q1365 | The two boxes of the model almanac that break the mewa rule (p. 154 box 11, p. 161 box 19) | parked; cites — |
+| [questions/q1366.md](questions/q1366.md) | question q1366 | The begging verse's stack against the monk's own བནྡེ on Zhol img. 717 | parked; cites — |
+| [questions/q1367.md](questions/q1367.md) | question q1367 | Is there a published nishiki-e whose koma-e is round (a round window, 丸窓, or a circular inset), and where is it catalogued? | parked; cites — |
 | [questions/q1368.md](questions/q1368.md) | question q1368 | Is the cucumber horse and aubergine ox (精霊馬) of Bon drawn in any Edo-period print or named in an Edo text? | answered; cites kdh:p1, sck:p1 |
-| [questions/q1369.md](questions/q1369.md) | question q1369 | Which days does the Karma Kagyu keep for the passing of Milarepa and Marpa: Milarepa 1/14 and Marpa 1/15 (the Rigpa students' calendar, Jeff Watt, the Tsurphu almanac of 2015), Marpa 1/14 and Milarepa 1/15 (a Kagyu house in Rin chen dbang rgyal's memoir, MW1KG1356), or Milarepa in the third (horse) month (Rta rna dgon; a house in Gtor bshig dang gsar bskrun gyi bang rtsal)? The Karmapa's conference of 2023 set none (claim milarepa-and-marpa-days-differ). | narrowed; cites mtl:p1, rcw:p1, rtd:p604, gtb:p3, kgo:p1 |
-| [questions/q1370.md](questions/q1370.md) | question q1370 | Is the first autumn month (ston zla ra ba) at whose full moon Tsurphu held Gampopa's passing offering (Mtshur phu dgon gyi dkar chag, MW20850) the sixth month of the calendars' 6/15, or another? | narrowed; cites mtk:p1 |
+| [questions/q1369.md](questions/q1369.md) | question q1369 | Which days does the Karma Kagyu keep for the passing of Milarepa and Marpa: Milarepa 1/14 and Marpa 1/15 (the Rigpa students' calendar, Jeff Watt, the Tsurphu almanac of 2015), Marpa 1/14 and Milarepa 1/15 (a Kagyu house in Rin chen dbang rgyal's memoir, MW1KG1356), or Milarepa in the third (horse) month (Rta rna dgon; a house in Gtor bshig dang gsar bskrun gyi bang rtsal)? The Karmapa's conference of 2023 set none (claim milarepa-and-marpa-days-differ). | parked; cites mtl:p1, rcw:p1, rtd:p604, gtb:p3, kgo:p1 |
+| [questions/q1370.md](questions/q1370.md) | question q1370 | Is the first autumn month (ston zla ra ba) at whose full moon Tsurphu held Gampopa's passing offering (Mtshur phu dgon gyi dkar chag, MW20850) the sixth month of the calendars' 6/15, or another? | parked; cites mtk:p1 |
 | [questions/q1371.md](questions/q1371.md) | question q1371 | Is the 3rd Karmapa Rangjung Dorje's day the 14th (the Rigpa students' calendar) or the 10th (Jeff Watt) of the sixth month, and in which reckoning? | answered; cites tbc:p1, har:p1 |
-| [questions/q1372.md](questions/q1372.md) | question q1372 | In the 2015 Tsurphu almanac (MW2PD17637) the first Karmapa's day is the 3rd of "the reckoners' middle winter month, the earth-mouse month, which farmers and nomads call the monkey month": which Hor month is that in the Tsurphu reckoning, and why would the mouse month be called the monkey month? | narrowed; cites mtl:p2 |
-| [questions/q1373.md](questions/q1373.md) | question q1373 | Who are "the two root lamas" whose yearly remembrance the Mindroling rule-book holds from the 19th to the 29th of the second Hor month (MDB, img. 172), and is it Terdak Lingpa's own day, which the calendars put on 2/2? | narrowed; cites mdb:p172 |
-| [questions/q1374.md](questions/q1374.md) | question q1374 | Who is Rje Bdud 'dul rab brtan, whose passing offering the Mindroling rule-book moved from the Saga month to the ninth month's descent from the gods (MDB, img. 179)? | narrowed; cites mdb:p179 |
+| [questions/q1372.md](questions/q1372.md) | question q1372 | In the 2015 Tsurphu almanac (MW2PD17637) the first Karmapa's day is the 3rd of "the reckoners' middle winter month, the earth-mouse month, which farmers and nomads call the monkey month": which Hor month is that in the Tsurphu reckoning, and why would the mouse month be called the monkey month? | parked; cites mtl:p2 |
+| [questions/q1373.md](questions/q1373.md) | question q1373 | Who are "the two root lamas" whose yearly remembrance the Mindroling rule-book holds from the 19th to the 29th of the second Hor month (MDB, img. 172), and is it Terdak Lingpa's own day, which the calendars put on 2/2? | parked; cites mdb:p172 |
+| [questions/q1374.md](questions/q1374.md) | question q1374 | Who is Rje Bdud 'dul rab brtan, whose passing offering the Mindroling rule-book moved from the Saga month to the ninth month's descent from the gods (MDB, img. 179)? | parked; cites mdb:p179 |
 | [questions/q1375.md](questions/q1375.md) | question q1375 | Ka-Nying Shedrub Ling's dates for 2027 (monlam.org) fall one month ahead of the Phugpa reckoning as computed (a doubled second month in 2027) from the third month on: does the Men-Tsee-Khang almanac of 2027 double the second month too, or does the monastery follow another reckoning (Tsurphu)? | answered; cites ksl:p1, ksl:p2 |
-| [questions/q1376.md](questions/q1376.md) | question q1376 | Nyag bla Padma bdud 'dul's day: 4/30 (the Rigpa students' calendar) or 4/18 (Jeff Watt)? | narrowed; cites tbc:p1, har:p1 |
-| [questions/q1377.md](questions/q1377.md) | question q1377 | Is any day of the year kept for Tilopa and Nāropa in the Karma Kagyu, and with what source? | open; cites — |
+| [questions/q1376.md](questions/q1376.md) | question q1376 | Nyag bla Padma bdud 'dul's day: 4/30 (the Rigpa students' calendar) or 4/18 (Jeff Watt)? | parked; cites tbc:p1, har:p1 |
+| [questions/q1377.md](questions/q1377.md) | question q1377 | Is any day of the year kept for Tilopa and Nāropa in the Karma Kagyu, and with what source? | parked; cites — |
 | [questions/q1378.md](questions/q1378.md) | question q1378 | Is the eleventh month of KTD's date for Dudjom Rinpoche's passing (ch. 10, p. 205) the Phugpa calendar's eleventh month, so that a Phugpa 11/18 falls on the day his lineage keeps? | answered; cites ktd:i215, tbc:p1 |
-| [questions/q1379.md](questions/q1379.md) | question q1379 | Rtsa gsum gling pa's birth is given as the twelfth cycle's wood-dog year (1694) by TSL vol. 30's modern editor, as within the eleventh cycle with the year unclear by Jamyang Khyentse Wangpo, and as 1685 in the introduction to KTD's translation on padmasambhava.org; on what does each rest, and which does the lineage at Sgo chen and Padma Samye Ling hold? (tsl.30:i4-5, tsl.30:i565, pbc:p1) | narrowed; cites tsl.30:i4-5, tsl.30:i565, pbc:p1 |
-| [questions/q1380.md](questions/q1380.md) | question q1380 | Does the lineage of Rtsa gsum gling pa keep the day of his passing (forty-five in the earth-horse year by the editor, about forty-four by Kongtrul), and if so on which month and day? No source read names one. (tsl.30:i8, tsl.30:i575) | open; cites tsl.30:i8, tsl.30:i575 |
-| [questions/q1381.md](questions/q1381.md) | question q1381 | Is «Ma gcig» of the Mindroling rule-book's monthly offering on the twenty-first Machig Labdrön, or another lady of the house (the same list has the Mother, Yum, on the fifteenth)? (mdb:p163-166) | open; cites mdb:p163-166 |
+| [questions/q1379.md](questions/q1379.md) | question q1379 | Rtsa gsum gling pa's birth is given as the twelfth cycle's wood-dog year (1694) by TSL vol. 30's modern editor, as within the eleventh cycle with the year unclear by Jamyang Khyentse Wangpo, and as 1685 in the introduction to KTD's translation on padmasambhava.org; on what does each rest, and which does the lineage at Sgo chen and Padma Samye Ling hold? (tsl.30:i4-5, tsl.30:i565, pbc:p1) | parked; cites tsl.30:i4-5, tsl.30:i565, pbc:p1 |
+| [questions/q1380.md](questions/q1380.md) | question q1380 | Does the lineage of Rtsa gsum gling pa keep the day of his passing (forty-five in the earth-horse year by the editor, about forty-four by Kongtrul), and if so on which month and day? No source read names one. (tsl.30:i8, tsl.30:i575) | parked; cites tsl.30:i8, tsl.30:i575 |
+| [questions/q1381.md](questions/q1381.md) | question q1381 | Is «Ma gcig» of the Mindroling rule-book's monthly offering on the twenty-first Machig Labdrön, or another lady of the house (the same list has the Mother, Yum, on the fifteenth)? (mdb:p163-166) | parked; cites mdb:p163-166 |
 | [questions/q1382.md](questions/q1382.md) | question q1382 | In the 2016 Gzan skyur the child calls «Mother» on «the third of the dragon month» (འབྲུག་གི་ཟླ་བའི་ཚེས་གསུམ), in the 1992 edition on «the thirteenth of the third month» (ཚེས་བཅུ་གསུམ); which do the older prints of the Gzan skyur read? (pgz:p9) | answered; cites pgz:p9, pgz:p9b |
-| [questions/q1383.md](questions/q1383.md) | question q1383 | Machig's age at her passing is ninety-five in the Blue Annals and ninety-nine in the Gzan skyur; which does the Chöd lineage hold, and does any Chöd text give the day? (dsn.2:i477-478, pgz:p65) | narrowed; cites dsn.2:i477-478, pgz:p65 |
-| [questions/q1384.md](questions/q1384.md) | question q1384 | Is the tenth on which Phadampa Sangye died the tenth of the middle winter month named with the fourth, as the narrative implies, and does the Ding ri tradition keep that day? (zbc.5:i123, zbc.5:i152, zbc.5:i157) | open; cites zbc.5:i123, zbc.5:i152, zbc.5:i157 |
+| [questions/q1383.md](questions/q1383.md) | question q1383 | Machig's age at her passing is ninety-five in the Blue Annals and ninety-nine in the Gzan skyur; which does the Chöd lineage hold, and does any Chöd text give the day? (dsn.2:i477-478, pgz:p65) | parked; cites dsn.2:i477-478, pgz:p65 |
+| [questions/q1384.md](questions/q1384.md) | question q1384 | Is the tenth on which Phadampa Sangye died the tenth of the middle winter month named with the fourth, as the narrative implies, and does the Ding ri tradition keep that day? (zbc.5:i123, zbc.5:i152, zbc.5:i157) | parked; cites zbc.5:i123, zbc.5:i152, zbc.5:i157 |
 | [questions/q1385.md](questions/q1385.md) | question q1385 | TSL vol. 30 prints the fire-horse year (མེ་རྟ) for Rtsa gsum gling pa's count of his treasures, KTD's translation the Fire Dog year of 1726; is the translation's year name a slip, or does another print read «ཁྱི»? (tsl.30:i569, pbc:p2) | answered; cites tsl.30:i569, pbc:p2 |
 | [questions/q1386.md](questions/q1386.md) | question q1386 | Daikoku's main yearly 甲子 | narrowed; cites — |
 | [questions/q1387.md](questions/q1387.md) | question q1387 | Which calendar keeps 夏越の祓 and 年越の祓 today | answered; cites — |
 | [questions/q1388.md](questions/q1388.md) | question q1388 | Sensō-ji's 四万六千日 today: 9–10 or 8–9 July | answered; cites — |
 | [questions/q1389.md](questions/q1389.md) | question q1389 | A yearly day of the 大般若会 | answered; cites — |
 | [questions/q1390.md](questions/q1390.md) | question q1390 | 東都歳事記 frame 35: 一町に三五社 | answered; cites — |
-| [questions/q1391.md](questions/q1391.md) | question q1391 | 東都歳事記 frame 38: the drum-sellers before 初午 | narrowed; cites — |
+| [questions/q1391.md](questions/q1391.md) | question q1391 | 東都歳事記 frame 38: the drum-sellers before 初午 | parked; cites — |
 | [questions/q1392.md](questions/q1392.md) | question q1392 | 東都歳事記 frame 56: the 節分 beans on the first thunder | answered; cites — |
-| [questions/q1393.md](questions/q1393.md) | question q1393 | The old date of Daigo-ji's 五大力尊仁王会 | narrowed; cites — |
+| [questions/q1393.md](questions/q1393.md) | question q1393 | The old date of Daigo-ji's 五大力尊仁王会 | parked; cites — |
 | [questions/q1394.md](questions/q1394.md) | question q1394 | Is the 仁王会 a Prajñāpāramita day | answered; cites — |
-| [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | narrowed; cites — |
-| [questions/q1396.md](questions/q1396.md) | question q1396 | HN frame 33's «仕丁武則以下» | narrowed; cites — |
+| [questions/q1395.md](questions/q1395.md) | question q1395 | KZ frame 44's small-type notes | parked; cites — |
+| [questions/q1396.md](questions/q1396.md) | question q1396 | HN frame 33's «仕丁武則以下» | parked; cites — |
 | [questions/q1397.md](questions/q1397.md) | question q1397 | Daikoku's 子祭 today and in a year without 甲子 | narrowed; cites — |
-| [questions/q1398.md](questions/q1398.md) | question q1398 | The 6th head's 'gang srus 'ong' | narrowed; cites wb.1:p165d |
+| [questions/q1398.md](questions/q1398.md) | question q1398 | The 6th head's 'gang srus 'ong' | parked; cites wb.1:p165d |
 | [questions/q1399.md](questions/q1399.md) | question q1399 | The 7th head's 'rI shi' / 'ri ti' | answered; cites wb.1:p167c |
-| [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | open; cites wb.2:p271 |
-| [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | open; cites wb.2:p272, wb.2:p273 |
+| [questions/q1400.md](questions/q1400.md) | question q1400 | WB p. 271 l. 12: ཟང or ཐང in «ཟང་དཀྱིལ»? | parked; cites wb.2:p271 |
+| [questions/q1401.md](questions/q1401.md) | question q1401 | WB p. 272 last syllable: མི or མ before «སྐམས་དགོས་པ་ཡིན»? | parked; cites wb.2:p272, wb.2:p273 |
 | [questions/q1402.md](questions/q1402.md) | question q1402 | The Taikhang's first line of the la verse: «ཕོ་མོ་ཉི་…» or «ཕོ་མོའི་བླ་ཅིག»? | answered; cites wb.2:p16b |
-| [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | narrowed; cites wb.1:p156-166l, wb.1:p167-171l |
-| [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | narrowed; cites mmk.2:p150 |
+| [questions/q1403.md](questions/q1403.md) | question q1403 | The model almanac's day boxes: what do the third line's second word and last words (one of them ki gang) name? | parked; cites wb.1:p156-166l, wb.1:p167-171l |
+| [questions/q1404.md](questions/q1404.md) | question q1404 | MMK vol. 2 p. 150: «svapnā śuddhārthasambhavā» against the Tibetan «རྨི་ལམ་དོན་གྱིས་སྟོང་» | parked; cites mmk.2:p150 |
 | [questions/q1405.md](questions/q1405.md) | question q1405 | KTD i184-185: what is the «གཡུའི་ཁྱི་མོ» who comes to Dudjom Rinpoche at forty-five? | answered; cites ktd:i181-184, ktd:i185-187 |
-| [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | narrowed; cites ktd:i36-37, ktd:i40 |
+| [questions/q1406.md](questions/q1406.md) | question q1406 | KTD i36 and i40: the sixth Tibetan month and the monkey month, one month? | parked; cites ktd:i36-37, ktd:i40 |
 | [questions/q1407.md](questions/q1407.md) | question q1407 | KTD i210: what is «ཚེས་ཤར་གྱི» in the night of the second month? | answered; cites ktd:i210, ktd:i181-184 |
-| [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | narrowed; cites ktd:i205-206 |
-| [questions/q1409.md](questions/q1409.md) | question q1409 | KTD i192: «ཤེར་ཕྱོགས» in the dating of the work made at 35 | narrowed; cites ktd:i192 |
+| [questions/q1408.md](questions/q1408.md) | question q1408 | KTD i205: which fifteenth does Dudjom Rinpoche name in the first month of 1985? | parked; cites ktd:i205-206 |
+| [questions/q1409.md](questions/q1409.md) | question q1409 | KTD i192: «ཤེར་ཕྱོགས» in the dating of the work made at 35 | parked; cites ktd:i192 |
 | [questions/q1410.md](questions/q1410.md) | question q1410 | KTD i201: which Phugpa month is the «ས་ཟླ» (earth month) of age 68? | answered; cites ktd:i201-202, ktd:i181-184 |
 | [questions/q1411.md](questions/q1411.md) | question q1411 | KTD i202: is «གྲོ་བཞིན་ཟླ་བ» of age 69 the Phugpa 7th month or the next? | answered; cites ktd:i201-202, ktd:i181-184 |
-| [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | narrowed; cites ktd:i199 |
-| [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | open; cites ktd:i194 |
-| [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | narrowed; cites ktd:i195 |
-| [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | open; cites wb.2:p517 |
+| [questions/q1412.md](questions/q1412.md) | question q1412 | KTD i199: what is «ནག་པ་ཉ་བའི་རྫོགས་པ་དང་པོ»? | parked; cites ktd:i199 |
+| [questions/q1413.md](questions/q1413.md) | question q1413 | KTD i194: what is «མགོ་ཉར» in «ལྕགས་ཕོ་སྟག་ལོའི་མགོ་ཉར»? | parked; cites ktd:i194 |
+| [questions/q1414.md](questions/q1414.md) | question q1414 | KTD i195: «རྒྱུ་མི་རྒྱུའི་འགྲོ་དབྱར» and the year «རབ་རྒྱལ» of age 48 | parked; cites ktd:i195 |
+| [questions/q1415.md](questions/q1415.md) | question q1415 | The Zhol print's wavy marks on img. 800–804: Mipham's 27 mansion remedies, one to a mansion? | parked; cites wb.2:p517 |
 | [questions/q1416.md](questions/q1416.md) | question q1416 | p. 407: Good (bzang po) joined to E where the vowel order gives I | answered; cites wb.2:p407-411, pkm:p162 |
 | [questions/q1417.md](questions/q1417.md) | question q1417 | The 1996 setting's other «བརྗེ» persons (pp. 54, 60, 87, 103, 158, 195, 201): «བནྡེ» on the Taikhang? | answered; cites wb.2:p23d |
-| [questions/q1418.md](questions/q1418.md) | question q1418 | The model almanac's cycle of twelve second words (phrug … snang): what they name, why byi twice | open; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
-| [questions/q1419.md](questions/q1419.md) | question q1419 | The model almanac's last words: what sets zhing phung's place, and what gnas, klu bzlog, ki gang, btsan, gdod, dbyul name | narrowed; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
-| [questions/q1420.md](questions/q1420.md) | question q1420 | p. 387: the castes' soil colours, the royal caste without a colour and red without a caste | narrowed; cites wb.2:p387 |
+| [questions/q1418.md](questions/q1418.md) | question q1418 | The model almanac's cycle of twelve second words (phrug … snang): what they name, why byi twice | parked; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
+| [questions/q1419.md](questions/q1419.md) | question q1419 | The model almanac's last words: what sets zhing phung's place, and what gnas, klu bzlog, ki gang, btsan, gdod, dbyul name | parked; cites wb.1:p156f, wb.1:p167e, wb.1:p170e |
+| [questions/q1420.md](questions/q1420.md) | question q1420 | p. 387: the castes' soil colours, the royal caste without a colour and red without a caste | parked; cites wb.2:p387 |
 | [questions/q1421.md](questions/q1421.md) | question q1421 | q1399's first witness: the Taikhang leaf 190 is the 4th head's; the 7th head is img. 206, read «རི་ཥི» | answered; cites wb.1:p158-165k |
-| [questions/q1422.md](questions/q1422.md) | question q1422 | The 2nd month head's unseparated stacks on the Taikhang (img. 196) | narrowed; cites wb.1:p158-165k |
-| [questions/q1423.md](questions/q1423.md) | question q1423 | The 3rd and 6th month heads' unseparated stacks on the Taikhang (img. 198, 204) | narrowed; cites wb.1:p158-165k |
+| [questions/q1422.md](questions/q1422.md) | question q1422 | The 2nd month head's unseparated stacks on the Taikhang (img. 196) | parked; cites wb.1:p158-165k |
+| [questions/q1423.md](questions/q1423.md) | question q1423 | The 3rd and 6th month heads' unseparated stacks on the Taikhang (img. 198, 204) | parked; cites wb.1:p158-165k |
 | [questions/q1424.md](questions/q1424.md) | question q1424 | The rest of WB vol. 2's «བརྗེ» persons (pp. 17, 23, 63, 99, 107, 111, 121, 131, 155, ch. 30's green mewa): «བནྡེ» on the Taikhang? | answered; cites wb.2:p54-55 |
-| [questions/q1425.md](questions/q1425.md) | question q1425 | Ch. 32's bracketed stacks placed on the Taikhang and the Zhol but not settled | narrowed; cites wb.2:p268, wb.2:p269, wb.2:p274, wb.2:p275 |
+| [questions/q1425.md](questions/q1425.md) | question q1425 | Ch. 32's bracketed stacks placed on the Taikhang and the Zhol but not settled | parked; cites wb.2:p268, wb.2:p269, wb.2:p274, wb.2:p275 |
 | [questions/q1426.md](questions/q1426.md) | question q1426 | p. 378: the numbers 42 and 43 of the secret three, the support and the examination of the sick | answered; cites wb.2:p378-384 |
 | [questions/q1427.md](questions/q1427.md) | question q1427 | p. 378, work 20: the hunter «རྔོན་པ» (Zhol) or «རྫོན་པ» (1996 setting)? | answered; cites wb.2:p378-384 |
 | [questions/q1428.md](questions/q1428.md) | question q1428 | p. 15 l. 17: the heavy-inked stack of «བོང་དྲེལ་བ…འི་དཀྱིལ་འཁོར», «བནྡེ» or «བརྗེ»? | answered; cites wb.2:p15 |
 | [questions/q1429.md](questions/q1429.md) | question q1429 | The 7th month head's stack after the cuckoo goes to Mon: 9 or 1 over 36? | answered; cites wb.1:p166-171k |
-| [questions/q1430.md](questions/q1430.md) | question q1430 | The 9th month head's three unsettled stacks on the Taikhang (img. 210) | narrowed; cites wb.1:p166-171k |
-| [questions/q1431.md](questions/q1431.md) | question q1431 | The 10th month head's two unsettled stacks on the Taikhang (img. 212) | narrowed; cites wb.1:p166-171k |
-| [questions/q1432.md](questions/q1432.md) | question q1432 | What the month heads' two-tier stacks other than day and night count | narrowed; cites wb.1:p166-171k |
-| [questions/q1433.md](questions/q1433.md) | question q1433 | p. 382: two mansions numbered 21, Bya zer and Bya sbo: is Bya sbo Abhijit? | open; cites wb.2:p378-384 |
-| [questions/q1434.md](questions/q1434.md) | question q1434 | p. 18 l. 23: Rāhu's epithet «སྤྲུལ་ཅན» or «སྦྲུལ་ཅན»? | narrowed; cites wb.1:p18 |
+| [questions/q1430.md](questions/q1430.md) | question q1430 | The 9th month head's three unsettled stacks on the Taikhang (img. 210) | parked; cites wb.1:p166-171k |
+| [questions/q1431.md](questions/q1431.md) | question q1431 | The 10th month head's two unsettled stacks on the Taikhang (img. 212) | parked; cites wb.1:p166-171k |
+| [questions/q1432.md](questions/q1432.md) | question q1432 | What the month heads' two-tier stacks other than day and night count | parked; cites wb.1:p166-171k |
+| [questions/q1433.md](questions/q1433.md) | question q1433 | p. 382: two mansions numbered 21, Bya zer and Bya sbo: is Bya sbo Abhijit? | parked; cites wb.2:p378-384 |
+| [questions/q1434.md](questions/q1434.md) | question q1434 | p. 18 l. 23: Rāhu's epithet «སྤྲུལ་ཅན» or «སྦྲུལ་ཅན»? | parked; cites wb.1:p18 |
 | [questions/q1435.md](questions/q1435.md) | question q1435 | p. 78: «བརྗེས་འདུར་བ་མི་རུང» on the Taikhang, and its line | answered; cites wb.2:p54-55, wb.2:p77-80 |
 | [questions/q1436.md](questions/q1436.md) | question q1436 | p. 162: the green mewa's caption in the nine-square diagram, «བཞི་ལྗང་བནྡེ་ཀླུ་ནད་ཅན»? | answered; cites wb.2:p157-161, wb.2:p161-162 |
-| [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | narrowed; cites wb.1:p158-165k |
+| [questions/q1437.md](questions/q1437.md) | question q1437 | The 4th month head's stack before the sgang: 2 over 50 or 51? | parked; cites wb.1:p158-165k |
 | [questions/q1438.md](questions/q1438.md) | question q1438 | The 11th month head's closing clause: «དབང་ཕྱུག་བཞེངས་བཞུགས་འགོད» or «འབྲས་བཅས» on the reprint? | answered; cites wb.1:p166-171k, wb.1:p154e, wb.1:p154r |
-| [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | narrowed; cites wb.1:p166-171k |
+| [questions/q1439.md](questions/q1439.md) | question q1439 | The 11th month head's stack after the cold's strength: 18 over 36? | parked; cites wb.1:p166-171k |
 | [questions/q1440.md](questions/q1440.md) | question q1440 | p. 16 l. 21: «ལཱ» or «ཝཱ» after «བཟུང»? | answered; cites wb.1:p16 |
 | [questions/q1441.md](questions/q1441.md) | question q1441 | p. 18 l. 23: «སྐྲ་གཉིས་པ» or «སྒྲ་གཉིས་པ»? | answered; cites wb.1:p18 |
 | [questions/q1442.md](questions/q1442.md) | question q1442 | p. 17 l. 16: the monkey's hour «ཉི་མྱུར་སྤྲེལ», a subjoined པ or བ on the blocks? | answered; cites wb.1:p17 |
-| [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | open; cites wb.1:p158-165k |
+| [questions/q1443.md](questions/q1443.md) | question q1443 | The 3rd month head's sgang stack: 0;26 on the Taikhang against the run's 0;36 | parked; cites wb.1:p158-165k |
 | [questions/q1444.md](questions/q1444.md) | question q1444 | The model almanac's btsan and gdod by decade in the 12th month only: what they mark | answered; cites wb.1:p156f, wb.1:p157f, wb.1:p156g, wb.1:p157g, wb.1:p161b, wb.1:p170g |
 | [questions/q1445.md](questions/q1445.md) | question q1445 | The model almanac's klu bzlog on dates no month head names: from what count? | answered; cites wb.1:p156f, wb.1:p162f, wb.1:p167e, wb.1:p170e, wb.2:p234r |
-| [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | narrowed; cites wb.1:p158-165k |
-| [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | open; cites wb.1:p158-165k |
-| [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | open; cites wb.2:p358-359 |
-| [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | narrowed; cites wb.2:p358-359 |
-| [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | narrowed; cites wb.2:p358-359 |
+| [questions/q1446.md](questions/q1446.md) | question q1446 | The 1st month head's breath-taking, day and night stacks on the Taikhang (img. 194) | parked; cites wb.1:p158-165k |
+| [questions/q1447.md](questions/q1447.md) | question q1447 | The 12th month head's breath-taking stack: 19 over 43 on the Zhol or the 1996 print? | parked; cites wb.1:p158-165k |
+| [questions/q1448.md](questions/q1448.md) | question q1448 | p. 358, the Bird day's remedy: «བད», «ངད» or another word, and what plate is made? | parked; cites wb.2:p358-359 |
+| [questions/q1449.md](questions/q1449.md) | question q1449 | p. 359's Hare hour: the reprint's «ནོ་ཆང» against the blocks' «ཞོ་ཆང» | parked; cites wb.2:p358-359 |
+| [questions/q1450.md](questions/q1450.md) | question q1450 | p. 359: what is the «བྲུབ་ཁུང» hour? | parked; cites wb.2:p358-359 |
 | [questions/q1451.md](questions/q1451.md) | question q1451 | p. 16 l. 23: «གྲྀ» and «གྷུ» of the first letter row on the blocks? | answered; cites wb.1:p16 |
-| [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | narrowed; cites wb.1:p16 |
-| [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
-| [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | narrowed; cites wb.2:p360-361 |
-| [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | open; cites wb.2:p360-361 |
+| [questions/q1452.md](questions/q1452.md) | question q1452 | p. 16 ll. 23–28: the letter rows after «ཀ་ཁེ་གར» on the Taikhang and the Zhol | parked; cites wb.1:p16 |
+| [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | parked; cites wb.2:p360-361 |
+| [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | parked; cites wb.2:p360-361 |
+| [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | parked; cites wb.2:p360-361 |
 | [questions/q1456.md](questions/q1456.md) | question q1456 | WB vol. 1 p. 10's second long figure: its first twenty of 29 digits | answered; cites wb.1:p10-11 |
-| [questions/q1457.md](questions/q1457.md) | question q1457 | WB ch. 13 pp. 136–141: what the ring charts' cells stand for | open; cites wb.1:p136e |
-| [questions/q1458.md](questions/q1458.md) | question q1458 | Model almanac box 15 of the 2nd and 3rd months: its own entry | narrowed; cites wb.1:p159f |
+| [questions/q1457.md](questions/q1457.md) | question q1457 | WB ch. 13 pp. 136–141: what the ring charts' cells stand for | parked; cites wb.1:p136e |
+| [questions/q1458.md](questions/q1458.md) | question q1458 | Model almanac box 15 of the 2nd and 3rd months: its own entry | parked; cites wb.1:p159f |
 | [questions/q1459.md](questions/q1459.md) | question q1459 | Model almanac 2nd month: klu with zhebs against klu bzlog | answered; cites wb.1:p159f, wb.1:p159u, wb.1:p159v, wb.1:p160g |
 | [questions/q1460.md](questions/q1460.md) | question q1460 | Model almanac 2nd month box 4: the blotted mewa numeral | answered; cites wb.1:p159f, wb.1:p159u |
-| [questions/q1461.md](questions/q1461.md) | question q1461 | WB p. 71: the syllable before «ཆུང», «གླུ» or «གཞུང» | open; cites wb.2:p71 |
+| [questions/q1461.md](questions/q1461.md) | question q1461 | WB p. 71: the syllable before «ཆུང», «གླུ» or «གཞུང» | parked; cites wb.2:p71 |
 | [questions/q1462.md](questions/q1462.md) | question q1462 | WB ch. 2 p. 16 line 23: «གྲྀ» and «གྷུ» in one fused stack? | answered; cites wb.1:p16 |
-| [questions/q1463.md](questions/q1463.md) | question q1463 | WB ch. 2 pp. 16–17: the Zhol rows need a larger print | open; cites wb.1:p16 |
-| [questions/q1464.md](questions/q1464.md) | question q1464 | WB p. 369: «བཏུད» or «བདུད» of the grave's sri | open; cites wb.2:p369b |
-| [questions/q1465.md](questions/q1465.md) | question q1465 | WB p. 369: «ཀུང» or «ཀྱང» closing the dhāraṇī clauses | open; cites wb.2:p369b |
-| [questions/q1466.md](questions/q1466.md) | question q1466 | WB p. 367: «སྨྱོན་མའི» or «སྐྱོན་མའི», and «ཟིན» or «ཐིན» | open; cites wb.2:p366-368 |
-| [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | open; cites wb.2:p119-122 |
-| [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | open; cites wb.2:p119-122 |
-| [questions/q1469.md](questions/q1469.md) | question q1469 | Model almanac: the framed run of extra words on dates 1 and 11 | open; cites wb.1:p154h |
-| [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | open; cites wb.1:p155h |
-| [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | narrowed; cites wb.1:p154h |
-| [questions/q1472.md](questions/q1472.md) | question q1472 | Ring charts pp. 140–141: «ཤུལ་ཁུགས» or «ཤུལ་ཁུང» | open; cites wb.1:p139e |
+| [questions/q1463.md](questions/q1463.md) | question q1463 | WB ch. 2 pp. 16–17: the Zhol rows need a larger print | parked; cites wb.1:p16 |
+| [questions/q1464.md](questions/q1464.md) | question q1464 | WB p. 369: «བཏུད» or «བདུད» of the grave's sri | parked; cites wb.2:p369b |
+| [questions/q1465.md](questions/q1465.md) | question q1465 | WB p. 369: «ཀུང» or «ཀྱང» closing the dhāraṇī clauses | parked; cites wb.2:p369b |
+| [questions/q1466.md](questions/q1466.md) | question q1466 | WB p. 367: «སྨྱོན་མའི» or «སྐྱོན་མའི», and «ཟིན» or «ཐིན» | parked; cites wb.2:p366-368 |
+| [questions/q1467.md](questions/q1467.md) | question q1467 | WB p. 119: the gin seal's first syllable, «ཟོན», «བོན» or «ཁོན» | parked; cites wb.2:p119-122 |
+| [questions/q1468.md](questions/q1468.md) | question q1468 | WB p. 122: the snake's name, «སྦོ་སྨད» or «སྤོ་སྨད» | parked; cites wb.2:p119-122 |
+| [questions/q1469.md](questions/q1469.md) | question q1469 | Model almanac: the framed run of extra words on dates 1 and 11 | parked; cites wb.1:p154h |
+| [questions/q1470.md](questions/q1470.md) | question q1470 | Model almanac: the run of zhing phung and the 9th month's 19 | parked; cites wb.1:p155h |
+| [questions/q1471.md](questions/q1471.md) | question q1471 | Model almanac: box 15's three-line entry in some months only | parked; cites wb.1:p154h |
+| [questions/q1472.md](questions/q1472.md) | question q1472 | Ring charts pp. 140–141: «ཤུལ་ཁུགས» or «ཤུལ་ཁུང» | parked; cites wb.1:p139e |
 | [questions/q1473.md](questions/q1473.md) | question q1473 | Ring charts pp. 139–141: the queen of the dragon-god lists | answered; cites wb.1:p139e, wb.1:p139d, wb.1:p140d |
 | [questions/q1474.md](questions/q1474.md) | question q1474 | Ring charts: the third word of the body-part cell | answered; cites wb.1:p139e, wb.1:p139h |
-| [questions/q1475.md](questions/q1475.md) | question q1475 | Model almanac: the text lines of the 12th and 1st month heads, word by word | open; cites wb.1:p158-165k |
-| [questions/q1476.md](questions/q1476.md) | question q1476 | Bhutan month wheels: the old couple's box in the other four months | open; cites — |
-| [questions/q1477.md](questions/q1477.md) | question q1477 | KP's square turns a quarter per seven dates, eight exceptions | open; cites — |
-| [questions/q1478.md](questions/q1478.md) | question q1478 | The manuscript's long cells: the key beside the number | open; cites — |
-| [questions/q1479.md](questions/q1479.md) | question q1479 | 11th head: the stack after the cold, 16 or 36 (reprint img. 161) | open; cites wb.1:p154r |
-| [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | open; cites wb.1:p154r |
-| [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | narrowed; cites wb.1:p147u |
+| [questions/q1475.md](questions/q1475.md) | question q1475 | Model almanac: the text lines of the 12th and 1st month heads, word by word | parked; cites wb.1:p158-165k |
+| [questions/q1476.md](questions/q1476.md) | question q1476 | Bhutan month wheels: the old couple's box in the other four months | parked; cites — |
+| [questions/q1477.md](questions/q1477.md) | question q1477 | KP's square turns a quarter per seven dates, eight exceptions | parked; cites — |
+| [questions/q1478.md](questions/q1478.md) | question q1478 | The manuscript's long cells: the key beside the number | parked; cites — |
+| [questions/q1479.md](questions/q1479.md) | question q1479 | 11th head: the stack after the cold, 16 or 36 (reprint img. 161) | parked; cites wb.1:p154r |
+| [questions/q1480.md](questions/q1480.md) | question q1480 | 11th head line 2: «དཔྱིད་ར» and the Chinese season word | parked; cites wb.1:p154r |
+| [questions/q1481.md](questions/q1481.md) | question q1481 | Zhol strip charts: what a cell's place stands for, and the empty cells | parked; cites wb.1:p147u |
 | [questions/q1482.md](questions/q1482.md) | question q1482 | Zhol rat chart: «བྱིས་པ» heading or name | answered; cites wb.1:p147u, wb.1:p147j, wb.1:p144t |
 | [questions/q1483.md](questions/q1483.md) | question q1483 | Bhutan wheels: «རྩང་རྩང་མགོ་ཤར། བེ་ལྷོ།» by day or by month | answered; cites — |
 | [questions/q1484.md](questions/q1484.md) | question q1484 | Bhutan sheep wheel: the word after «མགོ» | answered; cites — |
-| [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | open; cites — |
-| [questions/q1486.md](questions/q1486.md) | question q1486 | Model almanac: what moves the zhing phung run by quarter | narrowed; cites wb.1:p163j |
+| [questions/q1485.md](questions/q1485.md) | question q1485 | The manuscript's short cells 17–30: the hours and the opening words | parked; cites — |
+| [questions/q1486.md](questions/q1486.md) | question q1486 | Model almanac: what moves the zhing phung run by quarter | parked; cites wb.1:p163j |
 | [questions/q1487.md](questions/q1487.md) | question q1487 | Model almanac: btsan with sunrise every third month | answered; cites wb.1:p163j, wb.1:p161b, wb.1:p170g, wb.1:p169k |
-| [questions/q1488.md](questions/q1488.md) | question q1488 | Model almanac: the framed letter ཀ | narrowed; cites wb.1:p163j |
+| [questions/q1488.md](questions/q1488.md) | question q1488 | Model almanac: the framed letter ཀ | parked; cites wb.1:p163j |
 | [questions/q1489.md](questions/q1489.md) | question q1489 | Model almanac 4th month box 25: sprel and BAG | answered; cites wb.1:p163j, wb.1:p163k |
-| [questions/q1490.md](questions/q1490.md) | question q1490 | Model almanac: the longest boxes' words | narrowed; cites wb.1:p163j |
-| [questions/q1491.md](questions/q1491.md) | question q1491 | 1996 rat chart: the bold right-hand caption | open; cites wb.1:p147u |
-| [questions/q1492.md](questions/q1492.md) | question q1492 | 1996 strip charts: the five-line list of names (ku ku, khri drug bya, grams 'dzin) | open; cites wb.1:p147u |
-| [questions/q1493.md](questions/q1493.md) | question q1493 | 1996 charts: stove god or garuda | open; cites wb.1:p147u |
-| [questions/q1494.md](questions/q1494.md) | question q1494 | KP summer panels: the belly-crawler's head «ལྷོ» for the horse and the sheep | open; cites kp:i93-98i |
-| [questions/q1495.md](questions/q1495.md) | question q1495 | KP sheep panel: the frame caption's Wang-khyi clause, another copy | open; cites kp:i93-98i |
-| [questions/q1496.md](questions/q1496.md) | question q1496 | KP month panels: «བསྟན་མ། ཚེ་དབང་།» in the right column's third cell | open; cites kp:i93-98i |
-| [questions/q1497.md](questions/q1497.md) | question q1497 | KP corner cells: the marks «××» and «++» | open; cites kp:i93-98i |
-| [questions/q1498.md](questions/q1498.md) | question q1498 | KP corner cells: the second word «བབ» | open; cites kp:i93-98i |
-| [questions/q1499.md](questions/q1499.md) | question q1499 | Pad rgyal gling pa's «ཡར་མར་དུས»: the tenths or the monastic days | open; cites — |
-| [questions/q1500.md](questions/q1500.md) | question q1500 | Lam ming ba Ngag dbang phun tshogs and the one-sitting vow | open; cites — |
-| [questions/q1501.md](questions/q1501.md) | question q1501 | The «གདགས་པའི་མདོ» of Zhe chen rgyal tshab's one-day vow | open; cites — |
-| [questions/q1502.md](questions/q1502.md) | question q1502 | Si tu Paṇ chen's list of inspection days: its sūtra | open; cites — |
-| [questions/q1503.md](questions/q1503.md) | question q1503 | Mar me mdzad bzang po's Ender of Obstructors: from the Heruka rite or another work | open; cites hmv:p588-589 |
-| [questions/q1504.md](questions/q1504.md) | question q1504 | MMK 15.52: «śūnyārtha», «śuddhyārtha» or another word in the manuscripts | open; cites mmk.2:p150b |
-| [questions/q1505.md](questions/q1505.md) | question q1505 | The hour «བྲུབ་ཁུང»: a commentary's gloss | open; cites wb.2:p358-359 |
+| [questions/q1490.md](questions/q1490.md) | question q1490 | Model almanac: the longest boxes' words | parked; cites wb.1:p163j |
+| [questions/q1491.md](questions/q1491.md) | question q1491 | 1996 rat chart: the bold right-hand caption | parked; cites wb.1:p147u |
+| [questions/q1492.md](questions/q1492.md) | question q1492 | 1996 strip charts: the five-line list of names (ku ku, khri drug bya, grams 'dzin) | parked; cites wb.1:p147u |
+| [questions/q1493.md](questions/q1493.md) | question q1493 | 1996 charts: stove god or garuda | parked; cites wb.1:p147u |
+| [questions/q1494.md](questions/q1494.md) | question q1494 | KP summer panels: the belly-crawler's head «ལྷོ» for the horse and the sheep | parked; cites kp:i93-98i |
+| [questions/q1495.md](questions/q1495.md) | question q1495 | KP sheep panel: the frame caption's Wang-khyi clause, another copy | parked; cites kp:i93-98i |
+| [questions/q1496.md](questions/q1496.md) | question q1496 | KP month panels: «བསྟན་མ། ཚེ་དབང་།» in the right column's third cell | parked; cites kp:i93-98i |
+| [questions/q1497.md](questions/q1497.md) | question q1497 | KP corner cells: the marks «××» and «++» | parked; cites kp:i93-98i |
+| [questions/q1498.md](questions/q1498.md) | question q1498 | KP corner cells: the second word «བབ» | parked; cites kp:i93-98i |
+| [questions/q1499.md](questions/q1499.md) | question q1499 | Pad rgyal gling pa's «ཡར་མར་དུས»: the tenths or the monastic days | parked; cites — |
+| [questions/q1500.md](questions/q1500.md) | question q1500 | Lam ming ba Ngag dbang phun tshogs and the one-sitting vow | parked; cites — |
+| [questions/q1501.md](questions/q1501.md) | question q1501 | The «གདགས་པའི་མདོ» of Zhe chen rgyal tshab's one-day vow | parked; cites — |
+| [questions/q1502.md](questions/q1502.md) | question q1502 | Si tu Paṇ chen's list of inspection days: its sūtra | parked; cites — |
+| [questions/q1503.md](questions/q1503.md) | question q1503 | Mar me mdzad bzang po's Ender of Obstructors: from the Heruka rite or another work | parked; cites hmv:p588-589 |
+| [questions/q1504.md](questions/q1504.md) | question q1504 | MMK 15.52: «śūnyārtha», «śuddhyārtha» or another word in the manuscripts | parked; cites mmk.2:p150b |
+| [questions/q1505.md](questions/q1505.md) | question q1505 | The hour «བྲུབ་ཁུང»: a commentary's gloss | parked; cites wb.2:p358-359 |
 | [questions/q1506.md](questions/q1506.md) | question q1506 | Model almanac 3rd month: klu bzlog on 18, 20 and 22 against the engine's {8, 15} | answered; cites wb.2:p234r, wb.1:p161a |
-| [questions/q1507.md](questions/q1507.md) | question q1507 | p. 319 line 9: the subscript before «བྱུང» on the Gser thang reprint, «ལྷས» or «ལྟས» | open; cites wb.2:p319 |
-| [questions/q1508.md](questions/q1508.md) | question q1508 | p. 319 line 5: «གོལ» or «རྒོལ» after «ཕར» on the Gser thang reprint | open; cites wb.2:p319 |
-| [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | open; cites wb.2:p157-161 |
-| [questions/q1510.md](questions/q1510.md) | question q1510 | WB p. 185: do the nine numerals 17 to 25 stand for the five mothers and five sons, and which pair is unnumbered? | open; cites wb.2:p185b |
-| [questions/q1511.md](questions/q1511.md) | question q1511 | WB p. 155, the 11th month's box 16: the letters of the top line and the oval | open; cites wb.1:p154-166m |
-| [questions/q1512.md](questions/q1512.md) | question q1512 | WB vol. 2 p. 359: what is «བྲུབ་ཁུང» in the hour list | open; cites wb.2:p358-359 |
-| [questions/q1513.md](questions/q1513.md) | question q1513 | WB vol. 2 p. 358: the first line, read by Yigdzin-1 alone | open; cites wb.2:p358-359 |
-| [questions/q1514.md](questions/q1514.md) | question q1514 | WB vol. 2 p. 359's 25 flags: which are settled on the reprint, which need agy | open; cites wb.2:p358-359 |
-| [questions/q1515.md](questions/q1515.md) | question q1515 | Taikhang img. 201: the wheel line under the gin seal, kham or gin | open; cites wb.2:p119-122 |
-| [questions/q1516.md](questions/q1516.md) | question q1516 | WB vol. 1 p. 155, the 11th month's box 17: the letters after the class word and inside the oval | open; cites wb.1:p154-166m |
-| [questions/q1517.md](questions/q1517.md) | question q1517 | The manuscript's closing rule for the repetition: white, black and mixed, from which practice | open; cites wb.2:p103-104 |
-| [questions/q1518.md](questions/q1518.md) | question q1518 | I1KG11905 img. 446: the bull wheel's old-couple box head word after the line break | open; cites — |
-| [questions/q1519.md](questions/q1519.md) | question q1519 | I1KG11905 img. 446: does «ཁ་ནུབ། ལྷ་ཆེན།» belong to the mouse box or the one above | open; cites — |
-| [questions/q1520.md](questions/q1520.md) | question q1520 | I1KG11905 img. 446: the first syllables of the mouse wheel's old-couple box second line | open; cites — |
-| [questions/q1521.md](questions/q1521.md) | question q1521 | The manuscript's long and short series against WB's examinations of the dead | open; cites wb.2:p53 |
-| [questions/q1522.md](questions/q1522.md) | question q1522 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 1 (RD199) | open; cites wb.1:p136u |
-| [questions/q1523.md](questions/q1523.md) | question q1523 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 2 (RD199) | open; cites wb.1:p136u |
-| [questions/q1524.md](questions/q1524.md) | question q1524 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 3 (RD199) | open; cites wb.1:p136u |
-| [questions/q1525.md](questions/q1525.md) | question q1525 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 4 (RD199) | open; cites wb.1:p136u |
-| [questions/q1526.md](questions/q1526.md) | question q1526 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 5 (RD199) | open; cites wb.1:p136l |
-| [questions/q1527.md](questions/q1527.md) | question q1527 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 6 (RD199) | open; cites wb.1:p136l |
-| [questions/q1528.md](questions/q1528.md) | question q1528 | RD195 rat chart cells, p. 147 (doubt) | open; cites wb.1:p147s |
-| [questions/q1529.md](questions/q1529.md) | question q1529 | RD195 ox chart cells, p. 147 (doubt) | open; cites wb.1:p147s |
-| [questions/q1530.md](questions/q1530.md) | question q1530 | RD202 the 11th head's third-line stack, p. 154 (doubt) | open; cites wb.1:p154-166m |
-| [questions/q1531.md](questions/q1531.md) | question q1531 | WB vol. 1 ch. 13, the 4th head's line 3 (p. 162, img. 169): «ཙི་ཙི» or «རྩི་ཙི» | open; cites wb.1:p162w |
-| [questions/q1532.md](questions/q1532.md) | question q1532 | WB vol. 1 ch. 13, the 4th and 12th heads' weekday braces: the same set of figures? | open; cites wb.1:p155w |
-| [questions/q1533.md](questions/q1533.md) | question q1533 | WB vol. 1 ch. 13, the 4th head's day and night stacks, upper tiers (p. 162, img. 169) | open; cites wb.1:p162w |
-| [questions/q1534.md](questions/q1534.md) | question q1534 | WB vol. 1 ch. 13, the 6th head's sun-arrival line (p. 165, img. 172): the letter in the gap | open; cites wb.1:p154-166m |
+| [questions/q1507.md](questions/q1507.md) | question q1507 | p. 319 line 9: the subscript before «བྱུང» on the Gser thang reprint, «ལྷས» or «ལྟས» | parked; cites wb.2:p319 |
+| [questions/q1508.md](questions/q1508.md) | question q1508 | p. 319 line 5: «གོལ» or «རྒོལ» after «ཕར» on the Gser thang reprint | parked; cites wb.2:p319 |
+| [questions/q1509.md](questions/q1509.md) | question q1509 | WB's hare hour: a fixed clock time, sunrise, or a dawn that moves with the season? | parked; cites wb.2:p157-161 |
+| [questions/q1510.md](questions/q1510.md) | question q1510 | WB p. 185: do the nine numerals 17 to 25 stand for the five mothers and five sons, and which pair is unnumbered? | parked; cites wb.2:p185b |
+| [questions/q1511.md](questions/q1511.md) | question q1511 | WB p. 155, the 11th month's box 16: the letters of the top line and the oval | parked; cites wb.1:p154-166m |
+| [questions/q1512.md](questions/q1512.md) | question q1512 | WB vol. 2 p. 359: what is «བྲུབ་ཁུང» in the hour list | parked; cites wb.2:p358-359 |
+| [questions/q1513.md](questions/q1513.md) | question q1513 | WB vol. 2 p. 358: the first line, read by Yigdzin-1 alone | parked; cites wb.2:p358-359 |
+| [questions/q1514.md](questions/q1514.md) | question q1514 | WB vol. 2 p. 359's 25 flags: which are settled on the reprint, which need agy | parked; cites wb.2:p358-359 |
+| [questions/q1515.md](questions/q1515.md) | question q1515 | Taikhang img. 201: the wheel line under the gin seal, kham or gin | parked; cites wb.2:p119-122 |
+| [questions/q1516.md](questions/q1516.md) | question q1516 | WB vol. 1 p. 155, the 11th month's box 17: the letters after the class word and inside the oval | parked; cites wb.1:p154-166m |
+| [questions/q1517.md](questions/q1517.md) | question q1517 | The manuscript's closing rule for the repetition: white, black and mixed, from which practice | parked; cites wb.2:p103-104 |
+| [questions/q1518.md](questions/q1518.md) | question q1518 | I1KG11905 img. 446: the bull wheel's old-couple box head word after the line break | parked; cites — |
+| [questions/q1519.md](questions/q1519.md) | question q1519 | I1KG11905 img. 446: does «ཁ་ནུབ། ལྷ་ཆེན།» belong to the mouse box or the one above | parked; cites — |
+| [questions/q1520.md](questions/q1520.md) | question q1520 | I1KG11905 img. 446: the first syllables of the mouse wheel's old-couple box second line | parked; cites — |
+| [questions/q1521.md](questions/q1521.md) | question q1521 | The manuscript's long and short series against WB's examinations of the dead | parked; cites wb.2:p53 |
+| [questions/q1522.md](questions/q1522.md) | question q1522 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 1 (RD199) | parked; cites wb.1:p136u |
+| [questions/q1523.md](questions/q1523.md) | question q1523 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 2 (RD199) | parked; cites wb.1:p136u |
+| [questions/q1524.md](questions/q1524.md) | question q1524 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 3 (RD199) | parked; cites wb.1:p136u |
+| [questions/q1525.md](questions/q1525.md) | question q1525 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 4 (RD199) | parked; cites wb.1:p136u |
+| [questions/q1526.md](questions/q1526.md) | question q1526 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 5 (RD199) | parked; cites wb.1:p136l |
+| [questions/q1527.md](questions/q1527.md) | question q1527 | WB ch. 13 p. 136 of the 1996 print: chart cell doubt 6 (RD199) | parked; cites wb.1:p136l |
+| [questions/q1528.md](questions/q1528.md) | question q1528 | RD195 rat chart cells, p. 147 (doubt) | parked; cites wb.1:p147s |
+| [questions/q1529.md](questions/q1529.md) | question q1529 | RD195 ox chart cells, p. 147 (doubt) | parked; cites wb.1:p147s |
+| [questions/q1530.md](questions/q1530.md) | question q1530 | RD202 the 11th head's third-line stack, p. 154 (doubt) | parked; cites wb.1:p154-166m |
+| [questions/q1531.md](questions/q1531.md) | question q1531 | WB vol. 1 ch. 13, the 4th head's line 3 (p. 162, img. 169): «ཙི་ཙི» or «རྩི་ཙི» | parked; cites wb.1:p162w |
+| [questions/q1532.md](questions/q1532.md) | question q1532 | WB vol. 1 ch. 13, the 4th and 12th heads' weekday braces: the same set of figures? | parked; cites wb.1:p155w |
+| [questions/q1533.md](questions/q1533.md) | question q1533 | WB vol. 1 ch. 13, the 4th head's day and night stacks, upper tiers (p. 162, img. 169) | parked; cites wb.1:p162w |
+| [questions/q1534.md](questions/q1534.md) | question q1534 | WB vol. 1 ch. 13, the 6th head's sun-arrival line (p. 165, img. 172): the letter in the gap | parked; cites wb.1:p154-166m |
 | [questions/q1535.md](questions/q1535.md) | question q1535 | WB vol. 1 p. 10 doubt 1 (RD414) | answered; cites wb.1:p10, wb.1:p10-11 |
-| [questions/q1536.md](questions/q1536.md) | question q1536 | WB vol. 1 p. 10 doubt 2 (RD414) | open; cites wb.1:p10 |
-| [questions/q1537.md](questions/q1537.md) | question q1537 | WB vol. 1 ch. 13, 12th head's breath-taking stack, 19 over 43 | open; cites wb.1:p155v |
-| [questions/q1538.md](questions/q1538.md) | question q1538 | WB vol. 1 ch. 13, 1st head's dated entry, the 23rd or the 3rd | open; cites wb.1:p157w |
-| [questions/q1539.md](questions/q1539.md) | question q1539 | WB vol. 1 ch. 13, 12th head's weekday skyod or gyod | open; cites wb.1:p155v |
-| [questions/q1540.md](questions/q1540.md) | question q1540 | WB vol. 1 ch. 13, 1st head's sgang and link stacks | open; cites wb.1:p157w |
-| [questions/q1541.md](questions/q1541.md) | question q1541 | WB vol. 1 ch. 13, 1st head's fourth line, the ice on the lake | open; cites wb.1:p157w |
-| [questions/q1542.md](questions/q1542.md) | question q1542 | WB vol. 1 ch. 13, does the Zhol print read the two heads better | open; cites wb.1:p155v |
-| [questions/q1543.md](questions/q1543.md) | question q1543 | WB vol. 1 ch. 2, p. 16 line 21's middle letter (q1440) (RD418) | open; cites wb.1:p16 |
-| [questions/q1544.md](questions/q1544.md) | question q1544 | WB vol. 1 ch. 2, p. 17 line 16's letter under the ས (q1442) (RD418) | open; cites wb.1:p17 |
-| [questions/q1545.md](questions/q1545.md) | question q1545 | WB vol. 1 ch. 2, pp. 16 lines 23–28 rows (q1452) (RD418) | open; cites wb.1:p16 |
-| [questions/q1546.md](questions/q1546.md) | question q1546 | WB vol. 1 ch. 13, 10th head's dar brace, third figure 2 or 3 (RD202) | open; cites wb.1:p171m |
-| [questions/q1547.md](questions/q1547.md) | question q1547 | WB vol. 1 ch. 13, 8th head's stacks, 10 51 30 15 or 63 61 20 15 (RD202) | open; cites wb.1:p168m |
-| [questions/q1548.md](questions/q1548.md) | question q1548 | WB vol. 1 ch. 13, 10th head's first word, smin drug (RD202) | open; cites wb.1:p171m |
-| [questions/q1549.md](questions/q1549.md) | question q1549 | WB vol. 1 ch. 13, model almanac question 1 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
-| [questions/q1550.md](questions/q1550.md) | question q1550 | WB vol. 1 ch. 13, model almanac question 2 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
-| [questions/q1551.md](questions/q1551.md) | question q1551 | WB vol. 1 ch. 13, model almanac question 3 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
-| [questions/q1552.md](questions/q1552.md) | question q1552 | WB vol. 1 ch. 13, model almanac question 4 (RD196, thirteenth run) | open; cites wb.1:p154-166m |
-| [questions/q1553.md](questions/q1553.md) | question q1553 | WB vol. 2 ch. 32, bracketed stack question 1 (RD416, tenth run) | open; cites wb.2:p269 |
+| [questions/q1536.md](questions/q1536.md) | question q1536 | WB vol. 1 p. 10 doubt 2 (RD414) | parked; cites wb.1:p10 |
+| [questions/q1537.md](questions/q1537.md) | question q1537 | WB vol. 1 ch. 13, 12th head's breath-taking stack, 19 over 43 | parked; cites wb.1:p155v |
+| [questions/q1538.md](questions/q1538.md) | question q1538 | WB vol. 1 ch. 13, 1st head's dated entry, the 23rd or the 3rd | parked; cites wb.1:p157w |
+| [questions/q1539.md](questions/q1539.md) | question q1539 | WB vol. 1 ch. 13, 12th head's weekday skyod or gyod | parked; cites wb.1:p155v |
+| [questions/q1540.md](questions/q1540.md) | question q1540 | WB vol. 1 ch. 13, 1st head's sgang and link stacks | parked; cites wb.1:p157w |
+| [questions/q1541.md](questions/q1541.md) | question q1541 | WB vol. 1 ch. 13, 1st head's fourth line, the ice on the lake | parked; cites wb.1:p157w |
+| [questions/q1542.md](questions/q1542.md) | question q1542 | WB vol. 1 ch. 13, does the Zhol print read the two heads better | parked; cites wb.1:p155v |
+| [questions/q1543.md](questions/q1543.md) | question q1543 | WB vol. 1 ch. 2, p. 16 line 21's middle letter (q1440) (RD418) | parked; cites wb.1:p16 |
+| [questions/q1544.md](questions/q1544.md) | question q1544 | WB vol. 1 ch. 2, p. 17 line 16's letter under the ས (q1442) (RD418) | parked; cites wb.1:p17 |
+| [questions/q1545.md](questions/q1545.md) | question q1545 | WB vol. 1 ch. 2, pp. 16 lines 23–28 rows (q1452) (RD418) | parked; cites wb.1:p16 |
+| [questions/q1546.md](questions/q1546.md) | question q1546 | WB vol. 1 ch. 13, 10th head's dar brace, third figure 2 or 3 (RD202) | parked; cites wb.1:p171m |
+| [questions/q1547.md](questions/q1547.md) | question q1547 | WB vol. 1 ch. 13, 8th head's stacks, 10 51 30 15 or 63 61 20 15 (RD202) | parked; cites wb.1:p168m |
+| [questions/q1548.md](questions/q1548.md) | question q1548 | WB vol. 1 ch. 13, 10th head's first word, smin drug (RD202) | parked; cites wb.1:p171m |
+| [questions/q1549.md](questions/q1549.md) | question q1549 | WB vol. 1 ch. 13, model almanac question 1 (RD196, thirteenth run) | parked; cites wb.1:p154-166m |
+| [questions/q1550.md](questions/q1550.md) | question q1550 | WB vol. 1 ch. 13, model almanac question 2 (RD196, thirteenth run) | parked; cites wb.1:p154-166m |
+| [questions/q1551.md](questions/q1551.md) | question q1551 | WB vol. 1 ch. 13, model almanac question 3 (RD196, thirteenth run) | parked; cites wb.1:p154-166m |
+| [questions/q1552.md](questions/q1552.md) | question q1552 | WB vol. 1 ch. 13, model almanac question 4 (RD196, thirteenth run) | parked; cites wb.1:p154-166m |
+| [questions/q1553.md](questions/q1553.md) | question q1553 | WB vol. 2 ch. 32, bracketed stack question 1 (RD416, tenth run) | parked; cites wb.2:p269 |
 | [questions/q1554.md](questions/q1554.md) | question q1554 | WB vol. 2 ch. 32, bracketed stack question 2 (RD416, tenth run) | answered; cites wb.2:p269 |
-| [questions/q1555.md](questions/q1555.md) | question q1555 | WB vol. 2 ch. 32, bracketed stack question 3 (RD416, tenth run) | open; cites wb.2:p286 |
-| [questions/q1556.md](questions/q1556.md) | question q1556 | WB vol. 2 ch. 32, bracketed stack question 4 (RD416, tenth run) | open; cites wb.2:p275 |
-| [questions/q1557.md](questions/q1557.md) | question q1557 | WB vol. 2 ch. 32, bracketed stack question 5 (RD416, tenth run) | open; cites wb.2:p290 |
-| [questions/q1558.md](questions/q1558.md) | question q1558 | WB vol. 2 ch. 32, bracketed stack question 6 (RD416, tenth run) | open; cites wb.2:p294 |
-| [questions/q1559.md](questions/q1559.md) | question q1559 | WB vol. 2 ch. 32, bracketed stack question 7 (RD416, tenth run) | open; cites wb.2:p296 |
-| [questions/q1560.md](questions/q1560.md) | question q1560 | Nyingma and Kadampa sources of the practice-day counts, question 1 (RD420) | open; cites mgz.33:p180 |
-| [questions/q1561.md](questions/q1561.md) | question q1561 | Nyingma and Kadampa sources of the practice-day counts, question 2 (RD420) | open; cites zgt.1:p486-487 |
-| [questions/q1562.md](questions/q1562.md) | question q1562 | WB vol. 1 ch. 13, earth-lord charts question 1 (RD195) | open; cites wb.1:p142-147 |
-| [questions/q1563.md](questions/q1563.md) | question q1563 | WB vol. 1 ch. 13, earth-lord charts question 2 (RD195) | open; cites wb.1:p137 |
-| [questions/q1564.md](questions/q1564.md) | question q1564 | WB vol. 1 ch. 13, earth-lord charts question 3 (RD195) | open; cites wb.1:p137 |
-| [questions/q1565.md](questions/q1565.md) | question q1565 | WB vol. 2 ch. 29, wheel line of Taikhang img. 201 (RD180, twentieth pass) | open; cites wb.2:p119 |
-| [questions/q1566.md](questions/q1566.md) | question q1566 | WB vol. 2 ch. 33, pp. 358-369 doubt 1 (RD158, twenty-sixth pass) | open; cites wb.2:p358-359 |
-| [questions/q1567.md](questions/q1567.md) | question q1567 | WB vol. 2 ch. 33, pp. 358-369 doubt 2 (RD158, twenty-sixth pass) | open; cites wb.2:p358 |
-| [questions/q1568.md](questions/q1568.md) | question q1568 | WB vol. 2 ch. 33, pp. 358-369 doubt 3 (RD158, twenty-sixth pass) | open; cites wb.2:p369 |
-| [questions/q1569.md](questions/q1569.md) | question q1569 | KP square, cursive numerals of KP img. 78 against the Bhutan print (RD181, eighth run) | open; cites kp:i078 |
-| [questions/q1570.md](questions/q1570.md) | question q1570 | PT 55 IX, dream text question 1 (RD366) | open; cites dhd:f3 |
-| [questions/q1571.md](questions/q1571.md) | question q1571 | PT 55 IX, dream text question 2 (RD366) | open; cites dhd:f3 |
-| [questions/q1572.md](questions/q1572.md) | question q1572 | PT 55 IX, dream text question 3 (RD366) | open; cites dhd:f3 |
-| [questions/q1573.md](questions/q1573.md) | question q1573 | PT 55 IX, dream text question 4 (RD366) | open; cites dhd:f3 |
-| [questions/q1574.md](questions/q1574.md) | question q1574 | PT 55 IX, dream text question 5 (RD366) | open; cites dhd:f3 |
-| [questions/q1575.md](questions/q1575.md) | question q1575 | WB vol. 1 ch. 13, month head stacks question 1 (RD201, thirteenth pass) | open; cites wb.1:p165 |
-| [questions/q1576.md](questions/q1576.md) | question q1576 | WB vol. 1 ch. 13, month head stacks question 2 (RD201, thirteenth pass) | open; cites wb.1:p163 |
-| [questions/q1577.md](questions/q1577.md) | question q1577 | The Sūtra Requested by a God, question 1 (RD420, second pass) | open; cites zgt.1:p486-487 |
-| [questions/q1578.md](questions/q1578.md) | question q1578 | The Sūtra Requested by a God, question 2 (RD420, second pass) | open; cites zgt.1:p486-487 |
-| [questions/q1579.md](questions/q1579.md) | question q1579 | WB vol. 1 ch. 13, p. 139 upper chart question 1 (RD195, fourteenth pass) | open; cites wb.1:p139 |
-| [questions/q1580.md](questions/q1580.md) | question q1580 | WB vol. 1 ch. 13, p. 139 upper chart question 2 (RD195, fourteenth pass) | open; cites wb.1:p139 |
-| [questions/q1581.md](questions/q1581.md) | question q1581 | Bhutan mouse wheel, the old-couple box of I1KG11905 img. 446 (RD181, ninth run) | open; cites — |
+| [questions/q1555.md](questions/q1555.md) | question q1555 | WB vol. 2 ch. 32, bracketed stack question 3 (RD416, tenth run) | parked; cites wb.2:p286 |
+| [questions/q1556.md](questions/q1556.md) | question q1556 | WB vol. 2 ch. 32, bracketed stack question 4 (RD416, tenth run) | parked; cites wb.2:p275 |
+| [questions/q1557.md](questions/q1557.md) | question q1557 | WB vol. 2 ch. 32, bracketed stack question 5 (RD416, tenth run) | parked; cites wb.2:p290 |
+| [questions/q1558.md](questions/q1558.md) | question q1558 | WB vol. 2 ch. 32, bracketed stack question 6 (RD416, tenth run) | parked; cites wb.2:p294 |
+| [questions/q1559.md](questions/q1559.md) | question q1559 | WB vol. 2 ch. 32, bracketed stack question 7 (RD416, tenth run) | parked; cites wb.2:p296 |
+| [questions/q1560.md](questions/q1560.md) | question q1560 | Nyingma and Kadampa sources of the practice-day counts, question 1 (RD420) | parked; cites mgz.33:p180 |
+| [questions/q1561.md](questions/q1561.md) | question q1561 | Nyingma and Kadampa sources of the practice-day counts, question 2 (RD420) | parked; cites zgt.1:p486-487 |
+| [questions/q1562.md](questions/q1562.md) | question q1562 | WB vol. 1 ch. 13, earth-lord charts question 1 (RD195) | parked; cites wb.1:p142-147 |
+| [questions/q1563.md](questions/q1563.md) | question q1563 | WB vol. 1 ch. 13, earth-lord charts question 2 (RD195) | parked; cites wb.1:p137 |
+| [questions/q1564.md](questions/q1564.md) | question q1564 | WB vol. 1 ch. 13, earth-lord charts question 3 (RD195) | parked; cites wb.1:p137 |
+| [questions/q1565.md](questions/q1565.md) | question q1565 | WB vol. 2 ch. 29, wheel line of Taikhang img. 201 (RD180, twentieth pass) | parked; cites wb.2:p119 |
+| [questions/q1566.md](questions/q1566.md) | question q1566 | WB vol. 2 ch. 33, pp. 358-369 doubt 1 (RD158, twenty-sixth pass) | parked; cites wb.2:p358-359 |
+| [questions/q1567.md](questions/q1567.md) | question q1567 | WB vol. 2 ch. 33, pp. 358-369 doubt 2 (RD158, twenty-sixth pass) | parked; cites wb.2:p358 |
+| [questions/q1568.md](questions/q1568.md) | question q1568 | WB vol. 2 ch. 33, pp. 358-369 doubt 3 (RD158, twenty-sixth pass) | parked; cites wb.2:p369 |
+| [questions/q1569.md](questions/q1569.md) | question q1569 | KP square, cursive numerals of KP img. 78 against the Bhutan print (RD181, eighth run) | parked; cites kp:i078 |
+| [questions/q1570.md](questions/q1570.md) | question q1570 | PT 55 IX, dream text question 1 (RD366) | parked; cites dhd:f3 |
+| [questions/q1571.md](questions/q1571.md) | question q1571 | PT 55 IX, dream text question 2 (RD366) | parked; cites dhd:f3 |
+| [questions/q1572.md](questions/q1572.md) | question q1572 | PT 55 IX, dream text question 3 (RD366) | parked; cites dhd:f3 |
+| [questions/q1573.md](questions/q1573.md) | question q1573 | PT 55 IX, dream text question 4 (RD366) | parked; cites dhd:f3 |
+| [questions/q1574.md](questions/q1574.md) | question q1574 | PT 55 IX, dream text question 5 (RD366) | parked; cites dhd:f3 |
+| [questions/q1575.md](questions/q1575.md) | question q1575 | WB vol. 1 ch. 13, month head stacks question 1 (RD201, thirteenth pass) | parked; cites wb.1:p165 |
+| [questions/q1576.md](questions/q1576.md) | question q1576 | WB vol. 1 ch. 13, month head stacks question 2 (RD201, thirteenth pass) | parked; cites wb.1:p163 |
+| [questions/q1577.md](questions/q1577.md) | question q1577 | The Sūtra Requested by a God, question 1 (RD420, second pass) | parked; cites zgt.1:p486-487 |
+| [questions/q1578.md](questions/q1578.md) | question q1578 | The Sūtra Requested by a God, question 2 (RD420, second pass) | parked; cites zgt.1:p486-487 |
+| [questions/q1579.md](questions/q1579.md) | question q1579 | WB vol. 1 ch. 13, p. 139 upper chart question 1 (RD195, fourteenth pass) | parked; cites wb.1:p139 |
+| [questions/q1580.md](questions/q1580.md) | question q1580 | WB vol. 1 ch. 13, p. 139 upper chart question 2 (RD195, fourteenth pass) | parked; cites wb.1:p139 |
+| [questions/q1581.md](questions/q1581.md) | question q1581 | Bhutan mouse wheel, the old-couple box of I1KG11905 img. 446 (RD181, ninth run) | parked; cites — |
 | [questions/q1582.md](questions/q1582.md) | question q1582 | Bhutan mouse wheel, the box before ལྷོ on img. 446, face or བེ (RD432, second cut) | answered; cites — |
 | [questions/q1583.md](questions/q1583.md) | question q1583 | KP corner cells, numerals or panel corners, and the square count (RD432) | answered; cites — |
 | [questions/q1584.md](questions/q1584.md) | question q1584 | WB vol. 1 ch. 13, 2nd month boxes, question 1 (RD430) | answered; cites wb.1:p159q, wb.1:p159v, wb.1:p159u |
 | [questions/q1585.md](questions/q1585.md) | question q1585 | WB vol. 1 ch. 13, 2nd month boxes, question 2 (RD430) | answered; cites wb.1:p159q, wb.1:p159u, wb.1:p159v |
 | [questions/q1586.md](questions/q1586.md) | question q1586 | WB vol. 1 ch. 13, 2nd month boxes, question 3 (RD430) | answered; cites wb.1:p159q, wb.1:p159u |
-| [questions/q1587.md](questions/q1587.md) | question q1587 | RD433 Tibetan and Sanskrit question 1 (the practice days and Mipham) | open; cites — |
-| [questions/q1588.md](questions/q1588.md) | question q1588 | RD433 Tibetan and Sanskrit question 2 (the practice days and Mipham) | open; cites — |
+| [questions/q1587.md](questions/q1587.md) | question q1587 | RD433 Tibetan and Sanskrit question 1 (the practice days and Mipham) | parked; cites — |
+| [questions/q1588.md](questions/q1588.md) | question q1588 | RD433 Tibetan and Sanskrit question 2 (the practice days and Mipham) | parked; cites — |
 | [questions/q1589.md](questions/q1589.md) | question q1589 | RD433 Tibetan and Sanskrit question 3 (the practice days and Mipham) | answered; cites zgt.1:p486-487, skn:p6 |
-| [questions/q1590.md](questions/q1590.md) | question q1590 | RD433 Tibetan and Sanskrit question 4 (the practice days and Mipham) | open; cites — |
-| [questions/q1591.md](questions/q1591.md) | question q1591 | RD433 Tibetan and Sanskrit question 5 (the practice days and Mipham) | open; cites — |
-| [questions/q1592.md](questions/q1592.md) | question q1592 | RD433 Tibetan and Sanskrit question 6 (the practice days and Mipham) | open; cites — |
-| [questions/q1593.md](questions/q1593.md) | question q1593 | RD433 Tibetan and Sanskrit question 7 (the practice days and Mipham) | open; cites — |
-| [questions/q1594.md](questions/q1594.md) | question q1594 | RD434 Western-side question 1 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p319-320 |
-| [questions/q1595.md](questions/q1595.md) | question q1595 | RD434 Western-side question 2 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p319-320 |
-| [questions/q1596.md](questions/q1596.md) | question q1596 | RD434 Western-side question 3 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p358-359 |
-| [questions/q1597.md](questions/q1597.md) | question q1597 | RD434 Western-side question 4 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | open; cites wb.2:p358-359 |
-| [questions/q1598.md](questions/q1598.md) | question q1598 | RD436 Bhutan mouse wheel: «ཅུང» before «རྩང་རྩང་མགོ་ཤར»? | open; cites — |
-| [questions/q1599.md](questions/q1599.md) | question q1599 | RD436 Bhutan bull wheel: head word of the old-couple box after «མགོ།»? | open; cites — |
-| [questions/q1600.md](questions/q1600.md) | question q1600 | RD436 Bhutan «ཁ་ནུབ། ལྷ་ཆེན།»: which mouse-wheel box? | open; cites — |
-| [questions/q1601.md](questions/q1601.md) | question q1601 | RD436 Taikhang img. 201: the wheel syllable after «ས་བདག» | open; cites — |
-| [questions/q1602.md](questions/q1602.md) | question q1602 | RD159 Gser thang reprint img. 320 (p. 314): the flagged stacks of lines 1, 4, 6, 9 | open; cites wb.2:p314 |
-| [questions/q1603.md](questions/q1603.md) | question q1603 | RD428 «ལྔ་པ་འཕྲོད»: a fifth ingredient in the medical formulas, or the astrologers' fifth-section term? | open; cites — |
-| [questions/q1604.md](questions/q1604.md) | question q1604 | RD158 WB vol. 2 p. 366: the head of the first verse, «ཟིན» or «ཟོན» | open; cites wb.2:p366-368 |
-| [questions/q1605.md](questions/q1605.md) | question q1605 | RD158 WB vol. 2 p. 366: the stack «རྫིང» in the Three verse, second line | open; cites wb.2:p366-368 |
+| [questions/q1590.md](questions/q1590.md) | question q1590 | RD433 Tibetan and Sanskrit question 4 (the practice days and Mipham) | parked; cites — |
+| [questions/q1591.md](questions/q1591.md) | question q1591 | RD433 Tibetan and Sanskrit question 5 (the practice days and Mipham) | parked; cites — |
+| [questions/q1592.md](questions/q1592.md) | question q1592 | RD433 Tibetan and Sanskrit question 6 (the practice days and Mipham) | parked; cites — |
+| [questions/q1593.md](questions/q1593.md) | question q1593 | RD433 Tibetan and Sanskrit question 7 (the practice days and Mipham) | parked; cites — |
+| [questions/q1594.md](questions/q1594.md) | question q1594 | RD434 Western-side question 1 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | parked; cites wb.2:p319-320 |
+| [questions/q1595.md](questions/q1595.md) | question q1595 | RD434 Western-side question 2 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | parked; cites wb.2:p319-320 |
+| [questions/q1596.md](questions/q1596.md) | question q1596 | RD434 Western-side question 3 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | parked; cites wb.2:p358-359 |
+| [questions/q1597.md](questions/q1597.md) | question q1597 | RD434 Western-side question 4 (Gser thang reprint and Taikhang, pp. 319–320 and 358–359) | parked; cites wb.2:p358-359 |
+| [questions/q1598.md](questions/q1598.md) | question q1598 | RD436 Bhutan mouse wheel: «ཅུང» before «རྩང་རྩང་མགོ་ཤར»? | parked; cites — |
+| [questions/q1599.md](questions/q1599.md) | question q1599 | RD436 Bhutan bull wheel: head word of the old-couple box after «མགོ།»? | parked; cites — |
+| [questions/q1600.md](questions/q1600.md) | question q1600 | RD436 Bhutan «ཁ་ནུབ། ལྷ་ཆེན།»: which mouse-wheel box? | parked; cites — |
+| [questions/q1601.md](questions/q1601.md) | question q1601 | RD436 Taikhang img. 201: the wheel syllable after «ས་བདག» | parked; cites — |
+| [questions/q1602.md](questions/q1602.md) | question q1602 | RD159 Gser thang reprint img. 320 (p. 314): the flagged stacks of lines 1, 4, 6, 9 | parked; cites wb.2:p314 |
+| [questions/q1603.md](questions/q1603.md) | question q1603 | RD428 «ལྔ་པ་འཕྲོད»: a fifth ingredient in the medical formulas, or the astrologers' fifth-section term? | parked; cites — |
+| [questions/q1604.md](questions/q1604.md) | question q1604 | RD158 WB vol. 2 p. 366: the head of the first verse, «ཟིན» or «ཟོན» | parked; cites wb.2:p366-368 |
+| [questions/q1605.md](questions/q1605.md) | question q1605 | RD158 WB vol. 2 p. 366: the stack «རྫིང» in the Three verse, second line | parked; cites wb.2:p366-368 |
 | [questions/q1606.md](questions/q1606.md) | question q1606 | RD433 Si tu's «Rest for the Fortunate»: Si tu Pad ma nyin byed or the other Si tu | answered; cites stk:p1, stk:p28-29, skn:p59-60 |
-| [questions/q1607.md](questions/q1607.md) | question q1607 | RD433 Toh 543: the Trivandrum manuscript and the manuscripts of the 84000 Sanskrit | open; cites — |
+| [questions/q1607.md](questions/q1607.md) | question q1607 | RD433 Toh 543: the Trivandrum manuscript and the manuscripts of the 84000 Sanskrit | parked; cites — |
 | [questions/q1608.md](questions/q1608.md) | question q1608 | RD416 Taikhang u-sign control: a tail to set against p. 269's «ལྷུངས» stack | answered; cites wb.2:p269 |
-| [questions/q1609.md](questions/q1609.md) | question q1609 | RD181 mouse wheel's old-couple box: the words two models read that the eye does not find | open; cites — |
-| [questions/q1610.md](questions/q1610.md) | question q1610 | RD181 I1LT0800 img. 383, the closing rule: «ཆུ» or «ཆུང» after «ཟློས» | open; cites — |
-| [questions/q1611.md](questions/q1611.md) | question q1611 | RD196 model almanac, 11th month, box 1: the top line and oval of day-letters.md | open; cites — |
+| [questions/q1609.md](questions/q1609.md) | question q1609 | RD181 mouse wheel's old-couple box: the words two models read that the eye does not find | parked; cites — |
+| [questions/q1610.md](questions/q1610.md) | question q1610 | RD181 I1LT0800 img. 383, the closing rule: «ཆུ» or «ཆུང» after «ཟློས» | parked; cites — |
+| [questions/q1611.md](questions/q1611.md) | question q1611 | RD196 model almanac, 11th month, box 1: the top line and oval of day-letters.md | parked; cites — |
 | [questions/q1612.md](questions/q1612.md) | question q1612 | RD420 the Ladder's day list (pp. 363–366): which text does it quote | answered; cites — |
 | [questions/q1613.md](questions/q1613.md) | question q1613 | RD420 the Ladder of Liberation (pp. 347–379): who wrote it, and its colophon's lineage | answered; cites — |
-| [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | open; cites — |
-| [questions/q1615.md](questions/q1615.md) | question q1615 | RD199 Zhol img. 152, the dragon chart's top-left cell: earth lords by name, and the heading | open; cites — |
+| [questions/q1614.md](questions/q1614.md) | question q1614 | RD420 the Khang bu brtsegs pa sūtra (p. 356): which sūtra, for the one-day vow | parked; cites — |
+| [questions/q1615.md](questions/q1615.md) | question q1615 | RD199 Zhol img. 152, the dragon chart's top-left cell: earth lords by name, and the heading | parked; cites — |
 | [questions/q1616.md](questions/q1616.md) | question q1616 | RD432 pig wheel's old-couple box, img. 445: the second line and the head word | answered; cites — |
-| [questions/q1617.md](questions/q1617.md) | question q1617 | RD434 p. 359 at lines 13 and 19: «ཤིས» or «ཤེས» | open; cites — |
-| [questions/q1618.md](questions/q1618.md) | question q1618 | RD434 p. 358 line 1: «ཕོ» or «པོ» in «ཕོ་ཆས» | open; cites — |
-| [questions/q1619.md](questions/q1619.md) | question q1619 | RD434 p. 359 line 18: which Taikhang strip carries the hour line | open; cites — |
-| [questions/q1620.md](questions/q1620.md) | question q1620 | RD195 rat chart of p. 147: the top row's cells 3 and 4 and the bottom row's cell 3 | open; cites wb.1:p147r, wb.1:p147t |
-| [questions/q1621.md](questions/q1621.md) | question q1621 | RD202 11th head's cold stack, line 3: the upper right figure, 8 or 6 | open; cites — |
-| [questions/q1622.md](questions/q1622.md) | question q1622 | RD202 10th head's dar brace, img. 181: the third figure, 2 or 3 | open; cites — |
-| [questions/q1623.md](questions/q1623.md) | question q1623 | RD202 10th head's first line, img. 181: the mansion word after the dgun ra rag pa phrase | open; cites — |
-| [questions/q1624.md](questions/q1624.md) | question q1624 | Do the leaping row's 22 small pebbles and the putting-down row's 11 places count as pebbles set aside? | open; cites wb.2:p513r |
-| [questions/q1625.md](questions/q1625.md) | question q1625 | On the Zhol print, is the last letter of «ཕུང་རྒྱབ་ཅན» a བ or ང? | open; cites wb.2:p314 |
-| [questions/q1626.md](questions/q1626.md) | question q1626 | Is there a vowel over the ཅ of «རིན་ཅེན་བཟོ» (Kṛttikā's good list)? | open; cites wb.2:p314b |
-| [questions/q1627.md](questions/q1627.md) | question q1627 | Is the stack in «ཚེ་གཡང་སྐྱོབ» (Rohiṇī's good list) the «སྐྱོབ» that Yigdzin-1 reads? | open; cites wb.2:p315 |
-| [questions/q1628.md](questions/q1628.md) | question q1628 | Is the first syllable of «ཕྱ་ཐེར» ཕྱ with a high vowel or ཕྱུ with a low one? | open; cites wb.2:p315 |
-| [questions/q1629.md](questions/q1629.md) | question q1629 | Is the element of Punarvasu «ཟས་འཁུར་རླུང་ཁམས» རླུང or ཆུང? | open; cites wb.2:p316b |
-| [questions/q1630.md](questions/q1630.md) | question q1630 | Is the clan of Pūrvaphalgunī spelled «རྩི» or «ཙི»? | open; cites wb.2:p319 |
-| [questions/q1631.md](questions/q1631.md) | question q1631 | At 5× on the reprint (img. 320), do the half-lines of p. 314 read as the stored text has them? | open; cites wb.2:p314 |
-| [questions/q1632.md](questions/q1632.md) | question q1632 | Which label stands before each group of the eleventh head's braces (0 6, 2 4, 1 3, 5)? | open; cites wb.1:p154 |
-| [questions/q1633.md](questions/q1633.md) | question q1633 | Does the Zhol print carry the second head's weekday five? | open; cites wb.1:p155 |
-| [questions/q1634.md](questions/q1634.md) | question q1634 | Is the dragon chart's top-middle cell a list of names, and is «ཧལ་ཁྱི» its heading? | open; cites wb.1:p136t |
-| [questions/q1635.md](questions/q1635.md) | question q1635 | Is the snake chart's top-left cell's second group «ཙང» or «བྱ»? | open; cites wb.1:p158v |
-| [questions/q1636.md](questions/q1636.md) | question q1636 | Is «དམག་དཔོན» the printed second line of the snake chart's top-left cell? | open; cites wb.1:p136t |
-| [questions/q1637.md](questions/q1637.md) | question q1637 | Do the 11th month's box 2 and box 3 top lines read as the day-letter rule gives? | open; cites wb.1:p154 |
-| [questions/q1638.md](questions/q1638.md) | question q1638 | Are the 11th head's weekday groups skyod and zhud in the order the pool has, or in reverse? | open; cites wb.1:p154t |
-| [questions/q1639.md](questions/q1639.md) | question q1639 | Are the numbers 1–8 on img. 370 and img. 372 one series or two? | open; cites wb.1:p154 |
-| [questions/q1640.md](questions/q1640.md) | question q1640 | Are the bracketed labels of img. 371's mantra cells letters or numerals? | open; cites wb.1:p154 |
-| [questions/q1641.md](questions/q1641.md) | question q1641 | Is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results? | open; cites wb.1:p154 |
+| [questions/q1617.md](questions/q1617.md) | question q1617 | RD434 p. 359 at lines 13 and 19: «ཤིས» or «ཤེས» | parked; cites — |
+| [questions/q1618.md](questions/q1618.md) | question q1618 | RD434 p. 358 line 1: «ཕོ» or «པོ» in «ཕོ་ཆས» | parked; cites — |
+| [questions/q1619.md](questions/q1619.md) | question q1619 | RD434 p. 359 line 18: which Taikhang strip carries the hour line | parked; cites — |
+| [questions/q1620.md](questions/q1620.md) | question q1620 | RD195 rat chart of p. 147: the top row's cells 3 and 4 and the bottom row's cell 3 | parked; cites wb.1:p147r, wb.1:p147t |
+| [questions/q1621.md](questions/q1621.md) | question q1621 | RD202 11th head's cold stack, line 3: the upper right figure, 8 or 6 | parked; cites — |
+| [questions/q1622.md](questions/q1622.md) | question q1622 | RD202 10th head's dar brace, img. 181: the third figure, 2 or 3 | parked; cites — |
+| [questions/q1623.md](questions/q1623.md) | question q1623 | RD202 10th head's first line, img. 181: the mansion word after the dgun ra rag pa phrase | parked; cites — |
+| [questions/q1624.md](questions/q1624.md) | question q1624 | Do the leaping row's 22 small pebbles and the putting-down row's 11 places count as pebbles set aside? | parked; cites wb.2:p513r |
+| [questions/q1625.md](questions/q1625.md) | question q1625 | On the Zhol print, is the last letter of «ཕུང་རྒྱབ་ཅན» a བ or ང? | parked; cites wb.2:p314 |
+| [questions/q1626.md](questions/q1626.md) | question q1626 | Is there a vowel over the ཅ of «རིན་ཅེན་བཟོ» (Kṛttikā's good list)? | parked; cites wb.2:p314b |
+| [questions/q1627.md](questions/q1627.md) | question q1627 | Is the stack in «ཚེ་གཡང་སྐྱོབ» (Rohiṇī's good list) the «སྐྱོབ» that Yigdzin-1 reads? | parked; cites wb.2:p315 |
+| [questions/q1628.md](questions/q1628.md) | question q1628 | Is the first syllable of «ཕྱ་ཐེར» ཕྱ with a high vowel or ཕྱུ with a low one? | parked; cites wb.2:p315 |
+| [questions/q1629.md](questions/q1629.md) | question q1629 | Is the element of Punarvasu «ཟས་འཁུར་རླུང་ཁམས» རླུང or ཆུང? | parked; cites wb.2:p316b |
+| [questions/q1630.md](questions/q1630.md) | question q1630 | Is the clan of Pūrvaphalgunī spelled «རྩི» or «ཙི»? | parked; cites wb.2:p319 |
+| [questions/q1631.md](questions/q1631.md) | question q1631 | At 5× on the reprint (img. 320), do the half-lines of p. 314 read as the stored text has them? | parked; cites wb.2:p314 |
+| [questions/q1632.md](questions/q1632.md) | question q1632 | Which label stands before each group of the eleventh head's braces (0 6, 2 4, 1 3, 5)? | parked; cites wb.1:p154 |
+| [questions/q1633.md](questions/q1633.md) | question q1633 | Does the Zhol print carry the second head's weekday five? | parked; cites wb.1:p155 |
+| [questions/q1634.md](questions/q1634.md) | question q1634 | Is the dragon chart's top-middle cell a list of names, and is «ཧལ་ཁྱི» its heading? | parked; cites wb.1:p136t |
+| [questions/q1635.md](questions/q1635.md) | question q1635 | Is the snake chart's top-left cell's second group «ཙང» or «བྱ»? | parked; cites wb.1:p158v |
+| [questions/q1636.md](questions/q1636.md) | question q1636 | Is «དམག་དཔོན» the printed second line of the snake chart's top-left cell? | parked; cites wb.1:p136t |
+| [questions/q1637.md](questions/q1637.md) | question q1637 | Do the 11th month's box 2 and box 3 top lines read as the day-letter rule gives? | parked; cites wb.1:p154 |
+| [questions/q1638.md](questions/q1638.md) | question q1638 | Are the 11th head's weekday groups skyod and zhud in the order the pool has, or in reverse? | parked; cites wb.1:p154t |
+| [questions/q1639.md](questions/q1639.md) | question q1639 | Are the numbers 1–8 on img. 370 and img. 372 one series or two? | parked; cites wb.1:p154 |
+| [questions/q1640.md](questions/q1640.md) | question q1640 | Are the bracketed labels of img. 371's mantra cells letters or numerals? | parked; cites wb.1:p154 |
+| [questions/q1641.md](questions/q1641.md) | question q1641 | Is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results? | parked; cites wb.1:p154 |
 | [questions/q1642.md](questions/q1642.md) | question q1642 | On Taikhang I5877 img. 45, is the line finder's line 1 the top frame bar? | answered; cites wb.1:p16, wb.1:p10-11 |
-| [questions/q1643.md](questions/q1643.md) | question q1643 | Which sūtra sentence gives the hundred-koti multiplier of the four festivals, and does the hundred-million verse rest on it? | open; cites — |
-| [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | open; cites — |
+| [questions/q1643.md](questions/q1643.md) | question q1643 | Which sūtra sentence gives the hundred-koti multiplier of the four festivals, and does the hundred-million verse rest on it? | parked; cites — |
+| [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | parked; cites — |
 | [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | answered; cites — |
-| [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
-| [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
+| [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | parked; cites — |
+| [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | parked; cites wb.2:p286 |
 | [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | answered; cites wb.1:p10-11 |
 | [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | answered; cites — |
 | [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | answered; cites wb.1:p139g, wb.1:p139 |
 | [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | answered; cites wb.1:p159u |
-| [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | narrowed; cites — |
+| [questions/q1652.md](questions/q1652.md) | question q1652 | Does the 2nd and 3rd months' box 15 have an entry of its own, with a zhebs word on line 4? | parked; cites — |
 | [questions/q1653.md](questions/q1653.md) | question q1653 | What is the klu line of the 3rd month's box 18, if one is written? | answered; cites wb.1:p161a |
 | [questions/q1654.md](questions/q1654.md) | question q1654 | Is the 4th month's box 25 framed word kin, and is the sprel of the cycle misprinted? | answered; cites wb.1:p163k |
-| [questions/q1655.md](questions/q1655.md) | question q1655 | Which box holds the 5th month's longest entry, if box 10 has no zhebs word? | narrowed; cites — |
-| [questions/q1656.md](questions/q1656.md) | question q1656 | Which syllable of the stored verse of p. 314 begins line 3 on the reprint? | open; cites — |
-| [questions/q1657.md](questions/q1657.md) | question q1657 | Does Chen Jian's nineteen-line count of PT 55 cover the dream text alone? | open; cites — |
-| [questions/q1658.md](questions/q1658.md) | question q1658 | Is PT 55 on Old Tibetan Documents Online under another name, or was it withdrawn? | open; cites — |
-| [questions/q1659.md](questions/q1659.md) | question q1659 | What is the run of syllables at the foot of view 3 of PT 55? | open; cites — |
-| [questions/q1660.md](questions/q1660.md) | question q1660 | Which Taikhang folio carries p. 369 line 1, and is its stack after «དུར་སྲི» བཏུད or བདུད? | open; cites — |
-| [questions/q1661.md](questions/q1661.md) | question q1661 | Which Zhol print images (1119–1122, the Taikhang 501–504) must be read syllable by syllable at 4x before the p. 366–369 doubts can be answered? | open; cites — |
-| [questions/q1662.md](questions/q1662.md) | question q1662 | Is a reader of the tradition needed for the verse order of the Nine block on p. 367? | open; cites — |
-| [questions/q1663.md](questions/q1663.md) | question q1663 | Does the stack before «བཅད» at the end of img. 160 line 3 carry a subjoined ར? | open; cites — |
-| [questions/q1664.md](questions/q1664.md) | question q1664 | Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 of Toh 543? | open; cites — |
-| [questions/q1665.md](questions/q1665.md) | question q1665 | Does the seventh name's first syllable on the Zhol print carry a vowel mark, ཕན or བན? | open; cites — |
-| [questions/q1666.md](questions/q1666.md) | question q1666 | How long does the remedy hold: the time the dream's harm lasts, the rite, or the dream? | open; cites — |
-| [questions/q1667.md](questions/q1667.md) | question q1667 | Is the word after nyal nyal te in view 12 the one for waking, sad or mad? | open; cites — |
-| [questions/q1668.md](questions/q1668.md) | question q1668 | Are the stacks of line 2 of the Six verse on p. 367 as the passage has them? | open; cites — |
-| [questions/q1669.md](questions/q1669.md) | question q1669 | Is the head syllable of line 1 of the Eight verse on p. 367 as the passage has it? | open; cites — |
-| [questions/q1670.md](questions/q1670.md) | question q1670 | Do the rows of view 12 after the remedies name the time of the dream? | open; cites — |
-| [questions/q1671.md](questions/q1671.md) | question q1671 | Does view 12 give the third removal of Chen Jian's abstract, the ashes of mugwort (sba)? | open; cites — |
-| [questions/q1672.md](questions/q1672.md) | question q1672 | Where does the dream text end on view 12? | open; cites — |
-| [questions/q1673.md](questions/q1673.md) | question q1673 | Is «བྲུབ་ཁུང» the name of a position in the nine-eyed rnga zor verse, and what does the lower rnga zor being the brub khung mean? | open; cites — |
-| [questions/q1674.md](questions/q1674.md) | question q1674 | Is «ཕོད» in the twenty-first entry a word of the table, a term of the wife's faults, or an OCR corruption? | open; cites — |
-| [questions/q1675.md](questions/q1675.md) | question q1675 | Are the numbers of the wives' year-faults years of life, ages, or something else? | open; cites — |
-| [questions/q1676.md](questions/q1676.md) | question q1676 | RD159: p. 314 line 1, the stack after the shad of the second half-verse, on the reprint | open; cites wb.2:p314 |
-| [questions/q1677.md](questions/q1677.md) | question q1677 | RD159: p. 314 line 2, where it begins and which syllables the 4× cut holds | open; cites wb.2:p314 |
-| [questions/q1678.md](questions/q1678.md) | question q1678 | RD181 fifteenth run: question 1 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
-| [questions/q1679.md](questions/q1679.md) | question q1679 | RD181 fifteenth run: question 2 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
-| [questions/q1680.md](questions/q1680.md) | question q1680 | RD181 fifteenth run: question 3 on I1LT0800 img. 370–373 and I1KG12897 | open; cites — |
-| [questions/q1681.md](questions/q1681.md) | question q1681 | RD196 seventeenth run: the Taikhang tables pp. 154–171 and the ten-box month heads on folios 180–196, one almanac or two | open; cites wb.1:p154 |
-| [questions/q1682.md](questions/q1682.md) | question q1682 | RD428 fourteenth pass: the day and hour sums cut with bor (q568) | open; cites wb.2:p50 |
-| [questions/q1683.md](questions/q1683.md) | question q1683 | RD428 fourteenth pass: the leaping row's sum of 189 and its 12 (q1624) | open; cites wb.2:p50 |
-| [questions/q1684.md](questions/q1684.md) | question q1684 | RD428 fourteenth pass: go in the sums as the dialect's 80 (q1624) | open; cites wb.2:p50 |
-| [questions/q1685.md](questions/q1685.md) | question q1685 | RD199 seventh pass: the monkey chart top-row run on Zhol img. 153 and the dragon chart on img. 152 (q1634) | open; cites wb.1:p136 |
-| [questions/q1686.md](questions/q1686.md) | question q1686 | RD201 pass: the 4th head's line 3 stack on the Zhol leaf (I1KG1710 img. 183, folio 190) | open; cites — |
-| [questions/q1687.md](questions/q1687.md) | question q1687 | RD202 thirteenth pass: the 11th head's line 4 vowel and the gyi of the line (reprint img. 161) | open; cites wb.1:p154 |
-| [questions/q1688.md](questions/q1688.md) | question q1688 | RD202 thirteenth pass: the 11th head's line 7 opening, Yigdzin-1's ee-dzom (reprint img. 161) | open; cites wb.1:p154 |
-| [questions/q1689.md](questions/q1689.md) | question q1689 | RD202 thirteenth pass: the 7th head's stack after the dog's great and small (reprint img. 173, line 2) | open; cites wb.1:p154 |
-| [questions/q1690.md](questions/q1690.md) | question q1690 | RD195 eighteenth pass: the first header line of p. 136's upper ring chart, gser dbang or gnyer dbang | open; cites wb.1:p136 |
-| [questions/q1691.md](questions/q1691.md) | question q1691 | RD422 launch 15: the page of the Dehradun 1978 print that carries the verse 'mi yi srid du phebs pa'i lo' (narrows q732) | open; cites — |
-| [questions/q1692.md](questions/q1692.md) | question q1692 | RD422 launch 15: does the front matter of the Tengyur series' vol. 1 explain the sigla past the contents (narrows q952) | open; cites — |
+| [questions/q1655.md](questions/q1655.md) | question q1655 | Which box holds the 5th month's longest entry, if box 10 has no zhebs word? | parked; cites — |
+| [questions/q1656.md](questions/q1656.md) | question q1656 | Which syllable of the stored verse of p. 314 begins line 3 on the reprint? | parked; cites — |
+| [questions/q1657.md](questions/q1657.md) | question q1657 | Does Chen Jian's nineteen-line count of PT 55 cover the dream text alone? | parked; cites — |
+| [questions/q1658.md](questions/q1658.md) | question q1658 | Is PT 55 on Old Tibetan Documents Online under another name, or was it withdrawn? | parked; cites — |
+| [questions/q1659.md](questions/q1659.md) | question q1659 | What is the run of syllables at the foot of view 3 of PT 55? | parked; cites — |
+| [questions/q1660.md](questions/q1660.md) | question q1660 | Which Taikhang folio carries p. 369 line 1, and is its stack after «དུར་སྲི» བཏུད or བདུད? | parked; cites — |
+| [questions/q1661.md](questions/q1661.md) | question q1661 | Which Zhol print images (1119–1122, the Taikhang 501–504) must be read syllable by syllable at 4x before the p. 366–369 doubts can be answered? | parked; cites — |
+| [questions/q1662.md](questions/q1662.md) | question q1662 | Is a reader of the tradition needed for the verse order of the Nine block on p. 367? | parked; cites — |
+| [questions/q1663.md](questions/q1663.md) | question q1663 | Does the stack before «བཅད» at the end of img. 160 line 3 carry a subjoined ར? | parked; cites — |
+| [questions/q1664.md](questions/q1664.md) | question q1664 | Do the manuscripts A, B, R and the Tokyo copy cover chapter 15 of Toh 543? | parked; cites — |
+| [questions/q1665.md](questions/q1665.md) | question q1665 | Does the seventh name's first syllable on the Zhol print carry a vowel mark, ཕན or བན? | parked; cites — |
+| [questions/q1666.md](questions/q1666.md) | question q1666 | How long does the remedy hold: the time the dream's harm lasts, the rite, or the dream? | parked; cites — |
+| [questions/q1667.md](questions/q1667.md) | question q1667 | Is the word after nyal nyal te in view 12 the one for waking, sad or mad? | parked; cites — |
+| [questions/q1668.md](questions/q1668.md) | question q1668 | Are the stacks of line 2 of the Six verse on p. 367 as the passage has them? | parked; cites — |
+| [questions/q1669.md](questions/q1669.md) | question q1669 | Is the head syllable of line 1 of the Eight verse on p. 367 as the passage has it? | parked; cites — |
+| [questions/q1670.md](questions/q1670.md) | question q1670 | Do the rows of view 12 after the remedies name the time of the dream? | parked; cites — |
+| [questions/q1671.md](questions/q1671.md) | question q1671 | Does view 12 give the third removal of Chen Jian's abstract, the ashes of mugwort (sba)? | parked; cites — |
+| [questions/q1672.md](questions/q1672.md) | question q1672 | Where does the dream text end on view 12? | parked; cites — |
+| [questions/q1673.md](questions/q1673.md) | question q1673 | Is «བྲུབ་ཁུང» the name of a position in the nine-eyed rnga zor verse, and what does the lower rnga zor being the brub khung mean? | parked; cites — |
+| [questions/q1674.md](questions/q1674.md) | question q1674 | Is «ཕོད» in the twenty-first entry a word of the table, a term of the wife's faults, or an OCR corruption? | parked; cites — |
+| [questions/q1675.md](questions/q1675.md) | question q1675 | Are the numbers of the wives' year-faults years of life, ages, or something else? | parked; cites — |
+| [questions/q1676.md](questions/q1676.md) | question q1676 | RD159: p. 314 line 1, the stack after the shad of the second half-verse, on the reprint | parked; cites wb.2:p314 |
+| [questions/q1677.md](questions/q1677.md) | question q1677 | RD159: p. 314 line 2, where it begins and which syllables the 4× cut holds | parked; cites wb.2:p314 |
+| [questions/q1678.md](questions/q1678.md) | question q1678 | RD181 fifteenth run: question 1 on I1LT0800 img. 370–373 and I1KG12897 | parked; cites — |
+| [questions/q1679.md](questions/q1679.md) | question q1679 | RD181 fifteenth run: question 2 on I1LT0800 img. 370–373 and I1KG12897 | parked; cites — |
+| [questions/q1680.md](questions/q1680.md) | question q1680 | RD181 fifteenth run: question 3 on I1LT0800 img. 370–373 and I1KG12897 | parked; cites — |
+| [questions/q1681.md](questions/q1681.md) | question q1681 | RD196 seventeenth run: the Taikhang tables pp. 154–171 and the ten-box month heads on folios 180–196, one almanac or two | parked; cites wb.1:p154 |
+| [questions/q1682.md](questions/q1682.md) | question q1682 | RD428 fourteenth pass: the day and hour sums cut with bor (q568) | parked; cites wb.2:p50 |
+| [questions/q1683.md](questions/q1683.md) | question q1683 | RD428 fourteenth pass: the leaping row's sum of 189 and its 12 (q1624) | parked; cites wb.2:p50 |
+| [questions/q1684.md](questions/q1684.md) | question q1684 | RD428 fourteenth pass: go in the sums as the dialect's 80 (q1624) | parked; cites wb.2:p50 |
+| [questions/q1685.md](questions/q1685.md) | question q1685 | RD199 seventh pass: the monkey chart top-row run on Zhol img. 153 and the dragon chart on img. 152 (q1634) | parked; cites wb.1:p136 |
+| [questions/q1686.md](questions/q1686.md) | question q1686 | RD201 pass: the 4th head's line 3 stack on the Zhol leaf (I1KG1710 img. 183, folio 190) | parked; cites — |
+| [questions/q1687.md](questions/q1687.md) | question q1687 | RD202 thirteenth pass: the 11th head's line 4 vowel and the gyi of the line (reprint img. 161) | parked; cites wb.1:p154 |
+| [questions/q1688.md](questions/q1688.md) | question q1688 | RD202 thirteenth pass: the 11th head's line 7 opening, Yigdzin-1's ee-dzom (reprint img. 161) | parked; cites wb.1:p154 |
+| [questions/q1689.md](questions/q1689.md) | question q1689 | RD202 thirteenth pass: the 7th head's stack after the dog's great and small (reprint img. 173, line 2) | parked; cites wb.1:p154 |
+| [questions/q1690.md](questions/q1690.md) | question q1690 | RD195 eighteenth pass: the first header line of p. 136's upper ring chart, gser dbang or gnyer dbang | parked; cites wb.1:p136 |
+| [questions/q1691.md](questions/q1691.md) | question q1691 | RD422 launch 15: the page of the Dehradun 1978 print that carries the verse 'mi yi srid du phebs pa'i lo' (narrows q732) | parked; cites — |
+| [questions/q1692.md](questions/q1692.md) | question q1692 | RD422 launch 15: does the front matter of the Tengyur series' vol. 1 explain the sigla past the contents (narrows q952) | parked; cites — |
 | [questions/q1693.md](questions/q1693.md) | question q1693 | RD430 fourth pass: the 5th month's box 10 line 5 klu bzlog word (p. 164) | answered; cites wb.1:p164q, wb.1:p164k |
 | [questions/q1694.md](questions/q1694.md) | question q1694 | RD430 fourth pass: the 12th month's box 9 line 3 word, gnod or other (p. 156) | answered; cites wb.1:p156q, wb.1:p156g |
 | [questions/q1695.md](questions/q1695.md) | question q1695 | RD430 fourth pass: the framed foot words of the 12th month's boxes 9 and 19 (p. 156) | answered; cites wb.1:p156q, wb.1:p156g, wb.1:p161b |
-| [questions/q1696.md](questions/q1696.md) | question q1696 | RD430 fourth pass: the Taikhang stack under the 3rd month's head line 2, 0;26 or 0;36 (q1443) | open; cites — |
-| [questions/q1697.md](questions/q1697.md) | question q1697 | RD431 fifth run: the narrow cells' first lines, gnya' sten and spang mche, and the mtshe (img. 146, p. 139) | narrowed; cites wb.1:p139n |
-| [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | narrowed; cites — |
-| [questions/q1699.md](questions/q1699.md) | question q1699 | RD431 fifth run: the 1996 rat chart's left top cell and the bold caption's lines 3–4 (img. 157; q1491) | open; cites wb.1:p147c |
+| [questions/q1696.md](questions/q1696.md) | question q1696 | RD430 fourth pass: the Taikhang stack under the 3rd month's head line 2, 0;26 or 0;36 (q1443) | parked; cites — |
+| [questions/q1697.md](questions/q1697.md) | question q1697 | RD431 fifth run: the narrow cells' first lines, gnya' sten and spang mche, and the mtshe (img. 146, p. 139) | parked; cites wb.1:p139n |
+| [questions/q1698.md](questions/q1698.md) | question q1698 | RD431 fifth run: the sheep chart's top cell 4, its three lines (Taikhang img. 169, p. 159; q1493) | parked; cites — |
+| [questions/q1699.md](questions/q1699.md) | question q1699 | RD431 fifth run: the 1996 rat chart's left top cell and the bold caption's lines 3–4 (img. 157; q1491) | parked; cites wb.1:p147c |
 | [questions/q1700.md](questions/q1700.md) | question q1700 | RD431 fifth run: the dragon-god cell's second line, rgyal mo or skul so (img. 147, p. 140) | answered; cites wb.1:p140d, wb.1:p139d |
-| [questions/q1701.md](questions/q1701.md) | question q1701 | RD434 fourth pass: the syllable before ལྟས་བྱུང on img. 325 band 15 (ལྟས or ལྷས; p. 319) | open; cites — |
-| [questions/q1702.md](questions/q1702.md) | question q1702 | RD434 fourth pass: the syllables after དམག in ཕར་རྒོལ་དམག་ on img. 326 band 14 (p. 320) | open; cites — |
-| [questions/q1703.md](questions/q1703.md) | question q1703 | RD434 fourth pass: the hour word བྲུབ or ཐུབ on img. 365 band 18 (p. 359 line 18) | open; cites — |
-| [questions/q1704.md](questions/q1704.md) | question q1704 | RD434 fourth pass: ཤིས or ཤེས in the stacks of img. 365 bands 13 and 19 (p. 359) | open; cites — |
-| [questions/q1705.md](questions/q1705.md) | question q1705 | RD434 fourth pass: ཕོ or པོ in ཕོ་ཆས on img. 364 band 1 (p. 358 line 1) | open; cites — |
-| [questions/q1706.md](questions/q1706.md) | question q1706 | RD434 fourth pass: which of the 21 and 16 flagged bands the reprint or Taikhang settles at 4x (pp. 359, 358) | open; cites — |
+| [questions/q1701.md](questions/q1701.md) | question q1701 | RD434 fourth pass: the syllable before ལྟས་བྱུང on img. 325 band 15 (ལྟས or ལྷས; p. 319) | parked; cites — |
+| [questions/q1702.md](questions/q1702.md) | question q1702 | RD434 fourth pass: the syllables after དམག in ཕར་རྒོལ་དམག་ on img. 326 band 14 (p. 320) | parked; cites — |
+| [questions/q1703.md](questions/q1703.md) | question q1703 | RD434 fourth pass: the hour word བྲུབ or ཐུབ on img. 365 band 18 (p. 359 line 18) | parked; cites — |
+| [questions/q1704.md](questions/q1704.md) | question q1704 | RD434 fourth pass: ཤིས or ཤེས in the stacks of img. 365 bands 13 and 19 (p. 359) | parked; cites — |
+| [questions/q1705.md](questions/q1705.md) | question q1705 | RD434 fourth pass: ཕོ or པོ in ཕོ་ཆས on img. 364 band 1 (p. 358 line 1) | parked; cites — |
+| [questions/q1706.md](questions/q1706.md) | question q1706 | RD434 fourth pass: which of the 21 and 16 flagged bands the reprint or Taikhang settles at 4x (pp. 359, 358) | parked; cites — |
 | [questions/q1707.md](questions/q1707.md) | question q1707 | RD432 fifth run: the hare wheel's old-couple box, one whole-wheel cut (img. 441, p. 431) | answered; cites — |
 | [questions/q1708.md](questions/q1708.md) | question q1708 | RD420 third pass: are the ང་ཉིད and བདག་ལ་གསོལ་བཏབ lines the Guru's own words or the practitioner's prayers (q1268) | answered; cites — |
 | [questions/q1709.md](questions/q1709.md) | question q1709 | RD420 third pass: which BDRC etext chunks cover pp. 256–370 of the Gser thang fasting collection | answered; cites — |
-| [questions/q1710.md](questions/q1710.md) | question q1710 | RD435 second run: on the 1996 print's p. 136 (img. 146), can the first stack of upper T4 be told as ཊ («སྟག» | open; cites — |
-| [questions/q1711.md](questions/q1711.md) | question q1711 | RD435 second run: for upper L b's second line (p. 136), is the last syllable «སྔོ» or «སྤྲོ», when the top s | open; cites — |
-| [questions/q1712.md](questions/q1712.md) | question q1712 | RD435 second run: for the lower T2 cell's second word (p. 136), which letter stands first in the stack, ཟ, ས | open; cites — |
-| [questions/q1713.md](questions/q1713.md) | question q1713 | RD435 second run: for the rat and ox cells of p. 147 (q1528, q1529), no eye check was made in this pass. Is | open; cites — |
-| [questions/q1714.md](questions/q1714.md) | question q1714 | RD435 second run: is the 11th head's third-line breath stack «16 over 36» (the sgang runs ask for it), and w | open; cites — |
-| [questions/q1715.md](questions/q1715.md) | question q1715 | RD435 second run: on the Zhol print of p. 162 (not read in this pass), does the line 3 word read «ཙི་ཙི» as | open; cites — |
-| [questions/q1716.md](questions/q1716.md) | question q1716 | RD435 second run: are the 4th head's day and night stacks on p. 162 (img. 169, the end of line 3 and the sta | open; cites — |
-| [questions/q1717.md](questions/q1717.md) | question q1717 | RD435 second run: is the letter in the gap of the 6th head's sun-arrival line (p. 165, img. 172, line 5, «ག[ | open; cites — |
-| [questions/q1718.md](questions/q1718.md) | question q1718 | RD435 second run: is the 12th head's breath stack 19 over 43 (q1537)? The reprint's one cut gives 19, the ey | open; cites — |
-| [questions/q1719.md](questions/q1719.md) | question q1719 | RD435 second run: the 1st head's sgang and link stacks (q1540) differ across the three prints (sgang 22, 23 | open; cites — |
-| [questions/q1720.md](questions/q1720.md) | question q1720 | RD435 second run: for the 1st head's fourth line (q1541), is the clause's last syllable «ཆག» or «ཆགས», when | open; cites — |
-| [questions/q1721.md](questions/q1721.md) | question q1721 | RD435 second run: the Taikhang line of p. 16 line 21 (img. 45 line 5), is the middle letter of «ལཱ་?ཱ་རཱ» a | open; cites — |
-| [questions/q1722.md](questions/q1722.md) | question q1722 | RD435 second run: the Taikhang line of p. 17 line 16 (img. 47 line 1), is the letter under the ས of «ཉི་མྱུར | open; cites — |
-| [questions/q1723.md](questions/q1723.md) | question q1723 | RD436 fifth run: on img. 446, does the old-couple box's second line begin with the syllable «ཅུ» (the eye's | open; cites — |
-| [questions/q1724.md](questions/q1724.md) | question q1724 | RD436 fifth run: on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལ | open; cites — |
-| [questions/q1725.md](questions/q1725.md) | question q1725 | RD436 fifth run: on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་ | open; cites — |
-| [questions/q1726.md](questions/q1726.md) | question q1726 | RD436 fifth run: on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal | open; cites — |
+| [questions/q1710.md](questions/q1710.md) | question q1710 | RD435 second run: on the 1996 print's p. 136 (img. 146), can the first stack of upper T4 be told as ཊ («སྟག» | parked; cites — |
+| [questions/q1711.md](questions/q1711.md) | question q1711 | RD435 second run: for upper L b's second line (p. 136), is the last syllable «སྔོ» or «སྤྲོ», when the top s | parked; cites — |
+| [questions/q1712.md](questions/q1712.md) | question q1712 | RD435 second run: for the lower T2 cell's second word (p. 136), which letter stands first in the stack, ཟ, ས | parked; cites — |
+| [questions/q1713.md](questions/q1713.md) | question q1713 | RD435 second run: for the rat and ox cells of p. 147 (q1528, q1529), no eye check was made in this pass. Is | parked; cites — |
+| [questions/q1714.md](questions/q1714.md) | question q1714 | RD435 second run: is the 11th head's third-line breath stack «16 over 36» (the sgang runs ask for it), and w | parked; cites — |
+| [questions/q1715.md](questions/q1715.md) | question q1715 | RD435 second run: on the Zhol print of p. 162 (not read in this pass), does the line 3 word read «ཙི་ཙི» as | parked; cites — |
+| [questions/q1716.md](questions/q1716.md) | question q1716 | RD435 second run: are the 4th head's day and night stacks on p. 162 (img. 169, the end of line 3 and the sta | parked; cites — |
+| [questions/q1717.md](questions/q1717.md) | question q1717 | RD435 second run: is the letter in the gap of the 6th head's sun-arrival line (p. 165, img. 172, line 5, «ག[ | parked; cites — |
+| [questions/q1718.md](questions/q1718.md) | question q1718 | RD435 second run: is the 12th head's breath stack 19 over 43 (q1537)? The reprint's one cut gives 19, the ey | parked; cites — |
+| [questions/q1719.md](questions/q1719.md) | question q1719 | RD435 second run: the 1st head's sgang and link stacks (q1540) differ across the three prints (sgang 22, 23 | parked; cites — |
+| [questions/q1720.md](questions/q1720.md) | question q1720 | RD435 second run: for the 1st head's fourth line (q1541), is the clause's last syllable «ཆག» or «ཆགས», when | parked; cites — |
+| [questions/q1721.md](questions/q1721.md) | question q1721 | RD435 second run: the Taikhang line of p. 16 line 21 (img. 45 line 5), is the middle letter of «ལཱ་?ཱ་རཱ» a | parked; cites — |
+| [questions/q1722.md](questions/q1722.md) | question q1722 | RD435 second run: the Taikhang line of p. 17 line 16 (img. 47 line 1), is the letter under the ས of «ཉི་མྱུར | parked; cites — |
+| [questions/q1723.md](questions/q1723.md) | question q1723 | RD436 fifth run: on img. 446, does the old-couple box's second line begin with the syllable «ཅུ» (the eye's | parked; cites — |
+| [questions/q1724.md](questions/q1724.md) | question q1724 | RD436 fifth run: on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལ | parked; cites — |
+| [questions/q1725.md](questions/q1725.md) | question q1725 | RD436 fifth run: on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་ | parked; cites — |
+| [questions/q1726.md](questions/q1726.md) | question q1726 | RD436 fifth run: on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal | parked; cites — |
 | [questions/q1727.md](questions/q1727.md) | question q1727 | RD437 fifth: figure 2's places 9, 12, 17, 18, 21, 22 (9s) and 10, 24, 25 (1s), against the number-words | answered; cites wb.1:p10-11 |
 | [questions/q1728.md](questions/q1728.md) | question q1728 | RD437 fifth: figure 2's place 19, 7 or 9 (number-words and 1996 typeset) | answered; cites wb.1:p10-11 |
 | [questions/q1729.md](questions/q1729.md) | question q1729 | RD437 fifth: figure 2's place 6, 2 by eye on the reprint against 3 in the number-words | answered; cites wb.1:p10-11 |
 | [questions/q1730.md](questions/q1730.md) | question q1730 | RD437 fifth: where the closing seven digits of figure 2 stand on the reprint | answered; cites wb.1:p10-11 |
-| [questions/q1731.md](questions/q1731.md) | question q1731 | RD438 fourth: a sure ཝ or ལ beside the middle letter of p. 16 line 21 (Taikhang img. 045 row 5; q1543) | open; cites — |
-| [questions/q1732.md](questions/q1732.md) | question q1732 | RD438 fourth: which clotted Sanskrit stacks of p. 16 lines 23–28 are ཀ, ཁ, ག, གྷ, ཁླ, ཀྵ (Taikhang img. 045 row 6, img. 046 rows 1–2; q1545) | open; cites — |
-| [questions/q1733.md](questions/q1733.md) | question q1733 | RD159 twenty-second part: the stack of སློབ before གཉེར and the final of སྐྱོབ at p. 315 line 3 (reprint img. 321) | open; cites — |
-| [questions/q1734.md](questions/q1734.md) | question q1734 | Monkey chart on Zhol img. 153, top-middle cell (RD199) | open; cites wb.1:p143 |
-| [questions/q1735.md](questions/q1735.md) | question q1735 | Monkey chart on Zhol img. 153, bottom-right cell (RD199) | open; cites wb.1:p143 |
-| [questions/q1736.md](questions/q1736.md) | question q1736 | Monkey chart on Zhol img. 153, left-middle cell (RD199) | open; cites wb.1:p143 |
-| [questions/q1737.md](questions/q1737.md) | question q1737 | Monkey chart on Zhol img. 153, top-right and bottom-left names (RD199) | open; cites wb.1:p143 |
-| [questions/q1738.md](questions/q1738.md) | question q1738 | Monkey chart on Zhol img. 153, top-left cell's first words (RD199) | open; cites wb.1:p143 |
-| [questions/q1739.md](questions/q1739.md) | question q1739 | Taikhang leaf I5877 img. 190, weekday caps: numerals and labels in order (RD200) | open; cites wb.1:p154w |
-| [questions/q1740.md](questions/q1740.md) | question q1740 | Taikhang img. 503, p. 369: margin label and the line of the phrase (RD441) | open; cites wb.2:p369 |
-| [questions/q1741.md](questions/q1741.md) | question q1741 | Zhol vol. 2: the image of the Rohiṇī verse of p. 315 (RD159) | open; cites wb.2:p315 |
+| [questions/q1731.md](questions/q1731.md) | question q1731 | RD438 fourth: a sure ཝ or ལ beside the middle letter of p. 16 line 21 (Taikhang img. 045 row 5; q1543) | parked; cites — |
+| [questions/q1732.md](questions/q1732.md) | question q1732 | RD438 fourth: which clotted Sanskrit stacks of p. 16 lines 23–28 are ཀ, ཁ, ག, གྷ, ཁླ, ཀྵ (Taikhang img. 045 row 6, img. 046 rows 1–2; q1545) | parked; cites — |
+| [questions/q1733.md](questions/q1733.md) | question q1733 | RD159 twenty-second part: the stack of སློབ before གཉེར and the final of སྐྱོབ at p. 315 line 3 (reprint img. 321) | parked; cites — |
+| [questions/q1734.md](questions/q1734.md) | question q1734 | Monkey chart on Zhol img. 153, top-middle cell (RD199) | parked; cites wb.1:p143 |
+| [questions/q1735.md](questions/q1735.md) | question q1735 | Monkey chart on Zhol img. 153, bottom-right cell (RD199) | parked; cites wb.1:p143 |
+| [questions/q1736.md](questions/q1736.md) | question q1736 | Monkey chart on Zhol img. 153, left-middle cell (RD199) | parked; cites wb.1:p143 |
+| [questions/q1737.md](questions/q1737.md) | question q1737 | Monkey chart on Zhol img. 153, top-right and bottom-left names (RD199) | parked; cites wb.1:p143 |
+| [questions/q1738.md](questions/q1738.md) | question q1738 | Monkey chart on Zhol img. 153, top-left cell's first words (RD199) | parked; cites wb.1:p143 |
+| [questions/q1739.md](questions/q1739.md) | question q1739 | Taikhang leaf I5877 img. 190, weekday caps: numerals and labels in order (RD200) | parked; cites wb.1:p154w |
+| [questions/q1740.md](questions/q1740.md) | question q1740 | Taikhang img. 503, p. 369: margin label and the line of the phrase (RD441) | parked; cites wb.2:p369 |
+| [questions/q1741.md](questions/q1741.md) | question q1741 | Zhol vol. 2: the image of the Rohiṇī verse of p. 315 (RD159) | parked; cites wb.2:p315 |
 | [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | answered; cites wb.1:p16 |
 | [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | answered; cites wb.1:p10, wb.1:p10-11 |
 | [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | answered; cites wb.1:p10, wb.1:p10-11 |
 | [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | answered; cites wb.1:p163q, wb.1:p163k |
 | [questions/q1746.md](questions/q1746.md) | question q1746 | Box 25 of the 4th month, the framed word of line 3 (RD430) | answered; cites wb.1:p163q, wb.1:p163k |
 | [questions/q1747.md](questions/q1747.md) | question q1747 | Box 25 of the 4th month: the second word of line 3, pho nya or byi (RD430) | answered; cites wb.1:p163q, wb.1:p163k |
-| [questions/q1748.md](questions/q1748.md) | question q1748 | Bull wheel, img. 446: the old-couple word of the bull box's first line (RD436) | open; cites — |
-| [questions/q1749.md](questions/q1749.md) | question q1749 | Bull wheel, img. 446: the head word after མགོ in the bull box (RD436) | open; cites — |
-| [questions/q1750.md](questions/q1750.md) | question q1750 | Left wheel, img. 446: which box is the old-couple box (RD436) | open; cites — |
-| [questions/q1751.md](questions/q1751.md) | question q1751 | Zhol img. 1072: does the print carry p. 319 with its nine lines (RD434) | open; cites wb.2:p319 |
+| [questions/q1748.md](questions/q1748.md) | question q1748 | Bull wheel, img. 446: the old-couple word of the bull box's first line (RD436) | parked; cites — |
+| [questions/q1749.md](questions/q1749.md) | question q1749 | Bull wheel, img. 446: the head word after མགོ in the bull box (RD436) | parked; cites — |
+| [questions/q1750.md](questions/q1750.md) | question q1750 | Left wheel, img. 446: which box is the old-couple box (RD436) | parked; cites — |
+| [questions/q1751.md](questions/q1751.md) | question q1751 | Zhol img. 1072: does the print carry p. 319 with its nine lines (RD434) | parked; cites wb.2:p319 |
 | [questions/q1752.md](questions/q1752.md) | question q1752 | KP square, img. 78: are the numerals printed numbers or panel marks (RD432) | answered; cites — |
-| [questions/q1753.md](questions/q1753.md) | question q1753 | The Punarvasu verse's fourth syllable, «རླུང» or «ཆུང» (p. 316, RD159) | open; cites wb.2:p316b |
-| [questions/q1754.md](questions/q1754.md) | question q1754 | The foot line of p. 367's Nine block, in a sharper copy (RD158) | open; cites wb.2:p367 |
-| [questions/q1755.md](questions/q1755.md) | question q1755 | Does view 12's lower band name where the remedy is taught (RD366) | open; cites — |
-| [questions/q1756.md](questions/q1756.md) | question q1756 | The top row of p. 368 as line 1 (RD158, thirty-fifth pass) | open; cites — |
-| [questions/q1757.md](questions/q1757.md) | question q1757 | The minor star «ལྷམ་བུ» on p. 320, line 4 (RD159, twenty-fifth part) | open; cites — |
-| [questions/q1758.md](questions/q1758.md) | question q1758 | Which scan group carries the 1996 edition's images 374–377 (RD158, thirty-seventh pass) | open; cites — |
-| [questions/q1759.md](questions/q1759.md) | question q1759 | The first syllables of p. 368's top row on a sharper copy (RD158, thirty-seventh pass) | open; cites — |
-| [questions/q1760.md](questions/q1760.md) | question q1760 | The four syllables of p. 161's box 6 oval (RD196) | open; cites — |
-| [questions/q1761.md](questions/q1761.md) | question q1761 | The framed ka-shaped glyph and the unframed fort word, box 6 (RD196) | open; cites — |
-| [questions/q1762.md](questions/q1762.md) | question q1762 | The 5-over-4 stack between words of box 6's third line (RD196) | open; cites — |
-| [questions/q1763.md](questions/q1763.md) | question q1763 | Four deciding pebbles' rule in WB's notes and the manuscript's closing line (RD181, eighteenth run) | open; cites — |
-| [questions/q1764.md](questions/q1764.md) | question q1764 | Closing word of img. 383 and WB's small repetition (RD181, eighteenth run) | open; cites — |
-| [questions/q1765.md](questions/q1765.md) | question q1765 | Dead's date verses and time words of the short cells (RD181, eighteenth run) | open; cites — |
-| [questions/q1766.md](questions/q1766.md) | question q1766 | A second square of the same course (RD181, eighteenth run) | open; cites — |
-| [questions/q1767.md](questions/q1767.md) | question q1767 | The harms of WB pp. 96–97 on the scan (RD181, eighteenth run) | open; cites — |
-| [questions/q1768.md](questions/q1768.md) | question q1768 | Top-right cell's army-leader line, monkey chart, Zhol img. 153 (RD199, ninth pass) | open; cites — |
-| [questions/q1769.md](questions/q1769.md) | question q1769 | Right column's upper cell, monkey chart, Zhol img. 153 (RD199, ninth pass) | open; cites — |
-| [questions/q1770.md](questions/q1770.md) | question q1770 | Right column's lower cell, bla mkhyen gsung (RD199, ninth pass) | open; cites — |
-| [questions/q1771.md](questions/q1771.md) | question q1771 | Bottom-right cell's line ནོར་སྲུངས, monkey chart (RD199, ninth pass) | open; cites — |
-| [questions/q1772.md](questions/q1772.md) | question q1772 | Striped woodcut of the monkey chart, img. 153 (RD199, ninth pass) | open; cites — |
-| [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | open; cites wb.2:p27 |
+| [questions/q1753.md](questions/q1753.md) | question q1753 | The Punarvasu verse's fourth syllable, «རླུང» or «ཆུང» (p. 316, RD159) | parked; cites wb.2:p316b |
+| [questions/q1754.md](questions/q1754.md) | question q1754 | The foot line of p. 367's Nine block, in a sharper copy (RD158) | parked; cites wb.2:p367 |
+| [questions/q1755.md](questions/q1755.md) | question q1755 | Does view 12's lower band name where the remedy is taught (RD366) | parked; cites — |
+| [questions/q1756.md](questions/q1756.md) | question q1756 | The top row of p. 368 as line 1 (RD158, thirty-fifth pass) | parked; cites — |
+| [questions/q1757.md](questions/q1757.md) | question q1757 | The minor star «ལྷམ་བུ» on p. 320, line 4 (RD159, twenty-fifth part) | parked; cites — |
+| [questions/q1758.md](questions/q1758.md) | question q1758 | Which scan group carries the 1996 edition's images 374–377 (RD158, thirty-seventh pass) | parked; cites — |
+| [questions/q1759.md](questions/q1759.md) | question q1759 | The first syllables of p. 368's top row on a sharper copy (RD158, thirty-seventh pass) | parked; cites — |
+| [questions/q1760.md](questions/q1760.md) | question q1760 | The four syllables of p. 161's box 6 oval (RD196) | parked; cites — |
+| [questions/q1761.md](questions/q1761.md) | question q1761 | The framed ka-shaped glyph and the unframed fort word, box 6 (RD196) | parked; cites — |
+| [questions/q1762.md](questions/q1762.md) | question q1762 | The 5-over-4 stack between words of box 6's third line (RD196) | parked; cites — |
+| [questions/q1763.md](questions/q1763.md) | question q1763 | Four deciding pebbles' rule in WB's notes and the manuscript's closing line (RD181, eighteenth run) | parked; cites — |
+| [questions/q1764.md](questions/q1764.md) | question q1764 | Closing word of img. 383 and WB's small repetition (RD181, eighteenth run) | parked; cites — |
+| [questions/q1765.md](questions/q1765.md) | question q1765 | Dead's date verses and time words of the short cells (RD181, eighteenth run) | parked; cites — |
+| [questions/q1766.md](questions/q1766.md) | question q1766 | A second square of the same course (RD181, eighteenth run) | parked; cites — |
+| [questions/q1767.md](questions/q1767.md) | question q1767 | The harms of WB pp. 96–97 on the scan (RD181, eighteenth run) | parked; cites — |
+| [questions/q1768.md](questions/q1768.md) | question q1768 | Top-right cell's army-leader line, monkey chart, Zhol img. 153 (RD199, ninth pass) | parked; cites — |
+| [questions/q1769.md](questions/q1769.md) | question q1769 | Right column's upper cell, monkey chart, Zhol img. 153 (RD199, ninth pass) | parked; cites — |
+| [questions/q1770.md](questions/q1770.md) | question q1770 | Right column's lower cell, bla mkhyen gsung (RD199, ninth pass) | parked; cites — |
+| [questions/q1771.md](questions/q1771.md) | question q1771 | Bottom-right cell's line ནོར་སྲུངས, monkey chart (RD199, ninth pass) | parked; cites — |
+| [questions/q1772.md](questions/q1772.md) | question q1772 | Striped woodcut of the monkey chart, img. 153 (RD199, ninth pass) | parked; cites — |
+| [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | parked; cites wb.2:p27 |
 | [questions/q1774.md](questions/q1774.md) | question q1774 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 1) | answered; cites wb.1:p10-11 |
 | [questions/q1775.md](questions/q1775.md) | question q1775 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 2) | answered; cites wb.1:p10-11 |
 | [questions/q1776.md](questions/q1776.md) | question q1776 | The rat chart's top cell 4, first word and second word (RD431) | answered; cites wb.1:p147h |
-| [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | narrowed; cites — |
+| [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | parked; cites — |
 | [questions/q1778.md](questions/q1778.md) | question q1778 | The ox chart's top cell 1, line 2 first word (RD431) | answered; cites wb.1:p147i |
 | [questions/q1779.md](questions/q1779.md) | question q1779 | The rat chart's top cell 4 against cells 1 and 2 (RD431) | answered; cites wb.1:p147h, wb.1:p147j, wb.1:p147g |
 | [questions/q1780.md](questions/q1780.md) | question q1780 | Box 15 of the 2nd month: line 2's second word and line 3's end (RD430) | answered; cites wb.1:p159v |
-| [questions/q1781.md](questions/q1781.md) | question q1781 | Box 5 of the 2nd month: the word between the framed words (RD430) | narrowed; cites — |
+| [questions/q1781.md](questions/q1781.md) | question q1781 | Box 5 of the 2nd month: the word between the framed words (RD430) | parked; cites — |
 | [questions/q1782.md](questions/q1782.md) | question q1782 | The blot under box 4's trigram letter, 2nd month (RD430) | answered; cites wb.1:p159u |
 | [questions/q1783.md](questions/q1783.md) | question q1783 | Box 8 of the 2nd month: line 3 after klu (RD430) | answered; cites wb.1:p159u |
 | [questions/q1784.md](questions/q1784.md) | question q1784 | Box 17 of the 2nd month: the klu of the 1996 print (RD430) | answered; cites wb.1:p159v |
-| [questions/q1785.md](questions/q1785.md) | question q1785 | WB ch. 2 p. 16 ll. 23–28: the letter groups after «གྷོ་ངལ་གྷ།» on the Taikhang | open; cites wb.1:p16 |
-| [questions/q1786.md](questions/q1786.md) | question q1786 | WB ch. 2 p. 16 l. 23: the stored «དལ» against the blocks' «ངལ» — a misprint of the 1996 typeset, or «དལ» on the Zhol too? | open; cites wb.1:p16 |
-| [questions/q1787.md](questions/q1787.md) | question q1787 | Bhutan month wheels: is the block's «ཀན་རྐོན» the old couple «རྒན་རྒོན» or another name? | open; cites — |
-| [questions/q1788.md](questions/q1788.md) | question q1788 | Bhutan img. 443: the horse's and sheep's bottom-row «མགོ་བྱང» or «མགོ་བྱུང»? | open; cites — |
-| [questions/q1789.md](questions/q1789.md) | question q1789 | Why do the Bhutan and KP horse wheels put the belly-crawler's summer head south, against WB no. 50's west? | open; cites — |
-| [questions/q1790.md](questions/q1790.md) | question q1790 | Bhutan img. 443: the horse's and sheep's top-row old-couple boxes on a second cut, and their heads | open; cites — |
-| [questions/q1791.md](questions/q1791.md) | question q1791 | Bhutan img. 445: the pig's old-couple head word «མགོ་ལྷོ»? | open; cites — |
-| [questions/q1792.md](questions/q1792.md) | question q1792 | Bhutan img. 441: the tiger's top-row belly-crawler line's last word «ནུབ», on a second machine cut | open; cites — |
-| [questions/q1793.md](questions/q1793.md) | question q1793 | Which side of the Bhutan month wheels is east (q1476)? | open; cites — |
-| [questions/q1794.md](questions/q1794.md) | question q1794 | The squares' centre «སྡེ་བརྒྱད། ཚེས་ཐེབས།»: the dates the eight classes strike, and RD124's «སྤྱི་བརྒྱུད» | open; cites — |
-| [questions/q1795.md](questions/q1795.md) | question q1795 | What do the Bhutan wheels' marks «××» and «++» count (q1497)? | open; cites — |
-| [questions/q1796.md](questions/q1796.md) | question q1796 | WB ch. 32 pp. 269, 275 on the Taikhang: ja or dza in «ཛོག[ཇོག?]» and «ཛོན[ཇོན?]», and what the horse's «ཛོག་མ» and the bon po's «ཛོན་ཆ» are | open; cites — |
-| [questions/q1797.md](questions/q1797.md) | question q1797 | The fasting collection: which drew its day list from the other, the Si tu's Rest or the anonymous Benefits of the Fast, and who wrote the Benefits? | open; cites — |
-| [questions/q1798.md](questions/q1798.md) | question q1798 | Does any Kangyur or Tengyur print of the Lokaprajñapti carry Indra's verse with the gnam stong, as Brag dkar ba cites it? | open; cites — |
-| [questions/q1799.md](questions/q1799.md) | question q1799 | Is «ལྷས་ཞུས་པ» the name of Indra's question in the Lokaprajñapti or a separate work, and which Avadāna is paired with it? | open; cites — |
-| [questions/q1800.md](questions/q1800.md) | question q1800 | Does any commentary of Mipham's line or of the Vimalaprabhā read the householder's 8th and 14th as the waxing half, or both halves? | open; cites — |
-| [questions/q1801.md](questions/q1801.md) | question q1801 | WB ch. 13, Zhol img. 151: the ox chart's top cell 1, line 2, the middle of the word after 'phyag | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
-| [questions/q1802.md](questions/q1802.md) | question q1802 | WB ch. 13, Zhol img. 151: the rat chart's top cell 3 after se, and whether the la-knower (bla mkhyen) stands in it | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
-| [questions/q1803.md](questions/q1803.md) | question q1803 | WB ch. 13, p. 139 (img. 146): the dragon-god cell's line 4, gzig or gzhig before mjug, and mjug or mdzub | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
-| [questions/q1804.md](questions/q1804.md) | question q1804 | WB ch. 13, p. 140 (img. 147): three unsettled words of the dragon-god cell | open; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
-| [questions/q1805.md](questions/q1805.md) | question q1805 | WB ch. 13 model almanac: the word klog after the turning on the 2nd month's box 5 and the 11th month's box 19 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1806.md](questions/q1806.md) | question q1806 | WB ch. 13 model almanac: the word after rgyal on the 2nd month's boxes 8 and 18, the dawn of the king spirits? | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1807.md](questions/q1807.md) | question q1807 | WB ch. 13 model almanac: the word beginning nyi before the nāgas' strike on the 2nd month's box 8 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1808.md](questions/q1808.md) | question q1808 | WB ch. 13 model almanac: strike or turning with an animal's time on the 2nd month's box 8 and the 3rd month's boxes 15 and 18 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1809.md](questions/q1809.md) | question q1809 | WB ch. 13 model almanac: the words after zin phung on the 3rd month's box 18, line 1 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1810.md](questions/q1810.md) | question q1810 | WB ch. 13 model almanac: the 3rd month's box 15, line 1 after the trigram, and its framed run (q1469) | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1811.md](questions/q1811.md) | question q1811 | WB ch. 13 model almanac: the 5th month's box 10, line 1, hal, nyi dros and dmas | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1812.md](questions/q1812.md) | question q1812 | WB ch. 13 model almanac: the last letter of zin phung on the 11th month's boxes 19 and 25 | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1813.md](questions/q1813.md) | question q1813 | WB ch. 13 model almanac: the stage word of the 2nd month's box 5, byis or smin | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
-| [questions/q1814.md](questions/q1814.md) | question q1814 | WB ch. 13 model almanac: the 2nd month's box 25, the first two stacks and pho phying | open; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1785.md](questions/q1785.md) | question q1785 | WB ch. 2 p. 16 ll. 23–28: the letter groups after «གྷོ་ངལ་གྷ།» on the Taikhang | parked; cites wb.1:p16 |
+| [questions/q1786.md](questions/q1786.md) | question q1786 | WB ch. 2 p. 16 l. 23: the stored «དལ» against the blocks' «ངལ» — a misprint of the 1996 typeset, or «དལ» on the Zhol too? | parked; cites wb.1:p16 |
+| [questions/q1787.md](questions/q1787.md) | question q1787 | Bhutan month wheels: is the block's «ཀན་རྐོན» the old couple «རྒན་རྒོན» or another name? | parked; cites — |
+| [questions/q1788.md](questions/q1788.md) | question q1788 | Bhutan img. 443: the horse's and sheep's bottom-row «མགོ་བྱང» or «མགོ་བྱུང»? | parked; cites — |
+| [questions/q1789.md](questions/q1789.md) | question q1789 | Why do the Bhutan and KP horse wheels put the belly-crawler's summer head south, against WB no. 50's west? | parked; cites — |
+| [questions/q1790.md](questions/q1790.md) | question q1790 | Bhutan img. 443: the horse's and sheep's top-row old-couple boxes on a second cut, and their heads | parked; cites — |
+| [questions/q1791.md](questions/q1791.md) | question q1791 | Bhutan img. 445: the pig's old-couple head word «མགོ་ལྷོ»? | parked; cites — |
+| [questions/q1792.md](questions/q1792.md) | question q1792 | Bhutan img. 441: the tiger's top-row belly-crawler line's last word «ནུབ», on a second machine cut | parked; cites — |
+| [questions/q1793.md](questions/q1793.md) | question q1793 | Which side of the Bhutan month wheels is east (q1476)? | parked; cites — |
+| [questions/q1794.md](questions/q1794.md) | question q1794 | The squares' centre «སྡེ་བརྒྱད། ཚེས་ཐེབས།»: the dates the eight classes strike, and RD124's «སྤྱི་བརྒྱུད» | parked; cites — |
+| [questions/q1795.md](questions/q1795.md) | question q1795 | What do the Bhutan wheels' marks «××» and «++» count (q1497)? | parked; cites — |
+| [questions/q1796.md](questions/q1796.md) | question q1796 | WB ch. 32 pp. 269, 275 on the Taikhang: ja or dza in «ཛོག[ཇོག?]» and «ཛོན[ཇོན?]», and what the horse's «ཛོག་མ» and the bon po's «ཛོན་ཆ» are | parked; cites — |
+| [questions/q1797.md](questions/q1797.md) | question q1797 | The fasting collection: which drew its day list from the other, the Si tu's Rest or the anonymous Benefits of the Fast, and who wrote the Benefits? | parked; cites — |
+| [questions/q1798.md](questions/q1798.md) | question q1798 | Does any Kangyur or Tengyur print of the Lokaprajñapti carry Indra's verse with the gnam stong, as Brag dkar ba cites it? | parked; cites — |
+| [questions/q1799.md](questions/q1799.md) | question q1799 | Is «ལྷས་ཞུས་པ» the name of Indra's question in the Lokaprajñapti or a separate work, and which Avadāna is paired with it? | parked; cites — |
+| [questions/q1800.md](questions/q1800.md) | question q1800 | Does any commentary of Mipham's line or of the Vimalaprabhā read the householder's 8th and 14th as the waxing half, or both halves? | parked; cites — |
+| [questions/q1801.md](questions/q1801.md) | question q1801 | WB ch. 13, Zhol img. 151: the ox chart's top cell 1, line 2, the middle of the word after 'phyag | parked; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1802.md](questions/q1802.md) | question q1802 | WB ch. 13, Zhol img. 151: the rat chart's top cell 3 after se, and whether the la-knower (bla mkhyen) stands in it | parked; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1803.md](questions/q1803.md) | question q1803 | WB ch. 13, p. 139 (img. 146): the dragon-god cell's line 4, gzig or gzhig before mjug, and mjug or mdzub | parked; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1804.md](questions/q1804.md) | question q1804 | WB ch. 13, p. 140 (img. 147): three unsettled words of the dragon-god cell | parked; cites wb.1:p147i, wb.1:p147j, wb.1:p139d, wb.1:p140d |
+| [questions/q1805.md](questions/q1805.md) | question q1805 | WB ch. 13 model almanac: the word klog after the turning on the 2nd month's box 5 and the 11th month's box 19 | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1806.md](questions/q1806.md) | question q1806 | WB ch. 13 model almanac: the word after rgyal on the 2nd month's boxes 8 and 18, the dawn of the king spirits? | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1807.md](questions/q1807.md) | question q1807 | WB ch. 13 model almanac: the word beginning nyi before the nāgas' strike on the 2nd month's box 8 | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1808.md](questions/q1808.md) | question q1808 | WB ch. 13 model almanac: strike or turning with an animal's time on the 2nd month's box 8 and the 3rd month's boxes 15 and 18 | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1809.md](questions/q1809.md) | question q1809 | WB ch. 13 model almanac: the words after zin phung on the 3rd month's box 18, line 1 | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1810.md](questions/q1810.md) | question q1810 | WB ch. 13 model almanac: the 3rd month's box 15, line 1 after the trigram, and its framed run (q1469) | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1811.md](questions/q1811.md) | question q1811 | WB ch. 13 model almanac: the 5th month's box 10, line 1, hal, nyi dros and dmas | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1812.md](questions/q1812.md) | question q1812 | WB ch. 13 model almanac: the last letter of zin phung on the 11th month's boxes 19 and 25 | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1813.md](questions/q1813.md) | question q1813 | WB ch. 13 model almanac: the stage word of the 2nd month's box 5, byis or smin | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1814.md](questions/q1814.md) | question q1814 | WB ch. 13 model almanac: the 2nd month's box 25, the first two stacks and pho phying | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
 
 <!-- end pool index -->
 

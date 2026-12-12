@@ -49,7 +49,7 @@ every model they start, even when killed.
   comments on such visions (as experience, ཉམས, nyams; pure vision,
   དག་སྣང, dag snang; clear light, འོད་གསལ, 'od gsal), the passage is
   recorded even when the reading asked for something else
-  ([RD388](../ROADMAP.md#rd388) gathers them).
+  ([RD388](readings/rd388.md) gathers them).
 
 ## The knowledge pool
 
