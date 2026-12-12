@@ -154,7 +154,7 @@ nothing waiting, and on one asked since 2026-12-13 without its effect.
 kind: reading
 id: RD442
 state: open              # open | parked | blocked | done | closed
-title: The grave's sri on p. 369, on the Taikhang
+title: The grave's sri, on the Taikhang
 source: WB vol. 2, p. 369 (Taikhang I5878 img. 377)
 needs: []                # readings that must be done or closed first
 after: []                # best after these
@@ -169,7 +169,7 @@ blocked: null            # what it waits on from outside, when blocked
 passes:
 - {date: '2026-12-14', closed: [q1464], narrowed: [], note: 'Taikhang img. 377 at 4x: the ད is clear.'}
 ---
-# RD442 The grave's sri on p. 369, on the Taikhang
+# RD442 The grave's sri, on the Taikhang
 
 ## Task
 
