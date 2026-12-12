@@ -3403,7 +3403,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1453.md](questions/q1453.md) | question q1453 | p. 360: the bad suns and the moon's round «བརྩི» for a feast, or «བསྟི»? | open; cites wb.2:p360-361 |
 | [questions/q1454.md](questions/q1454.md) | question q1454 | p. 360: «ཕར་རྒོལ» on the Zhol blocks against «པར་རྒོལ»? | narrowed; cites wb.2:p360-361 |
 | [questions/q1455.md](questions/q1455.md) | question q1455 | pp. 360–361: the letters on the earth lords' figures' bellies | open; cites wb.2:p360-361 |
-| [questions/q1456.md](questions/q1456.md) | question q1456 | WB vol. 1 p. 10's second long figure: its first twenty of 29 digits | open; cites wb.1:p10-11 |
+| [questions/q1456.md](questions/q1456.md) | question q1456 | WB vol. 1 p. 10's second long figure: its first twenty of 29 digits | answered; cites wb.1:p10-11 |
 | [questions/q1457.md](questions/q1457.md) | question q1457 | WB ch. 13 pp. 136–141: what the ring charts' cells stand for | open; cites wb.1:p136e |
 | [questions/q1458.md](questions/q1458.md) | question q1458 | Model almanac box 15 of the 2nd and 3rd months: its own entry | open; cites wb.1:p159f |
 | [questions/q1459.md](questions/q1459.md) | question q1459 | Model almanac 2nd month: klu with zhebs against klu bzlog | open; cites wb.1:p159f |
@@ -3482,7 +3482,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1532.md](questions/q1532.md) | question q1532 | WB vol. 1 ch. 13, the 4th and 12th heads' weekday braces: the same set of figures? | open; cites wb.1:p155w |
 | [questions/q1533.md](questions/q1533.md) | question q1533 | WB vol. 1 ch. 13, the 4th head's day and night stacks, upper tiers (p. 162, img. 169) | open; cites wb.1:p162w |
 | [questions/q1534.md](questions/q1534.md) | question q1534 | WB vol. 1 ch. 13, the 6th head's sun-arrival line (p. 165, img. 172): the letter in the gap | open; cites wb.1:p154-166m |
-| [questions/q1535.md](questions/q1535.md) | question q1535 | WB vol. 1 p. 10 doubt 1 (RD414) | open; cites wb.1:p10 |
+| [questions/q1535.md](questions/q1535.md) | question q1535 | WB vol. 1 p. 10 doubt 1 (RD414) | answered; cites wb.1:p10, wb.1:p10-11 |
 | [questions/q1536.md](questions/q1536.md) | question q1536 | WB vol. 1 p. 10 doubt 2 (RD414) | open; cites wb.1:p10 |
 | [questions/q1537.md](questions/q1537.md) | question q1537 | WB vol. 1 ch. 13, 12th head's breath-taking stack, 19 over 43 | open; cites wb.1:p155v |
 | [questions/q1538.md](questions/q1538.md) | question q1538 | WB vol. 1 ch. 13, 1st head's dated entry, the 23rd or the 3rd | open; cites wb.1:p157w |
@@ -3589,13 +3589,13 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1639.md](questions/q1639.md) | question q1639 | Are the numbers 1–8 on img. 370 and img. 372 one series or two? | open; cites wb.1:p154 |
 | [questions/q1640.md](questions/q1640.md) | question q1640 | Are the bracketed labels of img. 371's mantra cells letters or numerals? | open; cites wb.1:p154 |
 | [questions/q1641.md](questions/q1641.md) | question q1641 | Is the blank box on I1KG12897 img. 048 and img. 160 a designed space for the colophon's results? | open; cites wb.1:p154 |
-| [questions/q1642.md](questions/q1642.md) | question q1642 | On Taikhang I5877 img. 45, is the line finder's line 1 the top frame bar? | open; cites wb.1:p16 |
+| [questions/q1642.md](questions/q1642.md) | question q1642 | On Taikhang I5877 img. 45, is the line finder's line 1 the top frame bar? | answered; cites wb.1:p16, wb.1:p10-11 |
 | [questions/q1643.md](questions/q1643.md) | question q1643 | Which sūtra sentence gives the hundred-koti multiplier of the four festivals, and does the hundred-million verse rest on it? | open; cites — |
 | [questions/q1644.md](questions/q1644.md) | question q1644 | Where is the yogin's line on the Sbas-yul print (I1LT3208 img. 150), and does it read the machine's «རང་གཞན་གྱི་ལེཌ་ཉྶི་བརྟག་པར་བྱ་སྟེ»? | open; cites — |
 | [questions/q1645.md](questions/q1645.md) | question q1645 | Is the Pavilion Sūtra's killing clause the source of the fasting collection's eight-branch wording, or does another Kanjur edition read the eight branches in it? | open; cites — |
 | [questions/q1646.md](questions/q1646.md) | question q1646 | Who is the Sūtra Requested by a God that Si tu's text pairs with the Rtogs brjod, and that Zhe chen cites with the Avadāna? | open; cites — |
 | [questions/q1647.md](questions/q1647.md) | question q1647 | Is the first stack of the lotus peg's second mantra on Taikhang img. 409 a ha with ra and i, or ya and ghṛ? | open; cites wb.2:p286 |
-| [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | open; cites — |
+| [questions/q1648.md](questions/q1648.md) | question q1648 | Where do the closing seven digits of figure 2 stand on the reprint? | answered; cites wb.1:p10-11 |
 | [questions/q1649.md](questions/q1649.md) | question q1649 | Is the hare wheel's top-row blue mouse road the q1476 box, and what direction does it name? | open; cites — |
 | [questions/q1650.md](questions/q1650.md) | question q1650 | Is the right wide cell's syllable bshul or bshal? | open; cites — |
 | [questions/q1651.md](questions/q1651.md) | question q1651 | Does the blot under the 2nd month's box 4 cover a mewa numeral? | open; cites — |
@@ -3674,10 +3674,10 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1724.md](questions/q1724.md) | question q1724 | RD436 fifth run: on img. 446, the row beneath the old-couple box is read by Yigdzin-1 as carrying «ཁ་ནུབ། ལ | open; cites — |
 | [questions/q1725.md](questions/q1725.md) | question q1725 | RD436 fifth run: on img. 446, the bull bottom-middle box's second line begins «བྱང་» (Yigdzin-1) or «རྒྱུང་ | open; cites — |
 | [questions/q1726.md](questions/q1726.md) | question q1726 | RD436 fifth run: on I5878 img. 201, the seal and the wheel phrase share line 5 in both models, so the seal | open; cites — |
-| [questions/q1727.md](questions/q1727.md) | question q1727 | RD437 fifth: figure 2's places 9, 12, 17, 18, 21, 22 (9s) and 10, 24, 25 (1s), against the number-words | open; cites — |
-| [questions/q1728.md](questions/q1728.md) | question q1728 | RD437 fifth: figure 2's place 19, 7 or 9 (number-words and 1996 typeset) | open; cites — |
-| [questions/q1729.md](questions/q1729.md) | question q1729 | RD437 fifth: figure 2's place 6, 2 by eye on the reprint against 3 in the number-words | open; cites — |
-| [questions/q1730.md](questions/q1730.md) | question q1730 | RD437 fifth: where the closing seven digits of figure 2 stand on the reprint | open; cites — |
+| [questions/q1727.md](questions/q1727.md) | question q1727 | RD437 fifth: figure 2's places 9, 12, 17, 18, 21, 22 (9s) and 10, 24, 25 (1s), against the number-words | answered; cites wb.1:p10-11 |
+| [questions/q1728.md](questions/q1728.md) | question q1728 | RD437 fifth: figure 2's place 19, 7 or 9 (number-words and 1996 typeset) | answered; cites wb.1:p10-11 |
+| [questions/q1729.md](questions/q1729.md) | question q1729 | RD437 fifth: figure 2's place 6, 2 by eye on the reprint against 3 in the number-words | answered; cites wb.1:p10-11 |
+| [questions/q1730.md](questions/q1730.md) | question q1730 | RD437 fifth: where the closing seven digits of figure 2 stand on the reprint | answered; cites wb.1:p10-11 |
 | [questions/q1731.md](questions/q1731.md) | question q1731 | RD438 fourth: a sure ཝ or ལ beside the middle letter of p. 16 line 21 (Taikhang img. 045 row 5; q1543) | open; cites — |
 | [questions/q1732.md](questions/q1732.md) | question q1732 | RD438 fourth: which clotted Sanskrit stacks of p. 16 lines 23–28 are ཀ, ཁ, ག, གྷ, ཁླ, ཀྵ (Taikhang img. 045 row 6, img. 046 rows 1–2; q1545) | open; cites — |
 | [questions/q1733.md](questions/q1733.md) | question q1733 | RD159 twenty-second part: the stack of སློབ before གཉེར and the final of སྐྱོབ at p. 315 line 3 (reprint img. 321) | open; cites — |
@@ -3690,8 +3690,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1740.md](questions/q1740.md) | question q1740 | Taikhang img. 503, p. 369: margin label and the line of the phrase (RD441) | open; cites wb.2:p369 |
 | [questions/q1741.md](questions/q1741.md) | question q1741 | Zhol vol. 2: the image of the Rohiṇī verse of p. 315 (RD159) | open; cites wb.2:p315 |
 | [questions/q1742.md](questions/q1742.md) | question q1742 | Taikhang img. 045: a sure ལ at the end of p. 16 line 20 (RD418) | answered; cites wb.1:p16 |
-| [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | open; cites wb.1:p10 |
-| [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | open; cites wb.1:p10 |
+| [questions/q1743.md](questions/q1743.md) | question q1743 | Taikhang img. 36 line 5: the pair ཟུང after the shad (RD437) | answered; cites wb.1:p10, wb.1:p10-11 |
+| [questions/q1744.md](questions/q1744.md) | question q1744 | Figure 2 of p. 10: closing places on the reprint (RD437) | answered; cites wb.1:p10, wb.1:p10-11 |
 | [questions/q1745.md](questions/q1745.md) | question q1745 | Box 25 of the 4th month, line 3: the first word (RD430) | open; cites wb.1:p163q |
 | [questions/q1746.md](questions/q1746.md) | question q1746 | Box 25 of the 4th month, the framed word of line 3 (RD430) | open; cites wb.1:p163q |
 | [questions/q1747.md](questions/q1747.md) | question q1747 | Box 25 of the 4th month: the second word of line 3, pho nya or byi (RD430) | open; cites wb.1:p163q |
@@ -3721,8 +3721,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1771.md](questions/q1771.md) | question q1771 | Bottom-right cell's line ནོར་སྲུངས, monkey chart (RD199, ninth pass) | open; cites — |
 | [questions/q1772.md](questions/q1772.md) | question q1772 | Striped woodcut of the monkey chart, img. 153 (RD199, ninth pass) | open; cites — |
 | [questions/q1773.md](questions/q1773.md) | question q1773 | The ring under the base of q783's stack on Taikhang img. 63 (RD421, fifth look) | open; cites wb.2:p27 |
-| [questions/q1774.md](questions/q1774.md) | question q1774 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 1) | open; cites — |
-| [questions/q1775.md](questions/q1775.md) | question q1775 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 2) | open; cites — |
+| [questions/q1774.md](questions/q1774.md) | question q1774 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 1) | answered; cites wb.1:p10-11 |
+| [questions/q1775.md](questions/q1775.md) | question q1775 | Word after the shad closing «ཐིག་མེ», figure 2 of p. 10 (RD437, 2) | answered; cites wb.1:p10-11 |
 | [questions/q1776.md](questions/q1776.md) | question q1776 | The rat chart's top cell 4, first word and second word (RD431) | open; cites — |
 | [questions/q1777.md](questions/q1777.md) | question q1777 | The ox chart's top cell 1, line 1 second word (RD431) | open; cites — |
 | [questions/q1778.md](questions/q1778.md) | question q1778 | The ox chart's top cell 1, line 2 first word (RD431) | open; cites — |
