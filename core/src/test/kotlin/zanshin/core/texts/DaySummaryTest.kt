@@ -255,7 +255,11 @@ class DaySummaryTest {
             if (d.verdict!!.by == VerdictBy.COMBINATION) byCombination++
             val (with, other) = if (d.verdict!!.tone == Tone.GOOD) d.good.size to d.avoid.size else d.avoid.size to d.good.size
             assertEquals(d.activities.size, with + other, "$date")
-            if (other > 2 * with) against++
+            if (d.againstTone != null) {
+                against++
+                assertEquals(other, d.againstTone, "$date")
+            }
+            assertEquals(other > 2 * with, d.againstTone != null, "$date")
             date = date.plusDays(1)
         }
         // 2082 before Rāhu's course among the earth lords (ROADMAP T2.13) put its lists in his tier, 2067 before
@@ -267,6 +271,12 @@ class DaySummaryTest {
         // sme ba of funerals and of suppressing the sri were read again, 1956 before ch. 35's times to beware for
         // learning joined (O14), 1942 before the White Beryl's lists for the trigram and sme ba on the date (O13).
         assertEquals(1892, against)
+        // The page's examples (ROADMAP U24): an unlucky day with 84 works good and 10 to avoid; 21 December 2026, unlucky
+        // too, with 62 and 33, which runs against its tone only in the hours whose period turns more works good; and a
+        // day that keeps to its tone.
+        assertEquals(84, DaySummary.of(TibetanCalendar.of(LocalDate.of(2026, 12, 18))).againstTone)
+        assertEquals(null, DaySummary.of(TibetanCalendar.of(LocalDate.of(2026, 12, 21))).againstTone)
+        assertEquals(null, DaySummary.of(TibetanCalendar.of(LocalDate.of(2026, 10, 2))).againstTone)
         assertEquals(18263 to 9672, days to byCombination)
     }
 

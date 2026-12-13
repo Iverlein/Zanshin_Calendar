@@ -349,6 +349,20 @@ data class DaySummary(
     val good: List<ActivityNote> get() = if (avoidAll.isNotEmpty()) emptyList() else activities.filter { it.good.isNotEmpty() }
     val avoid: List<ActivityNote> get() = activities.filter { it.avoid.isNotEmpty() }
 
+    /**
+     * The works on the side against the Tibetan day's tone, on a day whose lists run against it: more than twice as
+     * many works there as on the tone's own side (SPEC §5.12), about one day in ten. The page says that count in
+     * words beside the tone (ROADMAP U24, D26); null on every other day, on the 旧暦, which has no tone, and on the
+     * person's day of [avoidAll], whose good list has no power.
+     */
+    val againstTone: Int?
+        get() {
+            val v = verdict ?: return null
+            if (avoidAll.isNotEmpty()) return null
+            val (with, other) = if (v.tone == Tone.GOOD) good.size to avoid.size else avoid.size to good.size
+            return other.takeIf { it > 2 * with }
+        }
+
     /** The families of the activities named good, in family order (the summary line's glyphs). */
     val goodFamilies: List<ActivityFamily> get() = good.map { it.activity.family }.distinct().sorted()
 
