@@ -13,7 +13,7 @@ Usage: tools/emulator/russian_tour.py OUTDIR
 import sys
 import time
 
-from emu import PKG, Shots, back, prefs, sh, start, tap, top, up
+from emu import PKG, Shots, back, drawer, prefs, sh, start, tap, top, up
 
 shot = Shots(sys.argv[1])
 
@@ -32,32 +32,32 @@ shot("after-switch")
 
 # The Tibetan page, its balloons, sheets, the day in brief and the hours
 top()
-tap(r"месяц ·")
+tap(r"месяц$")
 shot("month-balloon")
 back()
 tap(r"^год:")
 shot("year-balloon")
 back()
+if tap(r"^Часы"):
+    shot("hours")
+    back()
+# The sections stand in the drawer (SPEC §10.1): pulled up, it scrolls.
+drawer()
 for i in range(1, 5):
     up()
     shot(f"tib-{i}")
 top()
+drawer()
 if tap(r"^Вкратце"):
     shot("brief")
     back()
-top()
 up()
 up()
 if tap(r"^Жизненная сила"):
     shot("pebble-sheet")
     back()
 top()
-up()
-if tap(r"^Часы дня"):
-    shot("hours")
-    back()
-top()
-up()
+drawer()
 if tap(r"^Стрижка"):
     shot("haircut-sheet")
     back()
@@ -66,16 +66,19 @@ if tap(r"^Стрижка"):
 prefs("KYUREKI")
 start()
 shot("kyu-0")
+drawer()
 for i in range(1, 6):
     up()
     shot(f"kyu-{i}")
 top()
+drawer()
 if tap(r"^Вкратце"):
     shot("brief")
     up()
     shot("brief-2")
     back()
 top()
+drawer(False)
 if tap(r"(先勝|友引|先負|仏滅|大安|赤口)"):
     shot("rokuyo-sheet")
     back()

@@ -29,12 +29,12 @@ import emu
 SCALE = {"s10": "1.0", "s13": "1.3", "s15": "1.5", "s20": "2.0", "land": "1.0", "land20": "2.0", "tab": "1.0", "tabland": "1.0"}
 
 LABELS = {
-    "en": dict(hours="^Hours", brief="^In brief", mansion="Jyeṣṭhā", menu="Open menu", calendar="^CALENDAR$",
+    "en": dict(hours="^Hours", brief="^In brief", mansion="^lunar mansion:", menu="Open menu", calendar="^CALENDAR$",
                practice="^PRACTICE$", election="^Choose a day$", work="^Weddings", meditation="^Meditation$",
-               health="^Health$", shuku="^亢宿$"),
-    "ru": dict(hours="^Часы", brief="^Вкратце", mansion="Джьештха", menu="Открыть меню", calendar="^КАЛЕНДАРЬ$",
+               health="^Health$", shuku="^.宿$"),
+    "ru": dict(hours="^Часы", brief="^Вкратце", mansion="^лунное созвездие:", menu="Открыть меню", calendar="^КАЛЕНДАРЬ$",
                practice="^ПРАКТИКА$", election="^Выбрать день$", work="^Свадьбы", meditation="^Медитация$",
-               health="^Здоровье$", shuku="^亢宿$"),
+               health="^Здоровье$", shuku="^.宿$"),
 }
 
 size = [1080, 2400]  # the screen in pixels as the mode turns it
@@ -129,6 +129,9 @@ def walk(mode, lang, out):
         shots = emu.Shots(f"{out}/{mode}-{lang}-{calendar.lower()}")
         start()
         shots("top")
+        # In one column the sections stand in the drawer (SPEC §10.1): pulled up, it is what scrolls.
+        if emu.drawer():
+            shots("drawer")
         for column in ["left", "right"] if two_columns[0] else ["left"]:
             swipe(column_x(column))
             shots(f"{column}-scrolled")
@@ -139,24 +142,28 @@ def walk(mode, lang, out):
     emu.prefs("TIBETAN", people=people, person=0)
     shots = emu.Shots(f"{out}/{mode}-{lang}-screens")
     start()
-    find_tap(l["hours"], "left")
-    shots("hours")
-    swipe()
-    shots("hours-2")
-    emu.back()
-    find_tap(l["brief"], "left")
-    shots("brief")
-    swipe()
-    shots("brief-2")
-    emu.back()
-    find_tap(l["mansion"], "right")
-    shots("mansion")
-    swipe()
-    swipe()
-    shots("mansion-2")
-    emu.back()
+    # Back only where the tap opened something: with nothing open it leaves the app.
+    if find_tap(l["hours"], "left"):
+        shots("hours")
+        swipe()
+        shots("hours-2")
+        emu.back()
+    emu.drawer()
+    if find_tap(l["brief"], "right"):
+        shots("brief")
+        swipe()
+        shots("brief-2")
+        emu.back()
+    # The lunar mansion's row by its second line, whatever the day's mansion.
+    if find_tap(l["mansion"], "right"):
+        shots("mansion")
+        swipe()
+        swipe()
+        shots("mansion-2")
+        emu.back()
+    emu.drawer(False)
     # The header's date button: the first figure in the top bar.
-    top = [n for n in emu.nodes() if re.search(r"\d", n[0]) and n[3] < 400]
+    top = [n for n in emu.nodes() if re.search(r"\d", n[0]) and 130 < n[3] < 400]
     if top:
         emu.adb("shell", "input", "tap", str(top[0][2]), str(top[0][3]))
         shots("picker")
@@ -189,11 +196,12 @@ def walk(mode, lang, out):
 
     emu.prefs("KYUREKI", people=people, person=0)
     start()
-    find_tap(l["shuku"], "right")
-    shots("shuku")
-    swipe()
-    shots("shuku-2")
-    emu.back()
+    emu.drawer()
+    if find_tap(l["shuku"], "right"):
+        shots("shuku")
+        swipe()
+        shots("shuku-2")
+        emu.back()
 
 
 def main():

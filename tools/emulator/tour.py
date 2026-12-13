@@ -14,7 +14,7 @@ Usage: tools/emulator/tour.py OUTDIR
 """
 import sys
 
-from emu import Shots, adb, back, nodes, prefs, sh, start, tap, top, up
+from emu import Shots, adb, back, drawer, nodes, prefs, sh, start, tap, top, up
 
 shot = Shots(sys.argv[1])
 
@@ -28,21 +28,23 @@ def begin():
 prefs("KYUREKI")
 begin()
 shot("kyureki-0")
+# The sections stand in the drawer (SPEC §10.1): pulled up, it scrolls; the leaf's lines are tapped with it down.
+drawer()
 for i in range(1, 6):
     up()
     shot(f"kyureki-{i}")
 top()
+drawer()
 if tap(r"^In brief"):
     shot("summary")
     up()
     shot("summary-2")
     back()
 top()
+drawer(False)
 if tap(r"month"):
     shot("month-balloon")
     back()
-top()
-up()
 if tap(r"(先勝|友引|先負|仏滅|大安|赤口)"):
     shot("rokuyo-sheet")
     back()
@@ -51,16 +53,19 @@ if tap(r"(先勝|友引|先負|仏滅|大安|赤口)"):
 prefs("TIBETAN")
 begin()
 shot("tibetan-0")
+drawer()
 for i in range(1, 5):
     up()
     shot(f"tibetan-{i}")
 top()
+drawer(False)
 if tap(r"year$"):
     shot("year-balloon")
     back()
 if tap(r"· Moon ·|· Sun ·|· Mars ·|· Mercury ·|· Jupiter ·|· Venus ·|· Saturn ·"):
     shot("day-balloon")
     back()
+drawer()
 up()
 up()
 if tap(r"^Vitality"):
@@ -69,6 +74,7 @@ if tap(r"^Vitality"):
 
 # Menu, about, location, date picker
 top()
+drawer(False)
 if tap(r"[Mm]enu", desc=True):
     shot("menu")
     if tap(r"^About"):
@@ -90,6 +96,7 @@ if tap(r"Oct 2026"):
 # No birth date: the Tibetan page without personal rows
 prefs("TIBETAN", birth=None, kigaku=False)
 begin()
+drawer()
 up()
 shot("tibetan-nobirth")
 print(f"{shot.n} screens in {sys.argv[1]}")

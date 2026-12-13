@@ -215,6 +215,26 @@ def back():
     time.sleep(1)
 
 
+DRAWER = ("The day's sections", "Разделы дня")  # the handle's description (drawer_sections)
+
+
+def drawer(open=True):
+    """
+    Pull the day page's drawer up, or let it down (SPEC §10.1): the sections stand in it on an upright phone, and
+    a row there is not on the screen until it is up. Taps the handle when the drawer is not where it is wanted,
+    which its place tells: at the foot when down, under the header when up. False where the page has no drawer
+    (two columns: landscape, a tablet) or another screen is shown.
+    """
+    handle = [n for n in nodes() if n[1] in DRAWER]
+    if not handle:
+        return False
+    _, _, x, y = handle[0]
+    if (y < 1200) != open:
+        adb("shell", "input", "tap", str(x), str(y))
+        time.sleep(1.5)
+    return True
+
+
 def up():
     adb("shell", "input", "swipe", "540", "1900", "540", "900", "2000")
     time.sleep(0.8)

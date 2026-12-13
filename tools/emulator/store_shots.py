@@ -8,7 +8,7 @@ special one, in both calendars (the owner, 2026-11-22): shots 1, 2 and 12 specia
 1. Tibetan day: Saga Dawa Düchen, 2027-06-18, a lucky day, in Lhasa
 2. 旧暦 day: 2026-10-23 (十三夜, 霜降 begins), in Kyoto
 3. The Saga Dawa Düchen reading sheet, opened from the heading
-4. The 旧暦 almanac bands, from 中段 down
+4. The 旧暦 almanac bands in the drawer, opened at 中段 by its name on the drawer's edge
 5. The menu over the 旧暦 page, its Calendar and Practice groups opened, Reckonings and Settings left closed
 6. The meditation timer: a zazen of 20, 10 and 30 minutes, set from its preset
 7. The year of age of a man born 1976-06-01 (a fire dragon year, chart 6.2's
@@ -23,6 +23,7 @@ special one, in both calendars (the owner, 2026-11-22): shots 1, 2 and 12 specia
     painted frame (ROADMAP T6.1)
 13. A common Tibetan day: the 12th of the 11th month, 2026-12-21 in Lhasa, no festival and no practice day
 14. A common 旧暦 day: the 13th of 霜月, 2026-12-21 in Kyoto, 大安, no feast and no term beginning
+15. Shot 13's day with the drawer pulled up (ROADMAP U27): the day in brief, the works and the almanac
 
 Shots 1 to 6, 8, 9 and 10 set no birth date, so no personal rows appear. The status bar is put in demo
 mode (09:00, full battery, no signal icons). This image ignores demo mode's
@@ -42,7 +43,7 @@ import sys
 import time
 from pathlib import Path
 
-from emu import BIRTH_1976_06_01, KYOTO, LHASA, adb, nodes, prefs, language, restore, sh, start, up, widgets
+from emu import BIRTH_1976_06_01, KYOTO, LHASA, adb, back, drawer, nodes, prefs, language, restore, sh, start, up, widgets
 
 LABELS = {
     "en": {"festival": r"^Saga Dawa Düchen$", "menu": r"[Mm]enu", "meditation": r"^Meditation$", "wheel": r"^Prayer wheel$",
@@ -152,17 +153,12 @@ try:
     if want(2, 4, 5):
         day("10230900", 2026, "KYUREKI", KYOTO)
         shot(2)
-        # Scroll slowly, without a fling, until 中段 sits under the top bar.
-        for _ in range(4):
-            hits = [y for t, _, _, y in nodes() if t.startswith("中段")]
-            if hits and hits[0] < 1600:
-                adb("shell", "input", "swipe", "540", str(hits[0]), "540", "330", "3000")
-                break
-            up()
+        # The section's name on the drawer's edge opens the drawer at it.
+        tap_at(find(r"^中段"))
+        time.sleep(1.5)
         shot(4)
 
-        adb("shell", "input", "swipe", "540", "700", "540", "2000", "150")
-        adb("shell", "input", "swipe", "540", "700", "540", "2000", "150")
+        back()
         tap_at(find(labels["menu"], desc=True))
         # The groups are closed on a fresh install (ROADMAP H3): two opened, two left closed, so the shot shows both.
         tap_at(find(labels["calendar"]))
@@ -233,6 +229,10 @@ try:
     if want(14):
         day("12210900", 2026, "KYUREKI", KYOTO)
         shot(14)
+    if want(15):
+        day("12210900", 2026, "TIBETAN", LHASA)
+        drawer()
+        shot(15)
 finally:
     demo("exit")
     sh("settings put global auto_time 1")
