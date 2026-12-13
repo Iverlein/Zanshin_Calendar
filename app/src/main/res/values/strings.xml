@@ -688,7 +688,7 @@
     <string name="election_hours_note">The combination period follows the month and the hour only, so every day of a Tibetan month has the same hours; the reading of the sign then rising names the work good or to avoid, and where the work has rising signs of its own, they come first, as its particular case. The hours say when within a day, never which day: a day to avoid is not offered for its good hours.</string>
     <string name="election_for_you_note">A ring marks your enemy weekday or your death mansion: on them every work is avoided, so they are not offered. Your other days are marked and not weighed.</string>
     <!-- describes a month's grid for screen readers: %1$s the month, %2$s the work -->
-    <string name="desc_election_grid">The days of the %1$s for %2$s: green good, red to avoid, a dot without colour where no factor names it</string>
+    <string name="desc_election_grid">The days of the %1$s for %2$s: a solid dot good, a red diamond to avoid, a small dot where no factor names it</string>
 
     <!-- The 旧暦 election: the days the annotations name good for a work, unranked (SPEC §7.6, ROADMAP E5) -->
     <string name="election_reading">Reading the days…</string>
@@ -700,7 +700,7 @@
     <string name="election_work">Work</string>
     <string name="election_kyu_note">The almanac gives no order, so no day is called best. The one rank the old text gives only keeps the lunar lodge\'s good days from counting where stem and branch are not good too. First come the days some annotation names good for the work and none names to avoid, then, apart, those named both ways, each in date order with both sides shown. An annotation that names everything, good or to avoid, names the work too. Only the lower band\'s own rules set some annotations aside, as on the day\'s page. A day no annotation names is blank, not neutral.</string>
     <!-- describes a 旧暦 month's grid for screen readers: %1$s the month, %2$s the work -->
-    <string name="desc_election_kyu_grid">The days of the %1$s for %2$s: green named good, red named to avoid, the mixed colour named both ways, a dot without colour where no annotation names it</string>
+    <string name="desc_election_kyu_grid">The days of the %1$s for %2$s: a solid dot named good, a red diamond named to avoid, a half-filled dot named both ways, a small dot where no annotation names it</string>
     <!-- The meditation timer and the mindfulness bell (SPEC §10.9) -->
     <string name="menu_practice">PRACTICE</string>
     <string name="menu_meditation">Meditation</string>

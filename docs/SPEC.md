@@ -4869,8 +4869,8 @@ differences close this section.
   generalised, §10.3), each cell the lunar date with the civil day of the
   month small under it, the date picker's figures reversed (a doubled
   date's two cells each with their own civil day, a skipped date no cell),
-  over the dot of the work's side, green, red or without colour where no
-  voice names it, the shown day outlined; with a birth date set, the person's enemy weekday and death
+  over the mark of the work's side (§10.7), a solid dot, a red diamond or
+  a small dot where no voice names it, the shown day outlined; with a birth date set, the person's enemy weekday and death
   mansion drawn as a red ring. Tapping a cell names its civil date, lunar
   date and side with what decided it ("good · by the combination",
   "avoid · by Monday"), or that every work is to be avoided for the
@@ -4897,8 +4897,8 @@ differences close this section.
   a work in the day's breakdown ("Choose a day for it" in its balloon) and
   from a reading's lists, as on the Tibetan page. The picker offers the
   旧暦's works; the months are 旧暦 months, headed and celled as the Tibetan
-  grid is, with the civil span and each cell's civil day, each cell's dot green where the
-  work is named good only, red to avoid only, the mixed colour both ways;
+  grid is, with the civil span and each cell's civil day, each cell's mark solid where the
+  work is named good only, a red diamond to avoid only, half filled both ways;
   a tap names the annotations on each side, each kanji with its English.
   Under the grids "Named good, in date order" and "Named both good and to
   avoid", each day with its civil and 旧暦 dates and its annotations, each

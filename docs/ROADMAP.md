@@ -3464,9 +3464,16 @@ almanac page is an inference.
   widget's strip (`widget_cell_low`) draw a period to avoid at half
   height. `good` defaults to `text` in `ZanshinColors`, so no theme writes
   it; "good" as a word in the text colour is semi-bold (the hours' short
-  line, the widget's). The sheet of shapes was not built: the owner took
-  D25 (a) with the shapes as written, and the shapes were looked at on the
-  pages themselves, on the five themes. **The plan's last check does not
+  line, the widget's). The sheet of shapes was made after the build, from
+  the app's own screens (the almanac rows solid and outlined, the Tibetan
+  and 旧暦 election grids, on the five themes), and the owner kept the shapes
+  as built on 2026-12-13. The brief's sheet, the hours panel, a reading's
+  sheet, the election and both widgets were walked on each of the five
+  themes. Screen readers: the tone line, "not deciding today", the brief's
+  counts ("good for 81 · avoid 20"), the two tabs with the shown one
+  selected and the widgets' descriptions are spoken as planned; the
+  election grids' descriptions still named green and red and now name the
+  shapes. **The plan's last check does not
   hold:** bad and mixed cannot stand 3:1 from good once good is the text
   colour, since bad would need 3:1 from the text and 4.5:1 as text on the
   raised cells, 13.5:1 between text and cell, where the themes have 9.3 to

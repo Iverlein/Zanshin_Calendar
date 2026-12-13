@@ -364,7 +364,7 @@ private fun WorkHeading(work: Activity, accent: androidx.compose.ui.graphics.Col
     }
 }
 
-/** One 旧暦 month: its heading and its days as a grid, green where named good only, red to avoid only, the mixed colour where both. */
+/** One 旧暦 month: its heading and its days as a grid, the good mark where named good only, the avoid mark to avoid only, the half-filled one where both. */
 @Composable
 private fun KyurekiMonthBlock(m: KyurekiElectionMonth, from: LocalDate) {
     val labels = LocalLabels.current
