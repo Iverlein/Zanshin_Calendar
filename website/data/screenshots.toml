@@ -4,19 +4,19 @@
 file = "1.png"
 [shot.en]
 caption = "A Tibetan day"
-alt = "Tibetan day: Saga Dawa Düchen (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), the 15th of the 4th month and the full moon's day of Amitābha, a lucky day under the date, the hours above the day in brief, with the sun's times"
+alt = "Tibetan day: Saga Dawa Düchen (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), the 15th of the 4th month and the full moon's day of Amitābha: the date in its painted frame, the festival and the day's practice named under it, and at the foot the panel that holds the readings, its edge naming the sections"
 [shot.ru]
 caption = "Тибетский день"
-alt = "Тибетский день: Сага Дава Дючен (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), 15-е число 4-го месяца и полнолуние, день Амитабхи, под датой — благоприятный день, часы выше «Вкратце» и время солнца"
+alt = "Тибетский день: Сага Дава Дючен (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), 15-е число 4-го месяца и полнолуние, день Амитабхи: дата в расписной раме, под ней названы праздник и практика дня, у нижнего края — панель с толкованиями, на её кромке — названия разделов"
 
 [[shot]]
 file = "2.png"
 [shot.en]
 caption = "A 旧暦 day"
-alt = "Japanese day: 十三夜, the 13th of the 9th month, 先負, and the solar term 霜降 beginning"
+alt = "Japanese day: 十三夜, the 13th of the 9th month, the date in its painted frame, 先負 with the arc of its hours, the solar term 霜降 beginning, and the panel of readings at the foot"
 [shot.ru]
 caption = "День по 旧暦"
-alt = "Японский день: 十三夜, 13-й день 9-го месяца, 先負 и начало солнечного сезона 霜降"
+alt = "Японский день: 十三夜, 13-й день 9-го месяца, дата в расписной раме, 先負 с дугой его часов, начало солнечного сезона 霜降 и панель с толкованиями у нижнего края"
 
 [[shot]]
 file = "3.png"
@@ -31,10 +31,10 @@ alt = "Открытое толкование: Сага Дава Дючен (ས�
 file = "4.png"
 [shot.en]
 caption = "The almanac bands"
-alt = "The 旧暦 almanac: 中段, 二十八宿, 暦注下段 and 選日, each entry with its English"
+alt = "The 旧暦 almanac in the panel pulled up, opened at 中段 by its name on the edge: 中段, 二十八宿, 暦注下段 and 選日, each entry with its English"
 [shot.ru]
 caption = "Полосы альманаха"
-alt = "Альманах 旧暦: 中段, 二十八宿, 暦注下段 и 選日, у каждой записи — перевод"
+alt = "Альманах 旧暦 в поднятой панели, открытой на 中段 по названию на кромке: 中段, 二十八宿, 暦注下段 и 選日, у каждой записи — перевод"
 
 [[shot]]
 file = "5.png"
@@ -103,25 +103,34 @@ alt = "Прочитанный сон: сон на рассвете, в кото�
 file = "12.png"
 [shot.en]
 caption = "A practice day"
-alt = "A practice day: the Day of Guru Rinpoche (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), the 10th of the 11th month, the date in an aureole of rainbow light on a lotus seat, painted as in a thangka, a lucky day by the date, the hours and the day in brief"
+alt = "A practice day: the Day of Guru Rinpoche (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), the 10th of the 11th month, the date in an aureole of rainbow light on a lotus seat, painted as in a thangka; under it a lucky day by the combination, the strip of the twelve hours and the present one"
 [shot.ru]
 caption = "День практики"
-alt = "День практики: День Гуру Ринпоче (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), 10-е число 11-го месяца, дата в радужном ореоле на лотосовом троне, написанном как на тханке; у даты — благоприятный день, ниже часы и «Вкратце»"
+alt = "День практики: День Гуру Ринпоче (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), 10-е число 11-го месяца, дата в радужном ореоле на лотосовом троне, написанном как на тханке; под ней — благоприятный день по сочетанию, полоса двенадцати часов и нынешний час"
 
 [[shot]]
 file = "13.png"
 [shot.en]
 caption = "A common Tibetan day"
-alt = "A common Tibetan day: the 12th of the 11th month, no festival and no practice day, beside the date an unlucky day by the combination and how many works are still good, the hours, the day in brief, a haircut good until 19:00 and the almanac below"
+alt = "A common Tibetan day: the 12th of the 11th month, no festival and no practice day: the date, under it an unlucky day by the combination and how many works are still good, the strip of the twelve hours with the present one, and at the foot the panel's edge naming Works, Almanac, Also today and Lunar day"
 [shot.ru]
 caption = "Обычный тибетский день"
-alt = "Обычный тибетский день: 12-е число 11-го месяца, без праздника и дня практики; рядом с датой — неблагоприятный день по сочетанию и сколько дел всё же благоприятно, часы, «Вкратце», стрижка хороша до 19:00 и альманах ниже"
+alt = "Обычный тибетский день: 12-е число 11-го месяца, без праздника и дня практики: дата, под ней — неблагоприятный день по сочетанию и сколько дел всё же благоприятно, полоса двенадцати часов с нынешним, у нижнего края — кромка панели с названиями разделов «Дела», «Альманах», «Также сегодня» и «Лунный день»"
 
 [[shot]]
 file = "14.png"
 [shot.en]
 caption = "A common 旧暦 day"
-alt = "A common Japanese day: the 13th of the 11th month, 大安, the solar term 大雪 to its last day, and the almanac bands 中段 and 二十八宿"
+alt = "A common Japanese day: the 13th of the 11th month with the moon's phase, 大安, and at the foot the panel's edge naming the almanac's bands"
 [shot.ru]
 caption = "Обычный день по 旧暦"
-alt = "Обычный японский день: 13-й день 11-го месяца, 大安, последний день солнечного сезона 大雪, полосы альманаха 中段 и 二十八宿"
+alt = "Обычный японский день: 13-й день 11-го месяца с фазой луны, 大安, у нижнего края — кромка панели с названиями полос альманаха"
+
+[[shot]]
+file = "15.png"
+[shot.en]
+caption = "The day's readings"
+alt = "The panel pulled up on the common Tibetan day: the day in brief, a haircut good until 19:00, and the almanac's rows, the combination deciding the day"
+[shot.ru]
+caption = "Толкования дня"
+alt = "Панель, поднятая на обычном тибетском дне: «Вкратце», стрижка хороша до 19:00 и строки альманаха; день решает сочетание"

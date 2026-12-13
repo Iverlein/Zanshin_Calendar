@@ -72,6 +72,8 @@ Languages: English and Russian, set in the menu or taken from the phone.
 
 Themes: Ink is the dark default, Paper a light page with dark ink, Night black for OLED screens, Maroon the robe's colour with saffron, and Sepia a parchment page for the evening. The app can also follow the phone's own dark or light setting.
 
+One leaf a day: the first screen holds the date, the day's tone or its rokuyō, and the hours. The readings stand in a panel at the foot of the page: pull it up, or tap a section's name.
+
 Large fonts and wide screens: the pages follow the phone's font size up to twice the default. In landscape or on a tablet they stand in two columns, with the day at a glance beside its sections.
 
 Morning notice: turn it on and you get one silent notice a day, at the time you set, for the calendar you last read. The Tibetan page gives the day's tone and what decides it, how many works are good or to avoid, and the hours that run against the day. The 旧暦 page gives the rokuyō and the day's mark. A tap opens the day.

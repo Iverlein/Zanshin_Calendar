@@ -120,6 +120,10 @@ readings of that day and sunrise, solar noon and sunset for your place.
   OLED screens), Maroon (the robe's maroon with saffron), Sepia (a
   parchment page for the evening) and the phone's own dark or light
   setting.
+- One leaf a day: the first screen holds the date, the month and the year,
+  the day's tone (on the 旧暦 page its 六曜) and the hour strip; everything
+  else stands in a drawer at the foot of the page, whose edge names the
+  sections: pull it up, or tap a name to open it there.
 - Large fonts and wide screens: the pages follow the phone's font size up
   to twice the default without clipping, and in landscape or on a tablet
   stand in two columns, the day at a glance beside its sections.

@@ -48,7 +48,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 25 | [R9](#r9) The household round — built 2026-11-05 (block 58) | M | The year of age read for a whole house: each member's deciding pebbles and mewa zigzagged, folded into the god's, people's, house's and enemy's places | Question 258 |
 | 26 | R6–R8 Ch. 27's small reckonings: by the year, the rounds by age, and those of the asking time — R6, R7 and R8 built 2026-10-31 (blocks 61–63) | M | What WB gathers at the end of the circles' chapter and the app left out: the four starting points of p. 17, the la's wandering and decline, the grave entered, the end of the womb, the birth by the year's power (R6); the rounds by age of pp. 18–19 (R7); the month for one gone abroad and the reckonings of the asking time, pp. 13–14 and 19 (R8). The meadow's ornament (p. 22) stays out: what the five of a group are is open (question 216), and KD's worked sheet, recomputed, fits its first group only (claims/kd-meadow-sheet-not-reproduced.md) | R6 first |
 | 27 | [U22–U26](#u22-26) The third UX review: the common day's first screen — planned 2026-12-12, built 2026-12-13 (blocks 93–95) | M | The common Tibetan day reads as a trading screen: red and green told apart by hue alone (1.33–1.47:1 between them), counters, pills, a filled toggle. Five items by the studies the section names: tones with a shape each and, by D25, without green; the tone beside the numeral; the counts only where they say something; marks that are not buttons; the header and the sky line quieter. No side, tone or reading changes | D25–D28 decided 2026-12-13, the recommended option of each |
-| 28 | [U27–U29](#u27-29) The fourth UX review: the day as a leaf — planned 2026-12-13 (blocks 96–98) | M | The third review took the colours off the common day and left its forty-odd marks on one screen. Of five front pages built as prototypes the owner chose the leaf and the drawer (D29): the first screen holds the date, the month and year, the day's statement and the hour strip, and everything else stands in a drawer whose edge names the sections; both pages (D30), the In brief row first in the drawer (D31) | D29–D31, decided |
+| 28 | [U27–U29](#u27-29) The fourth UX review: the day as a leaf — planned and built 2026-12-13 (blocks 96–98) | M | The third review took the colours off the common day and left its forty-odd marks on one screen. Of five front pages built as prototypes the owner chose the leaf and the drawer (D29): the first screen holds the date, the month and year, the day's statement and the hour strip, and everything else stands in a drawer whose edge names the sections; both pages (D30), the In brief row first in the drawer (D31) | D29–D31, decided |
 
 ## Blocks
 
@@ -152,9 +152,9 @@ moves up as soon as it is unblocked.
 | <a id="block-93"></a>93 | [U22](#u22) Tones told apart without colour — built 2026-12-13 | — | D25 | Built: a shape for each tone, the strips' half-height cue, good the text colour (D25 a). Was: Build block 93: U22, a shape for each tone and a second cue on the hour strip, with the palette D25 decides; the shapes shown to the owner on a sheet first. |
 | <a id="block-94"></a>94 | [U23](#u23) + [U24](#u24) The tone beside the numeral, the counts where they say something — built 2026-12-13 | — | [93](#block-93); D26, D27 | Built: the tone by the numeral (D27 a), the count against it in words only on the days that run against it (D26 a). Was: Build block 94: U23 and U24, the day's tone beside the numeral and the In brief counts as D26 decides. |
 | <a id="block-95"></a>95 | [U25](#u25) + [U26](#u26) Marks that are not buttons, the header and the sky line — built 2026-12-13 | — | [93](#block-93); D28 for the toggle | Built: "decides", "begins today" and the repeated day's tag as text, the toggle as tabs (D28 a), the noon's altitude in the balloon. Was: Build block 95: U25 and U26, "decides" and "begins today" as plain text, the toggle as D28 decides, the noon's altitude in the balloon. |
-| <a id="block-96"></a>96 | [U27](#u27) The leaf and the drawer: the page's frame — planned 2026-12-13 | — | D29, D31 | Build block 96: U27, `PageColumns` in one column as a leaf with a drawer over it, the sections' names on its edge. |
-| <a id="block-97"></a>97 | [U28](#u28) The Tibetan leaf — planned 2026-12-13 | — | [96](#block-96) | Build block 97: U28, the Tibetan day's first screen as the leaf of D29. |
-| <a id="block-98"></a>98 | [U29](#u29) The 旧暦 leaf — planned 2026-12-13 | — | [96](#block-96); D30 | Build block 98: U29, the 旧暦 day's first screen in the same form. |
+| <a id="block-96"></a>96 | [U27](#u27) The leaf and the drawer: the page's frame — built 2026-12-13 | — | D29, D31 | Built: `PageColumns` in one column a leaf with a drawer over its foot, the sections' names on its edge, one drawer for the pager's days. Was: Build block 96: U27. |
+| <a id="block-97"></a>97 | [U28](#u28) The Tibetan leaf — built 2026-12-13 | — | [96](#block-96) | Built: the numeral, the month and year on one line, the tone, the strip and the present period's line; the In brief row first in the drawer. Was: Build block 97: U28. |
+| <a id="block-98"></a>98 | [U29](#u29) The 旧暦 leaf — built 2026-12-13 | — | [96](#block-96); D30 | Built: the numeral, the moon by the month, the 六曜 as the statement, the solar term on the day it begins; the In brief row and the term's box first in the drawer. Was: Build block 98: U29. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -3609,7 +3609,7 @@ store shots in both languages, the website built and looked at, and the
 changelog left for the release. The listing's texts name none of this and
 stay.
 
-### <a id="u27-29"></a>U27–U29. The fourth review: the day as a leaf — planned 2026-12-13
+### <a id="u27-29"></a>U27–U29. The fourth review: the day as a leaf — planned and built 2026-12-13
 
 The owner on the third review's result, 2026-12-13: "the complexity is
 not gone", and the task: "wrap it all in one laconic today sheet and
@@ -3664,7 +3664,7 @@ day), your works (the pinned works and the hour's word on each).
   study names (NN/g 2017, in U22–U26): so the edge carries the sections'
   names, each a tap that opens the drawer at its section, and a handle.
 
-#### <a id="u27"></a>U27 The leaf and the drawer: the page's frame — planned 2026-12-13 (SPEC §10.1, §10.2)
+#### <a id="u27"></a>U27 The leaf and the drawer: the page's frame — built 2026-12-13 (SPEC §10.1, §10.2)
 
 - **Gap.** `PageColumns` sets a page's headline and its sections one
   under the other in one scroll; the sections' start is wherever the
@@ -3680,13 +3680,48 @@ day), your works (the pinned works and the hour's word on each).
   Screen readers get the edge with "expand" and "collapse" and each
   name as a button.
 - **Block.** [96](#block-96).
+- **Built.** `PageColumns` (`ui/Fit.kt`): under 600 dp `LeafAndDrawer`, a
+  Material `BottomSheetScaffold` whose sheet is the drawer, let down to
+  its edge and never hidden; `DrawerEdge` the handle and the names, which
+  `SectionTitle` reports with their places (`DrawerSections`), so that a
+  page lists nothing twice. `DayDrawer`, one for the pager's days: the
+  page a finger last touched says where its drawer came to rest and the
+  neighbouring days follow; the handle, a name and Back are for all
+  alike. The first form, each page writing its own state to a shared
+  flag, left a neighbour's drawer up after Back; found on the walk. The
+  page is clipped, since the drawer let down reaches under the sky line.
+  `LocalLeafScale`: the numeral by the leaf's height, 1 at 640 dp, so
+  that a phone on its side keeps the statement on its first screen
+  (there the leaf's parts also stand 6 dp apart: at the first floor of
+  0.45 the 旧暦 page's 六曜 was cut at the foot);
+  `ShrinkToWidth` for the numeral at a large font. The first-run line
+  now says where the readings are (SPEC §10.2). A long row title gives
+  way to "decides", which a large font broke in the middle. The tools:
+  `emu.drawer()`, and `store_shots.py`, `scales.py`, `tour.py` and
+  `russian_tour.py` pull the drawer up where a row stands in it;
+  `scales.py` finds the mansion's row by its second line and presses
+  Back only where a tap opened something (it had left the app on any day
+  whose mansion was not the one it was written on, and hung).
+- **Checked** on the emulator, 2026-12-13. A common day, a festival, a
+  practice day and an enemy weekday with a birth date; English and
+  Russian; the five themes between them; font 1.3 and 2.0. `scales.py`
+  at font 2.0, in landscape and at the tablet's 800 dp in both
+  languages, every shot looked at: two columns and no drawer from
+  600 dp, the sheets, the date picker, the election, the timer and the
+  health screen sound. The drawer across days by drag, by a name, by
+  the handle and by Back; uiautomator finds the tone line and the hours
+  as buttons and the handle by its name. The fifteen store shots in
+  both languages (shot 15 new, the drawer open on a common day) and the
+  website wide and at phone width. `:core:test` and
+  `:app:testDebugUnitTest` pass; `ru_check.py` has no fault in the new
+  strings, the listing or the captions.
 - **Done when.** Both pages in English and Russian at font scales 1.0,
   1.3 and 2.0, in landscape and at a tablet's 800 dp (two columns, no
   drawer), the five themes; the drawer by drag, by a name and by Back;
   the sheets, balloons and panels open from the leaf and from the
   drawer; SPEC §10.1 and §10.2.
 
-#### <a id="u28"></a>U28 The Tibetan leaf — planned 2026-12-13 (SPEC §10.3)
+#### <a id="u28"></a>U28 The Tibetan leaf — built 2026-12-13 (SPEC §10.3)
 
 - **Work.** "from dawn", the numeral (in its painted frame on a festival
   or a practice day, the festival's name and the practice under it), the
@@ -3697,11 +3732,19 @@ day), your works (the pinned works and the hour's word on each).
   its line the hours panel. In the drawer: the In brief row, then Works,
   Almanac, Your day, Also today and Lunar day as they are.
 - **Block.** [97](#block-97).
+- **Built.** As planned. The month's balloon begins with the rows
+  "Sanskrit" and "Tibetan", the name that stood on the page; the year's
+  two glyphs are gone from the page. `ToneLines` centred, what decided
+  the day and the count against it on one line; `HoursRow` the strip and
+  the one line (`leaf_now_good`, `leaf_now_avoid`), `ShortHours` and
+  `DayHeadline` gone. On a festival the leaf is taller than the room and
+  scrolls: the frame, the name and the practice fill the first screen,
+  as before, and the tone and the strip follow under them.
 - **Done when.** A common day, a festival, a practice day, a doubled
   date, the person's enemy weekday and a day other than today, in both
   languages; the store shots and their captions; SPEC §10.3.
 
-#### <a id="u29"></a>U29 The 旧暦 leaf — planned 2026-12-13 (SPEC §10.4)
+#### <a id="u29"></a>U29 The 旧暦 leaf — built 2026-12-13 (SPEC §10.4)
 
 - **Work.** The numeral with the moon beside it (one balloon, as now), a
   festival's name, the month with its balloon, the 六曜 as the day's
@@ -3710,6 +3753,10 @@ day), your works (the pinned works and the hour's word on each).
   term on the day it begins. In the drawer: the In brief row with its
   counts (D26), the solar term's box, then the sections as they are.
 - **Block.** [98](#block-98).
+- **Built.** As planned; the moon stands by the month, not by the
+  numeral, so that the numeral is in the middle. The 六曜's kanji at
+  48 sp with its reading beside it. The counts of the In brief row
+  (D26 b) went into the drawer with it: the leaf says the 六曜 alone.
 - **Done when.** A common day, a festival, a day a term begins and a
   marked day, in both languages; the store shots and their captions;
   SPEC §10.4.

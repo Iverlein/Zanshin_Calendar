@@ -3795,8 +3795,9 @@ canvas "Zanshin Calendar — basic design".
   title row grows taller rather than clip its text; tabs that do not fit as
   equal segments take each its name's width and scroll sideways. From 600 dp
   (a phone in landscape, a tablet) a day page stands in two columns, each
-  scrolling on its own: the headline, the hours and the brief on the left,
-  the sections on the right, together at most 1040 dp wide and centred; a
+  scrolling on its own: the leaf on the left, the brief and the sections
+  on the right, together at most 1040 dp wide and centred, without the
+  drawer of the next point; a
   screen of its own (the election, meditation, health, the reckonings,
   location, about) is at most 640 dp wide and centred. A ring, compass or
   board in a reading sheet grows with the font scale, or with the room on a
@@ -3866,11 +3867,13 @@ canvas "Zanshin Calendar — basic design".
   page's in the manner of a thangka (§10.3), the 旧暦 page's in the
   manner of ukiyo-e (§10.4).
 - **Local sky line** at the bottom of both calendars (§10.5).
-- **First-run line** (ROADMAP U18, built 2026-10-11): under the In brief
-  row, on the first three opens of each page, one line that can be put
-  away: on the Tibetan page "Tap any row for its reading; the solid dot
-  decides the day", on the 旧暦 page "Tap any row for its reading; every
-  kanji shows its English on tap". An open is counted once a launch, when
+- **First-run line** (ROADMAP U18, built 2026-10-11; U27): at the foot
+  of the leaf, on the first three opens of each page, one line that can
+  be put away, which says where the readings are: on the Tibetan page
+  "The day's readings are below: pull the panel up or tap a section's
+  name; the solid dot decides the day", on the 旧暦 page the same with
+  "every kanji shows its English on tap". Until U27 it stood under the In
+  brief row and began "Tap any row for its reading". An open is counted once a launch, when
   the page is first shown (turning the phone is not another); the line is
   gone after the third open or a tap on it, a counter per page
   (`first_run_tibetan`, `first_run_kyureki`). Interface text, not a
@@ -3878,20 +3881,17 @@ canvas "Zanshin Calendar — basic design".
 
 ### 10.3 Tibetan view
 
-- **Headline:** the day number, with the month under it. Beside the
-  number, under "from dawn", the day's tone (ROADMAP U23, D27, built
-  2026-12-13): its mark and words, "an unlucky day", and under them what
-  decided it, "by the combination", as the Day widget has them (§10.6); on
-  a day whose lists run against its tone the count of the other side as a
-  third line, "81 works still good" (U24, D26), on today's page the
-  present hour's count as the In brief row's lists follow it; on the
-  person's enemy weekday or death mansion "every work to avoid, for you"
-  under them. The whole opens the brief's sheet. Where the lines do not
-  fit beside the number whole (a painted frame, a large font, Russian),
-  they stand as one line under the number and above the month, found by
-  measuring them (`DayHeadline`, `ToneLines`). Until U23 the tone stood on
-  the In brief row, under the hours and below the middle of the first
-  screen, and on a festival under the first screen. On a festival
+- **Headline:** the leaf (§10.1; ROADMAP U28): "from dawn", the day
+  number in the middle, the month and the year on one line under it, then
+  the day's tone (ROADMAP U23, U24): its mark and words, "an unlucky day",
+  and under them on one line what decided it and, on a day whose lists
+  run against its tone, the count of the other side, "by the combination
+  · 81 works still good", on today's page the present hour's count as
+  the In brief row's lists follow it; on the person's enemy weekday or
+  death mansion "every work to avoid, for you" under them. The tone opens
+  the brief's sheet (`ToneLines`). From U23 to U28 the tone stood beside
+  the number, under "from dawn", or as one line under it where it did not
+  fit; until U23 on the In brief row. On a festival
   the number stands in the festival's painted frame and the festival's
   name, at 40 sp, under it, opening its reading; its Tibetan and its
   English follow, then the practice day's name where the festival falls on
@@ -3943,8 +3943,10 @@ canvas "Zanshin Calendar — basic design".
   the practice days'). The Nyingma days of §5.7 (T6.4) have a frame each,
   like the other festivals, which on Mipham's 29th and the Guru's 10th
   stands in place of the practice day's.
-- **Month:** number plus Tibetan name — "4th month · sa ga". Tapping it opens
-  a balloon with the other names: Sanskrit lunar mansion, animal name
+- **Month:** its number, "4th month", on one line with the year. Tapping it
+  opens a balloon with its names: the Sanskrit lunar mansion's and its
+  Tibetan (§8.1), which stood on the page beside the number until U28 and
+  change with the month, not the day; how it is said; the animal name
   (Janson Table 4), and its two seasons, each labelled, as WB's model
   almanac gives them (vol. 1, pp. 154–171): the Kālacakra one (the 1st
   month early spring) and the Chinese reckoning's (the 11th early spring,
@@ -3963,7 +3965,8 @@ canvas "Zanshin Calendar — basic design".
 - **Skipped day:** the day after the gap carries a note, "day 24 is
   omitted". A holiday moved back by a skipped date says "moved from day N".
 - **Leap month:** "Leap 2nd month".
-- **Year:** element and animal, "Fire Horse"; the royal year (2153)
+- **Year:** element and animal, "Fire Horse year", after the month on its
+  line; until U28 on a line of its own after the two's glyphs. The royal year (2153)
   and rabjung cycle ("17th cycle, year 40") in the year's balloon. With a
   person chosen, the balloon ends in "Your 51st year of age →", which opens
   the person's **year of age** (§5.9.1) in the Reckonings, at the year
@@ -3979,41 +3982,31 @@ canvas "Zanshin Calendar — basic design".
   Tibetan name in its sheet, and the 60-day cycle's element and animal,
   weighed nowhere (§5.12), are the "Day sign" row of the Lunar day
   section.
-- **Hours** (ROADMAP U6, built 2026-10-09): under the year line and above
-  the brief, since the combination period outweighs every factor of the
-  day while it lasts (§5.12, §5.13): a strip of the twelve two-hour
+- **Hours** (ROADMAP U6, built 2026-10-09; U28): on the leaf under the
+  tone, before the works in the drawer, since the combination period
+  outweighs every factor of the day while it lasts (§5.12, §5.13): a strip of the twelve two-hour
   periods from 05:00, each coloured by the White Beryl's verdict on the
   sign rising in it, a period to avoid at half the height of one to be
   accomplished, on the same foot, so that the strip is read by its height
   as well as its colour (ROADMAP U22), the clock hour under every third and, on today's
-  page, the present moment as a mark; under it, today, the present hour
-  with its sign and verdict ("now · Horse hour 11:00–13:00 · Sagittarius
-  rises · to be accomplished"), and the combination periods that run
-  against the day's tone (ROADMAP U5, built 2026-10-09;
-  `DaySummary.hoursAgainst`): on an unlucky day those to be accomplished,
-  on a lucky day those to be avoided, consecutive hours joined, on one
-  line in short form, the clock hours alone under the In brief line's
-  words ("avoid 05–09 · 11–13 · 17–19 · 23–01", "good 09–11 · 13–17 …";
-  ROADMAP U11, built 2026-10-11; `HoursShortForm`, which the morning
-  notice and the widget share): every period begins on the hour,
-  so nothing is lost, and the full times stand in the brief's "By the
-  hour". Four runs fit at font scale 1.3 in both languages; the five some
-  months give, or a larger font scale, are set smaller rather than broken
-  (the size found by measuring again, since Android scales small text more
-  than large). Until U11 the full
-  times were listed under a longer label ("hours to avoid 05:00–09:00
-  11:00–13:00 …"), two to four lines. Nothing is weighed anew, and on the
-  person's enemy weekday or death mansion there are none, since WB places
-  no hour above the person's day (§5.12). A tap on a time opens the hours
-  panel at that hour, a tap anywhere else on the row, the strip included,
-  at the present one (2.4.1: a tap on the strip had opened the hour under
-  the finger, which read as a random hour);
-  screen readers get the present hour and every run's full times, with an
+  page, the present moment as a mark; under it, today, one line: the
+  present period's side and the hour it lasts to, at the latest the day's
+  end at 05:00 ("now good, until 19:00", "now to avoid, until 15:00";
+  ROADMAP U28). A tap on the strip or the line opens the hours panel at
+  the present hour (2.4.1: a tap on the strip had opened the hour under
+  the finger, which read as a random hour). The combination periods that
+  run against the day's tone (`DaySummary.hoursAgainst`) are read in the
+  panel and in the brief's "By the hour" (D31), and the morning notice
+  and the widget still give them in short form (`HoursShortForm`); from
+  U5 and U11 to U28 they stood on the page too, on one line under the
+  present hour's sign and verdict ("good 09–11 · 13–17 …"), each a tap
+  on its hour. Nothing is weighed anew. Screen readers get the present
+  hour with its sign and verdict and every run's full times, with an
   action for each (`HoursRow`). Until U6 the hours against the tone stood
   on the In brief row, and the panel opened from a clock icon on the
   Almanac's heading.
-- **In brief:** under the hours, one row of glyphs, however many works
-  the day names: the families of the heaviest works good and of the
+- **In brief:** the drawer's first row (§10.1; D31), under the hours
+  until U27: one row of glyphs, however many works the day names: the families of the heaviest works good and of the
   heaviest to avoid, weighed as §5.12 says (§10.7), under the words
   "good" and "avoid" without a number (ROADMAP U24, D26, built
   2026-12-13). The day's tone and what decided it ("a lucky day · by the
@@ -4354,8 +4347,10 @@ canvas "Zanshin Calendar — basic design".
 
 ### 10.4 旧暦 view
 
-- **Date:** in English — the day number as the headline, "8th month" under it
-  ("8th month, day 18" for screen readers). Tapping the month opens a balloon
+- **Date:** the leaf (§10.1; ROADMAP U29): "day", the day number in the
+  middle, and under it the moon's phase beside "8th month" ("8th month,
+  day 18" for screen readers); until U29 the number at 120 sp on the left
+  with the moon at the right edge. Tapping the month opens a balloon
   with its traditional name (葉月 Hazuki). Tapping the day number or the
   moon opens a balloon of facts (ROADMAP K6): the moon's age at noon JST
   as the printed almanac gives it beside the date (月齢, days since the
@@ -4379,8 +4374,11 @@ canvas "Zanshin Calendar — basic design".
   each 彼岸 on its middle day, the equinox, stand in frames of their own,
   named by the 雑節 row; the other 雑節 have none. A festival's frame wins
   over a 雑節's when both fall on one day.
-- **Rokuyō:** as prominent as the date, since Japanese wall
-  calendars lead with it.
+- **Rokuyō:** the leaf's statement, as the tone is the Tibetan leaf's,
+  since Japanese wall calendars lead with it and the 旧暦 day has no
+  tone: its kanji in the page's accent with its reading beside it, its
+  sense under them ("lose first · rokuyō") and, where its reading names
+  times of day, their arc. It opens the 六曜's sheet.
 - **Leap month:** "Leap 6th month".
 - **Day marks:** the two days the almanac itself marks (Japanese Wikipedia
   暦注下段) get a line under the rokuyō: 受死日, printed as a black dot in the
@@ -4395,7 +4393,8 @@ canvas "Zanshin Calendar — basic design".
   1210; ROADMAP K4),
   and on modern Japanese calendars a red date means a Sunday or holiday. The
   lucky and unlucky colours of the rows are an app convention.
-- **In brief:** a line under the rokuyō (and under the day mark) shows the
+- **In brief:** the drawer's first row (§10.1; D31), under the rokuyō and
+  the day mark until U27, shows the
   glyphs of the activity families the day's annotations name good and to
   avoid (§10.7), a family in the mixed colour when one of its activities is
   named both ways, each side under its word and count in muted text
@@ -4414,7 +4413,11 @@ canvas "Zanshin Calendar — basic design".
   aside says so ("set aside"), and its reading names what set it aside; a
   heavier 歳下食 names the bad days that make it so; the 二十八宿 row held by
   §64 says "good side not counted today", its details why.
-- **Solar term:** always shown — "秋分 · until 8 Oct"; on the day a new
+- **Solar term:** its box is the drawer's second row, under the In brief
+  row, since a term lasts about fifteen days; on the day one begins it
+  changes with the day and stands on the leaf too, its kanji, its reading
+  and "begins today", opening the same sheet (ROADMAP U29). The box is
+  always shown — "秋分 · until 8 Oct"; on the day a new
   one begins, "begins today" in semi-bold in the page's accent (plain text
   since ROADMAP U25; a filled pill before, which looked like a button
   inside the box that is itself the tap). The box opens the term's sheet (ROADMAP
@@ -4437,7 +4440,7 @@ canvas "Zanshin Calendar — basic design".
   months begin) and in the text colour, the 中 muted, the term marked and
   today's place in it, the 土用 and 彼岸 arcs named; a tapped term is
   named below with what it does.
-- **Moon phase:** a phase glyph next to the date.
+- **Moon phase:** a phase glyph beside the month, under the date (beside the date until U29).
 - **暦注:** in the order of a printed almanac — the middle band (中段, the
   十二直 alone), the 二十八宿, the lower band (暦注下段), the selected days
   (選日), the deity days (縁日), the 雑節, then 干支 of day and year, the
@@ -4705,6 +4708,36 @@ Glyphs and diagrams are drawn for this app (`ui/CueGlyphs.kt`,
 kanji drawn inside one are explained by its caption, which names the cell
 last tapped, today's at first (§10.1: every kanji shows its English on tap).
 
+- **The leaf and the drawer** (ROADMAP U27–U29, D29–D31, built
+  2026-12-13). On an upright phone a day page is a calendar leaf with a
+  drawer over its foot (`PageColumns`). The leaf is the first screen and
+  holds what a glance wants: the date's numeral in the middle, the month
+  and the year on one line, the day's statement (the Tibetan day's tone,
+  §10.3; the 旧暦 day's 六曜, §10.4) and, on the Tibetan page, the hour
+  strip. It is set in the middle of the room above the drawer's edge and
+  scrolls by itself where it is taller (a festival, a large font); its
+  numeral is 216 sp where the leaf has 640 dp of height and smaller in
+  proportion where it has less, to 0.36 of that (a small phone, the left
+  column of a phone on its side, where the leaf's parts also stand
+  closer, so that the statement is on its first screen), and at a large
+  font it is scaled down to the width. Everything else stands in the drawer: the In brief row
+  first (D31), then the page's sections. The drawer's edge is always in
+  sight: a handle, and the sections' names in one row, spread over the
+  width where they fit and scrolling sideways where they do not (Russian,
+  the 旧暦 page's eight sections, a large font). The edge pulled up, or the
+  handle tapped, the drawer covers the leaf and scrolls; a name opens it
+  at its section; Back, the handle or a pull down lets it down. It stays
+  as it is from day to day, so that a row is compared across days without
+  pulling it up again: the page a finger pulled says where its drawer
+  came to rest, and the pager's neighbouring days follow (`DayDrawer`).
+  Screen readers get the handle as "The day's sections" with "expand" or
+  "collapse" and each name as a button. A reading moves off the leaf only
+  when it changes more slowly than the day (the owner's rule of the day
+  page): the month's own name is in the month's balloon, the solar term
+  is on the 旧暦 leaf only on the day it begins. Until U27 the headline,
+  the hours, the In brief row and the sections stood one under the other
+  in one scroll, about forty separate marks on a common day's first
+  screen.
 - **Tone marks** (ROADMAP U22, D25, built 2026-12-13). Wherever a tone
   is drawn, its mark has a shape of its own as well as its colour, so that
   no reader needs the hue (WCAG 1.4.1): a circle for good, a diamond for
