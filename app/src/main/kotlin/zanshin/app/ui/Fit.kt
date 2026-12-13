@@ -5,6 +5,39 @@
 package zanshin.app.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import kotlinx.coroutines.flow.collectLatest
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.BottomSheetScaffold
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.rememberBottomSheetScaffoldState
+import androidx.compose.material3.rememberStandardBottomSheetState
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.collapse
+import androidx.compose.ui.semantics.expand
+import androidx.compose.ui.text.font.FontWeight
+import io.github.iverlein.zanshin.R
+import kotlinx.coroutines.launch
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -28,6 +61,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.PathEffect
@@ -66,37 +100,79 @@ val TWO_COLUMNS = 600.dp
 private val PAGE_MAX = 1040.dp
 
 /**
- * A day page: on a phone held upright one column, [top] (the headline, the hours and the brief) over a rule and
- * [rest] (the sections); from [TWO_COLUMNS] the two side by side, each scrolling on its own, so that the headline
- * stays in sight while the sections are read.
+ * The day pages' drawer, one for the pager's days, so that it stays as it is from day to day: whether it is pulled
+ * up, and [owner], the page whose drawer a finger last touched. That page's drawer says where it came to rest; the
+ * others, the pager's neighbouring days, follow. A tap on the handle or a name and Back are for every page alike
+ * ([set]).
+ */
+class DayDrawer {
+    var open by mutableStateOf(false)
+    var owner: Any? = null
+
+    fun set(open: Boolean) {
+        owner = null
+        this.open = open
+    }
+}
+
+val LocalDayDrawer = staticCompositionLocalOf { DayDrawer() }
+
+/**
+ * How large the leaf's numeral is set, 1 where the leaf has the height of an upright phone and less where it has
+ * less (a small phone, a phone on its side), so that the day's statement stays on the first screen.
+ */
+val LocalLeafScale = compositionLocalOf { 1f }
+
+private fun leafScale(height: Dp): Float = (height / 640.dp).coerceIn(0.36f, 1f)
+
+/**
+ * The sections of a drawer, by their titles: where each stands in the drawer's scrolled column, which
+ * [SectionTitle] reports, so that the drawer's edge can name them and open at one.
+ */
+class DrawerSections {
+    var root: LayoutCoordinates? = null
+    val offsets = mutableStateMapOf<String, Int>()
+
+    fun place(title: String, at: LayoutCoordinates) {
+        val r = root?.takeIf { it.isAttached } ?: return
+        if (at.isAttached) offsets[title] = r.localPositionOf(at, Offset.Zero).y.roundToInt()
+    }
+}
+
+/** The drawer a [SectionTitle] stands in; none on a page in two columns and on the screens. */
+val LocalDrawerSections = compositionLocalOf<DrawerSections?> { null }
+
+/**
+ * A day page (SPEC §10.1, ROADMAP U27). On a phone held upright [top] is the leaf, the day's first screen, set in
+ * the middle of the room above the drawer's edge and scrolling by itself where it is taller; [rest], the sections,
+ * stand in a drawer over the page's foot: its edge, a handle over the sections' names, is always in sight, and
+ * pulled up it covers the leaf and scrolls. A name opens the drawer at its section; Back closes it. From
+ * [TWO_COLUMNS] the two stand side by side, each scrolling on its own, without a drawer.
  */
 @Composable
 fun PageColumns(modifier: Modifier = Modifier, top: @Composable ColumnScope.() -> Unit, rest: @Composable ColumnScope.() -> Unit) {
     val spacing = Arrangement.spacedBy(18.dp)
-    BoxWithConstraints(modifier.fillMaxSize()) {
+    // Clipped: the drawer let down reaches below the page's foot, where the sky line stands.
+    BoxWithConstraints(modifier.fillMaxSize().clipToBounds()) {
         if (maxWidth < TWO_COLUMNS) {
-            Column(
-                Modifier
-                    .fillMaxSize()
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 28.dp, vertical = 20.dp),
-                verticalArrangement = spacing,
-            ) {
-                top()
-                Spacer(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
-                rest()
-            }
+            LeafAndDrawer(top, rest)
         } else {
+            // A phone on its side: the leaf drawn close, so that the statement stays on its first screen.
+            val short = maxHeight < 360.dp
             Row(Modifier.fillMaxHeight().widthIn(max = PAGE_MAX).align(Alignment.TopCenter)) {
+                CompositionLocalProvider(LocalLeafScale provides leafScale(this@BoxWithConstraints.maxHeight)) {
                 Column(
                     Modifier
                         .weight(0.45f)
                         .fillMaxHeight()
                         .verticalScroll(rememberScrollState())
-                        .padding(start = 28.dp, end = 20.dp, top = 20.dp, bottom = 20.dp),
-                    verticalArrangement = spacing,
+                        .padding(start = 28.dp, end = 20.dp)
+                        .padding(vertical = if (short) 6.dp else 20.dp),
+                    verticalArrangement = if (short) LEAF_CLOSE else LEAF_SPACING,
+                    horizontalAlignment = Alignment.CenterHorizontally,
                     content = top,
                 )
+                }
                 Box(Modifier.padding(vertical = 20.dp).fillMaxHeight().width(1.dp).background(Palette.line))
                 Column(
                     Modifier
@@ -107,6 +183,156 @@ fun PageColumns(modifier: Modifier = Modifier, top: @Composable ColumnScope.() -
                     verticalArrangement = spacing,
                     content = rest,
                 )
+            }
+        }
+    }
+}
+
+private val LEAF_SPACING = Arrangement.spacedBy(14.dp, Alignment.CenterVertically)
+private val LEAF_CLOSE = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun LeafAndDrawer(top: @Composable ColumnScope.() -> Unit, rest: @Composable ColumnScope.() -> Unit) {
+    val drawer = LocalDayDrawer.current
+    val me = remember { Any() }
+    val sheet = rememberStandardBottomSheetState(
+        initialValue = if (drawer.open) SheetValue.Expanded else SheetValue.PartiallyExpanded,
+        skipHiddenState = true,
+    )
+    val scaffold = rememberBottomSheetScaffoldState(sheet)
+    val scope = rememberCoroutineScope()
+    val scroll = rememberScrollState()
+    val sections = remember { DrawerSections() }
+    val density = LocalDensity.current
+    // The edge's height, measured: it grows with the font scale.
+    var edge by remember { mutableStateOf(74.dp) }
+    val expanded = sheet.targetValue == SheetValue.Expanded
+    // The page a finger pulled says where its drawer came to rest; every other page follows, until it is there.
+    LaunchedEffect(sheet) {
+        snapshotFlow { sheet.currentValue }.collect { if (drawer.owner === me) drawer.open = it == SheetValue.Expanded }
+    }
+    LaunchedEffect(sheet) {
+        snapshotFlow { drawer.open to sheet.currentValue }.collectLatest { (open, at) ->
+            if (drawer.owner !== me && open != (at == SheetValue.Expanded)) if (open) sheet.expand() else sheet.partialExpand()
+        }
+    }
+    BackHandler(enabled = drawer.open) { drawer.set(false) }
+    val names = sections.offsets.entries.sortedBy { it.value }.map { it.key }
+    BottomSheetScaffold(
+        // A finger on this page makes its drawer the one that is followed.
+        modifier = Modifier.pointerInput(Unit) {
+            awaitEachGesture {
+                awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                drawer.owner = me
+            }
+        },
+        scaffoldState = scaffold,
+        sheetPeekHeight = edge,
+        sheetShape = RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp),
+        sheetContainerColor = Palette.raised,
+        sheetContentColor = Palette.text,
+        sheetTonalElevation = 0.dp,
+        sheetShadowElevation = 0.dp,
+        sheetDragHandle = null,
+        containerColor = Color.Transparent,
+        contentColor = Palette.text,
+        sheetContent = {
+            Column(Modifier.fillMaxSize()) {
+                DrawerEdge(
+                    names = names,
+                    expanded = expanded,
+                    onToggle = { drawer.set(!expanded) },
+                    onName = { name ->
+                        drawer.set(true)
+                        scope.launch { scroll.animateScrollTo((sections.offsets[name] ?: 0).coerceAtLeast(0)) }
+                    },
+                    modifier = Modifier.onSizeChanged { edge = with(density) { it.height.toDp() } },
+                )
+                CompositionLocalProvider(LocalDrawerSections provides sections) {
+                    Column(
+                        Modifier
+                            .fillMaxWidth()
+                            .weight(1f)
+                            .verticalScroll(scroll)
+                            .onGloballyPositioned { sections.root = it }
+                            .padding(horizontal = 28.dp)
+                            .padding(top = 6.dp, bottom = 20.dp),
+                        verticalArrangement = Arrangement.spacedBy(18.dp),
+                        content = rest,
+                    )
+                }
+            }
+        },
+    ) { padding ->
+        BoxWithConstraints(Modifier.fillMaxSize().padding(padding)) {
+            CompositionLocalProvider(LocalLeafScale provides leafScale(maxHeight)) {
+            Column(
+                Modifier
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState())
+                    .heightIn(min = maxHeight)
+                    .padding(horizontal = 28.dp, vertical = 16.dp),
+                verticalArrangement = LEAF_SPACING,
+                horizontalAlignment = Alignment.CenterHorizontally,
+                content = top,
+            )
+            }
+        }
+    }
+}
+
+/**
+ * The drawer's edge (ROADMAP U27): a handle, and the sections' names in one row, spread over the width where they
+ * fit and scrolling sideways where they do not. The handle pulls the drawer up or lets it down, a name opens it at
+ * its section. Screen readers get the handle with "expand" or "collapse" and each name as a button.
+ */
+@Composable
+private fun DrawerEdge(names: List<String>, expanded: Boolean, onToggle: () -> Unit, onName: (String) -> Unit, modifier: Modifier = Modifier) {
+    val label = stringResource(R.string.drawer_sections)
+    Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+        Box(
+            Modifier
+                .fillMaxWidth()
+                .height(22.dp)
+                .clickable(role = Role.Button, onClick = onToggle)
+                .semantics {
+                    contentDescription = label
+                    if (expanded) collapse { onToggle(); true } else expand { onToggle(); true }
+                },
+            contentAlignment = Alignment.Center,
+        ) {
+            Box(Modifier.width(36.dp).height(4.dp).background(Palette.faint, RoundedCornerShape(2.dp)))
+        }
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            Row(
+                Modifier.horizontalScroll(rememberScrollState()).widthIn(min = maxWidth).padding(horizontal = 18.dp).padding(bottom = 6.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+            ) {
+                for (name in names) {
+                    Box(
+                        Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { onName(name) }.padding(horizontal = 10.dp),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(name, style = body.copy(fontSize = 15.sp, fontWeight = FontWeight.SemiBold), maxLines = 1)
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** [content] at its own size where it fits the width, and scaled down to the width where it does not (the leaf's numeral at a large font). */
+@Composable
+fun ShrinkToWidth(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Layout(content, modifier) { measurables, constraints ->
+        val placeable = measurables.single().measure(Constraints())
+        val s = if (constraints.hasBoundedWidth && placeable.width > constraints.maxWidth) constraints.maxWidth / placeable.width.toFloat() else 1f
+        layout((placeable.width * s).roundToInt(), (placeable.height * s).roundToInt()) {
+            placeable.placeWithLayer(0, 0) {
+                scaleX = s
+                scaleY = s
+                transformOrigin = TransformOrigin(0f, 0f)
             }
         }
     }

@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -164,63 +165,66 @@ fun KyurekiPage(
     val festivalFrame = festivals.firstNotNullOfOrNull { festivalFrame(it) } ?: zassetsuFrame(day, rk)
 
     PageColumns(modifier, top = {
-        Row(verticalAlignment = Alignment.Top) {
-            Column(Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text(stringResource(R.string.kyu_day), style = body.copy(fontSize = 14.sp, color = Palette.muted))
-                    // The date and the moon open one balloon of facts (ROADMAP K6): the moon's age, as the almanac
-                    // prints it beside the date, its phase, the month's length and the Gregorian date.
-                    Box {
-                        val numeral: @Composable () -> Unit = {
-                            Text(
-                                "${day.day}",
-                                style = TextStyle(fontFamily = Mincho, fontWeight = FontWeight.Medium, fontSize = 120.sp, letterSpacing = (-4).sp, color = if (festivalFrame != null) Sumi else Palette.text),
-                                modifier = Modifier
-                                    .clickable(role = Role.Button, onClickLabel = stringResource(R.string.action_meaning)) { dateOpen = !dateOpen }
-                                    .semantics { contentDescription = dateDescription }
-                                    .capBox(120.sp),
-                            )
-                        }
-                        if (festivalFrame != null) FrameOrnament(festivalFrame, numeral) else numeral()
-                        if (dateOpen) Balloon(dateRows) { dateOpen = false }
-                    }
-                }
-                for (festival in festivals) {
-                    val a = Annotation(festival.kanji, "${festival.romaji} — ${festival.english}", Tone.GOOD, Texts.JAPANESE_FESTIVAL[festival.kanji])
-                    Column(Modifier.clickable(role = Role.Button) { sheet = a }.padding(vertical = 4.dp)) {
-                        Text(festival.kanji, style = kanjiStyle.copy(fontSize = 30.sp, color = accent))
-                        Text("${festival.romaji} — ${festival.english}", style = body.copy(fontSize = 14.sp, color = Palette.muted))
-                    }
-                }
-                BalloonText(
-                    text = monthLabel,
-                    style = body.copy(fontSize = 22.sp, fontWeight = FontWeight.Medium),
-                    open = monthOpen,
-                    onToggle = { monthOpen = !monthOpen },
-                    description = stringResource(R.string.kyu_month_description, monthLabel, day.day),
-                    rows = listOf(
-                        BalloonRow(stringResource(R.string.row_traditional_name), "${day.monthName} · ${day.monthNameRomaji}"),
-                        BalloonRow(stringResource(R.string.row_meaning), day.monthNameEnglish),
-                        BalloonRow(stringResource(R.string.row_year), "${day.year}"),
+        // The leaf (ROADMAP U29): the date in the middle, the moon by the month, the 六曜 as the day's statement.
+        Text(stringResource(R.string.kyu_day), style = body.copy(fontSize = 13.sp, color = Palette.muted))
+        // The date and the moon open one balloon of facts (ROADMAP K6): the moon's age, as the almanac prints it
+        // beside the date, its phase, the month's length and the Gregorian date.
+        Box {
+            val scale = LocalLeafScale.current
+            val size = (if (festivalFrame != null) 120.sp else 216.sp) * scale
+            val numeral: @Composable () -> Unit = {
+                Text(
+                    "${day.day}",
+                    style = TextStyle(
+                        fontFamily = Mincho, fontWeight = FontWeight.Medium, fontSize = size,
+                        letterSpacing = (if (festivalFrame != null) (-4).sp else (-8).sp) * scale, color = if (festivalFrame != null) Sumi else Palette.text,
                     ),
+                    modifier = Modifier
+                        .clickable(role = Role.Button, onClickLabel = stringResource(R.string.action_meaning)) { dateOpen = !dateOpen }
+                        .semantics { contentDescription = dateDescription }
+                        .capBox(size),
                 )
             }
-            Box(Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.action_meaning)) { dateOpen = !dateOpen }) {
-                MoonGlyph(info.moonElongation, 64.dp, labels.moonPhase(info.moonElongation))
+            ShrinkToWidth { if (festivalFrame != null) FrameOrnament(festivalFrame, numeral) else numeral() }
+            if (dateOpen) Balloon(dateRows) { dateOpen = false }
+        }
+        for (festival in festivals) {
+            val a = Annotation(festival.kanji, "${festival.romaji} — ${festival.english}", Tone.GOOD, Texts.JAPANESE_FESTIVAL[festival.kanji])
+            Column(Modifier.clickable(role = Role.Button) { sheet = a }.padding(vertical = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(festival.kanji, style = kanjiStyle.copy(fontSize = 30.sp, color = accent))
+                Text("${festival.romaji} — ${festival.english}", style = body.copy(fontSize = 14.sp, color = Palette.muted, textAlign = TextAlign.Center))
             }
         }
-
-        Row(
-            Modifier.clickable(role = Role.Button) { sheet = rokuyo },
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(16.dp),
-        ) {
-            Text(day.rokuyo.kanji, style = kanjiStyle.copy(fontSize = 72.sp, color = accent).tight(1.0f))
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(day.rokuyo.romaji, style = body.copy(fontSize = 20.sp, fontWeight = FontWeight.SemiBold))
-                Text(stringResource(R.string.kyu_rokuyo_line, day.rokuyo.english), style = body.copy(fontSize = 13.sp, color = Palette.muted))
-                if (namesTimes) DayArc(rokuyoTimes, 76.dp, Modifier.padding(top = 4.dp))
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Box(Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.action_meaning)) { dateOpen = !dateOpen }) {
+                MoonGlyph(info.moonElongation, 26.dp, labels.moonPhase(info.moonElongation))
             }
+            BalloonText(
+                text = monthLabel,
+                style = body.copy(fontSize = 17.sp, color = Palette.muted),
+                open = monthOpen,
+                onToggle = { monthOpen = !monthOpen },
+                description = stringResource(R.string.kyu_month_description, monthLabel, day.day),
+                rows = listOf(
+                    BalloonRow(stringResource(R.string.row_traditional_name), "${day.monthName} · ${day.monthNameRomaji}"),
+                    BalloonRow(stringResource(R.string.row_meaning), day.monthNameEnglish),
+                    BalloonRow(stringResource(R.string.row_year), "${day.year}"),
+                ),
+            )
+        }
+
+        // The 六曜, the day's statement: the 旧暦 day has no tone (SPEC §10.4).
+        Column(
+            Modifier.clickable(role = Role.Button) { sheet = rokuyo }.padding(vertical = 4.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                Text(day.rokuyo.kanji, style = kanjiStyle.copy(fontSize = 48.sp, color = accent).tight(1.0f))
+                Text(day.rokuyo.romaji, style = body.copy(fontSize = 22.sp, lineHeight = 28.sp, fontWeight = FontWeight.Medium))
+            }
+            Text(stringResource(R.string.kyu_rokuyo_line, day.rokuyo.english), style = body.copy(fontSize = 14.sp, lineHeight = 19.sp, color = Palette.muted, textAlign = TextAlign.Center))
+            if (namesTimes) DayArc(rokuyoTimes, 96.dp, Modifier.padding(top = 4.dp))
         }
 
         rk.mark?.let { mark ->
@@ -241,8 +245,23 @@ fun KyurekiPage(
             }
         }
 
-        BriefRow(summary) { summaryOpen = true }
+        // The solar term stands on the leaf only on the day it begins, when it changes with the day; on the other
+        // days its box is the drawer's (ROADMAP U29).
+        if (day.termBeginning != null) {
+            Row(
+                Modifier.heightIn(min = 44.dp).clickable(role = Role.Button, onClickLabel = stringResource(R.string.action_meaning)) { sheet = term },
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                Text(day.currentTerm.kanji, style = kanjiStyle.copy(fontSize = 20.sp))
+                Text(day.currentTerm.romaji, style = body.copy(fontSize = 14.sp, color = Palette.muted))
+                Text(stringResource(R.string.kyu_begins_today), style = body.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = accent))
+            }
+        }
         onFirstRun?.let { FirstRunLine(stringResource(R.string.first_run_kyureki), it) }
+    }) {
+        // The drawer's first rows (ROADMAP U27, D31): the day in brief, then the solar term.
+        BriefRow(summary) { summaryOpen = true }
 
         // The term's box opens its sheet: the reading, how it was worked out and the whole ring (ROADMAP K6).
         Row(
@@ -278,7 +297,6 @@ fun KyurekiPage(
             }
         }
 
-    }) {
         SectionTitle(stringResource(R.string.section_choku))
         Column {
             AnnotationRow(chokuAnnotation(rk.choku, labels)) { sheet = it }

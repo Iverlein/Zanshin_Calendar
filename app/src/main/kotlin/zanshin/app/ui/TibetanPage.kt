@@ -23,6 +23,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -164,38 +167,33 @@ fun TibetanPage(
 
     PageColumns(modifier, top = {
         val practice = day.specialDay
-        // In a painted frame the numeral is a little smaller, so that it stands in the painted disc with room.
+        // The leaf (ROADMAP U28): the numeral in the middle, large; in a painted frame a little smaller, so that it
+        // stands in the painted disc with room. At a large font it is scaled down to the width.
         val frame = holiday?.let { frameOf(it.festival) } ?: practice?.let { frameOf(it) }
-        val size = if (frame != null) 156.sp else 168.sp
+        val scale = LocalLeafScale.current
+        val size = (if (frame != null) 156.sp else 216.sp) * scale
         val numeral: @Composable () -> Unit = {
             Text(
                 "${day.day}",
-                style = TextStyle(fontFamily = Mincho, fontWeight = FontWeight.Medium, fontSize = size, letterSpacing = (-6).sp, color = Palette.text),
+                style = TextStyle(fontFamily = Mincho, fontWeight = FontWeight.Medium, fontSize = size, letterSpacing = (if (frame != null) (-6).sp else (-8).sp) * scale, color = Palette.text),
                 modifier = Modifier.capBox(size),
             )
         }
-        val fromDawn: @Composable () -> Unit = {
-            Text(stringResource(R.string.tib_from_dawn), style = body.copy(fontSize = 13.sp, color = Palette.muted))
-        }
-        // A festival's or a practice day's numeral stands in its painted frame, the festival's first (SPEC §10.3); the
-        // day's tone beside the numeral, or under it where it does not fit there (ROADMAP U23, D27).
-        DayHeadline(
-            figure = { if (frame != null) FrameOrnament(frame, numeral) else numeral() },
-            label = fromDawn,
-            tone = { beside -> ToneLines(brief, beside) { summaryOpen = true } },
-        )
+        Text(stringResource(R.string.tib_from_dawn), style = body.copy(fontSize = 13.sp, color = Palette.muted))
+        // A festival's or a practice day's numeral stands in its painted frame, the festival's first (SPEC §10.3).
+        ShrinkToWidth { if (frame != null) FrameOrnament(frame, numeral) else numeral() }
         if (holiday != null && holidayAnnotation != null) {
-            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(
                     holiday.name,
-                    style = TextStyle(fontFamily = Mincho, fontWeight = FontWeight.Bold, fontSize = 40.sp, color = accent).tight(1.1f),
+                    style = TextStyle(fontFamily = Mincho, fontWeight = FontWeight.Bold, fontSize = 40.sp, color = accent, textAlign = TextAlign.Center).tight(1.1f),
                     modifier = Modifier.clickable(role = Role.Button) { sheet = holidayAnnotation },
                 )
                 // A title in phonetics carries its Tibetan (SPEC §8.1), on its own line under the headline.
                 holiday.festival.wylie?.let { w ->
-                    Text(withTibetan(Ewts.named(holiday.name, w).removePrefix(holiday.name).trim()), style = body.copy(fontSize = 16.sp, color = Palette.muted))
+                    Text(withTibetan(Ewts.named(holiday.name, w).removePrefix(holiday.name).trim()), style = body.copy(fontSize = 16.sp, color = Palette.muted, textAlign = TextAlign.Center))
                 }
-                Text(withTibetan(holiday.festival.english), style = body.copy(color = Palette.muted, lineHeight = 22.sp))
+                Text(withTibetan(holiday.festival.english), style = body.copy(color = Palette.muted, lineHeight = 22.sp, textAlign = TextAlign.Center))
                 // A festival on a practice day keeps the day's practice under its own name (SPEC §10.3).
                 practice?.let { sd ->
                     PracticeLine(sd, day.specialDayMovedFrom, balloon == TibetanBalloon.PRACTICE) { toggle(TibetanBalloon.PRACTICE) }
@@ -222,22 +220,21 @@ fun TibetanPage(
             }
         }
 
-        Column {
-            // The month by its Sanskrit name, as English writes it, with its Tibetan (SPEC §8.1).
+        // The month and the year on one line, each with its balloon (ROADMAP U28). The month's Sanskrit name with its
+        // Tibetan (SPEC §8.1) changes with the month, not the day, and stands in the balloon.
+        FlowRow(horizontalArrangement = Arrangement.Center, itemVerticalAlignment = Alignment.CenterVertically) {
             val monthWylie = day.monthNames.wylie
             val monthSaid = remember(monthWylie) { Thl.toPhonetic(monthWylie) }
-            val monthBracket = SpanStyle(fontSize = 16.sp, fontWeight = FontWeight.Normal, color = Palette.muted)
+            val line = body.copy(fontSize = 17.sp, color = Palette.muted)
             BalloonText(
-                text = buildAnnotatedString {
-                    append("${labels.month(day.month, day.leapMonth)} · ")
-                    append(namedTerm(day.monthNames.sanskrit, monthWylie, monthBracket))
-                },
-                style = body.copy(fontSize = 22.sp, fontWeight = FontWeight.Medium),
+                text = labels.month(day.month, day.leapMonth),
+                style = line,
                 open = balloon == TibetanBalloon.MONTH,
                 onToggle = { toggle(TibetanBalloon.MONTH) },
-                underline = false,
                 description = "${labels.month(day.month, day.leapMonth)}, ${monthSaid ?: monthWylie}",
                 rows = listOfNotNull(
+                    BalloonRow(stringResource(R.string.row_sanskrit), day.monthNames.sanskrit),
+                    BalloonRow(stringResource(R.string.row_tibetan), Ewts.named("", monthWylie).trim().removeSurrounding("(", ")")),
                     monthSaid?.let { BalloonRow(stringResource(R.string.row_say), it) },
                     BalloonRow(stringResource(R.string.row_animal), stringResource(R.string.tib_animal_month, gloss(day.monthNames.animal))),
                     BalloonRow(stringResource(R.string.row_season_kalacakra), day.monthNames.season),
@@ -246,12 +243,10 @@ fun TibetanPage(
                 ) + monthEntryRows(day, labels) + aspectRows(info.signs.month.forces, info.birthSign?.forces, listOf(Force.VITALITY, Force.BODY)),
                 actions = listOf(BalloonAction(stringResource(R.string.earth_lords_month_action)) { balloon = null; lordsOpen = LordsTab.MONTH }),
             )
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            CueIcon(CueGlyphs.of(day.yearElement), Palette.muted, 20.dp)
-            CueIcon(CueGlyphs.ANIMAL.getValue(day.yearAnimal), Palette.muted, 20.dp, modifier = Modifier.padding(end = 6.dp))
+            Text(" · ", style = line)
             BalloonText(
                 text = stringResource(R.string.tib_year_line, gloss(day.yearElement), gloss(day.yearAnimal)),
-                style = body.copy(fontSize = 17.sp, color = Palette.muted),
+                style = line,
                 open = balloon == TibetanBalloon.YEAR,
                 onToggle = { toggle(TibetanBalloon.YEAR) },
                 rows = listOf(
@@ -270,17 +265,19 @@ fun TibetanPage(
                     },
                 ),
             )
-            }
         }
 
-        // The hours above the day (ROADMAP U6): the combination period, which outweighs every factor of the
-        // day while it lasts (SPEC §5.12), stands before the day in brief.
+        // The day's tone, which opens the brief (ROADMAP U23, U28).
+        ToneLines(brief) { summaryOpen = true }
+
+        // The hours (ROADMAP U6): the combination period, which outweighs every factor of the day while it lasts
+        // (SPEC §5.12), stands on the leaf, before the works in the drawer.
         val hourSigns = remember(info.signs.date) { Forces.hours(info.signs.date) }
         HoursRow(summary, day, hourSigns, currentHour, nowMinute) { hoursFrom = it; hoursOpen = true }
-
-        BriefRow(brief) { summaryOpen = true }
         onFirstRun?.let { FirstRunLine(stringResource(R.string.first_run_tibetan), it) }
     }) {
+        // The drawer's first row (ROADMAP U27, D31): the day in brief.
+        BriefRow(brief) { summaryOpen = true }
 
         // Readings, each opening its sourced text.
         val forBirthYear = stringResource(R.string.tib_for_birth_year)

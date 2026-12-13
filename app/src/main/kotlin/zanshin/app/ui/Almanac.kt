@@ -27,12 +27,14 @@ import androidx.compose.material3.BottomSheetDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -148,10 +150,13 @@ fun GlossText(
 
 @Composable
 fun SectionTitle(text: String) {
+    // In a drawer the title tells it where it stands, for the names on the drawer's edge (ROADMAP U27).
+    val sections = LocalDrawerSections.current
+    if (sections != null) DisposableEffect(text) { onDispose { sections.offsets.remove(text) } }
     Text(
         text.uppercase(),
         style = body.copy(fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 1.2.sp, color = Palette.faint),
-        modifier = Modifier.padding(top = 8.dp),
+        modifier = Modifier.padding(top = 8.dp).then(if (sections != null) Modifier.onGloballyPositioned { sections.place(text, it) } else Modifier),
     )
 }
 
@@ -286,7 +291,9 @@ fun AnnotationRow(a: Annotation, onOpen: (Annotation) -> Unit) {
                 } else {
                     body.copy(fontSize = 16.sp, fontWeight = FontWeight.Medium)
                 },
-                modifier = a.spokenTitle?.let { spoken -> Modifier.semantics { contentDescription = spoken } } ?: Modifier,
+                // The title gives way, not the glyphs and the mark after it: a long title at a large font breaks, and
+                // "decides" stays whole (ROADMAP U27).
+                modifier = Modifier.weight(1f, fill = false).then(a.spokenTitle?.let { spoken -> Modifier.semantics { contentDescription = spoken } } ?: Modifier),
             )
                 a.glyphs?.invoke()
                 if (a.decides) DecidesMark(a.tone)
@@ -302,7 +309,7 @@ fun AnnotationRow(a: Annotation, onOpen: (Annotation) -> Unit) {
  */
 @Composable
 private fun DecidesMark(tone: Tone) {
-    Text(stringResource(R.string.brief_decides), style = body.copy(fontSize = 12.sp, lineHeight = 14.sp, fontWeight = FontWeight.SemiBold, color = toneColor(tone)))
+    Text(stringResource(R.string.brief_decides), style = body.copy(fontSize = 12.sp, lineHeight = 14.sp, fontWeight = FontWeight.SemiBold, color = toneColor(tone)), maxLines = 1, softWrap = false)
 }
 
 /**

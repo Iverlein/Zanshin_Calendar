@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.Layout
@@ -18,6 +19,7 @@ import androidx.compose.ui.layout.SubcomposeLayout
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -112,60 +114,16 @@ fun FrameOrnament(frame: Frame, content: @Composable () -> Unit) {
 }
 
 /**
- * The day's numeral [figure], bare or in its painted frame, with [label] ("from dawn") beside it: the label keeps
- * the width of its longest word, so that it never breaks inside one, and the figure takes the rest. [tone], the
- * Tibetan day's tone (ROADMAP U23, D27), stands under the label, beside the numeral, where each of its short lines
- * fits whole there and the whole beside the numeral's height; otherwise it is set as one line under the numeral,
- * above the month (a festival's frame, a large font, Russian). Which of the two is found by measuring the lines.
- */
-@Composable
-fun DayHeadline(figure: @Composable () -> Unit, label: @Composable () -> Unit, tone: (@Composable (beside: Boolean) -> Unit)? = null) {
-    SubcomposeLayout { constraints ->
-        val bounded = constraints.hasBoundedWidth
-        val gap = 12.dp.roundToPx()
-        val toneGap = 10.dp.roundToPx()
-        val text = subcompose("label") { Box { label() } }.single()
-        val least = text.minIntrinsicWidth(Constraints.Infinity)
-        val figureMax = if (bounded) (constraints.maxWidth - gap - least).coerceAtLeast(0) else Constraints.Infinity
-        val placedFigure = subcompose("figure") { Box { figure() } }.single().measure(Constraints(maxWidth = figureMax))
-        val free = if (bounded) (constraints.maxWidth - placedFigure.width - gap).coerceAtLeast(0) else Constraints.Infinity
-        val placedText = text.measure(Constraints(maxWidth = free))
-        var beside: Placeable? = null
-        var under: Placeable? = null
-        if (tone != null) {
-            val b = subcompose("beside") { Box { tone(true) } }.single()
-            val fits = b.maxIntrinsicWidth(Constraints.Infinity) <= free &&
-                placedText.height + toneGap + b.maxIntrinsicHeight(free) <= placedFigure.height
-            if (fits) {
-                beside = b.measure(Constraints(maxWidth = free))
-            } else {
-                val full = if (bounded) constraints.maxWidth else Constraints.Infinity
-                under = subcompose("under") { Box { tone(false) } }.single().measure(Constraints(maxWidth = full))
-            }
-        }
-        val right = placedText.height + (beside?.let { toneGap + it.height } ?: 0)
-        val top = max(placedFigure.height, right)
-        val width = maxOf(placedFigure.width + gap + max(placedText.width, beside?.width ?: 0), under?.width ?: 0)
-        layout(if (bounded) min(width, constraints.maxWidth) else width, top + (under?.let { toneGap + it.height } ?: 0)) {
-            placedFigure.place(0, 0)
-            placedText.place(placedFigure.width + gap, 0)
-            beside?.place(placedFigure.width + gap, placedText.height + toneGap)
-            under?.place(0, top + toneGap)
-        }
-    }
-}
-
-/**
  * The practice day's name under the numeral, opening a balloon with the day's reading and its rows (the practice,
  * when it is strong); a skipped date's day says where it comes from.
  */
 @Composable
 fun PracticeLine(day: SpecialDay, movedFrom: Int?, open: Boolean, onToggle: () -> Unit) {
     val reading = Texts.SPECIAL_DAY.getValue(day)
-    Column {
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
         BalloonText(
             text = withTibetan(day.english),
-            style = body.copy(fontSize = 19.sp, fontWeight = FontWeight.Medium, color = practiceColor(day), lineHeight = 25.sp),
+            style = body.copy(fontSize = 19.sp, fontWeight = FontWeight.Medium, color = practiceColor(day), lineHeight = 25.sp, textAlign = TextAlign.Center),
             open = open,
             onToggle = onToggle,
             lead = reading.summary,

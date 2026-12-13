@@ -51,15 +51,13 @@ import zanshin.core.tibetan.TibetanDay
 import zanshin.core.tibetan.risingSign
 
 /**
- * The hours above the day (ROADMAP U6, SPEC §10.3): the combination period, the one factor the
- * texts put above every factor of the day (WB vol. 2, p. 376), as a row before the day in brief. A
- * strip of the twelve two-hour periods from 05:00, each coloured by the White Beryl's verdict on the
- * sign rising in it, with the present moment marked on today's page; under it, today, the present
- * hour with its sign and verdict, and the periods that run against the day's tone
- * ([DaySummary.hoursAgainst]) on one line in short form ([HoursShortForm], ROADMAP U11), "hours to
- * avoid 05–09 · 11–13". A tap on a run opens the hours panel at its hour through [onHour], a tap
- * elsewhere on the row, the strip included, at the present one. Nothing is weighed anew. Screen
- * readers get the present hour and every run's full times, with an action for each.
+ * The hours on the leaf (ROADMAP U6, U28, SPEC §10.3): the combination period, the one factor the texts put above
+ * every factor of the day (WB vol. 2, p. 376). A strip of the twelve two-hour periods from 05:00, each coloured by
+ * the White Beryl's verdict on the sign rising in it, with the present moment marked on today's page; under it,
+ * today, one line: the present period's side and the hour it lasts to ("now good, until 19:00"). A tap opens the
+ * hours panel through [onHour] at the present hour; the runs against the day's tone are read there (D31). Nothing
+ * is weighed anew. Screen readers get the present hour with its sign and every run's full times, with an action
+ * for each.
  */
 @Composable
 fun HoursRow(summary: DaySummary, day: TibetanDay, hourSigns: List<HourSign>, current: Int?, nowMinute: Int?, onHour: (Int?) -> Unit) {
@@ -79,14 +77,19 @@ fun HoursRow(summary: DaySummary, day: TibetanDay, hourSigns: List<HourSign>, cu
             stringResource(if (tones[i] == Tone.GOOD) R.string.hours_period_good else R.string.hours_period_bad),
         )
     }
-    val against = summary.hoursAgainst.map { HoursShortForm.span(it) to it.first }
+    // The present side and the hour it lasts to, at the latest the day's end at 05:00.
+    val nowShort = current?.let { i ->
+        var last = i
+        while (last < 11 && tones[last + 1] == tones[i]) last++
+        stringResource(if (tones[i] == Tone.GOOD) R.string.leaf_now_good else R.string.leaf_now_avoid, "%02d:00".format(HoursShortForm.startHour(last + 1)))
+    }
     // Every run's times for screen readers, each with an action that opens its hour.
     val runs = hours.periods.map { clockSpan(5 * 60 + it.first * 120, it.count * 120) to it }
     val runLabels = mapOf(Tone.GOOD to stringResource(R.string.brief_hours_good), Tone.BAD to stringResource(R.string.brief_hours_bad))
     val spoken = label + ": " + (nowText?.let { "$it; " } ?: "") + runLabels.entries.joinToString("; ") { (tone, name) ->
         name + " " + runs.filter { it.second.tone == tone }.joinToString { it.first }
     }
-    Row(
+    Column(
         Modifier
             .fillMaxWidth()
             .heightIn(min = 44.dp)
@@ -94,76 +97,16 @@ fun HoursRow(summary: DaySummary, day: TibetanDay, hourSigns: List<HourSign>, cu
             .clearAndSetSemantics {
                 contentDescription = spoken
                 customActions = runs.map { (time, run) -> CustomAccessibilityAction("$openHour, $time") { onHour(run.first); true } }
-            },
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
+            }
+            .padding(vertical = 6.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                Text(label, style = body.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold))
-                HourStrip(tones, nowMinute, Modifier.weight(1f))
-            }
-            nowText?.let {
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    ToneDot(tones[current!!])
-                    Text(it, style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.muted))
-                }
-            }
-            // The hours against the day's tone in short form (ROADMAP U11), one line: on an unlucky day those to be
-            // accomplished, on a lucky day those to avoid, under the In brief line's words. The full times are in the
-            // brief's "By the hour" and in what a screen reader hears.
-            if (against.isNotEmpty()) {
-                val tone = if (summary.verdict!!.tone == Tone.GOOD) Tone.BAD else Tone.GOOD
-                ShortHours(stringResource(if (tone == Tone.BAD) R.string.brief_avoid else R.string.brief_good), toneColor(tone), against, openHour, onHour)
-            }
-        }
-        Icon(Icons.ChevronRight, contentDescription = null, tint = Palette.faint, modifier = Modifier.size(18.dp))
-    }
-}
-
-/**
- * The runs of [against], each its short span and the period it begins, after [label] in [colour], on one line
- * (ROADMAP U11): "avoid 05–09 · 11–13 · 17–19 · 23–01", each span a tap that opens its hour. Four runs fit at
- * font scale 1.3 in English and Russian; a day with five, which some months have, or a larger font scale, is set
- * smaller rather than broken over two lines. Android scales small text more than large, so the size that fits is
- * found by measuring again, not by the ratio of the widths alone.
- */
-@Composable
-private fun ShortHours(label: String, colour: Color, against: List<Pair<String, Int>>, openHour: String, onHour: (Int?) -> Unit) {
-    val measurer = rememberTextMeasurer()
-    // Semi-bold: "good" is set in the text's own colour (ROADMAP U22, D25), and its weight marks it.
-    val labelStyle = body.copy(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = colour)
-    val spanStyle = body.copy(fontSize = 14.sp)
-    val sepStyle = body.copy(fontSize = 13.sp, color = Palette.faint)
-    val gap = 8.dp
-    BoxWithConstraints(Modifier.fillMaxWidth()) {
-        val density = LocalDensity.current
-        val available = with(density) { maxWidth.toPx() }
-        val k = remember(label, against, density, available) {
-            fun w(text: String, style: TextStyle, k: Float) =
-                measurer.measure(text, style.copy(fontSize = style.fontSize * k), maxLines = 1, softWrap = false).size.width
-            fun natural(k: Float) = w(label, labelStyle, k) + with(density) { (gap * k).toPx() } +
-                against.sumOf { w(it.first, spanStyle, k) } + (against.size - 1) * w(HoursShortForm.SEPARATOR, sepStyle, k)
-            var k = 1f
-            repeat(6) {
-                val n = natural(k)
-                if (n <= available) return@remember k
-                k *= available / n * 0.98f
-            }
-            k
-        }
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(label, style = labelStyle.copy(fontSize = labelStyle.fontSize * k), maxLines = 1, softWrap = false)
-            Spacer(Modifier.width(gap * k))
-            against.forEachIndexed { i, (span, hour) ->
-                if (i > 0) Text(HoursShortForm.SEPARATOR, style = sepStyle.copy(fontSize = sepStyle.fontSize * k), maxLines = 1, softWrap = false)
-                Text(
-                    span,
-                    style = spanStyle.copy(fontSize = spanStyle.fontSize * k),
-                    maxLines = 1,
-                    softWrap = false,
-                    modifier = Modifier.clickable(role = Role.Button, onClickLabel = openHour) { onHour(hour) }.padding(vertical = 4.dp),
-                )
+        HourStrip(tones, nowMinute, Modifier.fillMaxWidth())
+        if (nowShort != null && current != null) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ToneDot(tones[current])
+                Text(nowShort, style = body.copy(fontSize = 14.sp, lineHeight = 19.sp, color = Palette.muted))
             }
         }
     }

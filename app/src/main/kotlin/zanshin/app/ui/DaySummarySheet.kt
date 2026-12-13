@@ -68,14 +68,13 @@ import zanshin.core.tibetan.OwnDay
 private val termStyle get() = body.copy(fontFamily = Mincho, fontWeight = FontWeight.Bold, fontSize = 15.sp)
 
 /**
- * The Tibetan day's tone by the numeral (SPEC §10.3; ROADMAP U23, D27): its mark and words, what decided it, on a day
- * whose lists run against it ([DaySummary.againstTone]) the count of the other side in words (U24, D26), and on the
- * person's enemy weekday or death mansion that every work is to be avoided. [beside] sets them as short lines to the
- * right of the numeral, else as one line under it. A tap opens the brief's sheet through [onOpen]; on today's page
+ * The Tibetan day's tone on the leaf (ROADMAP U23, U28): its mark and words, and under them what decided it and,
+ * on a day whose lists run against the tone ([DaySummary.againstTone], U24), the count of the other side in words;
+ * on the person's enemy weekday or death mansion that every work is to be avoided. A tap opens the brief's sheet.
  * [summary] is the present hour's lists, which the count follows.
  */
 @Composable
-fun ToneLines(summary: DaySummary, beside: Boolean, onOpen: () -> Unit) {
+fun ToneLines(summary: DaySummary, onOpen: () -> Unit) {
     val v = summary.verdict ?: return
     val day = stringResource(if (v.tone == Tone.GOOD) R.string.brief_day_good else R.string.brief_day_bad)
     val by = byShort(v)
@@ -84,38 +83,22 @@ fun ToneLines(summary: DaySummary, beside: Boolean, onOpen: () -> Unit) {
     }
     val avoidAll = if (summary.avoidAll.isNotEmpty()) stringResource(R.string.brief_avoid_all) else null
     val spoken = listOfNotNull(day, by, against, avoidAll).joinToString(", ")
-    val words = body.copy(fontSize = 15.sp, lineHeight = 20.sp)
-    val quiet = body.copy(fontSize = 14.sp, lineHeight = 19.sp, color = Palette.muted)
-    // The lines under the first stand where its words begin, after the mark and its gap.
-    val indent = 18.dp
+    val quiet = body.copy(fontSize = 14.sp, lineHeight = 19.sp, color = Palette.muted, textAlign = TextAlign.Center)
     Column(
         Modifier
             .heightIn(min = 44.dp)
             .clickable(role = Role.Button, onClickLabel = stringResource(R.string.kyu_day_in_brief), onClick = onOpen)
             .clearAndSetSemantics { contentDescription = spoken }
             .padding(vertical = 2.dp),
-        verticalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically),
     ) {
-        if (beside) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                ToneDot(v.tone)
-                Text(day, style = words, maxLines = 1)
-            }
-            Text(by, style = quiet, modifier = Modifier.padding(start = indent))
-            against?.let { Text(it, style = quiet, modifier = Modifier.padding(start = indent)) }
-        } else {
-            Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                ToneDot(v.tone, modifier = Modifier.padding(top = 5.dp))
-                Text(
-                    buildAnnotatedString {
-                        append(day)
-                        withStyle(SpanStyle(color = Palette.muted, fontSize = 14.sp)) { listOfNotNull(by, against).forEach { append(" · $it") } }
-                    },
-                    style = words,
-                )
-            }
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            ToneDot(v.tone, size = 12.dp)
+            Text(day, style = body.copy(fontSize = 22.sp, lineHeight = 28.sp, fontWeight = FontWeight.Medium))
         }
-        avoidAll?.let { Text(it, style = quiet.copy(color = Palette.bad), modifier = Modifier.padding(start = indent)) }
+        Text(listOfNotNull(by, against).joinToString(" · "), style = quiet)
+        avoidAll?.let { Text(it, style = quiet.copy(color = Palette.bad)) }
     }
 }
 

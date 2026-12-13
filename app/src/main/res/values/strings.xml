@@ -200,8 +200,8 @@
     <!-- action label for screen readers -->
     <string name="kyu_day_in_brief">Day in brief</string>
     <string name="kyu_in_brief">In brief</string>
-    <string name="first_run_tibetan">Tap any row for its reading; the solid dot decides the day</string>
-    <string name="first_run_kyureki">Tap any row for its reading; every kanji shows its English on tap</string>
+    <string name="first_run_tibetan">The day\'s readings are below: pull the panel up or tap a section\'s name; the solid dot decides the day</string>
+    <string name="first_run_kyureki">The day\'s readings are below: pull the panel up or tap a section\'s name; every kanji shows its English on tap</string>
     <string name="first_run_dismiss">Dismiss</string>
     <string name="kyu_brief_counts">good for %1$d · avoid %2$d</string>
     <!-- appended to kyu_brief_counts; keep the leading space -->
@@ -508,6 +508,11 @@
     <!-- The hours row above the day (ROADMAP U6): "Hours", a strip of the twelve, then the present hour -->
     <string name="hours_row_label">Hours</string>
     <string name="hours_row_now">now · %1$s %2$s · %3$s rises · %4$s</string>
+    <!-- The leaf's line under the hour strip, today: the present combination period's side and the hour it lasts to, %1$s a clock time "19:00" -->
+    <string name="leaf_now_good">now good, until %1$s</string>
+    <string name="leaf_now_avoid">now to avoid, until %1$s</string>
+    <!-- Screen readers: the handle of the drawer that holds a day page's sections -->
+    <string name="drawer_sections">The day\'s sections</string>
     <string name="hours_strip_description">The twelve hours from 05:00, each coloured by its combination period</string>
     <string name="brief_festival_note">The tone is the day\'s for its works; it does not weigh the merit of the festival or observance.</string>
     <string name="brief_note_tibetan">Weighed by one rule for the day and for each work. Where the named combination of weekday and mansion and the element pair agree, the combination is the day\'s result, and what any other factor says against it is outweighed, even where the weekday and the mansion agree; it decides a work only where the element pair names it, so a lucky day keeps the date\'s and the weekday\'s prohibitions. Where the two disagree, and for every other work, the strongest factor that takes a side decides, in this order: Rāhu, the weekday, the mansion, the special days of weekday and mansion (one voice, and none when they disagree), the date, the karaṇa, the yoga and the day animal. Mixed factors are weighed by their strength, not by their number. Rāhu, the mansion and the day animal have no tone of their own and decide only the works they name; the trigram decides only works no other factor names. Outweighed factors are not shown.</string>
