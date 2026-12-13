@@ -2574,8 +2574,10 @@ T2.6, which changes no day's tone; 2,087 before the mansions' verses,
 T2.5); 3,892 were under an earlier rule, which let the
 special days decide and each work go to its strongest voice. A day's tone
 and its prohibitions are separate questions, and a lucky day may still
-have much to avoid, so the In brief row gives the two counts beside its
-glyphs (§10.3). `DaySummaryTest` keeps these numbers.
+have much to avoid, so on a day whose lists run against its tone the
+tone's line by the numeral says how many works stand on the other side
+(`DaySummary.againstTone`; §10.3, ROADMAP U24, D26), and the brief's sheet
+gives both counts. `DaySummaryTest` keeps these numbers.
 
 ### 5.13 Rāhu, the hours and the combination period
 
@@ -3757,8 +3759,17 @@ canvas "Zanshin Calendar — basic design".
   colour value (`PaletteTest`). Each theme holds text and muted text at
   4.5:1 on the page, the sheets and the raised cells, the tones and the
   accents at 4.5:1 where they colour text, faint text and every dot and
-  ring at 3:1 (WCAG 2.1, 1.4.3 and 1.4.11), and good, mixed and bad
-  apart in lightness as well as hue. The window is drawn in the theme's
+  ring at 3:1 (WCAG 2.1, 1.4.3 and 1.4.11). Good is the theme's text
+  colour, so that the app has no green (ROADMAP U22, D25, built
+  2026-12-13): a light mark on the dark themes, an ink mark on the light
+  ones, beside vermilion for bad and gold for mixed, the red and black of a
+  printed almanac; until then good was a green, 1.33–1.47:1 from bad on
+  every theme, which told the two apart by hue alone. Bad and mixed stand
+  apart from good and from each other in lightness as well as hue, and
+  each tone is drawn in a shape of its own (§10.7), the second cue WCAG
+  1.4.1 asks for; the colours cannot be that cue as well, since bad
+  standing 3:1 from the text and 4.5:1 as text on the raised cells would
+  take 13.5:1 between text and cell, and no theme has more than 12.4. The window is drawn in the theme's
   page before Compose (`themes.xml`, a style per theme, Maroon's on
   Ink's, Sepia's on Paper's, System's by `values-night`), the status and navigation bar icons dark on a light
   page, and from Android 13 the splash of the next launch takes the
@@ -3776,8 +3787,10 @@ canvas "Zanshin Calendar — basic design".
   its weekday, where the whole date does not fit beside the calendar toggle
   (`pattern_header_date_no_year`, then `pattern_short_date`); where even the
   short date has no room, the date goes on a line of its own under the menu.
-  The sky line moves the noon's altitude into its balloon ("Sun at noon")
-  where the three times would not fit with it. The hours' short form is set
+  The sky line holds the three times alone, the noon's altitude in its
+  balloon ("Sun at noon"; ROADMAP U26), so it fits at any scale; until U26
+  the altitude stood on the line and moved into the balloon where the
+  three times would not fit with it. The hours' short form is set
   smaller, never broken over two lines (§10.3), and a grid cell, a tab or a
   title row grows taller rather than clip its text; tabs that do not fit as
   equal segments take each its name's width and scroll sideways. From 600 dp
@@ -3822,12 +3835,15 @@ canvas "Zanshin Calendar — basic design".
 - Opens on today, in the **calendar last viewed**.
 - **Swipe left/right** moves one day.
 - **Switching calendars:** two entries at the top of the side menu, and in
-  the header a toggle of two segments, "Tibetan | 旧暦" (ROADMAP U15, built
-  2026-10-11): the calendar shown filled in its accent, saffron or
-  vermilion, the other outlined in its own; a tap on the other switches.
-  Screen readers get the two as tabs, the shown one selected. Until U15 the
-  header held a pill naming the calendar shown with a swap icon, which read
-  either as "this is Tibetan" or as "go to Tibetan".
+  the header two tabs, "Tibetan | 旧暦" (ROADMAP U15, built 2026-10-11; U26,
+  D28, built 2026-12-13): the calendar shown in its accent, saffron or
+  vermilion, over a line of 2 dp in it, the other in muted text, with no
+  fill and no outline, each taking the header's 44 dp to the touch; a tap
+  on the other switches. Screen readers get the two as tabs, the shown one
+  selected. Until U26 the shown calendar was a segment filled in its
+  accent and the other outlined, the brightest thing on every screen;
+  until U15 the header held a pill naming the calendar shown with a swap
+  icon, which read either as "this is Tibetan" or as "go to Tibetan".
 - **Switching people:** once two or more people are saved (§10.5), the
   header holds a ring with the chosen person's initials (the person glyph
   for a name left blank or for no one), between the date and the calendar's
@@ -3862,7 +3878,20 @@ canvas "Zanshin Calendar — basic design".
 
 ### 10.3 Tibetan view
 
-- **Headline:** the day number, with the month under it. On a festival
+- **Headline:** the day number, with the month under it. Beside the
+  number, under "from dawn", the day's tone (ROADMAP U23, D27, built
+  2026-12-13): its mark and words, "an unlucky day", and under them what
+  decided it, "by the combination", as the Day widget has them (§10.6); on
+  a day whose lists run against its tone the count of the other side as a
+  third line, "81 works still good" (U24, D26), on today's page the
+  present hour's count as the In brief row's lists follow it; on the
+  person's enemy weekday or death mansion "every work to avoid, for you"
+  under them. The whole opens the brief's sheet. Where the lines do not
+  fit beside the number whole (a painted frame, a large font, Russian),
+  they stand as one line under the number and above the month, found by
+  measuring them (`DayHeadline`, `ToneLines`). Until U23 the tone stood on
+  the In brief row, under the hours and below the middle of the first
+  screen, and on a festival under the first screen. On a festival
   the number stands in the festival's painted frame and the festival's
   name, at 40 sp, under it, opening its reading; its Tibetan and its
   English follow, then the practice day's name where the festival falls on
@@ -3928,8 +3957,9 @@ canvas "Zanshin Calendar — basic design".
   begin in it; a comet when the count marks the month; then the month's
   element and its vitality and body (§5.9), with a birth date set each with its pebbles
   and relation to yours, as in the year's balloon.
-- **Repeated day:** each of the two days carries a small tag, "first of two" /
-  "second of two".
+- **Repeated day:** each of the two days carries a short note in muted
+  text, "first of two" / "second of two" (a pill until ROADMAP U25, which
+  looked like a button and opened nothing).
 - **Skipped day:** the day after the gap carries a note, "day 24 is
   omitted". A holiday moved back by a skipped date says "moved from day N".
 - **Leap month:** "Leap 2nd month".
@@ -3953,7 +3983,9 @@ canvas "Zanshin Calendar — basic design".
   the brief, since the combination period outweighs every factor of the
   day while it lasts (§5.12, §5.13): a strip of the twelve two-hour
   periods from 05:00, each coloured by the White Beryl's verdict on the
-  sign rising in it, the clock hour under every third and, on today's
+  sign rising in it, a period to avoid at half the height of one to be
+  accomplished, on the same foot, so that the strip is read by its height
+  as well as its colour (ROADMAP U22), the clock hour under every third and, on today's
   page, the present moment as a mark; under it, today, the present hour
   with its sign and verdict ("now · Horse hour 11:00–13:00 · Sagittarius
   rises · to be accomplished"), and the combination periods that run
@@ -3982,12 +4014,16 @@ canvas "Zanshin Calendar — basic design".
   Almanac's heading.
 - **In brief:** under the hours, one row of glyphs, however many works
   the day names: the families of the heaviest works good and of the
-  heaviest to avoid, weighed as §5.12 says (§10.7), with the day's tone and, in a few words, what decided it
-  ("a lucky day · by the combination", "an unlucky day · by Tuesday",
-  the factor named as the weighing found it, §5.12); over each side's glyphs, how many works
-  the day names good and to avoid ("good 53", "avoid 36"; §10.7), since the row
-  cannot show the proportion and on 11 % of days the lists run against
-  the tone (§5.12; decided by the owner, 2026-10-07). On today's page the
+  heaviest to avoid, weighed as §5.12 says (§10.7), under the words
+  "good" and "avoid" without a number (ROADMAP U24, D26, built
+  2026-12-13). The day's tone and what decided it ("a lucky day · by the
+  combination", "an unlucky day · by Tuesday", the factor named as the
+  weighing found it, §5.12) stand by the numeral (*Headline*), with the
+  count of the other side on the 11 % of days whose lists run against the
+  tone; screen readers still hear both counts here. From the owner's
+  decision of 2026-10-07 to U24 the row carried the tone and, over each
+  side, how many works the day names good and to avoid ("good 53",
+  "avoid 36") every day, which read as a score. On today's page the
   row and its sheet give the works as they stand in the present hour
   (ROADMAP U21; the owner, 2026-10-16), as the haircut row does
   (*Works*, below): every work the combination period of the sign now
@@ -3995,7 +4031,7 @@ canvas "Zanshin Calendar — basic design".
   it outweighs every factor of the day (§5.13), and a work the day names
   nowhere joins the lists; the rest keep the day's weighing, and the
   day's tone and what decided it stay the day's (`DaySummary.atHour`).
-  The counts and glyphs follow, the period's works the heaviest, and
+  The glyphs and the headline's count follow, the period's works the heaviest, and
   both move on with the clock. Another day's row and sheet, and the
   person's day of every work to avoid, which no hour outweighs, are the
   day's weighing. The row opens the tone with its
@@ -4097,7 +4133,9 @@ canvas "Zanshin Calendar — basic design".
   rank of §5.12, one row each: the combination, Rāhu, weekday (§5.11),
   lunar mansion (§5.10, no dot: it has no tone of its own), special days,
   lunar date, karaṇa and yoga (§5.11), the one that decided the day's tone
-  with a small "decides" mark outlined in its tone. The combination is
+  with the word "decides" after its title in its tone, plain semi-bold
+  text at 12 sp (ROADMAP U25; an outlined pill at 11 sp until then, which
+  looked like a button inside the row that is itself the tap). The combination is
   one row, "Combination" (ROADMAP U1): the dots of the named combination
   and the element pair side by side, the two elements' glyphs, and a
   subtitle naming both parts and whether they agree ("Pestle ·
@@ -4106,8 +4144,8 @@ canvas "Zanshin Calendar — basic design".
   each reading in turn, the named combination with the table of the 28
   and the element pair with the grid of the ten. The section's heading
   names what decides the day ("Almanac · by the combination", "by
-  Tuesday"; ROADMAP U6), and only the deciding voice's dot is solid: every
-  other row's dot is an outline (10 dp with a 2 dp ring, ROADMAP U12, built
+  Tuesday"; ROADMAP U6), and only the deciding voice's mark is solid: every
+  other row's is its shape's contour (§10.7; 10 dp with a 2 dp ring, ROADMAP U12, built
   2026-10-11; 8 dp with a 1.5 dp ring until then, which hardly showed on
   the ink page), "not deciding today" to a screen reader,
   and its sheet says under the gloss that its tone does not decide the
@@ -4360,9 +4398,11 @@ canvas "Zanshin Calendar — basic design".
 - **In brief:** a line under the rokuyō (and under the day mark) shows the
   glyphs of the activity families the day's annotations name good and to
   avoid (§10.7), a family in the mixed colour when one of its activities is
-  named both ways, each side under its word and count as on the Tibetan
-  page ("good 10", "avoid 17"), eight glyphs at most (ROADMAP U16, built
-  2026-10-11); screen readers hear the counts. It opens the breakdown. The breakdown lists each activity
+  named both ways, each side under its word and count in muted text
+  ("good 10", "avoid 17"; ROADMAP U24, D26: the 旧暦 has no tone, so the
+  counts are its summary, and in the tones' colours until then), eight
+  glyphs at most (ROADMAP U16, built 2026-10-11); screen readers hear the
+  counts. It opens the breakdown. The breakdown lists each activity
   with the annotations that name it, the annotations by tone, the day mark, and
   for the owner the 三箇の悪日 and the 九星気学 relation, and the annotations
   set aside by the lower band's rules (§7.5) under the one that sets them
@@ -4374,8 +4414,10 @@ canvas "Zanshin Calendar — basic design".
   aside says so ("set aside"), and its reading names what set it aside; a
   heavier 歳下食 names the bad days that make it so; the 二十八宿 row held by
   §64 says "good side not counted today", its details why.
-- **Solar term:** always shown — "秋分 · until 8 Oct"; highlighted
-  on the day a new one begins. The box opens the term's sheet (ROADMAP
+- **Solar term:** always shown — "秋分 · until 8 Oct"; on the day a new
+  one begins, "begins today" in semi-bold in the page's accent (plain text
+  since ROADMAP U25; a filled pill before, which looked like a button
+  inside the box that is itself the tap). The box opens the term's sheet (ROADMAP
   K6, the owner's rule of 2026-10-14 that every row of this page opens a
   reading or a balloon of facts, as on the Tibetan page) with the three
   parts a Tibetan sheet has. *The reading* (`reading.SolarTerm.*`, in the
@@ -4559,11 +4601,12 @@ its stay, opening §53's reading with the course as a row. Each 干支
   (seconds of the day) and `notice_next` (the next notice, epoch
   milliseconds, for the subtitle).
 - **Local sky line:** sunrise, true solar noon (the sun's transit, not
-  12:00) with the sun's altitude then, and sunset, each with its icon, on
-  one line of 44 dp pinned under the page (ROADMAP U8, built 2026-10-11).
-  Facts only, read once a day, so the line keeps to a twentieth of the
-  screen: the place is not on it but in the balloon a tap on the line
-  opens, with "Change location" as its action. With no place set the line
+  12:00) and sunset, each with its icon, on one line of 44 dp pinned under
+  the page (ROADMAP U8, built 2026-10-11). Facts only, read once a day, so
+  the line keeps to a twentieth of the screen: the place and the sun's
+  altitude at noon ("Sun at noon 31.6°"; ROADMAP U26, built 2026-12-13,
+  on the line until then) are not on it but in the balloon a tap on the
+  line opens, with "Change location" as its action. With no place set the line
   says "Set a location for sunrise and sunset" and opens the location
   screen. Until U8 the place stood on a second line, the two about 110 dp.
 - **Choose a day**, under the two calendars: the election (§10.8) of the
@@ -4596,10 +4639,10 @@ page does (`DayInfo`, `DaySummary`), nothing weighed anew:
 
 - **Day** (2 × 2 cells): the civil date ("Fri 16 Oct") and the calendar's
   name in its accent, the calendar's day as a numeral beside its month,
-  and on the Tibetan page the day's tone with its dot and its reason as
-  the In brief row words them ("a lucky day", "by the combination"); on
+  and on the Tibetan page the day's tone with its mark and its reason as
+  the page's headline words them ("a lucky day", "by the combination"); on
   the 旧暦, which has no tone (§7.5), the In brief line's counts in their
-  place ("good 7", "avoid 3"). On the person's enemy weekday or death
+  place, in muted text as on the page ("good 7", "avoid 3"). On the person's enemy weekday or death
   mansion the brief's line "every work to avoid, for you" under the tone.
 - **Day and hours** (4 × 2 cells): the same facts, the numeral beside the
   month and date, the tone and reason on one line; then on the Tibetan
@@ -4628,7 +4671,8 @@ page does (`DayInfo`, `DaySummary`), nothing weighed anew:
 
 The widget takes the app's theme (§10.5): its page, text and tones are
 the theme's, the strip's tones laid over the page as the hours row lays
-them. System follows the phone's dark setting by itself from Android 12
+them, a period to avoid at half the cell's height, and each tone's mark in
+its shape as on the page (§10.7, ROADMAP U22). System follows the phone's dark setting by itself from Android 12
 (each colour given for day and night); before it, the setting at the
 last update stands until the next. It takes the app's language. Its text
 follows the font scale up to 1.15, at which both sizes' lines fit their
@@ -4661,6 +4705,19 @@ Glyphs and diagrams are drawn for this app (`ui/CueGlyphs.kt`,
 kanji drawn inside one are explained by its caption, which names the cell
 last tapped, today's at first (§10.1: every kanji shows its English on tap).
 
+- **Tone marks** (ROADMAP U22, D25, built 2026-12-13). Wherever a tone
+  is drawn, its mark has a shape of its own as well as its colour, so that
+  no reader needs the hue (WCAG 1.4.1): a circle for good, a diamond for
+  bad, a circle half filled for mixed, a smaller circle (6 of 10 dp) for
+  neutral (`ToneDot`, `toneShape`; the dials draw the same, the widget its
+  own drawables). A voice shown but not deciding (§10.3) has its shape's
+  contour at a fifth of its size, the half circle's with its diameter, so
+  that solid still means "decides". The hour strip, the hours panel's rings
+  and the wide widget's strip draw a period to avoid at half the height or
+  width of one to be accomplished. Where "good" stands as a word in the
+  text's own colour ("good 05–07", "good for"), it is set semi-bold. A
+  greyscale copy of a screen tells every good mark from every bad one.
+  Until U22 every mark was a circle told by hue alone.
 - **Activity families.** Each `Activity` has an `ActivityFamily` (38, from
   everything, weddings and journeys to rites, haircuts and conduct), one glyph
   each; a test fails on a family no activity uses, another on a family
@@ -4700,8 +4757,10 @@ last tapped, today's at first (§10.1: every kanji shows its English on tap).
   `tools/glyph_sheet.py` draws them beside their families' to look at.
 - **In brief line.** Both pages alike (ROADMAP U16, built 2026-10-11): one
   row of glyphs, the families named good, then those to avoid, each side
-  under its word and its count in its tone ("good 53", "avoid 36"; on the
-  person's enemy weekday or death mansion the avoid side alone); four
+  under its word: on the Tibetan page the word alone in its tone ("good",
+  "avoid"), on the 旧暦 page with its count in muted text ("good 10",
+  "avoid 17"; ROADMAP U24, D26); on the person's enemy weekday or death
+  mansion the avoid side alone; four
   places a side, a side with fewer families leaving its places to the
   other, eight at most and as many as fit the width. The words and counts
   stand over their sides rather than before them, so that the eight

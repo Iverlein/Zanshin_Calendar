@@ -4,10 +4,10 @@
 file = "1.png"
 [shot.en]
 caption = "A Tibetan day"
-alt = "Tibetan day: Saga Dawa Düchen (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), the 15th of the 4th month and the full moon's day of Amitābha, the hours above the day and a lucky day in brief, with the sun's times"
+alt = "Tibetan day: Saga Dawa Düchen (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), the 15th of the 4th month and the full moon's day of Amitābha, a lucky day under the date, the hours above the day in brief, with the sun's times"
 [shot.ru]
 caption = "Тибетский день"
-alt = "Тибетский день: Сага Дава Дючен (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), 15-е число 4-го месяца и полнолуние, день Амитабхи, часы выше дня, «День вкратце»: благоприятный день, и время солнца"
+alt = "Тибетский день: Сага Дава Дючен (ས་ག་ཟླ་བའི་དུས་ཆེན, sa ga zla ba'i dus chen), 15-е число 4-го месяца и полнолуние, день Амитабхи, под датой — благоприятный день, часы выше «Вкратце» и время солнца"
 
 [[shot]]
 file = "2.png"
@@ -103,19 +103,19 @@ alt = "Прочитанный сон: сон на рассвете, в кото�
 file = "12.png"
 [shot.en]
 caption = "A practice day"
-alt = "A practice day: the Day of Guru Rinpoche (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), the 10th of the 11th month, the date in an aureole of rainbow light on a lotus seat, painted as in a thangka, with the hours and a lucky day in brief"
+alt = "A practice day: the Day of Guru Rinpoche (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), the 10th of the 11th month, the date in an aureole of rainbow light on a lotus seat, painted as in a thangka, a lucky day by the date, the hours and the day in brief"
 [shot.ru]
 caption = "День практики"
-alt = "День практики: День Гуру Ринпоче (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), 10-е число 11-го месяца, дата в радужном ореоле на лотосовом троне, написанном как на тханке, с часами и «Вкратце»: благоприятный день"
+alt = "День практики: День Гуру Ринпоче (གུ་རུ་རིན་པོ་ཆེ, gu ru rin po che), 10-е число 11-го месяца, дата в радужном ореоле на лотосовом троне, написанном как на тханке; у даты — благоприятный день, ниже часы и «Вкратце»"
 
 [[shot]]
 file = "13.png"
 [shot.en]
 caption = "A common Tibetan day"
-alt = "A common Tibetan day: the 12th of the 11th month, no festival and no practice day, the hours, an unlucky day in brief by the combination, a haircut good until 19:00 and the almanac below"
+alt = "A common Tibetan day: the 12th of the 11th month, no festival and no practice day, beside the date an unlucky day by the combination and how many works are still good, the hours, the day in brief, a haircut good until 19:00 and the almanac below"
 [shot.ru]
 caption = "Обычный тибетский день"
-alt = "Обычный тибетский день: 12-е число 11-го месяца, без праздника и дня практики, часы, «Вкратце»: неблагоприятный день по сочетанию, стрижка хороша до 19:00 и альманах ниже"
+alt = "Обычный тибетский день: 12-е число 11-го месяца, без праздника и дня практики; рядом с датой — неблагоприятный день по сочетанию и сколько дел всё же благоприятно, часы, «Вкратце», стрижка хороша до 19:00 и альманах ниже"
 
 [[shot]]
 file = "14.png"
