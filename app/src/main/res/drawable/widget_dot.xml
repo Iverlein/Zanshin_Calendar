@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- A tone's dot on the widget, tinted to the tone's colour (ROADMAP U12's solid dot, 10 dp). -->
+<!-- The good tone's mark on the widget, a circle, tinted to the tone's colour (ROADMAP U12's solid dot, 10 dp; U22). -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
     <size android:width="10dp" android:height="10dp" />
     <solid android:color="#FFFFFFFF" />

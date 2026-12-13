@@ -131,7 +131,8 @@ fun HoursRow(summary: DaySummary, day: TibetanDay, hourSigns: List<HourSign>, cu
 @Composable
 private fun ShortHours(label: String, colour: Color, against: List<Pair<String, Int>>, openHour: String, onHour: (Int?) -> Unit) {
     val measurer = rememberTextMeasurer()
-    val labelStyle = body.copy(fontSize = 13.sp, color = colour)
+    // Semi-bold: "good" is set in the text's own colour (ROADMAP U22, D25), and its weight marks it.
+    val labelStyle = body.copy(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = colour)
     val spanStyle = body.copy(fontSize = 14.sp)
     val sepStyle = body.copy(fontSize = 13.sp, color = Palette.faint)
     val gap = 8.dp
@@ -169,8 +170,8 @@ private fun ShortHours(label: String, colour: Color, against: List<Pair<String, 
 }
 
 /**
- * The twelve two-hour periods from 05:00 as a strip, each coloured by its combination period's tone,
- * the clock hour under every third, and the present minute as a mark. A tap on it is the row's, which
+ * The twelve two-hour periods from 05:00 as a strip, each coloured by its combination period's tone and
+ * those to avoid at half height (ROADMAP U22), the clock hour under every third, and the present minute as a mark. A tap on it is the row's, which
  * opens the panel at the present hour: a tap by period opened whatever hour the finger fell on.
  */
 @Composable
@@ -189,10 +190,13 @@ private fun HourStrip(tones: List<Tone>, nowMinute: Int?, modifier: Modifier = M
         val bar = 10.dp.toPx()
         val cell = (size.width - gap * 11) / 12
         for (i in 0 until 12) {
+            // A period to avoid at half the height of one to be accomplished (ROADMAP U22), on the same foot: the
+            // strip is read by its height as well as its colour.
+            val height = if (tones[i] == Tone.BAD) bar / 2 else bar
             drawRoundRect(
                 color = toneColor(tones[i]).copy(alpha = 0.8f),
-                topLeft = Offset(i * (cell + gap), 0f),
-                size = Size(cell, bar),
+                topLeft = Offset(i * (cell + gap), bar - height),
+                size = Size(cell, height),
                 cornerRadius = CornerRadius(2.dp.toPx()),
             )
             if (i % 3 == 0) {

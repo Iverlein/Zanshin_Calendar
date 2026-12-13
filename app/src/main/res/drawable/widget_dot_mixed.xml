@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The mixed tone's mark on the widget, a circle half filled, tinted to the tone's colour (ROADMAP U22). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="10dp" android:height="10dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="4.8" android:pathData="M12,2.4 A9.6,9.6 0 1,1 12,21.6 A9.6,9.6 0 1,1 12,2.4 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,0 A12,12 0 0,0 12,24 Z" />
+</vector>

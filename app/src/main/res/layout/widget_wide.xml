@@ -126,7 +126,7 @@
                 android:layout_height="10dp"
                 android:importantForAccessibility="no"
                 android:src="@drawable/widget_dot"
-                android:tint="#FF9CCB98" />
+                android:tint="#FFECE8DF" />
 
             <TextView
                 android:id="@+id/widget_tone"
@@ -204,18 +204,18 @@
                 android:layout_height="10dp"
                 android:orientation="horizontal">
 
-                <ImageView android:id="@+id/widget_cell_0" style="@style/WidgetCell" android:tint="#FFBD6C5C" />
-                <ImageView android:id="@+id/widget_cell_1" style="@style/WidgetCell" android:tint="#FFBD6C5C" />
-                <ImageView android:id="@+id/widget_cell_2" style="@style/WidgetCell" android:tint="#FF80A67D" />
-                <ImageView android:id="@+id/widget_cell_3" style="@style/WidgetCell" android:tint="#FFBD6C5C" />
-                <ImageView android:id="@+id/widget_cell_4" style="@style/WidgetCell" android:tint="#FF80A67D" />
-                <ImageView android:id="@+id/widget_cell_5" style="@style/WidgetCell" android:tint="#FF80A67D" />
-                <ImageView android:id="@+id/widget_cell_6" style="@style/WidgetCell" android:tint="#FFBD6C5C" />
-                <ImageView android:id="@+id/widget_cell_7" style="@style/WidgetCell" android:tint="#FF80A67D" />
-                <ImageView android:id="@+id/widget_cell_8" style="@style/WidgetCell" android:tint="#FF80A67D" />
-                <ImageView android:id="@+id/widget_cell_9" style="@style/WidgetCell" android:tint="#FFBD6C5C" />
-                <ImageView android:id="@+id/widget_cell_10" style="@style/WidgetCell" android:tint="#FF80A67D" />
-                <ImageView android:id="@+id/widget_cell_11" style="@style/WidgetCell.Last" android:tint="#FF80A67D" />
+                <ImageView android:id="@+id/widget_cell_0" style="@style/WidgetCell" android:src="@drawable/widget_cell_low" android:tint="#FFBD6C5C" />
+                <ImageView android:id="@+id/widget_cell_1" style="@style/WidgetCell" android:src="@drawable/widget_cell_low" android:tint="#FFBD6C5C" />
+                <ImageView android:id="@+id/widget_cell_2" style="@style/WidgetCell" android:tint="#FFC0BDB6" />
+                <ImageView android:id="@+id/widget_cell_3" style="@style/WidgetCell" android:src="@drawable/widget_cell_low" android:tint="#FFBD6C5C" />
+                <ImageView android:id="@+id/widget_cell_4" style="@style/WidgetCell" android:tint="#FFC0BDB6" />
+                <ImageView android:id="@+id/widget_cell_5" style="@style/WidgetCell" android:tint="#FFC0BDB6" />
+                <ImageView android:id="@+id/widget_cell_6" style="@style/WidgetCell" android:src="@drawable/widget_cell_low" android:tint="#FFBD6C5C" />
+                <ImageView android:id="@+id/widget_cell_7" style="@style/WidgetCell" android:tint="#FFC0BDB6" />
+                <ImageView android:id="@+id/widget_cell_8" style="@style/WidgetCell" android:tint="#FFC0BDB6" />
+                <ImageView android:id="@+id/widget_cell_9" style="@style/WidgetCell" android:src="@drawable/widget_cell_low" android:tint="#FFBD6C5C" />
+                <ImageView android:id="@+id/widget_cell_10" style="@style/WidgetCell" android:tint="#FFC0BDB6" />
+                <ImageView android:id="@+id/widget_cell_11" style="@style/WidgetCell.Last" android:tint="#FFC0BDB6" />
             </LinearLayout>
 
             <!-- The present period's mark, under its cell. -->
@@ -266,7 +266,7 @@
                     android:layout_height="8dp"
                     android:importantForAccessibility="no"
                     android:src="@drawable/widget_dot"
-                    android:tint="#FF9CCB98" />
+                    android:tint="#FFECE8DF" />
 
                 <TextView
                     android:id="@+id/widget_now"
@@ -355,7 +355,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/figtree"
                     android:maxLines="1"
-                    android:textColor="#FF9CCB98"
+                    android:textColor="#FFECE8DF"
                     android:textSize="13sp"
                     android:textStyle="bold" />
 
@@ -388,7 +388,7 @@
                 android:layout_height="8dp"
                 android:importantForAccessibility="no"
                 android:src="@drawable/widget_dot"
-                android:tint="#FF9CCB98" />
+                android:tint="#FFECE8DF" />
 
             <TextView
                 android:id="@+id/widget_yours"

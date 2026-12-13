@@ -6,12 +6,15 @@ package zanshin.app.ui
 
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.layout.Placeable
+import androidx.compose.ui.layout.SubcomposeLayout
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -109,24 +112,45 @@ fun FrameOrnament(frame: Frame, content: @Composable () -> Unit) {
 }
 
 /**
- * The day's numeral in [frame], a practice day's or a festival's, with [label] ("from dawn") beside it: the label keeps the width of its
- * longest word, so that it never breaks inside one, and the frame takes the rest.
+ * The day's numeral [figure], bare or in its painted frame, with [label] ("from dawn") beside it: the label keeps
+ * the width of its longest word, so that it never breaks inside one, and the figure takes the rest. [tone], the
+ * Tibetan day's tone (ROADMAP U23, D27), stands under the label, beside the numeral, where each of its short lines
+ * fits whole there and the whole beside the numeral's height; otherwise it is set as one line under the numeral,
+ * above the month (a festival's frame, a large font, Russian). Which of the two is found by measuring the lines.
  */
 @Composable
-fun PracticeHeadline(frame: Frame, numeral: @Composable () -> Unit, label: @Composable () -> Unit) {
-    Layout(content = {
-        FrameOrnament(frame, numeral)
-        label()
-    }) { (frame, text), constraints ->
+fun DayHeadline(figure: @Composable () -> Unit, label: @Composable () -> Unit, tone: (@Composable (beside: Boolean) -> Unit)? = null) {
+    SubcomposeLayout { constraints ->
+        val bounded = constraints.hasBoundedWidth
         val gap = 12.dp.roundToPx()
+        val toneGap = 10.dp.roundToPx()
+        val text = subcompose("label") { Box { label() } }.single()
         val least = text.minIntrinsicWidth(Constraints.Infinity)
-        val frameMax = if (constraints.hasBoundedWidth) (constraints.maxWidth - gap - least).coerceAtLeast(0) else Constraints.Infinity
-        val placedFrame = frame.measure(Constraints(maxWidth = frameMax))
-        val textMax = if (constraints.hasBoundedWidth) (constraints.maxWidth - placedFrame.width - gap).coerceAtLeast(0) else Constraints.Infinity
-        val placedText = text.measure(Constraints(maxWidth = textMax))
-        layout(placedFrame.width + gap + placedText.width, max(placedFrame.height, placedText.height)) {
-            placedFrame.place(0, 0)
-            placedText.place(placedFrame.width + gap, 0)
+        val figureMax = if (bounded) (constraints.maxWidth - gap - least).coerceAtLeast(0) else Constraints.Infinity
+        val placedFigure = subcompose("figure") { Box { figure() } }.single().measure(Constraints(maxWidth = figureMax))
+        val free = if (bounded) (constraints.maxWidth - placedFigure.width - gap).coerceAtLeast(0) else Constraints.Infinity
+        val placedText = text.measure(Constraints(maxWidth = free))
+        var beside: Placeable? = null
+        var under: Placeable? = null
+        if (tone != null) {
+            val b = subcompose("beside") { Box { tone(true) } }.single()
+            val fits = b.maxIntrinsicWidth(Constraints.Infinity) <= free &&
+                placedText.height + toneGap + b.maxIntrinsicHeight(free) <= placedFigure.height
+            if (fits) {
+                beside = b.measure(Constraints(maxWidth = free))
+            } else {
+                val full = if (bounded) constraints.maxWidth else Constraints.Infinity
+                under = subcompose("under") { Box { tone(false) } }.single().measure(Constraints(maxWidth = full))
+            }
+        }
+        val right = placedText.height + (beside?.let { toneGap + it.height } ?: 0)
+        val top = max(placedFigure.height, right)
+        val width = maxOf(placedFigure.width + gap + max(placedText.width, beside?.width ?: 0), under?.width ?: 0)
+        layout(if (bounded) min(width, constraints.maxWidth) else width, top + (under?.let { toneGap + it.height } ?: 0)) {
+            placedFigure.place(0, 0)
+            placedText.place(placedFigure.width + gap, 0)
+            beside?.place(placedFigure.width + gap, placedText.height + toneGap)
+            under?.place(0, top + toneGap)
         }
     }
 }

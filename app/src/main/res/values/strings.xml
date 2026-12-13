@@ -289,13 +289,11 @@
     <string name="sky_sunrise">Sunrise</string>
     <string name="sky_solar_noon">Solar noon</string>
     <string name="sky_sunset">Sunset</string>
-    <!-- the sun's altitude at solar noon -->
-    <string name="sky_altitude">· %1$.1f°</string>
     <!-- action label for screen readers -->
     <string name="change_location">Change location</string>
     <string name="sky_show_place">Show the place</string>
     <string name="sky_place">Place</string>
-    <!-- a row of the sky line's balloon, when a large font leaves no room for the altitude on the line: "Sun at noon  46.1°" -->
+    <!-- a row of the sky line's balloon (ROADMAP U26): the sun's altitude at solar noon, "Sun at noon  46.1°" -->
     <string name="sky_noon_altitude">Sun at noon</string>
     <string name="menu_close">Close menu</string>
     <string name="menu_calendar">CALENDAR</string>
@@ -484,6 +482,16 @@
     <plurals name="brief_rule_lucky">
         <item quantity="one">Each work goes to the strongest factor that names it, so %1$d work is still to avoid today.</item>
         <item quantity="other">Each work goes to the strongest factor that names it, so %1$d works are still to avoid today.</item>
+    </plurals>
+    <!-- beside the day's tone by the numeral (ROADMAP U24): on an unlucky day whose lists run against it, more than twice as many works good as to avoid, how many are good -->
+    <plurals name="brief_against_good">
+        <item quantity="one">%1$d work still good</item>
+        <item quantity="other">%1$d works still good</item>
+    </plurals>
+    <!-- on a lucky day whose lists run against it, how many works are to avoid -->
+    <plurals name="brief_against_avoid">
+        <item quantity="one">%1$d work still to avoid</item>
+        <item quantity="other">%1$d works still to avoid</item>
     </plurals>
     <string name="brief_rule_hour">Within its hour the combination period outweighs the day.</string>
     <!-- today's brief: the present hour's combination period over the lists below (SPEC §10.3); its end ("23:00"), the sign, how many works it decides, of them good and to avoid -->

@@ -890,7 +890,7 @@ fun ChokuDial(today: Choku, size: Dp) {
                 drawPath(path, if (i == selected) Palette.raised else Palette.surface)
                 drawPath(path, if (on) Palette.vermilion else Palette.lineStrong, style = Stroke((if (on) 1.6f else 1f).dp.toPx()))
                 label(measurer, k.kanji, polar(c, (r0 + r1) / 2, i * 30f), kanjiStyle.copy(fontSize = 15.sp, color = if (on) Palette.vermilion else if (k.tone == Tone.BAD) Palette.muted else Palette.text))
-                drawCircle(toneColor(k.tone), 2.6.dp.toPx(), polar(c, r0 - 8.dp.toPx(), i * 30f))
+                drawToneMark(k.tone, toneColor(k.tone), polar(c, r0 - 8.dp.toPx(), i * 30f), 5.6.dp.toPx())
             }
         }
         val k = Choku.entries[selected]
@@ -1320,7 +1320,7 @@ private fun CellRing(
                 drawPath(path, if (i == selected) Palette.raised else Palette.surface)
                 drawPath(path, if (on) Palette.saffron else Palette.lineStrong, style = Stroke((if (on) 1.6f else 0.8f).dp.toPx()))
                 label(measurer, "${i + 1}", polar(c, r0 + (r1 - r0) * 0.38f, (i + 0.5f) * step), body.copy(fontSize = 10.sp, fontWeight = FontWeight.SemiBold, color = if (on) Palette.saffron else Palette.faint))
-                drawCircle(toneColor(tone(i)), 2.4.dp.toPx(), polar(c, r0 + (r1 - r0) * 0.75f, (i + 0.5f) * step))
+                drawToneMark(tone(i), toneColor(tone(i)), polar(c, r0 + (r1 - r0) * 0.75f, (i + 0.5f) * step), 5.2.dp.toPx())
             }
         }
         if (!small) {

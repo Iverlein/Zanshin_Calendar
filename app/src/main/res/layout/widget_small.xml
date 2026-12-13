@@ -106,7 +106,7 @@
                 android:layout_height="10dp"
                 android:importantForAccessibility="no"
                 android:src="@drawable/widget_dot"
-                android:tint="#FF9CCB98" />
+                android:tint="#FFECE8DF" />
 
             <TextView
                 android:id="@+id/widget_tone"
@@ -159,7 +159,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/figtree"
                 android:maxLines="1"
-                android:textColor="#FF9CCB98"
+                android:textColor="#FFECE8DF"
                 android:textSize="13sp"
                 android:textStyle="bold" />
 
@@ -190,7 +190,7 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/figtree"
                 android:maxLines="1"
-                android:textColor="#FF9CCB98"
+                android:textColor="#FFECE8DF"
                 android:textSize="13sp"
                 android:textStyle="bold" />
 

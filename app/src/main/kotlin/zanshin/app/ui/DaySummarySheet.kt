@@ -40,8 +40,11 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import io.github.iverlein.zanshin.R
@@ -65,28 +68,76 @@ import zanshin.core.tibetan.OwnDay
 private val termStyle get() = body.copy(fontFamily = Mincho, fontWeight = FontWeight.Bold, fontSize = 15.sp)
 
 /**
+ * The Tibetan day's tone by the numeral (SPEC §10.3; ROADMAP U23, D27): its mark and words, what decided it, on a day
+ * whose lists run against it ([DaySummary.againstTone]) the count of the other side in words (U24, D26), and on the
+ * person's enemy weekday or death mansion that every work is to be avoided. [beside] sets them as short lines to the
+ * right of the numeral, else as one line under it. A tap opens the brief's sheet through [onOpen]; on today's page
+ * [summary] is the present hour's lists, which the count follows.
+ */
+@Composable
+fun ToneLines(summary: DaySummary, beside: Boolean, onOpen: () -> Unit) {
+    val v = summary.verdict ?: return
+    val day = stringResource(if (v.tone == Tone.GOOD) R.string.brief_day_good else R.string.brief_day_bad)
+    val by = byShort(v)
+    val against = summary.againstTone?.let {
+        pluralStringResource(if (v.tone == Tone.GOOD) R.plurals.brief_against_avoid else R.plurals.brief_against_good, it, it)
+    }
+    val avoidAll = if (summary.avoidAll.isNotEmpty()) stringResource(R.string.brief_avoid_all) else null
+    val spoken = listOfNotNull(day, by, against, avoidAll).joinToString(", ")
+    val words = body.copy(fontSize = 15.sp, lineHeight = 20.sp)
+    val quiet = body.copy(fontSize = 14.sp, lineHeight = 19.sp, color = Palette.muted)
+    // The lines under the first stand where its words begin, after the mark and its gap.
+    val indent = 18.dp
+    Column(
+        Modifier
+            .heightIn(min = 44.dp)
+            .clickable(role = Role.Button, onClickLabel = stringResource(R.string.kyu_day_in_brief), onClick = onOpen)
+            .clearAndSetSemantics { contentDescription = spoken }
+            .padding(vertical = 2.dp),
+        verticalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterVertically),
+    ) {
+        if (beside) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ToneDot(v.tone)
+                Text(day, style = words, maxLines = 1)
+            }
+            Text(by, style = quiet, modifier = Modifier.padding(start = indent))
+            against?.let { Text(it, style = quiet, modifier = Modifier.padding(start = indent)) }
+        } else {
+            Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ToneDot(v.tone, modifier = Modifier.padding(top = 5.dp))
+                Text(
+                    buildAnnotatedString {
+                        append(day)
+                        withStyle(SpanStyle(color = Palette.muted, fontSize = 14.sp)) { listOfNotNull(by, against).forEach { append(" · $it") } }
+                    },
+                    style = words,
+                )
+            }
+        }
+        avoidAll?.let { Text(it, style = quiet.copy(color = Palette.bad), modifier = Modifier.padding(start = indent)) }
+    }
+}
+
+/**
  * The day's summary line (SPEC §10.4, §10.7). On the 旧暦 page the glyphs of
  * the activity families the annotations name good and to avoid, a family in
- * the mixed colour when one of its activities is named both ways; on the
+ * the mixed colour when one of its activities is named both ways, under the
+ * counts of the works named each way in muted text (ROADMAP U24, D26). On the
  * Tibetan page one row, the families of the heaviest works good and to avoid
- * ([DaySummary.row]), followed by how many works the day names good and to
- * avoid, since the row cannot show the proportion. Under the Tibetan day's
- * tone, the combination periods that run against it ([DaySummary.hoursAgainst],
- * ROADMAP U5), each time calling [onHour] with its two-hour period. Opens
- * [DaySummarySheet]. Screen readers get the counts, the hours, with an action
- * for each, and on the Tibetan page the works the row stands for.
+ * ([DaySummary.row]) under the words "good" and "avoid" without a number: the
+ * day's tone stands by the numeral ([ToneLines]) and says the count of the
+ * other side where the lists run against it. Opens [DaySummarySheet]. Screen
+ * readers get the counts and on the Tibetan page the works the row stands for.
  */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun BriefRow(summary: DaySummary, onOpen: () -> Unit) {
     val briefLabel = stringResource(R.string.kyu_day_in_brief)
     val disputed = summary.activities.count { it.disputed }
-    val dayLabel = summary.verdict?.let {
-        stringResource(if (it.tone == Tone.GOOD) R.string.brief_day_good else R.string.brief_day_bad) + " · " + byShort(it)
-    }
     val row = remember(summary) { summary.row() }
     val avoidAll = if (summary.avoidAll.isNotEmpty()) stringResource(R.string.brief_avoid_all) else null
-    val spoken = stringResource(R.string.kyu_in_brief) + ": " + (dayLabel?.let { "$it, " } ?: "") + (avoidAll?.let { "$it, " } ?: "") +
+    val spoken = stringResource(R.string.kyu_in_brief) + ": " + (avoidAll?.let { "$it, " } ?: "") +
         (if (avoidAll != null) stringResource(R.string.brief_row_avoid, summary.avoid.size) else stringResource(R.string.kyu_brief_counts, summary.good.size, summary.avoid.size)) +
         (if (disputed > 0) stringResource(R.string.kyu_brief_disputed, disputed) else "") +
         when {
@@ -94,6 +145,7 @@ fun BriefRow(summary: DaySummary, onOpen: () -> Unit) {
             avoidAll != null -> stringResource(R.string.brief_row_spoken_avoid, row.second.joinToString { it.activity.english })
             else -> stringResource(R.string.brief_row_spoken, row.first.joinToString { it.activity.english }, row.second.joinToString { it.activity.english })
         }
+    val tibetan = summary.verdict != null
     Row(
         Modifier
             .fillMaxWidth()
@@ -104,22 +156,18 @@ fun BriefRow(summary: DaySummary, onOpen: () -> Unit) {
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(stringResource(R.string.kyu_in_brief), style = body.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold))
-                summary.verdict?.let { v ->
-                    ToneDot(v.tone)
-                    Text(dayLabel!!, style = body.copy(fontSize = 14.sp, color = Palette.muted))
-                }
-            }
-            // The person's enemy weekday or death mansion: every work to avoid, beside the day's tone (ROADMAP E6).
-            avoidAll?.let { Text(it, style = body.copy(fontSize = 14.sp, color = Palette.bad)) }
-            // Both pages alike (ROADMAP U16): each side under its word and count, eight glyphs at most, a side with
-            // fewer leaving its places to the other; the Tibetan line by the works' weights, the 旧暦's by family order.
+            Text(stringResource(R.string.kyu_in_brief), style = body.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold))
+            // Both pages alike (ROADMAP U16): each side under its word, eight glyphs at most, a side with fewer leaving
+            // its places to the other; the Tibetan line by the works' weights, the 旧暦's by family order and with
+            // its counts (U24). No good side on the person's enemy weekday or death mansion (ROADMAP E6).
             SidesLine(
-                goodCount = if (avoidAll == null) summary.good.size else null,
-                avoidCount = summary.avoid.size,
+                good = if (avoidAll != null) null else if (tibetan) stringResource(R.string.brief_good) else stringResource(R.string.brief_row_good, summary.good.size),
+                avoid = if (tibetan) stringResource(R.string.brief_avoid) else stringResource(R.string.brief_row_avoid, summary.avoid.size),
+                hasGood = summary.good.isNotEmpty(),
+                hasAvoid = summary.avoid.isNotEmpty(),
+                counted = !tibetan,
             ) { slots ->
-                if (summary.verdict != null) {
+                if (tibetan) {
                     val (good, avoid) = summary.row(slots)
                     good.map { it.activity.family to Palette.good } to avoid.map { it.activity.family to Palette.bad }
                 } else {
@@ -135,27 +183,31 @@ fun BriefRow(summary: DaySummary, onOpen: () -> Unit) {
 }
 
 /**
- * The In brief line of both pages (SPEC §10.7, ROADMAP U16): the families named good, then those to avoid, each
- * side under its word and its count in its tone ("good 53", "avoid 36"; no good side on the person's enemy
- * weekday). [sides] gives each side's glyphs and colours for the places that fit, eight at most.
+ * The In brief line of both pages (SPEC §10.7, ROADMAP U16, U24): the families named good, then those to avoid,
+ * each side under its word, in its tone on the Tibetan page ("good", "avoid"), with its count in muted text on the
+ * 旧暦 page ([counted]: "good 53", "avoid 36"); [good] null for no good side on the person's enemy weekday. [sides]
+ * gives each side's glyphs and colours for the places that fit, eight at most.
  */
 @Composable
 private fun SidesLine(
-    goodCount: Int?,
-    avoidCount: Int,
+    good: String?,
+    avoid: String,
+    hasGood: Boolean,
+    hasAvoid: Boolean,
+    counted: Boolean,
     sides: (slots: Int) -> Pair<List<Pair<ActivityFamily, Color>>, List<Pair<ActivityFamily, Color>>>,
 ) {
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val fit = ((maxWidth - SIDE_GAP + GLYPH_GAP) / (GLYPH + GLYPH_GAP)).toInt()
-        val (good, avoid) = sides(minOf(DaySummary.ROW_SLOTS, fit))
+        val (goodGlyphs, avoidGlyphs) = sides(minOf(DaySummary.ROW_SLOTS, fit))
         Row(horizontalArrangement = Arrangement.spacedBy(SIDE_GAP)) {
-            if (goodCount != null && (good.isNotEmpty() || goodCount > 0)) Side(stringResource(R.string.brief_row_good, goodCount), Palette.good, good)
-            if (avoid.isNotEmpty() || avoidCount > 0) Side(stringResource(R.string.brief_row_avoid, avoidCount), Palette.bad, avoid)
+            if (good != null && (goodGlyphs.isNotEmpty() || hasGood)) Side(good, if (counted) Palette.muted else Palette.good, goodGlyphs)
+            if (avoidGlyphs.isNotEmpty() || hasAvoid) Side(avoid, if (counted) Palette.muted else Palette.bad, avoidGlyphs)
         }
     }
 }
 
-/** One side of the In brief line: its word and count, its glyphs under them. */
+/** One side of the In brief line: its word, its glyphs under it. */
 @Composable
 private fun Side(label: String, tone: Color, glyphs: List<Pair<ActivityFamily, Color>>) {
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -475,11 +527,11 @@ internal fun WorkLine(
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun HoursBlock(hours: DayHours, onHour: (Int) -> Unit) {
-    // A list of clock times under a dot and a label; each time opens the two-hour period it starts in.
+    // A list of clock times under a mark and a label; each time opens the two-hour period it starts in.
     @Composable
-    fun Times(dot: Color, label: String, times: List<Pair<String, Int>>) {
+    fun Times(mark: @Composable (Modifier) -> Unit, label: String, times: List<Pair<String, Int>>) {
         Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            Box(Modifier.padding(top = 6.dp).size(10.dp).background(dot, CircleShape))
+            mark(Modifier.padding(top = 6.dp))
             Column {
                 Text(label, style = body.copy(fontSize = 14.sp, color = Palette.muted))
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -500,12 +552,12 @@ private fun HoursBlock(hours: DayHours, onHour: (Int) -> Unit) {
     Block(stringResource(R.string.brief_by_hour)) {
         for (tone in listOf(Tone.GOOD, Tone.BAD)) {
             Times(
-                toneColor(tone),
+                { ToneDot(tone, modifier = it) },
                 stringResource(if (tone == Tone.GOOD) R.string.brief_hours_good else R.string.brief_hours_bad),
                 hours.periods.filter { it.tone == tone }.map { clockSpan(5 * 60 + it.first * 120, it.count * 120) to it.first },
             )
         }
-        Times(Palette.saffron, stringResource(R.string.tib_nectar_title), hours.nectar.map { clockSpan(5 * 60 + it * 60, 60) to it / 2 })
+        Times({ Box(it.size(10.dp).background(Palette.saffron, CircleShape)) }, stringResource(R.string.tib_nectar_title), hours.nectar.map { clockSpan(5 * 60 + it * 60, 60) to it / 2 })
         Text(withTibetan(stringResource(R.string.brief_hours_note)), style = body.copy(fontSize = 14.sp, lineHeight = 20.sp, color = Palette.muted))
     }
 }

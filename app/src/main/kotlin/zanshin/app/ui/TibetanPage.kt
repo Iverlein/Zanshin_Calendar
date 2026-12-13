@@ -177,15 +177,13 @@ fun TibetanPage(
         val fromDawn: @Composable () -> Unit = {
             Text(stringResource(R.string.tib_from_dawn), style = body.copy(fontSize = 13.sp, color = Palette.muted))
         }
-        // A festival's or a practice day's numeral stands in its painted frame, the festival's first (SPEC §10.3).
-        if (frame != null) {
-            PracticeHeadline(frame, numeral, fromDawn)
-        } else {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                numeral()
-                fromDawn()
-            }
-        }
+        // A festival's or a practice day's numeral stands in its painted frame, the festival's first (SPEC §10.3); the
+        // day's tone beside the numeral, or under it where it does not fit there (ROADMAP U23, D27).
+        DayHeadline(
+            figure = { if (frame != null) FrameOrnament(frame, numeral) else numeral() },
+            label = fromDawn,
+            tone = { beside -> ToneLines(brief, beside) { summaryOpen = true } },
+        )
         if (holiday != null && holidayAnnotation != null) {
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Text(
@@ -213,8 +211,8 @@ fun TibetanPage(
         }
 
         when (day.repetition) {
-            Repetition.FIRST_OF_TWO -> Chip(stringResource(R.string.tib_first_of_two))
-            Repetition.SECOND_OF_TWO -> Chip(stringResource(R.string.tib_second_of_two))
+            Repetition.FIRST_OF_TWO -> DateNote(stringResource(R.string.tib_first_of_two))
+            Repetition.SECOND_OF_TWO -> DateNote(stringResource(R.string.tib_second_of_two))
             Repetition.NONE -> Unit
         }
         day.omittedBefore?.let { omitted ->

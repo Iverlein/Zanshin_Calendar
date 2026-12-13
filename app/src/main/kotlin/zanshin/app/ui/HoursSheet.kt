@@ -181,16 +181,21 @@ fun HoursSheet(
                     val center = Offset(size.width / 2f, size.height / 2f)
 
                     fun startAngle(minute: Int) = minute / 1440f * 360f - 90f
+                    // A bad hour at half the band's width, on its inner edge (ROADMAP U22): the rings are read by their
+                    // width as well as their colour, as the page's strip is by its height.
                     fun ring(radius: Float, width: Float, i: Int, tone: Tone) {
                         val alpha = if (i == selected) 1f else 0.55f
+                        val half = tone == Tone.BAD
+                        val w = if (half) width / 2 else width
+                        val rr = if (half) radius - width / 4 else radius
                         drawArc(
                             color = toneColor(tone).copy(alpha = alpha),
                             startAngle = startAngle(hours[i].startMinute) + 0.8f,
                             sweepAngle = 30f - 1.6f,
                             useCenter = false,
-                            topLeft = Offset(center.x - radius, center.y - radius),
-                            size = Size(radius * 2, radius * 2),
-                            style = Stroke(width = width),
+                            topLeft = Offset(center.x - rr, center.y - rr),
+                            size = Size(rr * 2, rr * 2),
+                            style = Stroke(width = w),
                         )
                     }
                     for (i in hours.indices) {

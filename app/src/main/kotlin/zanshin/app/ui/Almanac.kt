@@ -4,6 +4,7 @@
 
 package zanshin.app.ui
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -21,7 +22,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.BottomSheetDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -33,7 +33,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -186,14 +192,64 @@ data class Annotation(
 )
 
 /**
- * A tone's dot, the one drawn wherever a tone is (ROADMAP U12): solid, or an outline where the tone is shown but
- * does not decide the day (U6). 10 dp with a ring of a fifth of its size, 2 dp, so that the outline is told from
- * the solid dot at a glance; `PaletteTest` holds every tone to 3:1 on the backgrounds it is drawn on.
+ * The shape a tone is drawn in (ROADMAP U22): its second cue beside the colour, so that no reader needs the hue
+ * (WCAG 1.4.1) — a circle for good, a diamond for bad, a circle half filled for mixed, a smaller circle for neutral.
+ */
+enum class ToneShape { CIRCLE, DIAMOND, HALF, SMALL }
+
+fun toneShape(tone: Tone): ToneShape = when (tone) {
+    Tone.GOOD -> ToneShape.CIRCLE
+    Tone.BAD -> ToneShape.DIAMOND
+    Tone.MIXED -> ToneShape.HALF
+    Tone.NEUTRAL -> ToneShape.SMALL
+}
+
+/**
+ * A tone's mark, the one drawn wherever a tone is (ROADMAP U12, U22): its shape ([toneShape]) in its colour, solid,
+ * or as its contour where the tone is shown but does not decide the day (U6). 10 dp, the contour a fifth of that,
+ * 2 dp, so that it is told from the solid mark at a glance; `PaletteTest` holds every tone to 3:1 on the
+ * backgrounds it is drawn on.
  */
 @Composable
 fun ToneDot(tone: Tone, outline: Boolean = false, size: Dp = 10.dp, modifier: Modifier = Modifier) {
-    val m = modifier.size(size)
-    Box(if (outline) m.border(size / 5, toneColor(tone), CircleShape) else m.background(toneColor(tone), CircleShape))
+    val colour = toneColor(tone)
+    Canvas(modifier.size(size)) { drawToneMark(tone, colour, center, this.size.minDimension, outline) }
+}
+
+/**
+ * [tone]'s mark in [colour], [side] across, centred on [at]: [ToneDot]'s drawing, for the canvases that set a tone
+ * among other marks (the dials). The diamond reaches a little past the circle's box, so that the two weigh alike.
+ */
+fun DrawScope.drawToneMark(tone: Tone, colour: Color, at: Offset, side: Float, outline: Boolean = false) {
+    val stroke = side / 5
+    val r = side / 2
+    when (toneShape(tone)) {
+        ToneShape.CIRCLE -> if (outline) drawCircle(colour, r - stroke / 2, at, style = Stroke(stroke)) else drawCircle(colour, r, at)
+        ToneShape.SMALL -> {
+            val small = side * 0.3f
+            if (outline) drawCircle(colour, small - stroke / 3, at, style = Stroke(stroke / 1.5f)) else drawCircle(colour, small, at)
+        }
+        ToneShape.DIAMOND -> {
+            val d = r * 1.18f - if (outline) stroke * 0.7f else 0f
+            val path = Path().apply {
+                moveTo(at.x, at.y - d)
+                lineTo(at.x + d, at.y)
+                lineTo(at.x, at.y + d)
+                lineTo(at.x - d, at.y)
+                close()
+            }
+            if (outline) drawPath(path, colour, style = Stroke(stroke, join = StrokeJoin.Miter)) else drawPath(path, colour)
+        }
+        ToneShape.HALF -> {
+            val ring = r - stroke / 2
+            drawCircle(colour, ring, at, style = Stroke(stroke))
+            if (outline) {
+                drawLine(colour, Offset(at.x, at.y - ring), Offset(at.x, at.y + ring), stroke)
+            } else {
+                drawArc(colour, 90f, 180f, useCenter = true, topLeft = Offset(at.x - r, at.y - r), size = Size(side, side))
+            }
+        }
+    }
 }
 
 /** One annotation in a list: tone dot, term, English; opens its reading. */
@@ -240,14 +296,13 @@ fun AnnotationRow(a: Annotation, onOpen: (Annotation) -> Unit) {
     }
 }
 
-/** The "decides" mark of the factor that decided the day's tone, outlined in that tone. */
+/**
+ * The "decides" mark of the factor that decided the day's tone: plain text in that tone at 12 sp (ROADMAP U25), not
+ * a pill, which would look like a button inside the row that is itself the tap.
+ */
 @Composable
 private fun DecidesMark(tone: Tone) {
-    Text(
-        stringResource(R.string.brief_decides),
-        style = body.copy(fontSize = 11.sp, lineHeight = 13.sp, color = toneColor(tone)),
-        modifier = Modifier.border(1.dp, toneColor(tone), RoundedCornerShape(50)).padding(horizontal = 6.dp, vertical = 1.dp),
-    )
+    Text(stringResource(R.string.brief_decides), style = body.copy(fontSize = 12.sp, lineHeight = 14.sp, fontWeight = FontWeight.SemiBold, color = toneColor(tone)))
 }
 
 /**

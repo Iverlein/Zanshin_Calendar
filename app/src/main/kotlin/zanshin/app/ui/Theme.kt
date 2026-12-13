@@ -46,10 +46,11 @@ data class ZanshinColors(
     val off: Color,
     val saffron: Color,
     val vermilion: Color,
-    // Annotation tones; they differ in lightness as well as hue.
-    val good: Color,
+    // Annotation tones (ROADMAP U22, D25): good is the theme's text colour, bad and mixed differ from it and from each
+    // other in lightness as well as hue, and each tone has a shape of its own ([ToneDot]), its second cue.
     val bad: Color,
     val mixed: Color,
+    val good: Color = text,
     val scrim: Color = Color(0x99000000),
     val onAccent: Color = ink,
 )
@@ -69,7 +70,6 @@ val InkColors = ZanshinColors(
     off = Color(0xFF4A4F49),
     saffron = Color(0xFFE3A94F),
     vermilion = Color(0xFFEC8468),
-    good = Color(0xFF9CCB98),
     bad = Color(0xFFE8826F),
     mixed = Color(0xFFD9B45C),
 )
@@ -87,7 +87,7 @@ val NightColors = InkColors.copy(
 
 /**
  * Paper: a warm off-white page with dark ink. The accents and tones are darkened until each stands 4.5:1 as text
- * on the page, the sheets and the raised cells; the tones keep their order apart in lightness, good darkest.
+ * on the page, the sheets and the raised cells; the tones keep their order apart in lightness, good, the ink, darkest.
  */
 val PaperColors = ZanshinColors(
     light = true,
@@ -103,7 +103,6 @@ val PaperColors = ZanshinColors(
     off = Color(0xFFB4AD9E),
     saffron = Color(0xFF8A5300),
     vermilion = Color(0xFFA8361C),
-    good = Color(0xFF1A4F23),
     bad = Color(0xFFAD3019),
     mixed = Color(0xFF6A4C00),
     scrim = Color(0x66000000),
@@ -128,7 +127,6 @@ val MaroonColors = ZanshinColors(
     off = Color(0xFF7A4A50),
     saffron = Color(0xFFF4BA4A),
     vermilion = Color(0xFFFFAC80),
-    good = Color(0xFFB0E0A6),
     bad = Color(0xFFFFA07C),
     mixed = Color(0xFFEAC66A),
 )
@@ -151,7 +149,6 @@ val SepiaColors = ZanshinColors(
     off = Color(0xFFB09F7E),
     saffron = Color(0xFF7E4C00),
     vermilion = Color(0xFF9C3418),
-    good = Color(0xFF2A4A14),
     bad = Color(0xFF9E2A14),
     mixed = Color(0xFF5E4500),
     scrim = Color(0x66000000),

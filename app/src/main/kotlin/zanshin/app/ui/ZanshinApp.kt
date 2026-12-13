@@ -13,7 +13,6 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
@@ -22,7 +21,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.rememberTextMeasurer
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
@@ -678,8 +676,10 @@ private fun Header(
 }
 
 /**
- * The calendars as two segments, "Tibetan | 旧暦" (SPEC §10.2, ROADMAP U15): the one shown filled in its accent,
- * the other outlined; a tap on the other switches. Screen readers get them as two tabs, the shown one selected.
+ * The calendars as two tabs, "Tibetan | 旧暦" (SPEC §10.2; ROADMAP U15, U26, D28): the one shown in its accent over a
+ * line of 2 dp in it, the other in muted text, no fill and no outline, so that the day's numeral and not the toggle
+ * is the brightest thing on the screen; a tap on the other switches. Each takes the whole height of 44 dp to the
+ * touch. Screen readers get them as two tabs, the shown one selected.
  */
 @Composable
 private fun CalendarToggle(calendar: CalendarKind, onChoose: (CalendarKind) -> Unit) {
@@ -688,44 +688,45 @@ private fun CalendarToggle(calendar: CalendarKind, onChoose: (CalendarKind) -> U
             val selected = kind == calendar
             val tibetan = kind == CalendarKind.TIBETAN
             val accent = if (tibetan) Palette.saffron else Palette.vermilion
-            val shape = if (tibetan) RoundedCornerShape(topStart = 18.dp, bottomStart = 18.dp) else RoundedCornerShape(topEnd = 18.dp, bottomEnd = 18.dp)
             val name = if (tibetan) stringResource(R.string.calendar_tibetan) else "旧暦"
             val spoken = if (tibetan) name else stringResource(R.string.menu_kyureki)
-            // The whole height takes the tap; the segment is drawn 36 dp high within it.
+            // The whole height takes the tap; the line is drawn under the name, 6 dp above the foot.
             Box(
                 Modifier
                     .fillMaxHeight()
                     .selectable(selected = selected, role = Role.Tab) { if (!selected) onChoose(kind) }
-                    .semantics { contentDescription = spoken },
+                    .semantics { contentDescription = spoken }
+                    // No wider than the pill it replaced, which the date beside it needs in Russian.
+                    .padding(horizontal = 7.dp),
                 contentAlignment = Alignment.Center,
             ) {
-                Box(
-                    Modifier
-                        .height(36.dp)
-                        .then(if (selected) Modifier.background(accent, shape) else Modifier.border(1.dp, accent, shape))
-                        // No wider than the pill it replaced, which the date beside it needs in Russian.
-                        .padding(horizontal = 7.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Text(
-                        name,
-                        style = body.copy(
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = if (selected) Palette.onAccent else accent,
-                            fontFamily = if (tibetan) Figtree else Mincho,
-                        ),
-                        maxLines = 1,
-                    )
-                }
+                Text(
+                    name,
+                    style = body.copy(
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = if (selected) accent else Palette.muted,
+                        fontFamily = if (tibetan) Figtree else Mincho,
+                    ),
+                    maxLines = 1,
+                    modifier = if (selected) {
+                        Modifier.drawBehind {
+                            val y = size.height + 4.dp.toPx()
+                            drawLine(accent, Offset(0f, y), Offset(size.width, y), 2.dp.toPx())
+                        }
+                    } else {
+                        Modifier
+                    },
+                )
             }
         }
     }
 }
 
 /**
- * The sky line under both pages (SPEC §10.2, §10.5; ROADMAP U8): sunrise, noon with its altitude and sunset on
- * one line of 44 dp, read once a day; the place is in the balloon a tap on the line opens, with "Change location".
+ * The sky line under both pages (SPEC §10.2, §10.5; ROADMAP U8, U26): sunrise, noon and sunset on one line of 44 dp,
+ * read once a day; the place and the sun's altitude at noon are in the balloon a tap on the line opens, with
+ * "Change location".
  */
 @Composable
 private fun SkyLine(date: LocalDate, place: SavedPlace?, onLocation: () -> Unit) {
@@ -746,17 +747,7 @@ private fun SkyLine(date: LocalDate, place: SavedPlace?, onLocation: () -> Unit)
     val sunrise = sun.sunrise?.format(labels.clock) ?: "—"
     val noon = sun.transit.format(labels.clock)
     val sunset = sun.sunset?.format(labels.clock) ?: "—"
-    val altitude = stringResource(R.string.sky_altitude, sun.altitudeAtTransitDeg)
-    // At a large font the noon's altitude leaves the line for the balloon, so that the three times stay whole.
-    val measurer = rememberTextMeasurer()
-    val density = LocalDensity.current
-    BoxWithConstraints {
-        val fits = remember(sunrise, noon, sunset, altitude, density, maxWidth) {
-            fun w(text: String) = with(density) { measurer.measure(text, body, maxLines = 1, softWrap = false).size.width.toDp() }
-            // Three icons of 20 dp and their gaps of 6, the side paddings, and some air between the items.
-            val times = w(sunrise) + w(noon) + w(sunset) + 26.dp * 3 + 48.dp + 24.dp
-            times + 6.dp + w(altitude) <= maxWidth
-        }
+    Box {
         Row(
             line
                 .clickable(role = Role.Button, onClickLabel = stringResource(R.string.sky_show_place)) { open = !open }
@@ -765,14 +756,14 @@ private fun SkyLine(date: LocalDate, place: SavedPlace?, onLocation: () -> Unit)
             verticalAlignment = Alignment.CenterVertically,
         ) {
             SkyItem(Icons.Sunrise, sunrise, stringResource(R.string.sky_sunrise))
-            SkyItem(Icons.Sun, noon, stringResource(R.string.sky_solar_noon), suffix = if (fits) altitude else null)
+            SkyItem(Icons.Sun, noon, stringResource(R.string.sky_solar_noon))
             SkyItem(Icons.Sunset, sunset, stringResource(R.string.sky_sunset))
         }
         if (open) {
             Balloon(
-                rows = listOfNotNull(
+                rows = listOf(
                     BalloonRow(stringResource(R.string.sky_place), place.label),
-                    if (fits) null else BalloonRow(stringResource(R.string.sky_noon_altitude), "%.1f°".format(labels.locale, sun.altitudeAtTransitDeg)),
+                    BalloonRow(stringResource(R.string.sky_noon_altitude), "%.1f°".format(labels.locale, sun.altitudeAtTransitDeg)),
                 ),
                 preferAbove = true,
                 actions = listOf(BalloonAction(stringResource(R.string.change_location), onLocation)),
@@ -783,11 +774,10 @@ private fun SkyLine(date: LocalDate, place: SavedPlace?, onLocation: () -> Unit)
 }
 
 @Composable
-private fun SkyItem(icon: ImageVector, time: String, label: String, suffix: String? = null) {
+private fun SkyItem(icon: ImageVector, time: String, label: String) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         Icon(icon, contentDescription = label, tint = Palette.muted, modifier = Modifier.size(20.dp))
         Text(time, style = body.copy(fontFeatureSettings = "tnum"), maxLines = 1)
-        if (suffix != null) Text(suffix, style = body.copy(color = Palette.muted, fontFeatureSettings = "tnum"), maxLines = 1)
     }
 }
 

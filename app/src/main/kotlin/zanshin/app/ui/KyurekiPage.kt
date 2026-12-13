@@ -269,11 +269,9 @@ fun KyurekiPage(
                     Text(day.currentTerm.romaji, style = body, modifier = Modifier.padding(bottom = 3.dp))
                 }
                 if (day.termBeginning != null) {
-                    Text(
-                        stringResource(R.string.kyu_begins_today),
-                        style = body.copy(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Palette.onAccent),
-                        modifier = Modifier.background(accent, RoundedCornerShape(12.dp)).padding(horizontal = 10.dp, vertical = 4.dp),
-                    )
+                    // Plain text in the page's accent (ROADMAP U25): a filled pill inside the box, itself the tap, looked like
+                    // a button of its own.
+                    Text(stringResource(R.string.kyu_begins_today), style = body.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = accent))
                 } else {
                     Text(stringResource(R.string.kyu_until, day.nextTermStart.minusDays(1).format(labels.shortDate)), style = body.copy(fontSize = 14.sp, color = Palette.muted))
                 }

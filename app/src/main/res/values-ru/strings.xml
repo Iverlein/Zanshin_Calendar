@@ -249,7 +249,6 @@
     <string name="sky_sunrise">Восход</string>
     <string name="sky_solar_noon">Истинный полдень</string>
     <string name="sky_sunset">Закат</string>
-    <string name="sky_altitude">· %1$.1f°</string>
     <string name="change_location">Сменить место</string>
     <string name="sky_show_place">Показать место</string>
     <string name="sky_place">Место</string>
@@ -430,6 +429,18 @@
         <item quantity="few">Каждое дело решает сильнейший фактор, который его называет, так что сегодня всё же стоит избегать %1$d дел.</item>
         <item quantity="many">Каждое дело решает сильнейший фактор, который его называет, так что сегодня всё же стоит избегать %1$d дел.</item>
         <item quantity="other">Каждое дело решает сильнейший фактор, который его называет, так что сегодня всё же стоит избегать %1$d дел.</item>
+    </plurals>
+    <plurals name="brief_against_good">
+        <item quantity="one">%1$d дело всё же благоприятно</item>
+        <item quantity="few">%1$d дела всё же благоприятны</item>
+        <item quantity="many">%1$d дел всё же благоприятны</item>
+        <item quantity="other">%1$d дела всё же благоприятны</item>
+    </plurals>
+    <plurals name="brief_against_avoid">
+        <item quantity="one">всё же избегать %1$d дела</item>
+        <item quantity="few">всё же избегать %1$d дел</item>
+        <item quantity="many">всё же избегать %1$d дел</item>
+        <item quantity="other">всё же избегать %1$d дела</item>
     </plurals>
     <string name="brief_rule_hour">В свой час период сочетания перевешивает день.</string>
     <plurals name="brief_rule_now">

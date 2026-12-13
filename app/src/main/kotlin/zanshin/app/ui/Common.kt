@@ -293,15 +293,9 @@ fun PendingTextRow(title: String) {
 }
 
 @Composable
-fun Chip(text: String) {
-    Text(
-        text = text,
-        style = body.copy(fontSize = 13.sp, fontWeight = FontWeight.Medium),
-        modifier = Modifier
-            .background(Palette.raised, RoundedCornerShape(14.dp))
-            .border(1.dp, Palette.lineStrong, RoundedCornerShape(14.dp))
-            .padding(horizontal = 12.dp, vertical = 6.dp),
-    )
+fun DateNote(text: String) {
+    // Plain muted text, as the page's other notes on the date (ROADMAP U25): a pill that opens nothing looked like a button.
+    Text(text = text, style = body.copy(fontSize = 14.sp, color = Palette.muted))
 }
 
 /**

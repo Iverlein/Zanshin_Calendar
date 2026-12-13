@@ -13,7 +13,10 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
+import android.graphics.Typeface
 import android.os.Build
+import android.text.SpannableString
+import android.text.style.StyleSpan
 import android.util.SizeF
 import android.util.TypedValue
 import android.view.View
@@ -244,6 +247,7 @@ object DayWidget {
                 }
                 v.setTextViewText(R.id.widget_tone, tone)
                 v.setTextViewText(R.id.widget_reason, by)
+                v.setImageViewResource(R.id.widget_dot, mark(verdict.tone))
                 paint.tint(R.id.widget_dot) { toneColor(it, verdict.tone) }
                 paint.text(R.id.widget_tone) { it.text }
                 paint.text(R.id.widget_reason) { it.muted }
@@ -323,6 +327,8 @@ object DayWidget {
         val tones = signs.map { Texts.DUS_SBYOR.getValue(it).first }
         for (i in 0 until 12) {
             // The page's 80 % tone, laid over the page here: a tint with alpha would show the white shape under it.
+            // A period to avoid at half the cell's height (ROADMAP U22), as the page's strip draws it.
+            v.setImageViewResource(CELLS[i], if (tones[i] == Tone.BAD) R.drawable.widget_cell_low else R.drawable.widget_cell)
             paint.tint(CELLS[i]) { toneColor(it, tones[i]).copy(alpha = 0.8f).compositeOver(it.ink) }
             v.setViewVisibility(MARKS[i], if (i == current) View.VISIBLE else View.INVISIBLE)
             if (i == current) paint.tint(MARKS[i]) { it.saffron }
@@ -335,6 +341,7 @@ object DayWidget {
             val now = labels.string(R.string.widget_now, span, signs[current].english, verdict)
             v.setTextViewText(R.id.widget_now, now)
             paint.text(R.id.widget_now) { it.muted }
+            v.setImageViewResource(R.id.widget_now_dot, mark(tones[current]))
             paint.tint(R.id.widget_now_dot) { toneColor(it, tones[current]) }
             spoken += now
         }
@@ -346,7 +353,8 @@ object DayWidget {
             // Under the strip, the hours row's own short words, as on the page: "avoid 05–09 · 11–13".
             val label = labels.string(if (good) R.string.brief_good else R.string.brief_avoid)
             val spans = HoursShortForm.of(against)
-            v.setTextViewText(R.id.widget_against_label, label)
+            // Semi-bold, as on the page: "good" is set in the text's own colour (ROADMAP U22, D25).
+            v.setTextViewText(R.id.widget_against_label, SpannableString(label).apply { setSpan(StyleSpan(Typeface.BOLD), 0, length, 0) })
             v.setTextViewText(R.id.widget_against, spans)
             paint.text(R.id.widget_against_label) { if (good) it.good else it.bad }
             paint.text(R.id.widget_against) { it.text }
@@ -372,11 +380,21 @@ object DayWidget {
         val line = labels.string(R.string.widget_your_day, parts.joinToString(" · ") { it.first })
         v.setTextViewText(R.id.widget_yours, line)
         paint.text(R.id.widget_yours) { it.text }
-        paint.tint(R.id.widget_yours_dot) { toneColor(it, sharedTone(parts.map { p -> p.second })) }
+        val shared = sharedTone(parts.map { p -> p.second })
+        v.setImageViewResource(R.id.widget_yours_dot, mark(shared))
+        paint.tint(R.id.widget_yours_dot) { toneColor(it, shared) }
         return listOf(line)
     }
 
     private fun Int.two() = toString().padStart(2, '0')
+
+    /** A tone's mark as the page draws it (ROADMAP U22): a circle, a diamond, a circle half filled, a smaller circle. */
+    private fun mark(tone: Tone): Int = when (tone) {
+        Tone.GOOD -> R.drawable.widget_dot
+        Tone.BAD -> R.drawable.widget_dot_bad
+        Tone.MIXED -> R.drawable.widget_dot_mixed
+        Tone.NEUTRAL -> R.drawable.widget_dot_small
+    }
 
     private fun toneColor(c: ZanshinColors, tone: Tone): Color = when (tone) {
         Tone.GOOD -> c.good

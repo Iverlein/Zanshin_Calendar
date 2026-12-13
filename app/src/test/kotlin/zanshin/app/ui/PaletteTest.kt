@@ -112,6 +112,18 @@ class PaletteTest {
         }
     }
 
+    /**
+     * D25 (ROADMAP U22): good is the theme's text colour, so that green leaves the app, and each tone has a shape
+     * of its own, the second cue WCAG 1.4.1 asks for. Bad and mixed cannot also stand 3:1 from good: bad would have
+     * to stand 3:1 from the text and 4.5:1 as text on the raised cells, which takes 13.5:1 between text and cell,
+     * and no theme has more than 12.4.
+     */
+    @Test
+    fun `good is the text colour and every tone has a shape of its own`() {
+        forEachTheme { name, c -> assertEquals(c.text, c.good, name) }
+        assertEquals(Tone.entries.size, Tone.entries.map(::toneShape).distinct().size)
+    }
+
     @Test
     fun `the element colours stand 3 to 1 on the page and the sheets of every theme`() = forEachTheme { name, c ->
         for (e in Element.entries) for ((bg, color) in c.backgrounds()) atLeast(3.0, elementColour(e), color, "$name $e on $bg")
