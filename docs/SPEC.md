@@ -523,10 +523,18 @@ ch. 28, p. 42; [claims/ch28-building-doors.md](sources/claims/ch28-building-door
 where the year stands on a door of sky or earth (the dog and dragon years
 the sky's, the pig and snake the earth's), or the person's progressed
 sign by its animal, mewa of the year of age (3, 5, 6 the sky's; 2, 4 the
-earth's) or trigram (khen the sky's, khon the earth's, the print's other
-letters doubtful), a section lists each with its harm and remedy
-(`Building`, `BuildingSign`, `BuildingDoor`, family `Building`); none
-there, no section.
+earth's) or trigram (khen the sky's, khon the earth's), a section lists
+each with its harm and remedy (`Building`, `BuildingSign`, `BuildingDoor`,
+family `Building`); none there, no section. The trigram stands on a door
+for the person too (the owner, 2026-12-14): p. 42's «སྤར་ཁ་མ» and «ཁོན་དང་བུ»
+are read with Zhechen Gyaltsab's *Lotus Pond* (zg:p271-272,
+[claims/ch28-doors-trigram-mother-son-by-zg.md](sources/claims/ch28-doors-trigram-mother-son-by-zg.md)):
+a trigram whose element is the mother of the person's life-force element
+is on the sky door, one whose element is its son on the earth door, by
+the trigrams' elements of §5.9.1 (khon, khen, gin and zon earth). That row
+stands beside khen's or khon's only where its door is the other one
+(`Building.lifeForceDoor`; a fire dragon man's iron trigram in 2026 the
+son, on the earth door).
 
 **With the relatives** (§10.5; ROADMAP P2, `Kin.kt`, `KinReckoning`;
 `Reckonings.kin` takes the mother, father, spouses and children entered
