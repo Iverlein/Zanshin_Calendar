@@ -93,7 +93,6 @@ import zanshin.core.tibetan.BirthShare
 import zanshin.core.tibetan.DpalByur
 import zanshin.core.tibetan.BirthSet
 import zanshin.core.tibetan.BirthWhole
-import zanshin.core.tibetan.BuildingDoor
 import zanshin.core.tibetan.BuildingSign
 import zanshin.core.tibetan.Circle
 import zanshin.core.tibetan.SmallReckonings
@@ -281,7 +280,7 @@ class CatalogTest {
         ThirtyPoint.entries.forEach { p -> (1..8).forEach { n -> listOf(PebbleColour.WHITE, PebbleColour.BLACK).forEach { out += Texts.thirtyCheck(p, n, it) } } }
         ThirtyBoard.entries.forEach { out += Texts.thirtyBoard(it) }
         TurtleClass.entries.forEach { out += Texts.turtleClass(it) }
-        BuildingSign.entries.forEach { s -> BuildingDoor.entries.forEach { out += Texts.building(s, it) } }
+        BuildingSign.entries.forEach { s -> s.doors.forEach { out += Texts.building(s, it) } }
         listOf(TurtleClass.KLU, TurtleClass.ASURA, TurtleClass.HELL, TurtleClass.HUNGRY_GHOST, TurtleClass.ANIMAL).forEach { out += Texts.turtleKin(it) }
         TurtleClass.ENEMIES.forEach { out += Texts.turtleEnemy(it) }
         Trigram.entries.forEach { out += Texts.deadProvisions(it); out += Texts.deadGraveProvisions(it); out += Texts.deadRitesTrigram(it) }

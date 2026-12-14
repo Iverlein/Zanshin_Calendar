@@ -568,8 +568,15 @@ data class YearReckoning(
 /** The doors of sky and earth for building a house or fort (WB vol. 2, ch. 28, p. 42). */
 enum class BuildingDoor { SKY, EARTH; val english: String get() = gloss(this) }
 
-/** What stands on a door for building in a year: the year itself, or the owner's progressed sign, mewa or trigram (p. 42). */
-enum class BuildingSign { YEAR, LOG_MEN, MEWA, TRIGRAM; val english: String get() = gloss(this) }
+/**
+ * What stands on a door for building in a year: the year itself, or the owner's progressed sign, mewa or trigram (p. 42);
+ * the trigram also as the mother or the son of the owner's life force (Zhechen Gyaltsab's reading of p. 42's «མ» and «བུ»).
+ */
+enum class BuildingSign(val doors: List<BuildingDoor> = BuildingDoor.entries) {
+    YEAR, LOG_MEN, MEWA, TRIGRAM, TRIGRAM_MOTHER(listOf(BuildingDoor.SKY)), TRIGRAM_SON(listOf(BuildingDoor.EARTH));
+
+    val english: String get() = gloss(this)
+}
 
 object Building {
     /** The sky years dog and dragon, the earth years pig and snake (p. 42). */
@@ -593,12 +600,32 @@ object Building {
         else -> null
     }
 
-    /** What stands on a door for one building in the year of [r]: the year, and the owner's progressed sign, mewa and trigram. */
-    fun of(r: YearReckoning): List<Pair<BuildingSign, BuildingDoor>> = listOfNotNull(
-        yearDoor(r.present.animal)?.let { BuildingSign.YEAR to it },
-        r.logMen?.let { lm -> yearDoor(lm.animal)?.let { BuildingSign.LOG_MEN to it } },
-        mewaDoor(r.currentSmeBa)?.let { BuildingSign.MEWA to it },
-        r.trigram?.let { t -> trigramDoor(t)?.let { BuildingSign.TRIGRAM to it } },
-    )
+    /**
+     * The doors by the trigram for one person (p. 42 «སྤར་ཁ་མ», «ཁོན་དང་བུ», read by Zhechen Gyaltsab's *Lotus Pond*,
+     * zg:p271-272; the owner, 2026-12-14): a trigram whose element is the mother of the life force's element stands on
+     * the sky door, one whose element is its son on the earth door.
+     */
+    fun lifeForceDoor(t: Trigram, vitality: Element): BuildingDoor? = when (YearOfLife.trigramElement(t)) {
+        Element.entries.first { it.feeds == vitality } -> BuildingDoor.SKY
+        vitality.feeds -> BuildingDoor.EARTH
+        else -> null
+    }
+
+    /**
+     * What stands on a door for one building in the year of [r]: the year, and the owner's progressed sign, mewa and
+     * trigram, the trigram by khen and khon and by the life force's mother and son; a trigram already on that door by
+     * khen or khon is not listed again.
+     */
+    fun of(r: YearReckoning): List<Pair<BuildingSign, BuildingDoor>> {
+        val general = r.trigram?.let(::trigramDoor)
+        val personal = r.trigram?.let { lifeForceDoor(it, r.forces.vitality) }?.takeIf { it != general }
+        return listOfNotNull(
+            yearDoor(r.present.animal)?.let { BuildingSign.YEAR to it },
+            r.logMen?.let { lm -> yearDoor(lm.animal)?.let { BuildingSign.LOG_MEN to it } },
+            mewaDoor(r.currentSmeBa)?.let { BuildingSign.MEWA to it },
+            general?.let { BuildingSign.TRIGRAM to it },
+            personal?.let { (if (it == BuildingDoor.SKY) BuildingSign.TRIGRAM_MOTHER else BuildingSign.TRIGRAM_SON) to it },
+        )
+    }
 }
 

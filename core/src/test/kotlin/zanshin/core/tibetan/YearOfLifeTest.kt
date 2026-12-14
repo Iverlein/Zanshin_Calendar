@@ -6,6 +6,7 @@ package zanshin.core.tibetan
 
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNull
+import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 
 /** The signs of the years of life (WB vol. 1, pp. 255–258; docs/sources/year-of-life.md). */
@@ -228,6 +229,35 @@ class YearOfLifeTest {
         // A fire dragon man in 2024, a wood dragon year: the year itself on the sky door.
         val r = YearReckoning(Sign(Element.FIRE, Animal.DRAGON), 1976, YearOfLife.yearSign(2024), 2024, Gender.MALE, null)
         assertEquals(BuildingSign.YEAR to BuildingDoor.SKY, Building.of(r).first())
+    }
+
+    /** The trigram's doors for one person (p. 42 read by Zhechen Gyaltsab, zg:p271-272): the life force's mother the sky door, its son the earth door. */
+    @Test
+    fun `the trigram on the doors by the life force's mother and son`() {
+        // Wood vitality: its mother water (kham), its son fire (li); earth and iron trigrams on neither.
+        assertEquals(BuildingDoor.SKY, Building.lifeForceDoor(Trigram.KHAM, Element.WOOD))
+        assertEquals(BuildingDoor.EARTH, Building.lifeForceDoor(Trigram.LI, Element.WOOD))
+        assertNull(Building.lifeForceDoor(Trigram.DWA, Element.WOOD))
+        assertNull(Building.lifeForceDoor(Trigram.GIN, Element.WOOD))
+        // Iron vitality: the earth trigrams its mother, water its son.
+        for (t in listOf(Trigram.KHON, Trigram.KHEN, Trigram.GIN, Trigram.ZON)) assertEquals(BuildingDoor.SKY, Building.lifeForceDoor(t, Element.IRON))
+        assertEquals(BuildingDoor.EARTH, Building.lifeForceDoor(Trigram.KHAM, Element.IRON))
+        // Across a century of years and both sexes: the personal row only beside a general one on the other door,
+        // and on the door its element gives.
+        for (birth in 1940..1999) for (g in Gender.entries) for (year in birth + 1..birth + 90) {
+            val y = YearReckoning(YearOfLife.yearSign(birth), birth, YearOfLife.yearSign(year), year, g, null)
+            val signs = Building.of(y).toMap()
+            val t = y.trigram ?: continue
+            val personal = signs[BuildingSign.TRIGRAM_MOTHER] ?: signs[BuildingSign.TRIGRAM_SON]
+            val general = signs[BuildingSign.TRIGRAM]
+            assertEquals(Building.trigramDoor(t), general)
+            if (personal != null) {
+                assertEquals(Building.lifeForceDoor(t, y.forces.vitality), personal)
+                assertTrue(personal != general)
+            } else {
+                assertTrue(Building.lifeForceDoor(t, y.forces.vitality) in setOf(null, general))
+            }
+        }
     }
 }
 
