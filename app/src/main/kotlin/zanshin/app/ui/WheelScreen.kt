@@ -31,9 +31,11 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -60,13 +62,16 @@ import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.util.VelocityTracker
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.LocalViewConfiguration
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -75,13 +80,13 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import io.github.iverlein.zanshin.R
 import zanshin.app.wheel.WheelFinger
+import zanshin.app.wheel.WheelColourGroup
+import zanshin.app.wheel.WheelColours
 import zanshin.app.wheel.WheelForm
-import zanshin.app.wheel.WheelGround
 import zanshin.app.wheel.WheelLook
 import zanshin.app.wheel.WheelMantra
 import zanshin.app.wheel.WheelMotion
 import zanshin.app.wheel.WheelPainter
-import zanshin.app.wheel.WheelScript
 import zanshin.app.wheel.WheelSettings
 import zanshin.app.wheel.WheelWallpaper
 
@@ -95,21 +100,42 @@ private val MANTRA_NAMES = listOf(
     WheelMantra.SHAKYAMUNI to R.string.wheel_mantra_shakyamuni,
     WheelMantra.OWN to R.string.wheel_mantra_own,
 )
-private val SCRIPT_NAMES = mapOf(
-    WheelScript.GOLD to R.string.wheel_color_gold,
-    WheelScript.WHITE to R.string.wheel_color_white,
-    WheelScript.RED to R.string.wheel_color_red,
-    WheelScript.GREEN to R.string.wheel_color_green,
-    WheelScript.BLUE to R.string.wheel_color_blue,
-    WheelScript.TURQUOISE to R.string.wheel_color_turquoise,
+private val COLOUR_NAMES = mapOf(
+    WheelColours.GOLD_ON_BLACK to R.string.wheel_colours_gold_on_black,
+    WheelColours.GOLD_ON_MAROON to R.string.wheel_colours_gold_on_maroon,
+    WheelColours.WHITE_ON_MAROON to R.string.wheel_colours_white_on_maroon,
+    WheelColours.WHITE_ON_INDIGO to R.string.wheel_colours_white_on_indigo,
+    WheelColours.TURQUOISE_ON_INDIGO to R.string.wheel_colours_turquoise_on_indigo,
+    WheelColours.GREEN_ON_FOREST to R.string.wheel_colours_green_on_forest,
+    WheelColours.RED_ON_INK to R.string.wheel_colours_red_on_ink,
+    WheelColours.GOLD_ON_UMBER to R.string.wheel_colours_gold_on_umber,
+    WheelColours.MAROON_ON_PAPER to R.string.wheel_colours_maroon_on_paper,
+    WheelColours.RED_ON_PAPER to R.string.wheel_colours_red_on_paper,
+    WheelColours.INDIGO_ON_WHITE to R.string.wheel_colours_indigo_on_white,
+    WheelColours.INK_ON_SAFFRON to R.string.wheel_colours_ink_on_saffron,
+    WheelColours.WOOD to R.string.wheel_colours_wood,
+    WheelColours.FIRE to R.string.wheel_colours_fire,
+    WheelColours.EARTH to R.string.wheel_colours_earth,
+    WheelColours.IRON to R.string.wheel_colours_iron,
+    WheelColours.WATER to R.string.wheel_colours_water,
 )
-private val GROUND_NAMES = mapOf(
-    WheelGround.BLACK to R.string.wheel_color_black,
-    WheelGround.INK to R.string.wheel_color_ink,
-    WheelGround.MAROON to R.string.wheel_color_maroon,
-    WheelGround.INDIGO to R.string.wheel_color_indigo,
-    WheelGround.FOREST to R.string.wheel_color_forest,
-    WheelGround.UMBER to R.string.wheel_color_umber,
+
+/** The syllable each swatch shows in its script's colour. */
+private const val OM = "\u0F68\u0F7C\u0F7E"
+
+/** The five elements' own names, under their swatches. */
+private val ELEMENT_NAMES = mapOf(
+    WheelColours.WOOD to R.string.wheel_element_wood,
+    WheelColours.FIRE to R.string.wheel_element_fire,
+    WheelColours.EARTH to R.string.wheel_element_earth,
+    WheelColours.IRON to R.string.wheel_element_iron,
+    WheelColours.WATER to R.string.wheel_element_water,
+)
+
+private val GROUP_NAMES = listOf(
+    WheelColourGroup.DARK to R.string.wheel_colours_dark,
+    WheelColourGroup.LIGHT to R.string.wheel_colours_light,
+    WheelColourGroup.ELEMENTS to R.string.wheel_colours_elements,
 )
 
 /**
@@ -238,8 +264,7 @@ private fun Options(settings: WheelSettings, onChange: () -> Unit, onAlone: () -
     val context = LocalContext.current
     var mantra by remember { mutableStateOf(settings.mantra) }
     var form by remember { mutableStateOf(settings.form) }
-    var script by remember { mutableStateOf(settings.script) }
-    var ground by remember { mutableStateOf(settings.ground) }
+    var colours by remember { mutableStateOf(settings.colours) }
     var editingOwn by remember { mutableStateOf(false) }
     var keepOn by remember { mutableStateOf(settings.keepScreenOn) }
     var reversed by remember { mutableStateOf(settings.ownReversed) }
@@ -288,14 +313,9 @@ private fun Options(settings: WheelSettings, onChange: () -> Unit, onAlone: () -
                 settings.form = it
                 onChange()
             }
-            Swatches(stringResource(R.string.wheel_script), WheelScript.entries, script, { it.argb }, { SCRIPT_NAMES.getValue(it) }) {
-                script = it
-                settings.script = it
-                onChange()
-            }
-            Swatches(stringResource(R.string.wheel_ground), WheelGround.entries, ground, { it.argb }, { GROUND_NAMES.getValue(it) }) {
-                ground = it
-                settings.ground = it
+            Swatches(colours) {
+                colours = it
+                settings.colours = it
                 onChange()
             }
         }
@@ -330,36 +350,59 @@ private fun Options(settings: WheelSettings, onChange: () -> Unit, onAlone: () -
     }
 }
 
-/** A row of round colours under [title], the chosen one ringed. */
+/**
+ * The colours under one heading, a row of pairs per group under its small title: each a circle of the ground with ཨོཾ
+ * in the script's colour, the chosen one ringed; the elements named under theirs.
+ */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun <T> Swatches(title: String, options: List<T>, selected: T, argb: (T) -> Int, name: (T) -> Int, onSelect: (T) -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text(title, style = body.copy(fontSize = 14.sp, color = Palette.muted))
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            for (option in options) {
-                val on = option == selected
-                val description = stringResource(name(option))
-                Box(
-                    Modifier
-                        .size(48.dp)
-                        .clickable(role = Role.RadioButton) { onSelect(option) }
-                        .semantics {
-                            contentDescription = description
-                            this.selected = on
-                        },
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Box(
-                        Modifier
-                            .size(40.dp)
-                            .border(2.dp, if (on) Palette.saffron else Color.Transparent, CircleShape)
-                            .padding(5.dp)
-                            .background(Color(argb(option)), CircleShape)
-                            .border(1.dp, Palette.lineStrong, CircleShape),
-                    )
+private fun Swatches(selected: WheelColours, onSelect: (WheelColours) -> Unit) {
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(stringResource(R.string.wheel_colours), style = body.copy(fontSize = 14.sp, color = Palette.muted))
+        for ((group, title) in GROUP_NAMES) {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(stringResource(title), style = body.copy(fontSize = 12.sp, color = Palette.faint))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    for (option in WheelColours.entries.filter { it.group == group }) {
+                        Swatch(option, option == selected, ELEMENT_NAMES[option]?.let { stringResource(it) }) { onSelect(option) }
+                    }
                 }
             }
+        }
+    }
+}
+
+/** One pair: a circle of its ground with ཨོཾ in its script, a radio named in full, and [label] under it if any. */
+@Composable
+private fun Swatch(option: WheelColours, on: Boolean, label: String?, onSelect: () -> Unit) {
+    val description = stringResource(COLOUR_NAMES.getValue(option))
+    Column(
+        Modifier
+            .widthIn(min = 48.dp)
+            .clickable(role = Role.RadioButton, onClick = onSelect)
+            .semantics(mergeDescendants = true) {
+                contentDescription = description
+                this.selected = on
+            },
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
+            Box(
+                Modifier
+                    .size(44.dp)
+                    .border(2.dp, if (on) Palette.saffron else Color.Transparent, CircleShape)
+                    .padding(4.dp)
+                    .background(Color(option.ground), CircleShape)
+                    .border(1.dp, Palette.lineStrong, CircleShape),
+                contentAlignment = Alignment.Center,
+            ) {
+                // A picture of the pair, as large at every font scale.
+                val size = with(LocalDensity.current) { 16.dp.toSp() }
+                Text(OM, style = TextStyle(fontFamily = TibetanSerif, fontSize = size, color = Color(option.script)), modifier = Modifier.offset(y = 3.dp).clearAndSetSemantics {})
+            }
+        }
+        if (label != null) {
+            Text(label, style = body.copy(fontSize = 12.sp, color = Palette.muted), modifier = Modifier.clearAndSetSemantics {})
         }
     }
 }

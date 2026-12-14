@@ -17,24 +17,93 @@ import kotlin.math.min
 /** How the wheel stands (SPEC §10.12): a drum seen from the side, or a ring seen from above. */
 enum class WheelForm { DRUM, RING }
 
-/** The colours offered for the script: each stands 4.5:1 on every [WheelGround], so no choice hides the mantra. */
-enum class WheelScript(val argb: Int) {
-    GOLD(0xFFE3A94F.toInt()),
-    WHITE(0xFFF2EEE4.toInt()),
-    RED(0xFFEC8468.toInt()),
-    GREEN(0xFF9CCB98.toInt()),
-    BLUE(0xFF8DB4E8.toInt()),
-    TURQUOISE(0xFF5FC9BC.toInt()),
-}
+/** The groups the wheel's colours are offered in (SPEC §10.12). */
+enum class WheelColourGroup { DARK, LIGHT, ELEMENTS }
 
-/** The colours offered for the ground behind the script. */
-enum class WheelGround(val argb: Int) {
-    BLACK(0xFF000000.toInt()),
-    INK(0xFF111311.toInt()),
-    MAROON(0xFF3A1117.toInt()),
-    INDIGO(0xFF101B3A.toInt()),
-    FOREST(0xFF0F2A1E.toInt()),
-    UMBER(0xFF2A1A0E.toInt()),
+/**
+ * The wheel's colours, chosen as one pair of script and ground (SPEC §10.12), each standing 4.5:1 or better. The dark
+ * pairs keep the colours of the script and ground once chosen apart; the five elements are the colours the Tibetan page
+ * gives them (Berzin 4), in their generating order.
+ */
+enum class WheelColours(val group: WheelColourGroup, val script: Int, val ground: Int) {
+    GOLD_ON_BLACK(WheelColourGroup.DARK, 0xFFE3A94F.toInt(), 0xFF000000.toInt()),
+    GOLD_ON_MAROON(WheelColourGroup.DARK, 0xFFE3A94F.toInt(), 0xFF3A1117.toInt()),
+    WHITE_ON_MAROON(WheelColourGroup.DARK, 0xFFF2EEE4.toInt(), 0xFF3A1117.toInt()),
+    WHITE_ON_INDIGO(WheelColourGroup.DARK, 0xFFF2EEE4.toInt(), 0xFF101B3A.toInt()),
+    TURQUOISE_ON_INDIGO(WheelColourGroup.DARK, 0xFF5FC9BC.toInt(), 0xFF101B3A.toInt()),
+    GREEN_ON_FOREST(WheelColourGroup.DARK, 0xFF9CCB98.toInt(), 0xFF0F2A1E.toInt()),
+    RED_ON_INK(WheelColourGroup.DARK, 0xFFEC8468.toInt(), 0xFF111311.toInt()),
+    GOLD_ON_UMBER(WheelColourGroup.DARK, 0xFFE3A94F.toInt(), 0xFF2A1A0E.toInt()),
+    MAROON_ON_PAPER(WheelColourGroup.LIGHT, 0xFF6B1A24.toInt(), 0xFFF3EBDD.toInt()),
+    RED_ON_PAPER(WheelColourGroup.LIGHT, 0xFF8E2418.toInt(), 0xFFF3EBDD.toInt()),
+    INDIGO_ON_WHITE(WheelColourGroup.LIGHT, 0xFF1E2C5E.toInt(), 0xFFFAF8F2.toInt()),
+    INK_ON_SAFFRON(WheelColourGroup.LIGHT, 0xFF1A1410.toInt(), 0xFFE8A33D.toInt()),
+    WOOD(WheelColourGroup.ELEMENTS, 0xFFF2EEE4.toInt(), 0xFF2E6B3A.toInt()),
+    FIRE(WheelColourGroup.ELEMENTS, 0xFFF2EEE4.toInt(), 0xFFA3271F.toInt()),
+    EARTH(WheelColourGroup.ELEMENTS, 0xFF5A1018.toInt(), 0xFFE7B93C.toInt()),
+    IRON(WheelColourGroup.ELEMENTS, 0xFF1F3A7A.toInt(), 0xFFF4F1EA.toInt()),
+    WATER(WheelColourGroup.ELEMENTS, 0xFFF2EEE4.toInt(), 0xFF1F4E9A.toInt()),
+    ;
+
+    /** Whether dark text and icons read better over the ground than light ones: black stands more against it than white. */
+    val darkText: Boolean get() = darkTextOn(ground)
+
+    companion object {
+        val DEFAULT = GOLD_ON_BLACK
+
+        /** The script colours once offered apart, by their stored names. */
+        val OLD_SCRIPTS = mapOf(
+            "GOLD" to 0xFFE3A94F.toInt(),
+            "WHITE" to 0xFFF2EEE4.toInt(),
+            "RED" to 0xFFEC8468.toInt(),
+            "GREEN" to 0xFF9CCB98.toInt(),
+            "BLUE" to 0xFF8DB4E8.toInt(),
+            "TURQUOISE" to 0xFF5FC9BC.toInt(),
+        )
+
+        /** The grounds once offered apart, by their stored names. */
+        val OLD_GROUNDS = mapOf(
+            "BLACK" to 0xFF000000.toInt(),
+            "INK" to 0xFF111311.toInt(),
+            "MAROON" to 0xFF3A1117.toInt(),
+            "INDIGO" to 0xFF101B3A.toInt(),
+            "FOREST" to 0xFF0F2A1E.toInt(),
+            "UMBER" to 0xFF2A1A0E.toInt(),
+        )
+
+        /**
+         * The pair a script and ground chosen apart become: the pair of both colours if there is one, else the first
+         * dark pair on the same ground, else the default. A name not stored is the old default, gold or black.
+         */
+        fun carriedOver(script: String?, ground: String?): WheelColours {
+            val s = OLD_SCRIPTS[script ?: "GOLD"]
+            val g = OLD_GROUNDS[ground ?: "BLACK"]
+            return entries.firstOrNull { it.script == s && it.ground == g }
+                ?: entries.firstOrNull { it.group == WheelColourGroup.DARK && it.ground == g }
+                ?: DEFAULT
+        }
+
+        fun darkTextOn(argb: Int): Boolean {
+            val l = luminance(argb)
+            return (l + 0.05) / 0.05 > 1.05 / (l + 0.05)
+        }
+
+        /** The relative luminance of an sRGB colour (WCAG). */
+        fun luminance(argb: Int): Double {
+            fun channel(shift: Int): Double {
+                val c = (argb shr shift and 0xFF) / 255.0
+                return if (c <= 0.03928) c / 12.92 else Math.pow((c + 0.055) / 1.055, 2.4)
+            }
+            return 0.2126 * channel(16) + 0.7152 * channel(8) + 0.0722 * channel(0)
+        }
+
+        /** The contrast of two colours (WCAG), from 1 to 21. */
+        fun contrast(a: Int, b: Int): Double {
+            val la = luminance(a)
+            val lb = luminance(b)
+            return (maxOf(la, lb) + 0.05) / (minOf(la, lb) + 0.05)
+        }
+    }
 }
 
 /**

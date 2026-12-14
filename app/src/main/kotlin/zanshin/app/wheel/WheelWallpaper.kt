@@ -8,8 +8,11 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.app.WallpaperColors
 import android.content.SharedPreferences
 import android.graphics.Canvas
+import android.graphics.Color
+import android.os.Build
 import android.os.SystemClock
 import android.service.wallpaper.WallpaperService
 import android.view.Choreographer
@@ -33,6 +36,7 @@ class WheelWallpaper : WallpaperService() {
         private val motion = WheelMotion()
         private val finger = WheelFinger(motion, ViewConfiguration.get(this@WheelWallpaper).scaledTouchSlop.toFloat())
         private var look = settings.look
+        private var colours = settings.colours
         private var width = 0
         private var height = 0
         private var seen = false
@@ -73,7 +77,22 @@ class WheelWallpaper : WallpaperService() {
         }
 
         override fun onSharedPreferenceChanged(prefs: SharedPreferences?, key: String?) {
-            if (WheelSettings.isWheelKey(key)) look = settings.look
+            if (!WheelSettings.isWheelKey(key)) return
+            look = settings.look
+            val now = settings.colours
+            if (now != colours) {
+                colours = now
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) notifyColorsChanged()
+            }
+        }
+
+        /** The pair's ground as the wallpaper's colour, so that the launcher's labels and the bars turn dark on a light ground. */
+        override fun onComputeColors(): WallpaperColors? {
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O_MR1) return null
+            val ground = Color.valueOf(colours.ground)
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return WallpaperColors(ground, null, null)
+            val hints = if (colours.darkText) WallpaperColors.HINT_SUPPORTS_DARK_TEXT else WallpaperColors.HINT_SUPPORTS_DARK_THEME
+            return WallpaperColors(ground, null, null, hints)
         }
 
         override fun onSurfaceChanged(holder: SurfaceHolder, format: Int, w: Int, h: Int) {

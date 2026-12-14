@@ -9,7 +9,6 @@ import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 import kotlin.math.hypot
-import kotlin.math.pow
 
 /** The prayer wheel's turning, its layout and its colours (SPEC §10.12). */
 class WheelTest {
@@ -192,33 +191,46 @@ class WheelTest {
     }
 
     @Test
-    fun `every script stands on every ground`() {
-        for (script in WheelScript.entries) {
-            for (ground in WheelGround.entries) {
-                val ratio = contrast(script.argb, ground.argb)
-                assertTrue(ratio >= 4.5, "$script on $ground: $ratio")
-            }
+    fun `every pair stands 4_5 to 1 or better`() {
+        for (pair in WheelColours.entries) {
+            val ratio = WheelColours.contrast(pair.script, pair.ground)
+            assertTrue(ratio >= 4.5, "$pair: $ratio")
         }
-    }
-
-    private fun contrast(a: Int, b: Int): Double {
-        val la = luminance(a)
-        val lb = luminance(b)
-        return (maxOf(la, lb) + 0.05) / (minOf(la, lb) + 0.05)
-    }
-
-    private fun luminance(argb: Int): Double {
-        fun channel(shift: Int): Double {
-            val c = (argb shr shift and 0xFF) / 255.0
-            return if (c <= 0.03928) c / 12.92 else ((c + 0.055) / 1.055).pow(2.4)
-        }
-        return 0.2126 * channel(16) + 0.7152 * channel(8) + 0.0722 * channel(0)
     }
 
     @Test
-    fun `a reversed line is drawn the other way round and a plain one as it turned`() {
-        val look = WheelLook("ཨོཾ", WheelForm.DRUM, 0, 0)
-        assertEquals(1.5, look.drawn(1.5), 0.0)
-        assertEquals(-1.5, look.copy(reversed = true).drawn(1.5), 0.0)
+    fun `every script and ground chosen apart becomes a listed pair, the exact ones themselves`() {
+        var exact = 0
+        for ((script, s) in WheelColours.OLD_SCRIPTS) {
+            for ((ground, g) in WheelColours.OLD_GROUNDS) {
+                val pair = WheelColours.carriedOver(script, ground)
+                val same = WheelColours.entries.firstOrNull { it.script == s && it.ground == g }
+                if (same != null) {
+                    exact++
+                    assertEquals(same, pair, "$script on $ground")
+                } else {
+                    assertEquals(g, pair.ground, "$script on $ground keeps its ground")
+                    assertEquals(WheelColourGroup.DARK, pair.group)
+                }
+            }
+        }
+        assertEquals(36, WheelColours.OLD_SCRIPTS.size * WheelColours.OLD_GROUNDS.size)
+        assertEquals(8, exact)
+        assertEquals(WheelColours.GREEN_ON_FOREST, WheelColours.carriedOver("GOLD", "FOREST"))
+        assertEquals(WheelColours.GOLD_ON_MAROON, WheelColours.carriedOver(null, "MAROON"))
+        assertEquals(WheelColours.WHITE_ON_INDIGO, WheelColours.carriedOver("BLUE", "INDIGO"))
+        assertEquals(WheelColours.GOLD_ON_BLACK, WheelColours.carriedOver("NONE", "NONE"))
+    }
+
+    @Test
+    fun `dark text only on the light grounds and the elements' white and yellow`() {
+        val dark = WheelColours.entries.filter { it.darkText }.toSet()
+        assertEquals(
+            setOf(
+                WheelColours.MAROON_ON_PAPER, WheelColours.RED_ON_PAPER, WheelColours.INDIGO_ON_WHITE, WheelColours.INK_ON_SAFFRON,
+                WheelColours.EARTH, WheelColours.IRON,
+            ),
+            dark,
+        )
     }
 }
