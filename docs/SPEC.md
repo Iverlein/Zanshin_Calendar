@@ -3031,7 +3031,14 @@ Kyūreki-dated observances: the five sekku (人日 1/7, 上巳 3/3, 端午 5/5,
 that most of Japan now keeps by the Gregorian calendar are shown on their
 Gregorian date and labelled as such: O-Bon on 15 August, the middle of the
 月遅れ days 13–16 August that most regions keep (Japanese Wikipedia お盆;
-Tokyo keeps 15 July, Okinawa and Amami the kyūreki date). The sekku are kept
+Tokyo keeps 15 July, Okinawa and Amami the kyūreki date). 初夢, the night
+of the year's first dream, stands on both its days (ROADMAP S3; the owner,
+2026-12-14): on 1/2 of the kyūreki, the night late Edo kept, and on
+2 January, labelled Gregorian, the night kept today (日本大百科全書 初夢;
+the 守貞謾稿 for the 宝船 pictures sold in Edo on the evenings of the 1st and
+2nd; q917, q1002). Its reading is the night's history with the 宝船 under
+the pillow as the practice row and the picture floated down a river after a
+bad dream as the remedy. The sekku are kept
 today on the Gregorian day of the same number (NAOJ 暦Wiki 節句), but the
 page names them on their kyūreki day, the calendar it shows
 ([sources/kyureki.md](sources/kyureki.md)).
@@ -3675,6 +3682,7 @@ name both. Sewing tents is a third, beside pitching them.
 | Band names: 中段, 暦注下段, 選日 | Japanese Wikipedia 十二直, 暦注, 暦注下段, 選日; koyomi8.com 暦注の説明; こよみ博物館「暦注」 |
 | 雑節, 節句, 十三夜 | NAOJ 暦Wiki |
 | O-Bon by the Gregorian date | Japanese Wikipedia お盆 |
+| 初夢 on both days, the 宝船 | 日本大百科全書 初夢 (kotobank); the 守貞謾稿 (NDL Digital Collections pid 2592412) |
 | Hair-cutting days | *From the Sutra Chapter of Bodhisattva's Hair*, tr. Lama Zopa Rinpoche, FPMT 2008 |
 | Washing the hair by date | The White Beryl, vol. 2, p. 404 (BDRC MW2CZ8040) |
 | Element pairs, observances, festivals, personal days | Edition Rabten, *Tibetan Calendar 2026*; Henning's archive and symbolic details; the personal days with the White Beryl, vol. 2, p. 330 (BDRC MW2CZ8040) |

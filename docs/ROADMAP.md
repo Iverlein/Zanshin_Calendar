@@ -6198,7 +6198,7 @@ groups it shows (`tools/emulator/store_shots.py`).
   line with no rows, a clock time), the release build (no raw keys), the
   store shot 11 in both languages and the website wide and at phone width.
 
-#### <a id="s3"></a>S3 The first dream of the year on the 旧暦 page — planned 2026-11-09
+#### <a id="s3"></a>S3 The first dream of the year on the 旧暦 page — built 2026-12-14
 
 - **Gap.** 初夢, the first dream of the year, is a dated observance: the
   dream of the night of 2 January today, earlier of the night of 節分
@@ -6223,6 +6223,18 @@ groups it shows (`tools/emulator/store_shots.py`).
   2 January has been found, which rests on the encyclopedia alone
   (q917, q1001, q1002, q1016 open). The reading says so; the line's
   date waits on those questions.
+- **Built 2026-12-14.** The owner chose both days (2026-12-14): 初夢 on
+  1/2 of the kyūreki, the night of late Edo, and on 2 January, labelled
+  Gregorian («…, kept by the Gregorian date»), the night of today;
+  q917 and q1002 answered on 2026-12-12. The reading is the history in a
+  paragraph (日本大百科全書), the 宝船 under the pillow as the practice row,
+  sold in Edo on the evenings of the 1st and 2nd (the 守貞謾稿), and the
+  picture floated down a river after a bad dream as the remedy, in both
+  languages; the fonts' subset gained 夢, 宝 and 船. Checked by
+  `:core:test` (`KyurekiTest`: 1/2 of each year and 2 January),
+  `:app:testDebugUnitTest`, `ru_check` and on the emulator in English and
+  Russian on 2 January 2027 (kyūreki 11/25) and 8 February 2027 (1/2, with
+  the Gregorian 初午).
 
 #### <a id="s4"></a>S4 The Japanese dream page — planned 2026-11-10
 

@@ -91,7 +91,7 @@ readings of that day and sunrise, solar noon and sunset for your place.
   reading: Inari's 初午, Daikoku's 甲子 and first 子 of the 11th month, Fudō's 初不動,
   醍醐寺's 五大力尊仁王会 for the Prajñāpāramita, Kannon's 四万六千日, Jizō's
   地蔵盆 and Amida's 十夜, with 夏越の祓, each in the calendar its shrines and
-  temples keep; 六曜, the current solar term
+  temples keep; 初夢, the night of the first dream, on 1/2 and on 2 January; 六曜, the current solar term
   with its reading and the whole ring of the 24, moon phase, 十二直, 二十八宿,
   九星 of the day, month and year, 選日 and 暦注下段 (with the lower band's
   own rules), 雑節, 干支, 恵方 with the year's eight direction gods (八将神) and 金神 on a compass, 天一神's direction of the day and where the 大将軍 is that day; every row opens its reading or its facts,
