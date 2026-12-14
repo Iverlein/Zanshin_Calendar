@@ -3,7 +3,7 @@ kind: claim
 type: definition
 terms: [phya-ther, phyar-ther, phyar-ba, sbra, tshem-pa]
 cites: ['wb.2:p378-384']
-feeds: ['text:wording.sewing_tents_and_felt']
+feeds: ['text:wording.sewing_tents_and_awnings']
 open: []
 ---
 # «ཕྱ་ཐེར» is «ཕྱར་ཐེར», a pitched roof or awning of woven covering cloth, not felt
