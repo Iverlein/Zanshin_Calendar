@@ -87,8 +87,8 @@ readings of that day and sunrise, solar noon and sunset for your place.
   brings in the medical texts' readings and their own rule of the night.
 - **旧暦:** month and day with the moon's age; on 旧正月, the five 節句, 十五夜,
   十三夜 and お盆 the date in a round window painted as an Edo colour print
-  with the festival's things; one great day a year for each deity, each with
-  its reading: Inari's 初午, Daikoku's 甲子 of the 11th month, Fudō's 初不動,
+  with the festival's things; the deities' great days, each with its
+  reading: Inari's 初午, Daikoku's 甲子 and first 子 of the 11th month, Fudō's 初不動,
   醍醐寺's 五大力尊仁王会 for the Prajñāpāramita, Kannon's 四万六千日, Jizō's
   地蔵盆 and Amida's 十夜, with 夏越の祓, each in the calendar its shrines and
   temples keep; 六曜, the current solar term

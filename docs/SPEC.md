@@ -3024,12 +3024,13 @@ page names them on their kyūreki day, the calendar it shows
 ([sources/kyureki.md](sources/kyureki.md)).
 
 The deities' yearly days (ROADMAP T6.5; [sources/deity-days.md](sources/deity-days.md),
-RD412, RD413), one main day a year for each deity, never the monthly 縁日:
+RD412, RD413), one main day a year for each deity but Daikoku, never the monthly 縁日:
 by the kyūreki, as the sources date them, Fudō's 初不動 1/28, 夏越の祓 on
 the last day of the sixth month (of the leap sixth when there is one), the
 Jōdo school's 十夜 for Amida from 10/6 to 10/15, and Daikoku's day in the
-eleventh month, its 甲子 (甲子祭) or, in a month without one, its first 子
-day (子祭, the owner's choice); by the Gregorian date, as their great shrines
+eleventh month, its 甲子 (甲子祭) and, every year, its first 子 day (子祭;
+the 華実年浪草, the 日蓮上人一代図会, RD442; the owner, 2026-12-14), one day
+with the 甲子祭 alone where the first 子 is the 甲子, as in 2026; by the Gregorian date, as their great shrines
 and temples keep them today, Inari's 初午 on the first 午 day of February
 (伏見稲荷大社), 醍醐寺's 五大力尊仁王会 for the Prajñāpāramita on 23 February,
 Kannon's 四万六千日 on 10 July (浅草寺), and Jizō's 地蔵盆 on 24 August (the
