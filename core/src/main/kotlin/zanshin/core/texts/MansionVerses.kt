@@ -111,7 +111,7 @@ internal object MansionVerses {
             listOf(
                 "offerings_to_deities", "funeral_rites", "marriage_alliances", "measuring_livestock", "lawsuits",
                 "gifts", "cutting_and_wearing_new_clothes", "setting_out", "enthronement", "reconciliation", "temples", "making_images",
-                "raising_banners", "bloodletting_and_moxibustion", "sewing_tents_and_felt", "building_a_hearth",
+                "raising_banners", "bloodletting_and_moxibustion", "sewing_tents_and_awnings", "building_a_hearth",
                 "building_dams", "pacifying_increasing_power_and_auspicious_rites", "fire_offerings", "taking_a_bride"
             ),
         ),

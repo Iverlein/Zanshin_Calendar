@@ -794,7 +794,7 @@ object Activities {
         "petitioning_the_great" to of(PETITIONS),
         "planting_flowers_and_trees" to of(PLANTING),
         "measuring_livestock" to of(GIVING_OUT),
-        "sewing_tents_and_felt" to of(SEWING_TENTS),
+        "sewing_tents_and_awnings" to of(SEWING_TENTS),
         "pacifying_increasing_power_and_auspicious_rites" to of(PACIFYING, INCREASING, CONTROLLING, GOOD_FORTUNE),
         "summoning_prosperity" to of(PROSPERITY_RITES),
         "practice_and_offering" to of(DHARMA_PRACTICE),
