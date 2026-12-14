@@ -54,17 +54,15 @@ class KyurekiTest {
                 assertEquals(m.end.minusDays(1), date, "$year")
             }
             assertEquals((6..15).toList(), daysOf("十夜").map { it.day }, "$year")
-            // Month 11 of this sui (it opens the sui): one Daikoku day, the 甲子 or, without one, the first 子.
+            // Month 11 of this sui (it opens the sui): the 甲子祭 on its 甲子 if it has one, the 子祭 every year on its
+            // first 子, the 甲子祭 alone where the first 子 is the 甲子.
             val m11 = Kyureki.sui(year).first { it.number == 11 && !it.leap }
             val inMonth = (0 until m11.days).map { Kyureki.of(m11.start.plusDays(it.toLong())) }
-            val daikoku = inMonth.filter { it.festival?.kanji in setOf("甲子祭", "子祭") }
-            assertEquals(1, daikoku.size, "$year")
             val kinoene = inMonth.firstOrNull { it.dayKanshi == "甲子" }
-            if (kinoene != null) assertEquals("甲子祭", daikoku.single().festival?.kanji)
-            else daikoku.single().run {
-                assertEquals("子祭", festival?.kanji)
-                assertEquals(inMonth.first { it.dayKanshi[1] == '子' }, this)
-            }
+            val firstNe = inMonth.first { it.dayKanshi[1] == '子' }
+            assertEquals(kinoene, inMonth.firstOrNull { it.festival?.kanji == "甲子祭" }, "$year")
+            val ne = inMonth.filter { it.festival?.kanji == "子祭" }
+            if (firstNe == kinoene) assertEquals(emptyList<Any>(), ne, "$year") else assertEquals(listOf(firstNe), ne, "$year")
         }
     }
 

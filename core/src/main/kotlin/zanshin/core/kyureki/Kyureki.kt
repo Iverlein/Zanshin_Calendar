@@ -147,7 +147,8 @@ object Kyureki {
     /**
      * The festival of a kyūreki day by its rule (SPEC §7.3): the fixed days; 夏越の祓 on the last day of the
      * sixth month, of the leap sixth when there is one (東都歳事記); 十夜 from the 6th to the 15th of the tenth;
-     * Daikoku's day in the eleventh, its 甲子 or, in a month without one, its first 子 day (the owner, 2026-11-24).
+     * Daikoku's days in the eleventh: its 甲子 (甲子祭), and every year its first 子 day (子祭; 華実年浪草, 日蓮上人一代図会;
+     * the owner, 2026-12-14), the 甲子祭 alone where the first 子 is the 甲子.
      */
     private fun festivalOf(month: Month, day: Int, jd: Long): Festival? {
         if (month.leap) return NAGOSHI.takeIf { month.number == 6 && day == month.days }
@@ -159,9 +160,10 @@ object Kyureki {
                 val first = mod(jd - (day - 1) + 49, 60L).toInt()  // the sexagenary index of the month's first day
                 val kinoene = (60 - first) % 60 + 1                 // the day of the month that is 甲子
                 val ne = (12 - first % 12) % 12 + 1                 // the first 子 day
-                when {
-                    kinoene <= month.days -> KINOENE_MATSURI.takeIf { day == kinoene }
-                    else -> NE_MATSURI.takeIf { day == ne }
+                when (day) {
+                    kinoene -> KINOENE_MATSURI
+                    ne -> NE_MATSURI
+                    else -> null
                 }
             }
             else -> null

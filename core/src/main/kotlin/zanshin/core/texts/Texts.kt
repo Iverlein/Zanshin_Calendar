@@ -456,6 +456,11 @@ object Sources {
     val KB_JIZOBON = Source("「地蔵盆」, in the Encyclopedia Nipponica (日本大百科全書) and the World Encyclopedia (世界大百科事典)", "Kotobank", "https://kotobank.jp/word/地蔵盆")
     val KB_OHARAE = Source("「大祓」 and 「茅の輪」, in the Encyclopedia Nipponica (日本大百科全書) and the Yamakawa Dictionary of Japanese History (山川 日本史小辞典)", "Kotobank", "https://kotobank.jp/word/大祓")
     val KB_JUYA = Source("「十夜」, in the Encyclopedia Nipponica (日本大百科全書) and the World Encyclopedia (世界大百科事典)", "Kotobank", "https://kotobank.jp/word/十夜")
+    val KAJITSU_TOSHINAMIGUSA = Source(
+        "The Year's Waves of Flowers and Fruit (華実年浪草, Kajitsu toshinami-gusa), 三余斎麁文, 1783, winter vol. 2",
+        "国立国会図書館デジタルコレクション (NDL)",
+        "https://dl.ndl.go.jp/pid/2556913/1/17",
+    )
     val KB_NEMATSURI = Source("「子祭」, in the Great Dictionary of the Japanese Language, Selected Edition (精選版 日本国語大辞典) and デジタル大辞泉", "Kotobank", "https://kotobank.jp/word/子祭")
     val KB_DAIGOJI = Source("「醍醐寺」 and 「五大力菩薩」, in the Encyclopedia Nipponica (日本大百科全書) and the World Encyclopedia (世界大百科事典)", "Kotobank", "https://kotobank.jp/word/醍醐寺")
     val NAOJ_SEKKU = Source("暦Wiki「節句」", "国立天文台 暦計算室 (NAOJ)", "https://eco.mtk.nao.ac.jp/koyomi/wiki/C0E1B6E7.html")
@@ -2223,7 +2228,7 @@ object Texts {
         "夏越の祓" to Reading(source = Sources.KB_OHARAE, also = listOf(Sources.TOTO_SAIJIKI)),
         "十夜" to Reading(source = Sources.KB_JUYA, also = listOf(Sources.TOTO_SAIJIKI_AUTUMN)),
         "甲子祭" to Reading(source = Sources.KB_KINOENE, also = listOf(Sources.HINAMI_KIJI)),
-        "子祭" to Reading(source = Sources.HINAMI_KIJI_ELEVENTH, also = listOf(Sources.KB_NEMATSURI)),
+        "子祭" to Reading(source = Sources.HINAMI_KIJI_ELEVENTH, also = listOf(Sources.KAJITSU_TOSHINAMIGUSA, Sources.KB_NEMATSURI)),
     ).mapValues { (kanji, r) -> r.copy(key = "reading.Festival.$kanji") }
 
     /** The la, life-force and slayer weekdays of the birth animal: Rabten's luck, life and anti days, WB p. 330's three weekdays. */
