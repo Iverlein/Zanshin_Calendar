@@ -2223,6 +2223,21 @@ English (§8.1), each reading citing its pages:
   chapter 31's earth lords, which the verse that ranks the day's factors
   (vol. 2, p. 376) does not place. WB's other tradition (the 24th in three
   last months, the 9th in the first of winter) is not built.
+- **The rising date** (*dar tshes*, vol. 2, p. 313;
+  [claims/wb-weekday-date-rise-by-animal-triad.md](sources/claims/wb-weekday-date-rise-by-animal-triad.md)):
+  "the rough way of the planets' dates", the day version of the month's
+  rise (§5.11): the weekday's planet rises when the date's animal is in
+  its triad, Saturn on the tiger, horse and dog dates, Mars on the mouse,
+  dragon and monkey, Jupiter on the bird, ox and snake (WB's «ཕུང», read
+  as Jupiter, q449), the Moon on the pig, sheep and hare
+  (`MonthEntries.risingDate`, `MonthEntriesTest`). The date's animal is
+  the lunar day's (q376). On it there is no ground of illness, and
+  peaceful and fierce works alike go well. A lucky row in "Also today"
+  after the great black day, not weighed (§5.12): the verse that ranks
+  the day's factors does not place it. WB's fine count from the weekday's
+  planet ("in detail"), which would give the Sun, Mercury and Venus
+  rising dates too and the withdrawing, contested and declining dates,
+  is not settled (q376) and not built (the owner, 2026-12-14).
 - **The burning date** (*bsreg tshes*, vol. 1, p. 177, its reading vol. 2,
   p. 351; [burning-dates.md](sources/burning-dates.md)): the weekday
   meeting one of its two dates, Sunday the 12th and 27th, Monday the 11th
@@ -2564,7 +2579,7 @@ voices, so that the tone and the lists cannot go separate ways.
   column of dots reads as each voice's own tone and not as a count of
   sides, which the White Beryl does not make (above). What is shown but not weighed stands apart: the person's
   own days and mansions in "Your day", the vitality and body on the Health screen (§10.10); the
-  *bla mkhyen*, the great black day and the earth lords' courses (§5.13) in "Also today". The nectar periods, times within the day
+  *bla mkhyen*, the great black day, the rising date and the earth lords' courses (§5.13) in "Also today". The nectar periods, times within the day
   (§5.13), are in the brief's "By the hour" and on the hours panel, not
   in the Almanac.
 
@@ -4291,7 +4306,7 @@ canvas "Zanshin Calendar — basic design".
 - **Also today:** after Your day, what the day holds that the weighing
   does not count: the *bla mkhyen*'s direction (§5.11), with its compass,
   and on its dates the great black day (§5.11), its title the meeting of
-  the nine bad on 11/7; then the earth lords' courses (§5.13), one row
+  the nine bad on 11/7, and the weekday's rising date (§5.11); then the earth lords' courses (§5.13), one row
   whose subtitle names each course on the day with its event ("The nāgas:
   turning", "The sky door: war's door"), the sheet giving each course's
   reading in turn; the black month and Kikang's among them, the black

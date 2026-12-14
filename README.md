@@ -34,7 +34,8 @@ readings of that day and sunrise, solar noon and sunset for your place.
   bride's going for a person and their spouse, its seventeen checks on a
   day and on the election for a wedding; the
   earth lords of the year and the month on a compass, each with the works
-  it bars in its place and its remedy, not weighed; the
+  it bars in its place and its remedy, not weighed; the weekday's rising
+  date by the date's animal; the
   hours with the combination period, the earth lords of the hour, the
   black hours, what each hour is good for, the four rough times at
   sunrise, noon, sunset and midnight, and the works an hour turns
