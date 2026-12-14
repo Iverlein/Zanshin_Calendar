@@ -10,13 +10,13 @@ open: []
 
 Image group: body and mind. Read by 6 texts: Four Tantras (for a sick dreamer), Lama Gongdü (LGD), Svapnohana (SVO), Svapna-īkṣā (SVI), ACIP method (RST), Klong rdol's verses as the article quotes them (KBS).
 Offered to any dreamer; the Four Tantras' or WB ch. 25's rows join when the dreamer is ill.
-At least one verdict below rests on an unsettled word: this image is listed apart in dream-unsettled-words and is not offered by the picker until the word is settled.
+Settled 2026-12-14: the Svapnohana's clause «བགྲོད་མིན་ལ་ཞུགས» is a sixth image of its list, agamyāgamana, not a limit on this one ([svo-bgrod-min-la-zhugs-is-agamyagamana](svo-bgrod-min-la-zhugs-is-agamyagamana.md), q813, an inference from the Agnipurāṇa's parallel list); the owner chose to offer the row (2026-12-14), and the picker shows it.
 
 | Text | Verdict (tone) | Passage | State |
 | --- | --- | --- | --- |
 | Four Tantras (for a sick dreamer) (for a sick dreamer) | things sticking to the body, worms, bees and other creatures: among the dreams that mark the nāga spirits' illness; in the Drikung and Khro ru's sorting the creatures are the general sign of the flesh-eaters and the things sticking to the body a sign of a spirit (bad) | `st:p350-351` | scan |
 | Lama Gongdü (LGD) | the body eaten by insects and worms (bad) | `lgd:p968-969` | scan |
-| Svapnohana (SVO) (rests on an unsettled word) | the body covered with small living creatures: auspicious "in dreams, when it is not a road taken" (clause not settled) (good) | `svo:p268-271` | etext |
+| Svapnohana (SVO) | the body covered with small living creatures: auspicious (good) | `svo:p268-271` | etext |
 | Svapna-īkṣā (SVI) | wild beasts hanging from the body (bad) | `svi:p262` | etext |
 | ACIP method (RST) | creatures on the body: illness (bad) | `rst:p1-8` | etext |
 | Klong rdol's verses as the article quotes them (KBS) | creatures clinging to the body: illness (bad) | `kbs:p72-78` | machine |

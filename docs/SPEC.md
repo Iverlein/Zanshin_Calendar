@@ -1947,7 +1947,12 @@ adds no row to the day page. It is not cast and asks for no one.
   dreams of fever and for women leading the dreamer away.
 - *Stated choices*: a text's row whose verdict rests on an unsettled word
   is not shown, and an image left with no row is not offered (the goods of
-  gossip), as the moment's signs leave them out (§5.9.5); the pregnant
+  gossip), as the moment's signs leave them out (§5.9.5); the
+  Svapnohana's «བགྲོད་མིན་ལ་ཞུགས» is read as a sixth image of its list
+  (agamyāgamana, q813, by the Agnipurāṇa's parallel list), not a limit on
+  the five it calls auspicious, so their rows are shown (the owner,
+  2026-12-14), and the sixth, an act and not in the catalogue, is not an
+  image of the picker; the pregnant
   woman's dream of a man, a sign of a boy, is not offered, since the
   screen asks nothing of a pregnancy; any dream of the sick as a distant
   sign of death is the Four Tantras' Remedy line, not an image, and WB
