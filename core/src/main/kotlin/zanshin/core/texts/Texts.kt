@@ -461,6 +461,12 @@ object Sources {
         "国立国会図書館デジタルコレクション (NDL)",
         "https://dl.ndl.go.jp/pid/2556913/1/17",
     )
+    val KB_HATSUYUME = Source("「初夢」, in the Encyclopedia Nipponica (日本大百科全書, Nihon daihyakka zensho)", "Kotobank", "https://kotobank.jp/word/初夢-115268")
+    val MORISADA_MANKO = Source(
+        "Morisada's Sketches (守貞謾稿, Morisada mankō), 喜田川守貞, the author's manuscript, book 26",
+        "国立国会図書館デジタルコレクション (NDL)",
+        "https://dl.ndl.go.jp/pid/2592412/1/10",
+    )
     val KB_NEMATSURI = Source("「子祭」, in the Great Dictionary of the Japanese Language, Selected Edition (精選版 日本国語大辞典) and デジタル大辞泉", "Kotobank", "https://kotobank.jp/word/子祭")
     val KB_DAIGOJI = Source("「醍醐寺」 and 「五大力菩薩」, in the Encyclopedia Nipponica (日本大百科全書) and the World Encyclopedia (世界大百科事典)", "Kotobank", "https://kotobank.jp/word/醍醐寺")
     val NAOJ_SEKKU = Source("暦Wiki「節句」", "国立天文台 暦計算室 (NAOJ)", "https://eco.mtk.nao.ac.jp/koyomi/wiki/C0E1B6E7.html")
@@ -2220,6 +2226,7 @@ object Texts {
         "十三夜" to Reading(source = Sources.NAOJ_JUSANYA),
         "お盆" to Reading(source = Sources.WP_OBON, license = License.CC_BY_SA),
         // The deities' yearly days (ROADMAP T6.5).
+        "初夢" to Reading(source = Sources.KB_HATSUYUME, also = listOf(Sources.MORISADA_MANKO)),
         "初午" to Reading(source = Sources.KB_HATSUUMA, also = listOf(Sources.TOTO_SAIJIKI)),
         "初不動" to Reading(source = Sources.KB_HATSUFUDO, also = listOf(Sources.TOTO_SAIJIKI)),
         "五大力尊仁王会" to Reading(source = Sources.DAIGOJI_GODAIRIKI, also = listOf(Sources.KB_DAIGOJI)),

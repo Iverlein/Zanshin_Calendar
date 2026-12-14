@@ -49,6 +49,12 @@ class KyurekiTest {
             fun daysOf(kanji: String) = months.flatMap { m -> (0 until m.days).map { m.start.plusDays(it.toLong()) } }
                 .map(Kyureki::of).filter { it.festival?.kanji == kanji }
             daysOf("初不動").single().run { assertEquals(listOf(1, 28, 0), listOf(month, day, if (leapMonth) 1 else 0), "$year") }
+            // The first dream on both days (S3): the old calendar's 1/2, and 2 January by the Gregorian date.
+            daysOf("初夢").single().run { assertEquals(listOf(1, 2, 0), listOf(month, day, if (leapMonth) 1 else 0), "$year") }
+            Kyureki.of(LocalDate.of(year, 1, 2)).gregorianFestival.run {
+                assertEquals("初夢", this?.kanji, "$year")
+                assertTrue(this!!.gregorian)
+            }
             daysOf("夏越の祓").single().run {
                 val m = months.last { it.number == 6 }
                 assertEquals(m.end.minusDays(1), date, "$year")

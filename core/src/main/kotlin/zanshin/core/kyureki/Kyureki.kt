@@ -62,7 +62,8 @@ enum class SolarTerm(val longitude: Int, val kanji: String, val romaji: String) 
 
 /** A festival; [gregorian] when it is kept by the civil date rather than the kyūreki one (SPEC §7.3). */
 data class Festival(val kanji: String, val romaji: String, val gregorian: Boolean = false) {
-    val english: String get() = Catalog.text("Festival.$kanji")
+    /** The festival's name; one kept on both calendars (初夢) has its Gregorian name apart, `Festival.<kanji>.gregorian`. */
+    val english: String get() = (if (gregorian) Catalog.textOrNull("Festival.$kanji.gregorian") else null) ?: Catalog.text("Festival.$kanji")
 }
 
 data class KyurekiDay(
@@ -111,6 +112,9 @@ object Kyureki {
 
     private val FESTIVALS = mapOf(
         (1 to 1) to Festival("旧正月", "Kyū-shōgatsu"),
+        // The night of the first dream as late-Edo Edo kept it, the second day of the first month (守貞謾稿, book 26;
+        // S3, RD442); its Gregorian night is among the GREGORIAN_FESTIVALS (the owner, 2026-12-14: both days).
+        (1 to 2) to Festival("初夢", "Hatsuyume"),
         (1 to 7) to Festival("人日の節句", "Jinjitsu"),
         (3 to 3) to Festival("上巳の節句", "Jōshi"),
         (5 to 5) to Festival("端午の節句", "Tango"),
@@ -137,6 +141,8 @@ object Kyureki {
      */
     private val GREGORIAN_FESTIVALS = mapOf(
         (8 to 15) to Festival("お盆", "O-Bon", gregorian = true),
+        // The night of the first dream as Japan keeps it today, 2 January (日本大百科全書 初夢; S3).
+        (1 to 2) to Festival("初夢", "Hatsuyume", gregorian = true),
         // The deities' yearly days that their great temples keep by the new calendar today (ROADMAP T6.5, RD412,
         // RD413): 醍醐寺's 五大力尊仁王会, 浅草寺's 四万六千日, the Kinki's 地蔵盆 (on its main day, the 24th).
         (2 to 23) to Festival("五大力尊仁王会", "Godairikison ninnōe", gregorian = true),
