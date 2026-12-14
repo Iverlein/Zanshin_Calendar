@@ -844,6 +844,20 @@ fun TibetanPage(
                 ),
             ) { a -> sheet = a }
         }
+        // The weekday's rising date by the date's animal (WB vol. 2, p. 313, ROADMAP T2.28): shown, not weighed.
+        if (MonthEntries.risingDate(day)) {
+            val rScript = Ewts.named(Catalog.text("RisingDate"), "dar tshes")
+            AnnotationRow(
+                Annotation(
+                    Catalog.text("RisingDate").replaceFirstChar(Char::uppercase),
+                    Catalog.format("RisingDate.pair", day.weekday.planet, Catalog.text("Animal.${day.lunarDayAnimal.name}.of")),
+                    Tone.GOOD,
+                    Texts.risingDate(day.weekday, day.lunarDayAnimal),
+                    titleIsKanji = false,
+                    details = listOf(stringResource(R.string.row_tibetan) to rScript),
+                ),
+            ) { a -> sheet = a }
+        }
         // The spear and the great spear of the hundred feet (ROADMAP T2.25): a face-on on the moon's mansion, every work
         // avoided; shown, not weighed, as WB's order of strength does not place them.
         remember(day.jd) { HundredFeet.spear(day) }?.let { sp ->
