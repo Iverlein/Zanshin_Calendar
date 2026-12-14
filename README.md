@@ -110,7 +110,8 @@ readings of that day and sunrise, solar noon and sunset for your place.
   synthesised on the phone, so no sound file is bundled.
 - **Prayer wheel:** a mantra in Tibetan script alone, seven to choose
   from or a line of your own, which can turn counter-clockwise if that is
-  what your lama gave, on a drum or a ring in the colours you choose,
+  what your lama gave, on a drum or a ring in one of seventeen colour
+  pairs (dark, light, or the five elements' own),
   turning slowly by itself; a tap quickens it a bit, a swipe a lot,
   and a finger held on it holds it until released. Shown alone on the whole screen if you wish, the screen kept on
   if you ask. Also a live wallpaper, the same wheel on the home screen.

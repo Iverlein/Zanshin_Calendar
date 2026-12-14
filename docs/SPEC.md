@@ -5324,9 +5324,26 @@ OpenGL.
   the screen lit for as long as only the wheel is shown, and is dropped on
   leaving. Android itself shows a one-time notice on how to leave full screen,
   the first time on each device.
-- **Colours:** six for the script and six for the ground, every pair
-  standing 4.5:1 (`WheelTest`), so no choice hides the mantra; gold on
-  black by default. The screen's frame keeps the app's theme.
+- **Colours** (the owner, 2026-12-08): the script and the ground are
+  chosen together, as one of seventeen ready pairs, never with a free
+  picker; every pair stands 4.5:1 or better (`WheelTest`), so no choice
+  hides the mantra. Three groups under one heading "Colours": **dark**
+  (gold on black, the default; gold on maroon, white on maroon, white on
+  indigo, turquoise on indigo, green on forest, red on ink, gold on
+  umber), **light** (maroon on paper, red on paper, indigo on white, ink
+  on saffron) and **the five elements** in their generating order, in the
+  colours the Tibetan page gives them (Berzin 4): wood white on green,
+  fire white on red, earth maroon on yellow, iron blue on white, water
+  white on blue. Not the prayer flags' colours: no Buddhist passage in the
+  pool gives them, and they are often given to Bon. Each swatch is a
+  circle of the ground with ཨོཾ in the script's colour, the chosen one
+  ringed in saffron; the elements are named under theirs, and every
+  swatch is read in full by a screen reader ("Wood: white on green").
+  One preference, `wheel_colours`; a script and ground stored apart by an
+  earlier version become, on first read, the pair of both colours, else
+  the first dark pair on the same ground, and the old keys go
+  (`WheelTest`: all thirty-six earlier combinations). The screen's frame
+  keeps the app's theme.
 - **Wallpaper:** "Set as wallpaper" opens Android's own page for it. It
   shows what the screen has chosen, at once when that changes, and draws
   only while seen, at about thirty frames a second at the slow turn. A
@@ -5336,7 +5353,13 @@ OpenGL.
   tells it by the broadcast that closes system dialogs, reason `homekey`. The
   button is hidden where a phone has no live wallpapers
   (`android.software.live_wallpaper`, not required). Android drops a
-  live wallpaper when its app is force-stopped.
+  live wallpaper when its app is force-stopped. The wallpaper gives
+  Android the pair's ground as its colour, with the hint for dark text
+  where black stands more against the ground than white (the light pairs,
+  earth and iron) and the dark theme's hint elsewhere, and tells it again
+  when the pair changes, so a launcher's labels and the status bar's
+  icons turn dark on a light ground (Android 10 and later; Android 8.1
+  and 9 get the colour alone).
 - The screen stays open through a turn of the phone (§10.1): wider than
   tall, the wheel stands beside its settings. No permission is added:
   `BIND_WALLPAPER` guards the service against other apps, it is not asked

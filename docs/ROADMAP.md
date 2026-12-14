@@ -148,7 +148,7 @@ moves up as soon as it is unblocked.
 | <a id="block-89"></a>89 | [T6.3](#t6-3) The 旧暦 festival frames painted — built 2026-11-27 | [RD409](sources/readings/rd409.md) | [87](#block-87) | Built: the nine frames, accepted by the owner on 2026-11-26, released in 3.6 (versionCode 21). Was: Build block 89: T6.3, the nine 旧暦 festival frames painted by Gemini in the manner of ukiyo-e (machine rule 15, the `paint` skill) by the motifs RD409 confirmed, shown to the owner, then built into the 旧暦 page's festival headline as T6.3 says; `FestivalGlyph` removed once block 88 is in. |
 | <a id="block-90"></a>90 | [T6.4](#t6-4) The days of the Nyingma and Kagyu schools and of the owner's lineages — days built 2026-11-24, frames 2026-11-27 | [RD410](sources/readings/rd410.md), [RD411](sources/readings/rd411.md) | [88](#block-88) | Built: the five days and their frames, Saga Dawa repainted, released in 3.6 (versionCode 21). Was: Build block 90: T6.4, the festival list of SPEC §5.7 extended by the days RD410 and RD411 confirm and the owner chooses, each with its reading from the pool, and a frame painted for each as T6.2's (machine rule 15, the `paint` skill), shown to the owner. |
 | <a id="block-91"></a>91 | [T6.5](#t6-5) Frames for the 旧暦 page's other great days — built 2026-11-27 | [RD412](sources/readings/rd412.md), [RD413](sources/readings/rd413.md) | [89](#block-89) | Built: the deities' yearly days and their eleven frames, released in 3.6 (versionCode 21). Was: Build block 91: T6.5, frames for 節分 and the two 彼岸 and for the days RD412 and RD413 found and the owner chose (Inari, Daikoku, Fudō, Jizō, Kannon, Amida, the Prajñāpāramita, 夏越の祓), each new day with its reading from the pool, painted in T6.3's ukiyo-e hand (machine rule 15, the `paint` skill), shown to the owner. |
-| <a id="block-92"></a>92 | [M3](#m3) The wheel's colours as pairs: dark, light and the five elements — planned 2026-12-08 | — (the elements' colours: T3, Berzin 4) | [64](#block-64) | Build block 92: M3, the prayer wheel's script and ground chosen as one of seventeen pairs in three groups (dark, light, five elements), each swatch ཨོཾ on its ground, M2's choices carried over, the wallpaper telling Android its colours for dark text on light grounds. |
+| <a id="block-92"></a>92 | [M3](#m3) The wheel's colours as pairs: dark, light and the five elements — planned 2026-12-08, built 2026-12-14 | — (the elements' colours: T3, Berzin 4) | [64](#block-64) | Build block 92: M3, the prayer wheel's script and ground chosen as one of seventeen pairs in three groups (dark, light, five elements), each swatch ཨོཾ on its ground, M2's choices carried over, the wallpaper telling Android its colours for dark text on light grounds. |
 | <a id="block-93"></a>93 | [U22](#u22) Tones told apart without colour — built 2026-12-13 | — | D25 | Built: a shape for each tone, the strips' half-height cue, good the text colour (D25 a). Was: Build block 93: U22, a shape for each tone and a second cue on the hour strip, with the palette D25 decides; the shapes shown to the owner on a sheet first. |
 | <a id="block-94"></a>94 | [U23](#u23) + [U24](#u24) The tone beside the numeral, the counts where they say something — built 2026-12-13 | — | [93](#block-93); D26, D27 | Built: the tone by the numeral (D27 a), the count against it in words only on the days that run against it (D26 a). Was: Build block 94: U23 and U24, the day's tone beside the numeral and the In brief counts as D26 decides. |
 | <a id="block-95"></a>95 | [U25](#u25) + [U26](#u26) Marks that are not buttons, the header and the sky line — built 2026-12-13 | — | [93](#block-93); D28 for the toggle | Built: "decides", "begins today" and the repeated day's tag as text, the toggle as tabs (D28 a), the noon's altitude in the balloon. Was: Build block 95: U25 and U26, "decides" and "begins today" as plain text, the toggle as D28 decides, the noon's altitude in the balloon. |
@@ -2636,7 +2636,7 @@ it a bit, a swipe left or right a lot.
   measured between two frames). The wallpaper draws through the same painter
   and was not run with it on.
 
-### <a id="m3"></a>M3. The wheel's colours as pairs — planned 2026-12-08 (SPEC §10.12)
+### <a id="m3"></a>M3. The wheel's colours as pairs — planned 2026-12-08, built 2026-12-14 (SPEC §10.12)
 
 The owner's request of 2026-12-08: the wheel and its wallpaper change the
 colour of the ground and of the script from presets, never a free picker.
@@ -2715,6 +2715,27 @@ colours are often given to Bon; each choice is a circle of the ground with
   and the listing's (EN, RU) name the light and the elements' pairs;
   store shot 10 kept unless the swatch rows show in it (then retaken in
   both languages).
+- **Built 2026-12-14** (block 92) as above: `WheelColours` and
+  `WheelColourGroup` in `WheelPlan.kt`, the carry-over in
+  `WheelSettings.colours`, `onComputeColors` in `WheelWallpaper` (the hints
+  from Android 10, the colour alone on 8.1 and 9; whether a ground takes
+  dark text is whether black stands more against it than white, which
+  picks exactly the light pairs, earth and iron). The swatch's ཨོཾ is sized
+  in dp, so it stays inside its circle at every font scale; the elements'
+  names stand under theirs. Russian: «Цвета», «Тёмные», «Светлые», «Пять
+  стихий», the pairs as «Золотой на чёрном», «Дерево: белый на зелёном»
+  and so on, the element names as the catalog's; `ru_check` 0 faults.
+  Checked: `WheelTest` (every pair ≥ 4.5:1; the 36 earlier combinations,
+  8 to themselves and the rest to the dark pair on their ground; dark text
+  for the six light grounds only), `:app:testDebugUnitTest`; the emulator
+  (Android 17): M2's gold on forest opening on green on forest with the
+  old keys gone; indigo on white set as wallpaper, the status bar's icons
+  and the launcher's date dark on it; water then earth chosen from the
+  screen with the wallpaper live, the bar light on water and dark on earth
+  (the launcher's date followed a few seconds later); the swatch rows in
+  Russian at font scale 2.0 and in landscape; the ring alone on maroon on
+  paper. Store shot 10 shows the wheel and the mantras, not the swatches:
+  kept.
 
 ## UX
 
