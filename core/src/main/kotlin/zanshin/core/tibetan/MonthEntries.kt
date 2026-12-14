@@ -54,6 +54,15 @@ object MonthEntries {
     }
 
     /**
+     * Whether [day] is its weekday's rising date (དར་ཚེས, dar tshes) by "the rough way of the planets' dates" (p. 313,
+     * «གཟའ་ཡི་ཚེས་ལུགས་རགས་པ་ནི། ༧ །སྟག་རྟ་ཁྱི་གསུམ་སྤེན་དར་ཚེས»): the date's animal ([TibetanDay.lunarDayAnimal], q376) is in the
+     * triad of the weekday's planet, the four triads of the month's [roughRise] (p. 313's «ཕུང» read as
+     * Jupiter, q449). The fine count from the weekday's planet ("ཞིབ་ན") is not settled (q376) and not reckoned,
+     * so the Sun, Mercury and Venus have no rising date here.
+     */
+    fun risingDate(day: TibetanDay): Boolean = roughRise(day.lunarDayAnimal) == day.weekday
+
+    /**
      * The month's lord (p. 176, «ཞིབ་པར་ཟླ་བའི་བདག །རྣམ་དག་གྲུབ་པའི་ཚེས་གཅིག་གི། །རེས་གཟའ»): the true weekday of its first date,
      * the weekday of the day in which the 1st ends.
      */

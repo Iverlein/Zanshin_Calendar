@@ -847,6 +847,8 @@ object Sources {
     val WHITE_BERYL_DUS_SBYOR = whiteBeryl("pp. 371–376")
     val WHITE_BERYL_COMBINATION_DAYS = whiteBeryl("pp. 335–337, with the table p. 341")
     val WHITE_BERYL_GTSUG_LAG_DAYS = whiteBeryl("p. 337, with the table p. 342")
+    val WHITE_BERYL_RISING_DATES = whiteBeryl("chapter 33, p. 313")
+
     val WHITE_BERYL_BURNING_DATES = whiteBeryl("p. 351 and chapter 34, pp. 404, 414 and 426, with the dates in vol. 1, p. 177")
     val WHITE_BERYL_GREAT_BLACK_DAY = whiteBeryl("p. 226")
     val WHITE_BERYL_COMBINATIONS = whiteBeryl("pp. 331–333, with the table in vol. 1, pp. 148–149")
@@ -2137,6 +2139,16 @@ object Texts {
         source = Sources.WHITE_BERYL_BURNING_DATES,
         key = "reading.BurningDate",
     )
+
+    /**
+     * The weekday's rising date ([zanshin.core.tibetan.MonthEntries.risingDate]; WB vol. 2, p. 313): no ground of
+     * illness, peaceful and fierce works alike good; shown beside the weekday and not weighed.
+     */
+    val RISING_DATE = Reading(source = Sources.WHITE_BERYL_RISING_DATES, key = "reading.RisingDate")
+
+    /** The rising date of [weekday] on a date of [animal], its *How it falls* row naming the pair: "Saturn on a dog date". */
+    fun risingDate(weekday: Weekday, animal: Animal): Reading =
+        RISING_DATE.copy(arg = Catalog.format("RisingDate.pair", Catalog.text("Weekday.${weekday.name}.planet"), Catalog.text("Animal.${animal.name}.of")))
 
     /** The burning date of [weekday] with [date], its *How it falls* row naming the pair: "Sunday and the 12th". */
     fun burningDate(weekday: Weekday, date: Int): Reading =

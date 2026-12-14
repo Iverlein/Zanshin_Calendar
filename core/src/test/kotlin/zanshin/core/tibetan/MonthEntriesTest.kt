@@ -206,4 +206,16 @@ class MonthEntriesTest {
         assertEquals(listOf(2003 to 3, 2009 to 3, 2015 to 4, 2021 to 5, 2027 to 6, 2033 to 6, 2039 to 7, 2045 to 8), marked)
         assertFalse(MonthEntries.cometMonth(2026, 10, false))
     }
+
+    @Test
+    fun `a rising date is the weekday's planet on its triad's date animal, never the Sun, Mercury or Venus`() {
+        val days = (0L until 400L).map { TibetanCalendar.of(LocalDate.of(2026, 1, 1).plusDays(it)) }
+        val rising = days.filter(MonthEntries::risingDate)
+        assertTrue(rising.isNotEmpty())
+        for (d in rising) assertEquals(d.weekday, MonthEntries.roughRise(d.lunarDayAnimal))
+        assertTrue(rising.none { it.weekday in setOf(Weekday.SUNDAY, Weekday.WEDNESDAY, Weekday.FRIDAY) })
+        for (d in days.filter { it.weekday == Weekday.SATURDAY }) {
+            assertEquals(d.lunarDayAnimal in setOf(Animal.TIGER, Animal.HORSE, Animal.DOG), MonthEntries.risingDate(d))
+        }
+    }
 }
