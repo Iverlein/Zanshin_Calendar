@@ -34,7 +34,23 @@ object LordTexts {
         source = Sources.WHITE_BERYL_YEAR_EARTH_LORDS,
         key = "reading.YearLord.${s.lord.name}",
         falls = listOf(HourFall("yearLord", listOf(yearAnimal(s.year), entry(s.lord.entry), place(s.seats, "YearLord.${s.lord.name}")))),
+        alsoRows = when (s.lord) {
+            in NINE_BLACK -> listOf("reading.YearLord.NINE_BLACK")
+            YearLord.BLACK_YEAR, YearLord.LESSER_BLACK_YEAR -> listOf("reading.YearLord.BLACK_YEARS")
+            else -> emptyList()
+        },
+        then = when (s.lord) {
+            in NINE_BLACK -> listOf("reading.YearLord.NINE_BLACK")
+            in MEWA_GODS -> listOf("reading.YearLord.MEWA_GOD")
+            else -> emptyList()
+        },
+        // A black year is a year, not a lord with a place: the line of the earth lords in general stands over it.
+        aboutOf = "EarthLord".takeIf { s.lord == YearLord.BLACK_YEAR || s.lord == YearLord.LESSER_BLACK_YEAR },
     )
+
+    /** The year's nine black ones (p. 191), with the remedy they share, and the mewa's nine root gods (pp. 192–196). */
+    private val NINE_BLACK = YearLord.NB_KING..YearLord.NB_BLACK_ONE
+    private val MEWA_GODS = YearLord.SME_1..YearLord.SME_9
 
     fun month(s: MonthStanding): Reading = Reading(
         goodKeys = MONTH_GOOD[s.lord].orEmpty(),
@@ -43,7 +59,38 @@ object LordTexts {
         also = listOf(Sources.WHITE_BERYL_MODEL_ALMANAC),
         key = "reading.MonthLord.${s.lord.name}",
         falls = listOf(HourFall("monthLord", listOf(s.monthAnimal, place(s.seats, "MonthLord.${s.lord.name}")))),
+        alsoRows = MONTH_REMEDIES[s.lord].orEmpty(),
+        then = if (s.lord in HARMING_KIN) listOf("reading.MonthLord.HARMS_KIN") else emptyList(),
+        // The six gods are of good omen and bar nothing: the line of the earth lords in general stands over them.
+        aboutOf = "EarthLord".takeIf { s.lord == MonthLord.SIX_GODS },
     )
+
+    /** The month's lords whose grudge (ཀོ་ལོང, ko long) falls on the head of the household and the paternal kin (pp. 207–219). */
+    private val HARMING_KIN = setOf(
+        MonthLord.EARTH_DOGS, MonthLord.NALBU, MonthLord.GREAT_GOD_AND_GNYAN, MonthLord.LEOPARD_SKIN, MonthLord.GUARD_DOG, MonthLord.FOUR_QUEENS,
+        MonthLord.GRAVE_TAKER, MonthLord.SESHAR, MonthLord.KUKU, MonthLord.BANNER, MonthLord.HONGPHAN,
+    )
+
+    /**
+     * The remedies several of the month's lords share, each written once: the earth king's, with his retinue and his army
+     * (pp. 201–202); the four recitations (pp. 217–223); the five gods' and the nine's (p. 212); the screen common to all
+     * the earth lords; the sky dogs' and the hidden lords', which are the year's.
+     */
+    private val MONTH_REMEDIES: Map<MonthLord, List<String>> = buildMap {
+        for (l in listOf(MonthLord.EARTH_KING, MonthLord.RETINUE, MonthLord.EARTH_ARMY)) put(l, listOf("reading.MonthLord.THREE_WHITES"))
+        for (l in listOf(MonthLord.SESHAR, MonthLord.KUKU, MonthLord.LHAGO, MonthLord.STUMP_HAND)) {
+            put(l, listOf("reading.MonthLord.GENERAL_TEXTS", "reading.MonthLord.GENERAL"))
+        }
+        for (l in listOf(MonthLord.FIVE_GODS, MonthLord.NINE_GODS)) put(l, listOf("reading.MonthLord.FIVE_AND_NINE"))
+        for (
+            l in listOf(
+                MonthLord.NALBU, MonthLord.EARTH_MOUSE_ROAD, MonthLord.GREAT_GOD_AND_GNYAN, MonthLord.LEOPARD_SKIN, MonthLord.GUARD_DOG,
+                MonthLord.TSANGKUN, MonthLord.FOUR_QUEENS, MonthLord.NINE_BLACK, MonthLord.GRAVE_TAKER, MonthLord.BANNER,
+            )
+        ) put(l, listOf("reading.MonthLord.GENERAL"))
+        put(MonthLord.SKY_DOG, listOf("reading.YearLord.SKY_DOG"))
+        put(MonthLord.HIDDEN, listOf("reading.YearLord.HIDDEN"))
+    }
 
     /** The year's animal as a *How it falls* line names it: the Tibetan year whose Losar falls in Gregorian [year]. */
     private fun yearAnimal(year: Int): Animal = zanshin.core.tibetan.YearMonthEarthLords.yearAnimal(year)
