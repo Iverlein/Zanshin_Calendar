@@ -77,6 +77,7 @@ import zanshin.core.tibetan.MatchPlanet
 import zanshin.core.tibetan.MatchTrigramLine
 import zanshin.core.tibetan.MewaPathYear
 import zanshin.core.tibetan.MatchReckoning
+import zanshin.core.tibetan.matchStageGrade
 import zanshin.core.tibetan.MatchTrigramKind
 import zanshin.core.tibetan.PairLine
 import zanshin.core.tibetan.PairList
@@ -95,6 +96,7 @@ import zanshin.core.tibetan.Link
 import zanshin.core.tibetan.ElementPair
 import zanshin.core.tibetan.Karana
 import zanshin.core.tibetan.Kinship
+import zanshin.core.tibetan.Forces
 import zanshin.core.tibetan.BirthChild
 import zanshin.core.tibetan.BirthOmen
 import zanshin.core.tibetan.PowerYear
@@ -2544,10 +2546,11 @@ object Texts {
 
     /**
      * What one born in a year of life force [vitality] on the natal trigram is (WB vol. 1, ch. 22, p. 294); a child of
-     * a demon's reading names the age at which its life force dies.
+     * a demon's reading is followed by the age at which its life force dies.
      */
     fun birthChild(c: BirthChild, vitality: Element): Reading = Reading(
-        key = "reading.BirthChild.${c.name}" + if (c == BirthChild.DEMON) ".${vitality.name}" else "",
+        key = "reading.BirthChild.${c.name}",
+        then = if (c == BirthChild.DEMON) listOf("reading.BirthChild.${c.name}.${vitality.name}") else emptyList(),
         source = Sources.WHITE_BERYL_BIRTH_CHILDREN,
         also = listOf(Sources.MOONBEAMS),
     )
@@ -2580,12 +2583,14 @@ object Texts {
 
     /**
      * The share [share] of one born on a trigram, or under a mewa, of element [against]: which of the five it makes
-     * that share (WB vol. 1, ch. 22, pp. 294–295); a demon's reading is the demon's element's.
+     * that share (WB vol. 1, ch. 22, pp. 294–295); a demon's reading is followed by what the demon's element brings, a
+     * sentence or a row.
      */
-    fun birthAspect(share: BirthShare, kind: BirthChild, against: Element): Reading = Reading(
-        key = "reading.BirthAspect.${share.name}.${kind.name}" + if (kind == BirthChild.DEMON) ".${against.name}" else "",
-        source = Sources.WHITE_BERYL_BIRTH_SHARES,
-    )
+    fun birthAspect(share: BirthShare, kind: BirthChild, against: Element): Reading {
+        val key = "reading.BirthAspect.${share.name}.${kind.name}"
+        val demon = if (kind == BirthChild.DEMON) listOf("$key.${against.name}") else emptyList()
+        return Reading(key = key, then = demon, alsoRows = demon, source = Sources.WHITE_BERYL_BIRTH_SHARES)
+    }
 
     /**
      * The birth together [w] (ROADMAP R4): the hundred's deciding pebbles weighed by force and number (WB vol. 1, ch. 22,
@@ -2594,8 +2599,18 @@ object Texts {
     fun birthTogether(w: BirthWhole, remedies: List<String>): Reading =
         Reading(key = "reading.BirthTogether.${w.name}", source = Sources.WHITE_BERYL_BIRTH_WHOLE, alsoRows = remedies, listsRites = true)
 
-    /** A set [set] of the hundred's deciding pebbles read whole (WB vol. 1, ch. 22, p. 338; the notes, vol. 2, p. 484). */
-    fun birthSet(set: BirthSet): Reading = Reading(key = "reading.BirthSet.${set.name}", source = Sources.WHITE_BERYL_BIRTH_WHOLE)
+    /**
+     * A set [set] of the hundred's deciding pebbles read whole (WB vol. 1, ch. 22, p. 338; the notes, vol. 2, p. 484); an
+     * aspect rising or falling against its enemy is read alike for the three, and the life force's fall has a word of its own.
+     */
+    fun birthSet(set: BirthSet): Reading {
+        val shared = listOf("RISES", "FALLS").firstOrNull { set.name.endsWith("_$it") }
+        return Reading(
+            key = "reading.BirthSet.${shared ?: set.name}",
+            then = if (set == BirthSet.VITALITY_FALLS) listOf("reading.BirthSet.${set.name}") else emptyList(),
+            source = Sources.WHITE_BERYL_BIRTH_WHOLE,
+        )
+    }
 
     /** The general verdict read from where the hundred lie on the board (WB vol. 1, ch. 22, p. 331). */
     fun birthBoard(): Reading = Reading(key = "reading.BirthBoard", source = Sources.WHITE_BERYL_BIRTH_WHOLE)
@@ -3086,17 +3101,21 @@ object Texts {
         source = Sources.WHITE_BERYL_HUNDRED,
     )
 
-    /** Glory and misfortune [result] of one's aspect [force], of element [element] (WB vol. 1, ch. 22, pp. 295–297). */
-    fun dpalByur(force: Force, result: DpalByur, element: Element): Reading = Reading(
-        key = "reading.DpalByur.${force.name}.${result.name}" + if (force == Force.VITALITY && result == DpalByur.OWN_FOOT) ".${element.name}" else "",
-        source = Sources.WHITE_BERYL_DPAL_BYUR,
-    )
+    /**
+     * Glory and misfortune [result] of one's aspect [force], of element [element] (WB vol. 1, ch. 22, pp. 295–297); the
+     * life force's own foot is followed by its element's.
+     */
+    fun dpalByur(force: Force, result: DpalByur, element: Element): Reading {
+        val key = "reading.DpalByur.${force.name}.${result.name}"
+        val own = if (force == Force.VITALITY && result == DpalByur.OWN_FOOT) listOf("$key.${element.name}") else emptyList()
+        return Reading(key = key, then = own, alsoRows = own, source = Sources.WHITE_BERYL_DPAL_BYUR)
+    }
 
-    /** The line of births [stage] under a forefather of [group]'s years (WB vol. 1, ch. 22, pp. 297–299); the crowded line's reading is the group's. */
-    fun birthLine(stage: LineStage, group: LineGroup): Reading = Reading(
-        key = "reading.BirthLine.${stage.name}" + if (stage == LineStage.CROWDED) ".${group.name}" else "",
-        source = Sources.WHITE_BERYL_BIRTH_LINE,
-    )
+    /** The line of births [stage] under a forefather of [group]'s years (WB vol. 1, ch. 22, pp. 297–299); the crowded line's reading is followed by the group's. */
+    fun birthLine(stage: LineStage, group: LineGroup): Reading {
+        val own = if (stage == LineStage.CROWDED) listOf("reading.BirthLine.${stage.name}.${group.name}") else emptyList()
+        return Reading(key = "reading.BirthLine.${stage.name}", then = own, alsoRows = own, source = Sources.WHITE_BERYL_BIRTH_LINE)
+    }
 
     /** How the spouses' aspect [force] meets in the single match (WB vol. 1, ch. 23, pp. 355–357). */
     fun matchAspect(force: Force, meeting: MatchMeeting): Reading = Reading(
@@ -3107,9 +3126,11 @@ object Texts {
     /** The wife of karma: all four aspects met as mother and son (WB vol. 1, ch. 23, p. 355). */
     fun matchKarma(): Reading = Reading(key = "reading.MatchAspect.KARMA", source = Sources.WHITE_BERYL_MATCH)
 
-    /** The wheel [w] two mewas fall on in the hidden, or with [deeper] the deeper hidden (WB vol. 1, ch. 23, pp. 357–359). */
-    fun matchHidden(w: HiddenWheel, deeper: Boolean = false): Reading =
-        Reading(key = "reading.MatchHidden.${w.name}", aboutOf = if (deeper) "MatchDeepHidden" else null, source = Sources.WHITE_BERYL_MATCH_HIDDEN)
+    /** The wheel [w] two mewas fall on in the hidden, or with [deeper] the deeper hidden, then the image of its three (WB vol. 1, ch. 23, pp. 357–359). */
+    fun matchHidden(w: HiddenWheel, deeper: Boolean = false): Reading = Reading(
+        key = "reading.MatchHidden.${w.name}", then = listOf("reading.MatchHidden.${listOf("FIRST", "MIDDLE", "LAST")[w.tier]}"),
+        aboutOf = if (deeper) "MatchDeepHidden" else null, source = Sources.WHITE_BERYL_MATCH_HIDDEN,
+    )
 
     /** Point 7's comparison [w] of the two sums (WB vol. 1, ch. 23, p. 359). */
     fun matchSiblings(w: SiblingsWin): Reading =
@@ -3137,12 +3158,22 @@ object Texts {
     fun spouseKind(k: SpouseKind): Reading =
         Reading(key = "reading.SpouseKind.${k.name}", source = Sources.WHITE_BERYL_SPOUSE_KIND, also = listOf(Sources.REMOVING_THE_TARNISH))
 
-    /** The two destinies' elements [pair] set together (WB vol. 1, ch. 23, p. 357). */
-    fun matchDestiny(pair: Pair<Element, Element>): Reading =
-        Reading(key = "reading.MatchDestiny.${pair.first.name}_${pair.second.name}", source = Sources.WHITE_BERYL_MATCH)
+    /** The two destinies' elements [pair] set together, then what all begetting or all cutting pairs share (WB vol. 1, ch. 23, p. 357). */
+    fun matchDestiny(pair: Pair<Element, Element>): Reading = Reading(
+        key = "reading.MatchDestiny.${pair.first.name}_${pair.second.name}",
+        then = when (Forces.kinship(pair.first, pair.second)) {
+            Kinship.IDENTITY -> emptyList()
+            Kinship.MOTHER, Kinship.SON -> listOf("reading.MatchDestiny.BEGETS")
+            Kinship.FRIEND, Kinship.ENEMY -> listOf("reading.MatchDestiny.CUTS")
+        },
+        source = Sources.WHITE_BERYL_MATCH,
+    )
 
-    /** A bad year for marriage [y] a spouse is born in (WB vol. 1, ch. 23, pp. 353–354). */
-    fun badYear(y: BadYear): Reading = Reading(key = "reading.BadYear.${y.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    /** A bad year for marriage [y] a spouse is born in (WB vol. 1, ch. 23, pp. 353–354); the six pairs of harsh years share a text and a rite. */
+    fun badYear(y: BadYear): Reading {
+        val harsh = if (y.name.startsWith("HARSH_")) listOf("reading.BadYear.HARSH") else emptyList()
+        return Reading(key = "reading.BadYear.${y.name}", then = harsh, alsoRows = harsh, source = Sources.WHITE_BERYL_MATCH_YEARS)
+    }
 
     /** Two spouses of the same kind of year [k], not to be joined (WB vol. 1, ch. 23, pp. 351–352). */
     fun matchSameKind(k: PowerYear): Reading = Reading(key = "reading.MatchSameKind.${k.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
@@ -3158,15 +3189,15 @@ object Texts {
     /** The two birth mewas meeting as [m] (WB vol. 1, ch. 23, p. 363). */
     fun matchMewa(m: MatchMewa): Reading = Reading(key = "reading.MatchMewa.${m.name}", source = Sources.WHITE_BERYL_MATCH_MEWA)
 
-    /** The natal trigrams [a] and [b] meeting (WB vol. 1, ch. 23, pp. 361–362); null where they meet in no kind read. */
+    /** The natal trigrams [a] and [b] meeting (WB vol. 1, ch. 23, pp. 361–362): a bad kind, then the pair's own; null where they meet in no kind read. */
     fun matchTrigram(a: Trigram, b: Trigram): Reading? {
         val kind = MatchReckoning.trigramKind(a, b) ?: return null
-        val arg = when {
-            kind == MatchTrigramKind.ONE -> "ONE.${a.name}"
-            kind.good -> kind.name
-            else -> kind.pair(a, b)!!.let { (x, y) -> "${kind.name}.${x.name}_${y.name}" }
+        val own = when {
+            kind == MatchTrigramKind.ONE -> listOf("reading.MatchTrigram.ONE.${a.name}")
+            kind.good -> emptyList()
+            else -> kind.pair(a, b)!!.let { (x, y) -> listOf("reading.MatchTrigram.${kind.name}.${x.name}_${y.name}") }
         }
-        return Reading(key = "reading.MatchTrigram.$arg", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
+        return Reading(key = "reading.MatchTrigram.${kind.name}", then = own, alsoRows = own, source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
     }
 
     /** The children of the natal trigrams [a] and [b] (WB vol. 1, ch. 23, p. 363); null where WB names no number. */
@@ -3175,10 +3206,14 @@ object Texts {
     }
 
     /** One of the eight hand-wavers, born on the natal trigram [t] (WB vol. 1, ch. 23, p. 362). */
-    fun matchHandWaver(t: Trigram): Reading = Reading(key = "reading.MatchHandWaver.${t.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
+    fun matchHandWaver(t: Trigram): Reading =
+        Reading(key = "reading.MatchHandWaver.ALL", then = listOf("reading.MatchHandWaver.${t.name}"), source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
 
-    /** A spouse's life force falling on the stage [s] of the other's year (WB vol. 1, ch. 23, pp. 363–364). */
-    fun matchRiseDecline(s: Sector): Reading = Reading(key = "reading.MatchRiseDecline.${s.name}", source = Sources.WHITE_BERYL_MATCH_RISE)
+    /** A spouse's life force falling on the stage [s] of the other's year: the stage's grade, then its own reading (WB vol. 1, ch. 23, pp. 363–364). */
+    fun matchRiseDecline(s: Sector): Reading {
+        val grade = when (matchStageGrade(s)) { true -> "BEST"; null -> "MIDDLING"; false -> "BAD" }
+        return Reading(key = "reading.MatchRiseDecline.$grade", then = listOf("reading.MatchRiseDecline.${s.name}"), source = Sources.WHITE_BERYL_MATCH_RISE)
+    }
 
     /** A spouse's stage counted from the parent [p], among the good six or not (WB vol. 1, ch. 23, pp. 359–360). */
     fun matchParentStage(p: MatchParent, good: Boolean): Reading =
@@ -3204,9 +3239,11 @@ object Texts {
     /** The *ni sha* reckoning [r] (WB vol. 1, ch. 23, p. 359). */
     fun matchNiSha(r: NiSha): Reading = Reading(key = "reading.MatchNiSha.${r.name}", source = Sources.WHITE_BERYL_MATCH)
 
-    /** The aspect [force] in the stage [sector] of its rise and decline at the birth (WB vol. 1, ch. 22, pp. 331–333). */
-    fun riseDecline(force: Force, sector: Sector): Reading =
-        Reading(key = "reading.RiseDecline.${force.name}.${sector.name}", source = Sources.WHITE_BERYL_RISE_DECLINE)
+    /** The aspect [force] in the stage [sector] of its rise and decline at the birth, then the stage's name (WB vol. 1, ch. 22, pp. 331–333). */
+    fun riseDecline(force: Force, sector: Sector): Reading = Reading(
+        key = "reading.RiseDecline.${force.name}.${sector.name}", then = listOf("reading.RiseDecline.${sector.name}"),
+        source = Sources.WHITE_BERYL_RISE_DECLINE,
+    )
 
     /** The precious pebble [p] white or black (WB vol. 1, ch. 22, p. 262); a speckled one has no reading. */
     fun preciousPebble(p: PreciousPebble, colour: PebbleColour): Reading? = if (colour == PebbleColour.SPECKLED) null else
