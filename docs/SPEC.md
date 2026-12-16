@@ -330,6 +330,7 @@ it), enemy (it overcomes yours). Two readings use it:
   solar time; the app follows Berzin, whom it cites. The Tibetan day of a
   civil date runs from its 05:00 to 05:00 the next morning. The four
   aspects of a month, date or hour follow from its sign by the rules above.
+  The full divination of health adds further pebbles, which are not counted.
 - **The year**, from the divination of obstacle years: each of the four
   aspects of the birth year against the present year's. Pebbles: mother
 three white, friend two white, identity one white for earth or water and one

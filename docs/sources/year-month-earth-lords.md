@@ -2400,3 +2400,17 @@ follow (p. 223, «ཞག་གི་ས་བདག», [earth-lords.md](earth-lo
 ## RD109, 2026-11-01 (open questions 28, 29, 32, 35, 36)
 
 The grave, the slayer and Wangkhyi's day-time animal are the same four animals, ox, sheep, dragon and dog (claim [wb-grave-slayer-and-wangkhyi-day-are-the-four-gshed](claims/wb-grave-slayer-and-wangkhyi-day-are-the-four-gshed.md)); the hal khyi's mothers and sons are probably the five elements' mother-son pairs ([wb-hal-khyi-mothers-sons-are-element-pairs](claims/wb-hal-khyi-mothers-sons-are-element-pairs.md)). Questions 32 and 35 (which view; the sun's ox or klung): nothing new. The searches and what remains open: [corpus/wb/ch31-gaps.md](corpus/wb/ch31-gaps.md), *Open and searched (RD109)*.
+
+## Words of the lords' readings, 2026-12-16
+
+- **The three whites** («དཀར་གསུམ», *dkar gsum*) of the cakes and offerings
+  are curd, milk and butter (Rangjung Yeshe, the *Tshig mdzod chen mo*); the
+  readings name the three.
+- **The grudge** («ཀོ་ལོང», *ko long*) is a lord's anger once he is
+  offended: the readings say "Angered, he harms …", with the people of the
+  entry, where they had "takes offence at".
+- **The *dong tse* rite** («དོང་ཙེ») has its name from a coin; the readings
+  keep the Tibetan word, as everywhere else.
+- **The owner of a corpse** («རོ་བདག», *ro bdag*), among those some lords
+  harm, is in no dictionary at hand. The readings say the person whose dead
+  it is, the plain sense of the two words; no text was found that defines it.

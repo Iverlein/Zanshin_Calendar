@@ -128,6 +128,16 @@ as Mipham's notes read them (vol. 2, p. 490; [verdicts.md](verdicts.md),
 neither side, a speckled pebble on a tie; on chart 6.2 that gives the
 vitality speckled (3:3), the column Dorje prints as ○×.
 
+**The "face" of a harm in the pebbles' readings** (2026-12-16): «ངོ» (*ngo*)
+after the name of a harm is its sign, not a face. The dictionaries give
+«ནད་ངོ» (*nad ngo*) as the forewarning sign of a sickness (Ives Waldo, the
+*Tshig mdzod chen mo*) and «དམར་ངོ» (*dmar ngo*) as a bad omen, or a sign of
+deaths or wounds among the livestock. So the readings say "signs of" the
+knife, of prison, of sickness, of blood, where they had "a face of".
+The dressing stage of the sectors (p. 258), «གོས་གྱོན་གསོ་བ་ཐུབ་པར་འདོད»,
+says that nourishing succeeds (*gso ba thub pa*): "what is cared for can be
+sustained".
+
 **Readings of the pebbles** (pp. 380–384, img. 390–394): for each of
 vitality, body, destiny and luck (and the la, after Kun 'byung A lo,
 not built), what three, two or one white, two or one black, or white and
