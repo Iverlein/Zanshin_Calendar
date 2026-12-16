@@ -2971,18 +2971,40 @@ object Texts {
     fun turtleEnemy(pair: Pair<TurtleClass, TurtleClass>): Reading =
         Reading(key = "reading.TurtleEnemy.${pair.first.name}_${pair.second.name}", source = Sources.WHITE_BERYL_CIRCLES)
 
-    /** A building sign [s] on the door [d] (WB vol. 2, ch. 28, p. 42). */
-    fun building(s: BuildingSign, d: BuildingDoor): Reading =
-        Reading(key = "reading.Building.${s.name}.${d.name}", source = Sources.WHITE_BERYL_SMALL_SIGNS)
+    /**
+     * A building sign [s] on the door [d] (WB vol. 2, ch. 28, p. 42): the year and the progressed sign with whom the door
+     * harms and its hundred names, the mewa alike on both doors, a trigram with the verdict and the rite all of them share.
+     */
+    fun building(s: BuildingSign, d: BuildingDoor): Reading {
+        val (key, shared) = when (s) {
+            BuildingSign.YEAR, BuildingSign.LOG_MEN -> s.name to d.name
+            BuildingSign.MEWA -> s.name to null
+            BuildingSign.TRIGRAM, BuildingSign.TRIGRAM_MOTHER, BuildingSign.TRIGRAM_SON -> "${s.name}.${d.name}" to "BY_TRIGRAM"
+        }
+        val then = listOfNotNull(shared?.let { "reading.Building.$it" })
+        return Reading(key = "reading.Building.$key", then = then, alsoRows = then, source = Sources.WHITE_BERYL_SMALL_SIGNS)
+    }
 
-    /** A starting point of p. 17 [p] cut inward on its check [c]; the weapons' cut reads alike on all four (WB vol. 2, ch. 27, p. 17). */
-    fun startingCut(p: StartingPoint, c: StartingCheck): Reading = Reading(
-        key = if (p == StartingPoint.WEAPONS) "reading.StartingCut.WEAPONS" else "reading.StartingCut.${p.name}.${c.name}",
+    /**
+     * A starting point of p. 17 [p] cut inward on its check [c]: what the cut is, then within what time the harm comes and
+     * for whom the point is reckoned, left out where [withPoint] is false (a sheet says it once); the ministers' body is
+     * bought by an ogress, and the weapons' cut reads alike on all four (WB vol. 2, ch. 27, p. 17).
+     */
+    fun startingCut(p: StartingPoint, c: StartingCheck, withPoint: Boolean = true): Reading = Reading(
+        key = "reading.StartingCut." + when {
+            p == StartingPoint.WEAPONS -> p.name
+            p == StartingPoint.MINISTERS && c == StartingCheck.BOUGHT -> "BOUGHT_OGRESS"
+            else -> c.name
+        },
+        then = if (p == StartingPoint.WEAPONS || !withPoint) emptyList() else listOf("reading.StartingCut.${p.name}"),
         source = Sources.WHITE_BERYL_SMALL_RECKONINGS,
     )
 
-    /** A round's check cut inward, by its [key] (WB vol. 2, ch. 27, pp. 18–19). */
-    fun roundCut(key: String): Reading = Reading(key = "reading.RoundCut.$key", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    /** A round's check cut inward, by its [key]; the gods' and demons' trade reads alike on both its checks (WB vol. 2, ch. 27, pp. 18–19). */
+    fun roundCut(key: String): Reading {
+        val shared = if (key.startsWith("TRADE.")) listOf("reading.RoundCut.TRADE") else emptyList()
+        return Reading(key = "reading.RoundCut.$key", then = shared, alsoRows = shared, source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    }
 
     /** A round's sign, by its [key] (WB vol. 2, ch. 27, pp. 18–19). */
     fun roundSign(key: String): Reading = Reading(key = "reading.RoundSign.$key", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
@@ -2999,11 +3021,12 @@ object Texts {
     /** The la and life in decline in the sky year (WB vol. 2, ch. 27, pp. 16–17). */
     fun laDecline(d: LaDecline): Reading = Reading(key = "reading.LaDecline.${d.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
-    /** The grave of [grave] entered by one of [gender]; the water grave alike for both (WB vol. 2, ch. 27, p. 16). */
-    fun graveEntered(grave: Element, gender: Gender?): Reading = Reading(
-        key = if (grave == Element.WATER || gender == null) "reading.GraveEntered.${grave.name}" else "reading.GraveEntered.${grave.name}.${gender.name}",
-        source = Sources.WHITE_BERYL_SMALL_RECKONINGS,
-    )
+    /** The grave of [grave] entered by one of [gender], both sexes where it is null; the water grave alike for both (WB vol. 2, ch. 27, p. 16). */
+    fun graveEntered(grave: Element, gender: Gender?): Reading {
+        val keys = if (grave == Element.WATER) listOf("reading.GraveEntered.WATER")
+        else (if (gender == null) Gender.entries else listOf(gender)).map { "reading.GraveEntered.${grave.name}.${it.name}" }
+        return Reading(key = keys.first(), then = keys.drop(1), source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    }
 
     /** The inner end of the womb reached (WB vol. 2, ch. 27, p. 20). */
     fun wombEnd(w: WombEnd): Reading = Reading(key = "reading.WombEnd.${w.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
