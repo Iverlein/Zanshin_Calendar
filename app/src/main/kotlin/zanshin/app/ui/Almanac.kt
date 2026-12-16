@@ -27,10 +27,12 @@ import androidx.compose.material3.BottomSheetDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -48,6 +50,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -63,6 +66,8 @@ import zanshin.core.texts.Activity
 import zanshin.core.texts.Election
 import zanshin.core.texts.Reading
 import zanshin.core.texts.ReadingRow
+import zanshin.core.texts.SheetText
+import zanshin.core.texts.Words
 
 fun toneColor(tone: Tone): Color = when (tone) {
     Tone.GOOD -> Palette.good
@@ -326,6 +331,52 @@ private fun DecidesNote(a: Annotation) {
 }
 
 /**
+ * One annotation's texts as its sheet shows them ([SheetText]): a Tibetan word's bracket at its first mention on the
+ * sheet only, the family's line only over its first entry, and what the almanac adds under the fold.
+ */
+private data class BodyText(
+    val title: String,
+    val subtitle: String?,
+    val gloss: String,
+    val note: String?,
+    val reading: SheetText.Shown?,
+    /** The reading's rows, then how the entry was worked out. */
+    val rows: List<Pair<String, String>>,
+    /** The rows under "More from the almanac", and the lines of the rites and spirits only they name. */
+    val more: List<Pair<String, String>>,
+) {
+    /** Every text that stands open, for the words it names. */
+    val open: List<String>
+        get() = listOfNotNull(title, gloss, note, reading?.about, reading?.summary) + reading?.good.orEmpty() + reading?.avoid.orEmpty() + rows.map { it.second }
+}
+
+/** [a]'s texts, [text] having shown what stands above it; [about] false where the sheet has the family's line already. */
+@Composable
+private fun bodyText(a: Annotation, large: Boolean, text: SheetText, about: Boolean): BodyText {
+    val title = text.show(a.title)
+    val subtitle = if (large) null else a.subtitle?.let(text::show)
+    // An entry with no gloss of its own (the year of age's rows) shows its tone alone, not " · unlucky".
+    val gloss = if (a.english.isBlank()) toneLabel(a.tone).replaceFirstChar(Char::uppercase) else stringResource(R.string.sheet_gloss_tone, a.english, toneLabel(a.tone))
+    val shownGloss = text.show(gloss)
+    val note = a.note?.let(text::show)
+    a.tibetan?.let { (wylie, _) -> text.name(wylie) }
+    val reading = a.reading?.let { text.reading(it, about) }
+    return BodyText(
+        title, subtitle, shownGloss, note, reading,
+        rows = reading?.rows.orEmpty().map { (row, value) -> row.label to value } + shownDetails(a.details, text),
+        more = reading?.more.orEmpty().map { (row, value) -> row.label to value },
+    )
+}
+
+/** [details] without the *Tibetan* row of a word the sheet has named above with its bracket. */
+@Composable
+private fun shownDetails(details: List<Pair<String, String>>, text: SheetText): List<Pair<String, String>> {
+    val tibetan = stringResource(R.string.row_tibetan)
+    return details.map { (label, value) -> label to text.show(value) }
+        .filter { (label, value) -> label != tibetan || value.any { it in '\u0F00'..'\u0FFF' } }
+}
+
+/**
  * The reading of an annotation, as a bottom sheet; its sources are in About & sources, not on the
  * sheet (SPEC §8.1). With [onElect] each wording of its lists opens its works among [offered], each
  * choosing a day for it (ROADMAP E2, E5): the Tibetan election's works by default, the 旧暦's on the
@@ -338,6 +389,17 @@ fun ReadingSheet(
     offered: Set<Activity> = Election.OFFERED,
     onDismiss: () -> Unit,
 ) {
+    // The whole sheet's texts in one pass, in the order it shows them, each time it is composed: a bracket belongs
+    // to its word's first mention, so no part may take its text on its own.
+    val text = SheetText()
+    val grouped = a.parts.isNotEmpty()
+    val title = if (grouped) text.show(a.title) else ""
+    val english = if (grouped) text.show(a.english) else ""
+    val details = if (grouped) shownDetails(a.details, text) else emptyList()
+    val abouts = mutableSetOf<String>()
+    val bodies = (if (grouped) a.parts else listOf(a)).map { it to bodyText(it, !grouped, text, about = it.reading?.aboutKey?.let(abouts::add) ?: false) }
+    val told = Words.told(abouts)
+    val words = Words.on(listOf(title, english) + details.map { it.second } + bodies.flatMap { (_, t) -> t.open }, but = told)
     Sheet(onDismiss, dragHandle = { ToneBand(a.tone) }) {
         Column(
             Modifier
@@ -345,37 +407,46 @@ fun ReadingSheet(
                 .padding(start = 24.dp, end = 24.dp, bottom = 32.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            if (a.parts.isEmpty()) {
-                ReadingBody(a, large = true, onElect, offered)
-            } else {
-                Text(withTibetan(a.title), style = body.copy(fontSize = 22.sp, fontWeight = FontWeight.SemiBold))
-                Text(withTibetan(a.english), style = body.copy(color = Palette.muted))
+            if (grouped) {
+                Text(withTibetan(title), style = body.copy(fontSize = 22.sp, fontWeight = FontWeight.SemiBold))
+                Text(withTibetan(english), style = body.copy(color = Palette.muted))
                 DecidesNote(a)
                 // The verdict's own rows, such as the haircut's good hours and hours to avoid.
-                if (a.details.isNotEmpty()) DetailsBlock(a.details, rowLabelWidth())
-                a.diagram?.let { Centered(it) }
-                for (part in a.parts) {
-                    Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
-                    ReadingBody(part, large = false, onElect, offered)
-                }
+                if (details.isNotEmpty()) DetailsBlock(details, rowLabelWidth())
+                a.diagram?.let { SheetDiagram(text, it) }
+            }
+            bodies.forEachIndexed { i, (part, shown) ->
+                if (grouped) Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
+                ReadingBody(part, shown, text, i, large = !grouped, words + told, onElect, offered)
+            }
+            if (words.isNotEmpty()) {
+                Box(Modifier.fillMaxWidth().height(1.dp).background(Palette.line))
+                WordLines(stringResource(R.string.sheet_words), words)
             }
         }
     }
 }
 
+/** A diagram of the sheet whose texts are [text]. */
+@Composable
+private fun SheetDiagram(text: SheetText, diagram: @Composable () -> Unit) =
+    CompositionLocalProvider(LocalSheetText provides text) { Centered(diagram) }
+
 /**
  * One annotation's term, gloss, diagram, reading and workings, in a reading sheet, in the reader's
- * order (SPEC §8.1, §10.3): the paragraph, the "good for" and "avoid" lists, the reading's rows in
- * [ReadingRow]'s order, then the workings rows, how the entry was counted, in one label column.
+ * order (SPEC §8.1, §10.3): the family's one line, what a thing of this kind is, the paragraph, the "good for" and
+ * "avoid" lists, the reading's rows in [ReadingRow]'s order, then the workings rows, how the entry was counted, in
+ * one label column, and last, folded, what the almanac adds. [shown] are its texts, [text] the sheet's, [index] its place on the
+ * sheet, [words] the lines of the words the sheet explains already, at its foot or under a title.
  */
 @Composable
-private fun ReadingBody(a: Annotation, large: Boolean, onElect: ((Activity) -> Unit)?, offered: Set<Activity>) {
+private fun ReadingBody(a: Annotation, shown: BodyText, text: SheetText, index: Int, large: Boolean, words: List<String>, onElect: ((Activity) -> Unit)?, offered: Set<Activity>) {
     val labelWidth = rowLabelWidth()
     Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 ToneDot(a.tone)
                 Text(
-                    withTibetan(a.title),
+                    withTibetan(shown.title),
                     style = when {
                         a.titleIsKanji -> body.copy(fontFamily = Mincho, fontWeight = FontWeight.Bold, fontSize = if (large) 28.sp else 22.sp)
                         large -> body.copy(fontSize = 22.sp, fontWeight = FontWeight.SemiBold)
@@ -383,12 +454,11 @@ private fun ReadingBody(a: Annotation, large: Boolean, onElect: ((Activity) -> U
                     },
                 )
             }
-            if (!large) a.subtitle?.let { Text(withTibetan(it), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.faint)) }
-            // An entry with no gloss of its own (the year of age's rows) shows its tone alone, not " · unlucky".
-            val gloss = if (a.english.isBlank()) toneLabel(a.tone).replaceFirstChar(Char::uppercase) else stringResource(R.string.sheet_gloss_tone, a.english, toneLabel(a.tone))
-            Text(withTibetan(gloss), style = body.copy(color = Palette.muted, lineHeight = 22.sp))
+            shown.subtitle?.let { Text(withTibetan(it), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.faint)) }
+            Text(withTibetan(shown.gloss), style = body.copy(color = Palette.muted, lineHeight = 22.sp))
+            shown.reading?.about?.let { Text(withTibetan(it), style = body.copy(fontSize = 14.sp, lineHeight = 20.sp, color = Palette.muted)) }
             DecidesNote(a)
-            a.note?.let { Text(withTibetan(it), style = body.copy(fontSize = 14.sp, lineHeight = 20.sp, color = Palette.muted)) }
+            shown.note?.let { Text(withTibetan(it), style = body.copy(fontSize = 14.sp, lineHeight = 20.sp, color = Palette.muted)) }
             a.tibetan?.let { (wylie, english) ->
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
@@ -399,18 +469,58 @@ private fun ReadingBody(a: Annotation, large: Boolean, onElect: ((Activity) -> U
                     TibetanTerm(wylie, english, size = 18.sp, modifier = Modifier.alignByBaseline())
                 }
             }
-            a.diagram?.let { Centered(it) }
+            a.diagram?.let { SheetDiagram(text, it) }
             val r = a.reading
-            if (r == null) {
+            val t = shown.reading
+            if (r == null || t == null) {
                 // A part that is one row of another reading (the Health screen's illness rows) shows that row alone.
-                if (a.details.isNotEmpty()) DetailsBlock(a.details, labelWidth) else Text(stringResource(R.string.sheet_no_reading), style = body.copy(color = Palette.faint))
+                if (shown.rows.isNotEmpty()) DetailsBlock(shown.rows, labelWidth) else Text(stringResource(R.string.sheet_no_reading), style = body.copy(color = Palette.faint))
                 return@Column
             }
-            if (r.summary.isNotBlank()) Text(withTibetan(r.summary), style = body.copy(fontSize = 16.sp, lineHeight = 23.sp))
-            if (r.good.isNotEmpty()) ListBlock(stringResource(R.string.good_for), r.goodKeys, r.good, Palette.good, onElect, offered)
-            if (r.avoid.isNotEmpty()) ListBlock(stringResource(R.string.avoid), r.avoidKeys, r.avoid, Palette.bad, onElect, offered)
-            val rows = r.rows.map { (row, text) -> row.label to text } + a.details
-            if (rows.isNotEmpty()) DetailsBlock(rows, labelWidth)
+            if (t.summary.isNotBlank()) Text(withTibetan(t.summary), style = body.copy(fontSize = 16.sp, lineHeight = 23.sp))
+            if (t.good.isNotEmpty()) ListBlock(stringResource(R.string.good_for), r.goodKeys, t.good, Palette.good, onElect, offered)
+            if (t.avoid.isNotEmpty()) ListBlock(stringResource(R.string.avoid), r.avoidKeys, t.avoid, Palette.bad, onElect, offered)
+            if (shown.rows.isNotEmpty()) DetailsBlock(shown.rows, labelWidth)
+            if (shown.more.isNotEmpty()) MoreBlock(shown.more, index, labelWidth, words)
+    }
+}
+
+/**
+ * The rows the almanac adds to the day's ruling, omens for a birth or a death and the like, folded under one line
+ * that names them (ROADMAP X13, the owner's D35); opened, they bring the lines of the words only they name.
+ */
+@Composable
+private fun MoreBlock(rows: List<Pair<String, String>>, index: Int, labelWidth: Dp, words: List<String>) {
+    var open by rememberSaveable(index) { mutableStateOf(false) }
+    val title = stringResource(R.string.sheet_more)
+    val state = stringResource(if (open) R.string.sheet_more_open else R.string.sheet_more_closed)
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Column(
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 48.dp)
+                .clickable(role = Role.Button) { open = !open }
+                .semantics { stateDescription = state }
+                .padding(vertical = 6.dp),
+            verticalArrangement = Arrangement.Center,
+        ) {
+            Text("$title ${if (open) "−" else "+"}", style = body.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = Palette.saffron))
+            if (!open) Text(rows.joinToString(" · ") { it.first }, style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.faint))
+        }
+        if (open) {
+            DetailsBlock(rows, labelWidth)
+            val own = Words.on(rows.map { it.second }, but = words)
+            if (own.isNotEmpty()) WordLines(null, own)
+        }
+    }
+}
+
+/** The rites and spirits a sheet names, a line for each, for a reader who meets them for the first time (ROADMAP X12). */
+@Composable
+private fun WordLines(title: String?, lines: List<String>) {
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        title?.let { Text(it, style = body.copy(fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Palette.muted)) }
+        lines.forEach { Text(it, style = body.copy(fontSize = 13.sp, lineHeight = 19.sp, color = Palette.muted)) }
     }
 }
 

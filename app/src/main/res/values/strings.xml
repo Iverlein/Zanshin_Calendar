@@ -105,7 +105,7 @@
     <!-- the yoga's English name: "yoga: support" -->
     <string name="tib_yoga_subtitle">yoga: %1$s</string>
     <!-- Under the mansion sheet's gloss (ROADMAP X6): how its lists are joined, which the reading itself does not say (SPEC §8.1, rule 8) -->
-    <string name="tib_mansion_lists_note">The lists give the mansion\'s own verse first, then the list of mansions and the activity lists. Where they disagree, both stand, and the mansion says nothing on that work in the day in brief. Works not named are neutral.</string>
+    <string name="tib_mansion_lists_note">Where the mansion\'s own lists disagree on a work, the mansion does not decide it. Works not named are neutral.</string>
     <!-- the weekday's reading row, by its planet: "planet: Saturn" -->
     <string name="tib_weekday_subtitle">planet: %1$s</string>
     <string name="tib_trigram_subtitle">goddess of the %1$s day</string>
@@ -163,7 +163,7 @@
     <string name="hours_works_title">The works\' own hours</string>
     <string name="hours_works_subtitle">%1$s rising, work by work</string>
     <string name="hours_note_period">The ring shows the combination period, the sign rising in each hour, coloured lucky where its reading says to accomplish it; dots mark Jupiter\'s nectar periods, the arc inside the rings Viṣṭi\'s span. Clock time at your place: the hours run from the hare hour at 05:00 to the tiger hour ending at 05:00 the next morning.</string>
-    <string name="hours_note">Inner ring: the combination period, the sign rising in each hour, coloured lucky where its reading says to accomplish it; dots mark Jupiter\'s nectar periods, the arc inside the rings Viṣṭi\'s span. Outer rings: vitality and body, coloured by their pebbles. Clock time at your place: the hours run from the hare hour at 05:00 to the tiger hour ending at 05:00 the next morning.</string>
+    <string name="hours_note">Inner ring: each hour\'s combination period, the sign then rising, coloured lucky where it is a period to use. The dots are Jupiter\'s nectar periods, the arc inside the rings Viṣṭi\'s span. Outer rings: your vitality and body, coloured by their pebbles. The hours are clock time at your place and run from the hare hour at 05:00 to 05:00 the next morning.</string>
     <string name="pebble_subtitle_hour">%1$s: the hour\'s %2$s to your %3$s</string>
     <string name="pebble_note">Your vitality and body, by your birth year, are set against the lunar date\'s and, in the hours, against each two-hour period\'s, as the divination of health sets them. The hours go by the clock at your place, the first from 05:00. The full divination adds pebbles the app does not count.</string>
     <string name="detail_hour">Hour</string>
@@ -444,12 +444,12 @@
     <string name="brief_avoid_all_title">Every work to avoid, for you</string>
     <string name="brief_avoid_all_enemy">On the enemy weekday (དགྲ་གཟའ, dgra gza\') of one\'s element every work is to be avoided.</string>
     <string name="brief_avoid_all_death">On the death mansion (འཆི་བའི་སྐར་མ, \'chi ba\'i skar ma) anything is bad. Your slayer mansion (གཤེད་སྐར, gshed skar) is the death mansion.</string>
-    <string name="brief_avoid_all_note">The enemy weekday and the death mansion are absolute for you, so the brief gives you no list of good works today; the day\'s tone, its works to avoid and its hours stand as weighed above. Your other days are shown, not weighed: no rule places them against the combination of weekday and mansion.</string>
+    <string name="brief_avoid_all_note">On your enemy weekday and under your death mansion everything is best avoided, so the brief lists no good works for you today. The day\'s tone and its hours above are the same for everyone.</string>
     <!-- the Tibetan brief's By the hour block (SPEC §10.3): the day's combination periods by verdict and the nectar periods, each time opening the hours -->
     <string name="brief_by_hour">By the hour</string>
     <string name="brief_hours_good">Combination period, to be accomplished</string>
     <string name="brief_hours_bad">Combination period, to be avoided</string>
-    <string name="brief_hours_note">Within its hour the combination period, the sign then rising, outweighs every factor of the day: the work of planet, mansion, karaṇa and yoga is complete in its house. What its reading names good or to avoid stands above the day\'s lists while the hour lasts. An hour\'s own readings outweigh only the day\'s animal sign (ཉི་མ, nyi ma), the weakest of its factors; the hours name the works they turn. The nectar periods are shown, not weighed. Tap a time to open its hour.</string>
+    <string name="brief_hours_note">While an hour lasts, its combination period, the sign then rising, counts above every factor of the day: what it names good or to avoid goes before the day\'s lists. The nectar periods are shown, not weighed. Tap a time to open its hour.</string>
     <string name="brief_note">One rule ranks one kind of annotation below another: the lunar lodge\'s good days count only where stem and branch are good too. Beyond it the kinds are not weighed; where they disagree, both are shown. The lower band\'s own rules set some notes aside.</string>
     <string name="brief_set_aside">Set aside</string>
     <string name="brief_set_aside_alone">stands alone in the lower band; these do not count today</string>
@@ -473,7 +473,7 @@
     <string name="brief_decides_note">Decides the day\'s tone in the brief today.</string>
     <!-- The Almanac's other voices (ROADMAP U6): an outlined dot, and why in the sheet -->
     <string name="dot_not_deciding">%1$s, not deciding today</string>
-    <string name="brief_outweighed_note">Its tone does not decide the day today: a stronger factor does. Its lists still decide the works they name that no stronger factor names.</string>
+    <string name="brief_outweighed_note">Its tone does not decide the day today: a stronger factor does. Its lists still count for the works no stronger factor names.</string>
     <!-- The brief's headline (ROADMAP U6): the rule in a sentence, the counts of the day -->
     <plurals name="brief_rule_unlucky">
         <item quantity="one">Each work goes to the strongest factor that names it, so %1$d work is still good today.</item>
@@ -515,16 +515,16 @@
     <string name="drawer_sections">The day\'s sections</string>
     <string name="hours_strip_description">The twelve hours from 05:00, each coloured by its combination period</string>
     <string name="brief_festival_note">The tone is the day\'s for its works; it does not weigh the merit of the festival or observance.</string>
-    <string name="brief_note_tibetan">Weighed by one rule for the day and for each work. Where the named combination of weekday and mansion and the element pair agree, the combination is the day\'s result, and what any other factor says against it is outweighed, even where the weekday and the mansion agree; it decides a work only where the element pair names it, so a lucky day keeps the date\'s and the weekday\'s prohibitions. Where the two disagree, and for every other work, the strongest factor that takes a side decides, in this order: Rāhu, the weekday, the mansion, the special days of weekday and mansion (one voice, and none when they disagree), the date, the karaṇa, the yoga and the day animal. Mixed factors are weighed by their strength, not by their number. Rāhu, the mansion and the day animal have no tone of their own and decide only the works they name; the trigram decides only works no other factor names. Outweighed factors are not shown.</string>
+    <string name="brief_note_tibetan">Where the day\'s named combination and its element pair agree, they decide the day. Where they disagree, and for each single work, the strongest factor that takes a side decides, in this order: Rāhu, the weekday, the mansion, the special days, the date, the karaṇa, the yoga, the day animal. Weak factors together never outweigh a strong one, and even a lucky day keeps the prohibitions of its date and weekday.</string>
     <!-- the combination's one row (ROADMAP U1): its two parts, the named combination and the element pair, and whether they agree -->
     <string name="tib_combination_title">Combination</string>
     <string name="tib_combination_both_lucky">%1$s · %2$s: both lucky</string>
     <string name="tib_combination_both_unlucky">%1$s · %2$s: both unlucky</string>
     <string name="tib_combination_disagree">%1$s · %2$s: the parts disagree, no tone</string>
-    <string name="tib_combination_note">One voice in the weighing: the named combination of weekday and mansion and its element pair. Where the two agree, the combination is the day\'s result, outweighing every other factor, even a good weekday and mansion; where they disagree it has no tone, and the strongest factor that takes a side decides the day.</string>
+    <string name="tib_combination_note">Where the combination and the element pair agree, they decide the day, even against a good weekday and a good mansion. Where they disagree, the strongest other factor decides.</string>
     <string name="tib_great_combination_subtitle">named combination of weekday and mansion: %1$s</string>
     <string name="tib_special_days_title">Special days</string>
-    <string name="tib_special_days_note">In the weighing they are one voice, and none when they disagree; the special days of weekday and mansion stand below the weekday and the mansion, whose own results are the main thing, and the almanac writes the burning date with them.</string>
+    <string name="tib_special_days_note">They count as one factor, below the weekday and the mansion. When they disagree, they do not count.</string>
     <string name="tib_rahu_courses">its courses by date and by month</string>
     <string name="tib_bla_mkhyen_title">The astrologer spirit (བླ་མཁྱེན, bla mkhyen)</string>
     <string name="tib_black_day_title">The great black day (ཉི་མ་ནག་ཆེན, nyi ma nag chen)</string>
@@ -572,6 +572,10 @@
     <string name="action_meaning">Meaning</string>
     <!-- the term's English, then its tone -->
     <string name="sheet_gloss_tone">%1$s · %2$s</string>
+    <string name="sheet_more">More from the almanac</string>
+    <string name="sheet_more_open">Open</string>
+    <string name="sheet_more_closed">Folded</string>
+    <string name="sheet_words">Words on this sheet</string>
     <string name="sheet_no_reading">No published reading for this entry.</string>
     <string name="text_pending_source">text pending source</string>
     <string name="birth_save">Save</string>
@@ -689,8 +693,8 @@
     <string name="election_choose_work">Choose a day: %1$s</string>
     <!-- %1$s: the clock hours of the nectar periods -->
     <string name="election_nectar">Nectar periods %1$s</string>
-    <string name="election_order_note">The days are ordered by strength. First those on which the combination of weekday and mansion makes the work good: it is the result even where the planet and the mansion are each good. Then by the strongest factor naming the work good, in this order: Rāhu, the weekday, the mansion, the special days, the lunar date, the karaṇa, the yoga, the day animal, the trigram; within one rank a day whose combination is lucky comes first. Past that the order is the app\'s own: the sum of the weights of the factors on the work\'s side, ten for the combination down to one for the trigram, then the earlier day. Each day is weighed as its own page weighs it; a day no factor names is blank, not neutral.</string>
-    <string name="election_hours_note">The combination period follows the month and the hour only, so every day of a Tibetan month has the same hours; the reading of the sign then rising names the work good or to avoid, and where the work has rising signs of its own, they come first, as its particular case. The hours say when within a day, never which day: a day to avoid is not offered for its good hours.</string>
+    <string name="election_order_note">The best days come first: those on which the combination of weekday and mansion makes the work good, then the others by the strongest factor that names it good, in this order: Rāhu, the weekday, the mansion, the special days, the lunar date, the karaṇa, the yoga, the day animal, the trigram. Days of equal rank go by the weight of all the factors on the work\'s side; that step is the app\'s own, not the almanac\'s. A day no factor names is blank, not neutral.</string>
+    <string name="election_hours_note">The hours are those whose rising sign names the work good, the signs that are the work\'s own first. They are the same on every day of a Tibetan month and say only when within a day: a good hour does not mend a day to avoid.</string>
     <string name="election_for_you_note">A ring marks your enemy weekday or your death mansion: on them every work is avoided, so they are not offered. Your other days are marked and not weighed.</string>
     <!-- describes a month's grid for screen readers: %1$s the month, %2$s the work -->
     <string name="desc_election_grid">The days of the %1$s for %2$s: a solid dot good, a red diamond to avoid, a small dot where no factor names it</string>
@@ -703,7 +707,7 @@
     <string name="election_kyu_disputed">Named both good and to avoid</string>
     <!-- the label of the work in a day's balloon -->
     <string name="election_work">Work</string>
-    <string name="election_kyu_note">The almanac gives no order, so no day is called best. The one rank the old text gives only keeps the lunar lodge\'s good days from counting where stem and branch are not good too. First come the days some annotation names good for the work and none names to avoid, then, apart, those named both ways, each in date order with both sides shown. An annotation that names everything, good or to avoid, names the work too. Only the lower band\'s own rules set some annotations aside, as on the day\'s page. A day no annotation names is blank, not neutral.</string>
+    <string name="election_kyu_note">The almanac ranks no day above another, so none is called best. First come the days some annotation names good for the work and none names to avoid, then, apart, the days named both ways, each in date order. A day no annotation names is blank, not neutral.</string>
     <!-- describes a 旧暦 month's grid for screen readers: %1$s the month, %2$s the work -->
     <string name="desc_election_kyu_grid">The days of the %1$s for %2$s: a solid dot named good, a red diamond named to avoid, a half-filled dot named both ways, a small dot where no annotation names it</string>
     <!-- The meditation timer and the mindfulness bell (SPEC §10.9) -->

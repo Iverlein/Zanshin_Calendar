@@ -29,6 +29,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -72,6 +73,7 @@ import zanshin.core.texts.Activity
 import zanshin.core.texts.Catalog
 import zanshin.core.texts.DaySummary
 import zanshin.core.texts.DayTime
+import zanshin.core.texts.SheetText
 import zanshin.core.texts.Texts
 import zanshin.core.tibetan.Animal
 import zanshin.core.tibetan.Direction
@@ -141,9 +143,19 @@ private fun DrawScope.label(measurer: TextMeasurer, text: AnnotatedString, at: O
 private val kanjiStyle get() = TextStyle(fontFamily = Mincho, fontWeight = FontWeight.Bold)
 private val captionStyle get() = body.copy(fontSize = 14.sp, color = Palette.muted, textAlign = TextAlign.Center)
 
+/**
+ * The texts of the reading sheet a diagram stands in, null elsewhere: a caption leaves out the Tibetan bracket the
+ * sheet shows already (SPEC §8.1, rule 11), and keeps that of another cell the reader taps.
+ */
+val LocalSheetText = staticCompositionLocalOf<SheetText?> { null }
+
+private fun SheetText?.term(name: String, wylie: String) =
+    if (this?.shows(wylie) == true) AnnotatedString(name) else namedTerm(name, wylie)
+
 @Composable
 private fun Caption(text: String) {
-    AtUserScale { Text(withTibetan(text), style = captionStyle, modifier = Modifier.fillMaxWidth().padding(top = 8.dp)) }
+    val shown = LocalSheetText.current?.caption(text) ?: text
+    AtUserScale { Text(withTibetan(shown), style = captionStyle, modifier = Modifier.fillMaxWidth().padding(top = 8.dp)) }
 }
 
 // ---------------------------------------------------------------- 六曜
@@ -734,7 +746,9 @@ fun StarBoardDetail(day: KyuSei, size: Dp) {
             }
         }
         val star = KyuSei.of(selected)
-        Caption("${star.kanji} ${star.reading} — ${star.english}\n${Catalog.text("reading.KyuSei.${star.name}")}")
+        // The day's own star has its reading under the board; another box brings its own here.
+        val reading = if (star == day) "" else "\n" + Catalog.text("reading.KyuSei.${star.name}")
+        Caption("${star.kanji} ${star.reading} — ${star.english}$reading")
     }
 }
 
@@ -959,7 +973,7 @@ fun MansionRing(today: Mansion, size: Dp, small: Boolean = false) {
     val measurer = rememberTextMeasurer()
     val step = 360f / 27f
     val sel = Mansion.entries[selected]
-    val named = remember(sel) { namedTerm(sel.english, sel.wylie) }
+    val named = LocalSheetText.current.term(sel.english, sel.wylie)
     Canvas(
         Modifier
             .size(size)
@@ -1351,7 +1365,7 @@ fun KaranaRing(today: Karana, size: Dp, small: Boolean = false) {
         arc = 1..7,
     ) { i ->
         val k = KARANA_RING[i]
-        Triple(k.sanskrit, namedTerm(k.english, k.wylie), if (i in 1..7) moving else fixed)
+        Triple(k.sanskrit, LocalSheetText.current.term(k.english, k.wylie), if (i in 1..7) moving else fixed)
     }
 }
 
@@ -1367,7 +1381,7 @@ fun YogaRing(today: Yoga, size: Dp, small: Boolean = false) {
         tone = { Texts.YOGA_TONE.getValue(Yoga.entries[it]) },
     ) { i ->
         val y = Yoga.entries[i]
-        Triple(y.sanskrit, namedTerm(y.english, y.wylie), toneLabel(Texts.YOGA_TONE.getValue(y)))
+        Triple(y.sanskrit, LocalSheetText.current.term(y.english, y.wylie), toneLabel(Texts.YOGA_TONE.getValue(y)))
     }
 }
 

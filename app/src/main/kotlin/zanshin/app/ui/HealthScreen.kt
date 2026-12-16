@@ -160,7 +160,7 @@ private fun TodayTab(info: DayInfo, labels: Labels, open: (Annotation) -> Unit) 
                 if (perilous) Tone.BAD else Tone.NEUTRAL,
                 null,
                 titleIsKanji = false,
-                details = listOf(illness to Catalog.text("reading.LunarDate.${day.day}.illness")),
+                details = listOf(illness to Catalog.text("reading.LunarDateIllness.$round.illness")),
             ),
         )
         add(
