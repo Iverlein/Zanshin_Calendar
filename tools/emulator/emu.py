@@ -13,13 +13,14 @@ and each boot returns to its snapshot; restore() puts back the snapshot's
 own preferences after a run.
 """
 import html
+import os
 import re
 import subprocess
 import tempfile
 import time
 from pathlib import Path
 
-SERIAL = "emulator-5554"
+SERIAL = os.environ.get("ZANSHIN_SERIAL", "emulator-5554")  # another port when a different emulator holds 5554
 PKG = "io.github.iverlein.zanshin.beta"  # the debug build (applicationIdSuffix in app/build.gradle.kts)
 BIRTH_1976_06_01 = 2343  # epoch days
 KYOTO_LAT = 4630125598962940169  # 35.0211 as Double raw bits, as the app stores it
