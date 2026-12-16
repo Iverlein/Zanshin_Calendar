@@ -3,8 +3,8 @@ kind: claim
 type: definition
 terms: [mdos, glud, gtor-ma, zor, gsur, bsang, klu, btsan, rgyal-po, ma-mo, gnyan,
   sa-bdag]
-cites: ['tmz:box424']
-feeds: [X12]
+cites: ['tmz:box424', 'tmz:box425']
+feeds: [X12, X17]
 open: []
 ---
 # The rites and spirits the day pages name, each in one line
@@ -26,3 +26,17 @@ What each rite and spirit the day pages name is, in one line for a beginner, the
 
 That digging and building anger the earth lords is the White Beryl's own (the earth lords' readings), not the
 dictionaries'.
+
+The words of the reckonings (ROADMAP X17), by the same dictionaries and, for the aspects of a birth year, SPEC §5.9:
+
+- *The aspects.* srog, the life force, by the year's animal; lus, the body; dbang thang, the destiny, by the year's
+  element; klung rta, the luck, by the animal's triad. gnam lo, the sky year, the year that runs. dar gud, the twelve
+  stages of rise and decline. log men, the progressed sign. sme ba and spar kha, the nine numbers and the eight figures.
+- *Rites and things.* g.yang, the fortune of a house or a herd, that can be called back; tsha tsha, small images and
+  stupas of clay; gto, a rite that turns harm away by a ransom; rim gro, the services for the sick; bla shing, the tree
+  of the la; grib, the stain of the unclean and its illness; dme, the stain of killing within the kin; mi kha, people's
+  talk, good or ill, that does harm; byur, misfortune.
+- *Spirits.* za 'dre that brings hunger; 'gong po that bewitches; mtsho sman of the lakes; bsen mo, female, that acts
+  through desire; dkor bdag over the goods of a temple; lan chags 'dre, the creditor of a former life; yul lha of the
+  place; pho lha on a man's shoulder; srung ma, protectors; gdon and bgegs, harm and hindrance; sman; dmu of the dropsy;
+  sri, and of them chung sri of the small children, dar sri of those dead in their prime, dgra sri of the enemy's return.

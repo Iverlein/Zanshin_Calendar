@@ -333,3 +333,122 @@ mkha' 'gro: Rangjung Yeshe: a daka; Ives Waldo: [ka &] kin, birds, devas [posses
 yi dam: Rangjung Yeshe: tutelary deity, SA {kye rdo rje}, {ma ha ma ya}, {dzam bha la}, {kalachakra}, {dpal gsang ba bsdus pa}, {gsang ba bdus pa}. Solemn promise, vow, oath, confirmation by …; Ives Waldo: 1) yidam; 2) promise, vow, oath.
 
 chu tshod: Rangjung Yeshe: 1) hour, o'clock. 2) Abhidharma: a period of twenty-four minutes. 3) clock, watch, wrist watch; Ives Waldo: 1) hour [one day and night/ 24]; 2) clock/ watch; 3) in Indian astr 1/60 day = 24 min.. 1) hour; 2) clock/ watch; 3) in Indian astr 1/60 day = 24 min..
+
+## <a id="tmz-box425"></a>tmz:box425 The aspects of a birth year, the circles and the spirits of the reckonings in the keyed Tibetan dictionaries (ROADMAP X17)
+
+*Read: etext, 2026-12-16.*
+
+> g.yang | 1) {dpal 'byor phun sum tshogs pa'i phywa'am/ bcud dam/ bsod nams/ g.yang 'gugs pa/ g.yang shor ba/ g.yang bkug ste khug pa/ g.yang 'bod cho ga/ g.yang sgrub pa/ kha stong pa'i g.yang 'bod/ lag stong pa'i phyag rgya/} 2) {grog rong gzar po …   (Tshig mdzod chen mo)
+> za 'dre | {ltogs byed kyi 'dre/}   (Tshig mdzod chen mo)
+> tsha tsha | 1) {(sAtstsha) lha dang mchod rten sogs kyi gzugs brnyan chung ba'i brkos phor nang sa sogs blugs te bzos pa zhig} 2) {(yul) chu 'khor lcags stegs 'og gi rdo zhig} 3) {(rnying) lto chas dron mo/}   (Tshig mdzod chen mo)
+> sri | 1) {gdon 'dre'i rigs shig sri langs pa/} 2) {ser sna/} 3) {dus tshod nges can zhig gi rkyen ngan nam bar chad/}   (Tshig mdzod chen mo)
+> gto | {rim gro'i cho ga zhig}   (Tshig mdzod chen mo)
+> byur | {bkra mi shis pa'i rkyen ngan nam chags sgo / mi ngan byur gyi sna 'dren yin/}   (Tshig mdzod chen mo)
+> mi kha | {ngan smras sam gtam ngan/ log spyod par mi kha phog pa/ rang phyogs la bden pa yod pas dgra bos 'phya dmod ji tsam btab kyang mi kha zug mi thub/}   (Tshig mdzod chen mo)
+> bsen mo | {'dre mo/ rgyal bsen/}   (Tshig mdzod chen mo)
+> dkor bdag | {nor gyi bdag po/}   (Tshig mdzod chen mo)
+> grib | 1) {dme btsog la brten nas 'byung ba'i nad cig tsa lam hrengs nas grib phog pa/} 2) {mi gtsang ba'i dme btsog zas grib/ gos grib/ bag grib/ yugs grib/ dam grib/ nal grib/ mna' grib/ dmar grib/ 'khon grib/ ro grib/} 3) {rsrib/}   (Tshig mdzod chen mo)
+> dme | {btsog pa/ gtsang dme/}   (Tshig mdzod chen mo)
+> lan chags | 1) {gnod lan res 'khor gyi rgyun gnas pa/ srog gi lan chags/ tshe sngon gyi lan chags/} 2) {(yul) 1/dka' tshegs/ 2/chags sgo /}   (Tshig mdzod chen mo)
+> yul lha | {yul so sor gnas pa'i lha/}   (Tshig mdzod chen mo)
+> pho lha | {skyes pa'i phrag lha/}   (Tshig mdzod chen mo)
+> srung ma | {chos skyong/}   (Tshig mdzod chen mo)
+> bla shing | {bla gnas sa'i shing/}   (Tshig mdzod chen mo)
+> dbang thang | 1) {dbang shugs sam nus stobs/ dbang thang rgyas pa/ bsod nams dbang thang dar rgud byung tshul/ dbang thang che bas 'jig rten kha lo sgyur/} 2) {nag rtsis pas brtag bya'i srog lus dbang thang gsum gyi ya gyal zhig ste/ shing pho shing mo …   (Tshig mdzod chen mo)
+> klung rta | {rlung rta dang 'dra/}   (Tshig mdzod chen mo)
+> sme ba | 1. 1) {lus kyi sha mtshan nag thig gam/ sha'i 'dzer pa/} 2) {nag rtsis kyi sme ba skor dgu/ }2. {dme dang 'dra/}   (Tshig mdzod chen mo)
+> spar kha | {spar kha brgyad kyang zer/ 'byung rtsis las bshad pa'i pA bkwa'i sgra zur nyams pa ste/ nang gses su li/ khon/ dwa/ khen/ kham/ gin/ zin/ zon bcas mtshan ma brgyad kyi ri mo ste/ don la/ me/ sa/ mtshe'u/ gnam/ chu/ ri/ gnam lcags/ rlung …   (Tshig mdzod chen mo)
+> 'dre | {mi ma yin gyi bye brag cig 'dre ngan/ 'dre btsan/ 'dre pho/ 'dre mo/ rgyu lha 'dra ba la bdag po 'dre 'dra ba/}   (Tshig mdzod chen mo)
+> chung sri | {byis pa chung ngu nas 'chi bar byed pa'i gdon nam sri/}   (Tshig mdzod chen mo)
+> gshin 'dre | {mi shi nas gson por sdod mkhan la gnod pa skyel ba'i 'dre la zer/}   (Tshig mdzod chen mo)
+> dgra sri | {sngar dgra byung ba'i lo zla'i dus mtshams su slar yang dgra 'byung ba der dgra sri zer/}   (Tshig mdzod chen mo)
+> bgegs | {gnod byed 'dre gdon gyi rigs/}   (Tshig mdzod chen mo)
+> dmu | 1. 1) {sngar bod kyi rus drug tu grags pa'i ya gyal zhig ste rmu yang snang/} 2) {gdon rigs shig }2. {(rnying) rtsub po dang/ ma rungs pa/}   (Tshig mdzod chen mo)
+> bon po | {sngar bod kyi yul du dar ba'i chos lugs shig yin pa 'di'i srol gtod mkhan gshen rab zer ba'i lo dus thad re zhig dpyad gzhir bzhag chos lugs de dar che ba'i skabs su brdol bon dang/ 'khyar bon/ bsgyur bon gsum du phye ba'i bon dkar dang/ …   (Tshig mdzod chen mo)
+> dar sri | {mi dar ma shi ba'i sri/}   (Tshig mdzod chen mo)
+
+g.yang: Rangjung Yeshe: 1) sacred, enriching. 2) abyss, precipice, chasm; luck; an abyss, cliff; Ives Waldo: cliff, auspicious, lucky, fortunate, prosperous.
+
+za 'dre: Rangjung Yeshe: gobbler, devourer, zandrey, vampire demon, consuming demon; Ives Waldo: ltogs byed kyi 'dre, vampire demon, parasite. ltogs byed [hunger producing?] kyi 'dre,//. vampire demon.
+
+tsha tsha: Rangjung Yeshe: Tsa-tsas, {tshva tshva}; Ives Waldo: 1) [tse]. 1) s'atstsha, {tsha tsha}; 2) chu 'khor lcags stegs 'og gi rdo zhig; 3) [arch] hot/ cooked foods/ beverages {tshva tshva}.
+
+sri: Rangjung Yeshe: {phung sri} / {dam sri}; Ives Waldo: 1) kind of gdon /demon; 2) avarice; 3) [past: bsris, future: bsri],, be thrifty, save, scrimp; 4) disaster/ obstacle w fixed measure of time.
+
+'gong po: Rangjung Yeshe: an enchanter, sorcerer; gongpo spirits, bewitching demons, craving spirit; an evil spirit, a demon who causes disease; Ives Waldo: kind of bewitching/ craving dön/ spirit,.
+
+gto: Rangjung Yeshe: exorcise ritual; Ives Waldo: pluck off, gather, crop, tear out, rim gro'i ritual.
+
+byur: Rangjung Yeshe: misfortune, mishap, accident; Ives Waldo: misfortune, mishap, accident; inauspicious bad situation, disaster, misfortune, mishap, accident.
+
+mi kha: Rangjung Yeshe: scandal, slander; gossip, criticism of common folk; Ives Waldo: scandal, slander, gossip, common/ bad talk. human mouth, thoughtless/ irresponsible advice of the people.
+
+mtsho sman: 07-JimValby: class of feminine spirits, Lake Goddess, they belong to the class of the sman mo.
+
+bsen mo: Rangjung Yeshe: Senmo. A type of evil spirit often found in company with the gyalpo class and thus are the male and female spirits symbolizing desire and anger; Ives Waldo: senmo [female spirits who manifest through lust, demoness, nesting seno (met) woman who entices man away from spiritual life into ordinary domesticisty].
+
+dkor bdag: Rangjung Yeshe: 1) owner of property. 2) custodian of religious property. 3) spirit of a locality. 4) epith. of Kuvera. owner of property; Ives Waldo: owner of property.
+
+grib: Rangjung Yeshe: 1) shade, stain, obscuration, contamination, defilement, pollution, sickness caused by defilement. 2) shadow. Syn {grib ma} 3) pf. of {'grib}; Ives Waldo: shade, stain, obscuration, contamination, defilement, pollution, sickness caused by defilement [past: {'grib} shade, obscure, grib region near Lhasa, kind of demon, ….
+
+rim gro: Rangjung Yeshe: attendants, aides/ to honor, serve, pay homage to; Ives Waldo: 1) respect, reverence, service, worship, veneration; 2) obstacle clearing/ healing rites, long life practice/ service, religious ceremony, rite [of aid].
+
+dme: Ives Waldo: impure [caste].
+
+lan chags: Rangjung Yeshe: karmic creditor; karmic credit/ retribution/ a debt; disaster caused by karmic retribution/ fate; misfortune, adversity, calamity, retribution; Ives Waldo: 1) retribution gnod lan res 'khor gyi rgyun gnas pa; 2) misfortune, adversity, calamity; 3) door.
+
+yul lha: Rangjung Yeshe: local gods, local deity; local/ regional god; local deities; Ives Waldo: local gods/ deity.
+
+pho lha: Ives Waldo: 1) man's phrag lha, tutelary deity of right side J; 2) sir.
+
+srung ma: Rangjung Yeshe: protective divinities, protectors, guardians; guardian (deity); Ives Waldo: [dharma] protectors/ guardian [divinities]. guardian deity.
+
+bkra: Rangjung Yeshe: 1) beautiful; 2) bright, radiant, splendid; 3) variegated; 4) (met) chameleon)/ [R] [comp bkra ba]; Ives Waldo: 1) beautiful; 2) bright, radiant, splendid; 3) variegated; 4) (met) chameleon)/ [R] [comp bkra ba]. 1) beautiful; 2) bright, radiant, splendid; 3) variegated; 4) (met) ….
+
+rbad 'dre: 07-JimValby: cursing spirits.
+
+bla shing: Ives Waldo: 1) tree in a high place; 2) totemic tree of a individual [bon].
+
+srog: Rangjung Yeshe: lifeblood {nor ni yon tan kun gyi srog yin zhes} 'wealth is the lifeblood of all positive traits,' they say; Ives Waldo: 1) life[-force], vital essence, heart; 2) central; 3) life as examined in CH astr.
+
+dbang thang: Rangjung Yeshe: power, domain, good fortune, authentic presence; Ives Waldo: 1 power, strength; 2) in CH divination 1 of srog lus dbang thang, the three to be examined; 3) male wood female wood etc 10; 4) domain; 5) good fortune; 6) authentic ….
+
+klung rta: Rangjung Yeshe: luck, fortune; comp. {rlung rta}; Ives Waldo: luck, fortune, Lungta.
+
+sme ba: Rangjung Yeshe: numbers; Ives Waldo: numbers; 1) moles, birthmarks on the body; 2) CH divination's sme ba skor dgu; 3) numbers (/ [gd]. mole, freckle.
+
+spar kha: Rangjung Yeshe: trigrams; Ives Waldo: trigrams; the [8] trigrams.
+
+gzungs: Rangjung Yeshe: retention, mantra, mystic formulas, memory, memorization, dharani 'that which holds'. dharani [mantra], recall, a hold, power, strength, memory, retentive mantras. a …; Ives Waldo: dharani not forgetting the meaning of dharma words, by special memory and prajna action of grasping virtuous dharmas and clearing away unvirtuous ones, retention, ….
+
+g.yang 'gug: 07-JimValby: gathering of luck.
+
+'dre: Rangjung Yeshe: 1) a Yaksha; a ghost; demon, ghost, spirit of dead person, goblin, gnome, imp, evil spirit, devil. Ex. {dgra 'dre} enemies and ghosts 2) vi. to get mixed, to be blended …; Ives Waldo: demon; 1) demon/ ghost/ [evil] spirit; 2) be mixed [up]/ blended w.
+
+gdon: Rangjung Yeshe: dön. A negative force; a type of evil spirit; Ives Waldo: demon, negative force, harmful spirit, madness, [future: 'don].
+
+sman: Rangjung Yeshe: bdud rtsi sman - Amrita.
+
+chung sri: Rangjung Yeshe: infant-demon; Ives Waldo: demon who makes children die.
+
+gshin 'dre: Ives Waldo: dre demon who harms the living after a person has died.
+
+srog mkhar: 07-JimValby: magic diagram, palace of life.
+
+dgra sri: Ives Waldo: sngar dgra byung ba'i lo zla'i dus mtshams su slar yang dgra 'byung ba der dgra sri zer.
+
+sman mo: Rangjung Yeshe: 1) maiden. 2) menmo spirit. female demons inhabiting the countryside; Ives Waldo: menmo spirit, female demons inhabiting the countryside.
+
+bye bral: Ives Waldo: part.
+
+bgegs: Rangjung Yeshe: 1) hindrance, obstacle, misfortune, 2) obstructers, obstructing forces, obstructing spirits, demon, devil, trouble makers; (causer of) hindrance; hindering demon; …; Ives Waldo: geks, obstructing spirits [hindrance, obstacle, obstructing forces, misfortune, trouble [makers], harmful dons and demons]. misfortune, obstacle, hindrance, obstruction, ….
+
+dmu: Rangjung Yeshe: malignant, demonic/ a demon that causes disease by gazing at you/ cruel; evil demon, mu spirits. malignant spirits causing dropsy; Ives Waldo: 1) 1st of the six clans = rmu; 2) kind of dön, evil demon, mu spirits, malignant spirits causing dropsy Book 2; 2) [arch] unruly and inappropriate, evil mind.
+
+log men: 62-bod_yig_tshig_gter_rgya_mtsho: {'byung rtsis kyi tha snyad de/} {rang gi skye lo de dang rim bzhin 'brel ba 'gyur ba'i lo rtags cig gi ming yin/} {brtsi bya ….
+
+bon po: Rangjung Yeshe: Bönpo. Bonpo. The religion prevalent in Tibet before the establishment of Buddhism in the 9th Century; Ives Waldo: Bönpo, shamanistic TTn religious tradition [, said to be founded by gshen rab lo dus thad re zhig dpyad gzhir bzhag chos lugs de dar che ba'i skabs su: brdol bon dang, ….
+
+dmod: Rangjung Yeshe: curse, swear, insult, abuse; Ives Waldo: cursed, swore, insulted, abused [past: dmad].
+
+dar sri: Ives Waldo: mi dar ma shi ba'i sri.
