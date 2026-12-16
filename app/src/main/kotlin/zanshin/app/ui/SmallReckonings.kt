@@ -69,12 +69,13 @@ fun SmallReckoningsView(person: Person, year: Int, onOpen: (Annotation) -> Unit)
                 // No check cuts inward: nothing to read, the row only states it.
                 QuietRow(r.point.english.replaceFirstChar(Char::uppercase), marks + " · " + stringResource(R.string.small_none_cut))
             } else {
-                val parts = StartingCheck.entries.filter { it in r.cut }.map { c ->
+                val parts = StartingCheck.entries.filter { it in r.cut }.mapIndexed { i, c ->
                     Annotation(
                         title = labels.string(R.string.small_check_title, c.english.replaceFirstChar(Char::uppercase), stringResource(R.string.small_cut)),
                         english = labels.string(R.string.small_check_year, name(r.checks.getValue(c)), gloss(c.force)),
                         tone = Tone.BAD,
-                        reading = Texts.startingCut(r.point, c),
+                        // For whom the point is reckoned, and how soon harm comes, once on the sheet.
+                        reading = Texts.startingCut(r.point, c, withPoint = i == 0),
                         titleIsKanji = false,
                     )
                 }
