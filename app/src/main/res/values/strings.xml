@@ -1200,13 +1200,13 @@
     <string name="household_no_leftover">The round folds without a leftover</string>
     <string name="household_no_line">A speckled pebble has no line here</string>
     <string name="small_title">The small reckonings</string>
-    <string name="reckonings_small_subtitle">Your %1$s year · %2$d checks cut</string>
+    <string name="reckonings_small_subtitle">Your %1$s year · %2$d checks against you</string>
     <string name="small_section_points">The four starting points</string>
     <string name="small_check_title">%1$s · %2$s</string>
     <string name="small_check_detail">%1$s · %2$s</string>
-    <string name="small_none_cut">none cuts inward</string>
-    <string name="small_cut">cut inward</string>
-    <string name="small_not_cut">not cut</string>
+    <string name="small_none_cut">the year overcomes none</string>
+    <string name="small_cut">overcome</string>
+    <string name="small_not_cut">not overcome</string>
     <string name="small_check_year">the %1$s year against your %2$s</string>
     <string name="small_counted">from the %1$s year, down to the %2$s</string>
     <string name="small_section_rounds">The rounds by age</string>
@@ -1229,7 +1229,7 @@
     <string name="small_birth_title">Born a %1$s · the year\'s destiny %2$s</string>
     <string name="small_son">son</string>
     <string name="small_daughter">daughter</string>
-    <string name="small_note">Short reckonings for one year of your life: the checks by age, then what the year does to your la, the life-spirit (བླ, bla), and your life force, and last your birth. × is a check that cuts inward, a bad sign; ○ is one that does not.</string>
+    <string name="small_note">Short reckonings for one year of your life: the checks by age, then what the year does to your la, the life-spirit (བླ, bla), and your life force, and last your birth. × is a check where the year overcomes one of your aspects, a bad sign; ○ is one where it does not.</string>
     <string name="thirty_title">The thirty starting points</string>
     <string name="thirty_check">Check %1$d</string>
     <string name="thirty_drawn">upper %1$s · lower %2$s · middle %3$s</string>

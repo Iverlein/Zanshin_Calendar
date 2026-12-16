@@ -1046,13 +1046,13 @@
     <string name="asking_signs_none">Месяц, дата и час не показывают против вас ни одного из знаков.</string>
     <string name="asking_signs_night">Ночью у часа нет силы: считаются лишь врата демонов, для которых нужны месяц и дата.</string>
     <string name="small_title">Малые расчёты</string>
-    <string name="reckonings_small_subtitle">%1$s-й год жизни · отсечений внутрь: %2$d</string>
+    <string name="reckonings_small_subtitle">%1$s-й год жизни · проверок против вас: %2$d</string>
     <string name="small_section_points">Четыре исходные точки</string>
     <string name="small_check_title">%1$s · %2$s</string>
     <string name="small_check_detail">%1$s · %2$s</string>
-    <string name="small_none_cut">ни одна не отсекает внутрь</string>
-    <string name="small_cut">отсекает внутрь</string>
-    <string name="small_not_cut">не отсекает</string>
+    <string name="small_none_cut">год не побеждает ни одного</string>
+    <string name="small_cut">год побеждает</string>
+    <string name="small_not_cut">год не побеждает</string>
     <string name="small_check_year">год %1$s против вашего аспекта: %2$s</string>
     <string name="small_counted">от года %1$s вниз до года %2$s</string>
     <string name="small_section_rounds">Круги по возрасту</string>
@@ -1075,7 +1075,7 @@
     <string name="small_birth_title">Рождение: %1$s · могущество года — %2$s</string>
     <string name="small_son">сын</string>
     <string name="small_daughter">дочь</string>
-    <string name="small_note">Короткие расчёты на один год жизни: проверки по возрасту, затем то, что год делает с вашим ла, жизненным духом (བླ, bla), и жизненной силой, и под конец ваше рождение. × — проверка отсекает внутрь, это дурной знак; ○ — не отсекает.</string>
+    <string name="small_note">Короткие расчёты на один год жизни: проверки по возрасту, затем то, что год делает с вашим ла, жизненным духом (བླ, bla), и жизненной силой, и под конец ваше рождение. × — год побеждает один из ваших аспектов, это дурной знак; ○ — не побеждает.</string>
     <string name="thirty_title">Тридцать начальных точек</string>
     <string name="thirty_check">Проверка %1$d</string>
     <string name="thirty_drawn">верх %1$s · низ %2$s · середина %3$s</string>
