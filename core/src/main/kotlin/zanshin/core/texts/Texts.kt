@@ -2625,9 +2625,9 @@ object Texts {
     /** The mewa [n] falling in the forefathers' place (WB vol. 2, ch. 30, pp. 163–164; the notes, p. 535). */
     fun momentForefathers(n: Int): Reading = Reading(key = "reading.MomentForefathers.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
-    /** The fate of the kin of square [square] in the three mewa joined (WB vol. 2, ch. 30, p. 165). */
+    /** The fate of the kin of square [square] in the three mewa joined (WB vol. 2, ch. 30, p. 165): whose square it is, then their fate. */
     fun momentSquare(square: MomentSquare, fate: SquareFate): Reading =
-        Reading(key = "reading.MomentSquare.${square.number}.${fate.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        Reading(key = "reading.MomentSquare.${square.number}", then = listOf("reading.MomentSquare.${square.number}.${fate.name}"), source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The guardians a square's meeting shows (WB vol. 2, ch. 30, p. 165; the notes, p. 536). */
     fun momentGuard(guard: SquareGuard): Reading = Reading(key = "reading.MomentGuard.${guard.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
@@ -2667,19 +2667,37 @@ object Texts {
 
     /**
      * [gate]'s year at [offset] from the year reached: its harm where [cuts], else the gate's harm not coming (WB vol. 2,
-     * ch. 30, pp. 170–171); the king's and the fire ox's years up and down are read apart.
+     * ch. 30, pp. 170–171); the king's and the fire ox's years up and down are read apart. The cut is said once for all
+     * gates, and the gates of which WB says only "bad" share one text.
      */
     fun momentGate(gate: MomentGate, offset: Int, cuts: Boolean): Reading {
+        if (!cuts) return Reading(key = "reading.MomentGate.CLEAR", source = Sources.WHITE_BERYL_MOMENT_GATES)
         val part = when {
-            !cuts -> "CLEAR"
             gate.checks.size > 1 -> "${gate.name}.${if (offset > 0) "UP" else "DOWN"}"
+            gate == MomentGate.SKY || gate == MomentGate.PEACOCK || gate == MomentGate.EARTH_WANDERINGS -> "BADLY"
             else -> gate.name
         }
-        return Reading(key = "reading.MomentGate.$part", source = Sources.WHITE_BERYL_MOMENT_GATES)
+        return Reading(key = "reading.MomentGate.CUT", then = listOf("reading.MomentGate.$part"), source = Sources.WHITE_BERYL_MOMENT_GATES)
     }
 
-    /** A count after the gates falling on the asker (WB vol. 2, ch. 30, pp. 171–172). */
-    fun momentSixty(count: SixtyCount): Reading = Reading(key = "reading.MomentSixty.${count.name}", source = Sources.WHITE_BERYL_MOMENT_GATES)
+    /** The counts after the gates of which WB gives only an image of the harm. */
+    private val SIXTY_IMAGES = setOf(
+        SixtyCount.EARTH_PIG, SixtyCount.EARTH_DRAGON, SixtyCount.EARTH_SHEEP_STONE, SixtyCount.IRON_DOG_CRYSTAL, SixtyCount.FIRE_OX, SixtyCount.WATER_SNAKE,
+    )
+
+    /**
+     * A count after the gates falling on the asker (WB vol. 2, ch. 30, pp. 171–172): the cut, said once for all, then the
+     * count's own harm; the four doors land on an animal instead of cutting, and their texts say where.
+     */
+    fun momentSixty(count: SixtyCount): Reading {
+        val own = "reading.MomentSixty.${count.name}"
+        if (count.lands.isNotEmpty()) return Reading(key = own, source = Sources.WHITE_BERYL_MOMENT_GATES)
+        return Reading(
+            key = "reading.MomentSixty.CUT",
+            then = if (count in SIXTY_IMAGES) listOf("reading.MomentSixty.HARM", own) else listOf(own),
+            source = Sources.WHITE_BERYL_MOMENT_GATES,
+        )
+    }
 
     /** The moment's small examinations of the asker (WB vol. 2, ch. 30, pp. 168–170; the notes, p. 536; ROADMAP R2z). */
     fun momentWealthThere(present: Boolean): Reading = Reading(key = "reading.MomentWealthThere.${if (present) "PRESENT" else "ABSENT"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
@@ -2700,9 +2718,9 @@ object Texts {
     fun momentTrade(win: Boolean): Reading = Reading(key = "reading.MomentTrade.${if (win) "WIN" else "LOSE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
     fun momentDispute(win: Boolean): Reading = Reading(key = "reading.MomentDispute.${if (win) "WIN" else "LOSE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
 
-    /** A part of a kin's life by the cutting on the figure (WB vol. 2, ch. 30, p. 163; the notes, pp. 535–536). */
-    fun momentLifePart(part: LifePart, verdict: LifeVerdict): Reading =
-        Reading(key = "reading.MomentLifePart.${part.name}.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+    /** A part of a kin's life by the cutting on the figure (WB vol. 2, ch. 30, p. 163; the notes, pp. 535–536): the verdict, read alike for each [part]. */
+    fun momentLifePart(@Suppress("UNUSED_PARAMETER") part: LifePart, verdict: LifeVerdict): Reading =
+        Reading(key = "reading.MomentLifePart.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The forefathers' year against the moment: a fault in the grave or none (WB vol. 2, ch. 30, p. 168). */
     fun momentForefathersYear(fault: Boolean): Reading =
@@ -2718,9 +2736,33 @@ object Texts {
     /** The fighting enemies' verdict (WB vol. 2, ch. 30, p. 172; the notes, p. 537). */
     fun momentFight(verdict: PebbleColour): Reading = Reading(key = "reading.MomentFight.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_GATES)
 
-    /** A sign met at the reckoning of the moment, of [group] (WB vol. 2, ch. 30, pp. 144–151, 170; ROADMAP R2z). */
-    fun momentSign(group: String, key: String): Reading =
-        Reading(key = "reading.MomentSign.$group.$key", source = Sources.WHITE_BERYL_MOMENT_OBSERVED)
+    /** The signs WB gives one verdict together, by the text that says it once. */
+    private val SIGN_CLASSES: Map<String, String> = listOf(
+        "ROAD.EASE" to listOf("ADORNED", "FLAGS_MUSIC", "BOAT_GRASS"),
+        "ROAD.WELL" to listOf("GREETED", "RIDER", "GOOD_NAME"),
+        "ROAD.BADLY" to listOf("POORLY_ADORNED", "EMPTY", "HARSH_WORDS", "BEGGAR", "MOURNERS", "WIDOWED"),
+        "ROAD.MOVE" to listOf("QUARREL", "CRIPPLED"),
+        "CALLER.HARM" to listOf("DARK_MAN", "WHITE_CLOTHES", "CHILD", "FINE_HAIR"),
+    ).flatMap { (text, signs) -> signs.map { "${text.substringBefore('.')}.$it" to "reading.MomentSign.$text" } }.toMap()
+
+    /**
+     * A sign met at the reckoning of the moment, of [group] (WB vol. 2, ch. 30, pp. 144–151, 170; ROADMAP R2z): its
+     * group's one line, the verdict it shares with others where it has one ([SIGN_CLASSES]), then its own text. The bad
+     * dreams share the one rite WB gives them.
+     */
+    fun momentSign(group: String, key: String): Reading {
+        val own = "reading.MomentSign.$group.$key"
+        val shared = SIGN_CLASSES["$group.$key"]
+        return Reading(
+            key = shared ?: own,
+            then = if (shared == null) emptyList() else listOf(own),
+            alsoRows = listOfNotNull(own.takeIf { shared != null }, "reading.MomentSign.DREAM.DARKENING".takeIf { group == "DREAM" && key in BAD_DREAMS }),
+            aboutOf = "MomentSign.$group",
+            source = Sources.WHITE_BERYL_MOMENT_OBSERVED,
+        )
+    }
+
+    private val BAD_DREAMS = setOf("HOUSE", "MOURNING", "FALLING", "BODY", "DEFEAT", "MIND")
 
     /** The source of each dream text's verdicts (ROADMAP S2); WB's are its moment signs'. */
     val DREAM_SOURCES: Map<zanshin.core.tibetan.DreamText, Source> = zanshin.core.tibetan.DreamText.entries.associateWith {
