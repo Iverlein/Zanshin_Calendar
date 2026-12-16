@@ -11,8 +11,8 @@ its longest paragraphs, its rows of four words and fewer, and the runs it repeat
   python3 tools/text_audit.py --lang ru            the Russian catalog
 
 A repeated word stands in a run of six words that three or more of the family's entries hold, Tibetan brackets left
-out. `CatalogTest` (the day pages' families do not repeat themselves) measures the English alike and lets the share
-of the two day pages' families only fall.
+out. `CatalogTest` (the families do not repeat themselves) measures the English alike and lets the share
+of no family rise.
 """
 import argparse
 import collections

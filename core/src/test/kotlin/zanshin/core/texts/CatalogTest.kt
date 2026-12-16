@@ -726,12 +726,13 @@ class CatalogTest {
 
     /**
      * ROADMAP X11: what share of a family's words stand in a run of six that three or more of its entries repeat, in
-     * the families of the two day pages, as `tools/text_audit.py` measures it. A text all entries share is written
+     * every family of ten entries or more, as `tools/text_audit.py` measures it. A text all entries share is written
      * once, as the family's line or the class's text; the share may only fall.
      */
     @Test
-    fun `the day pages' families do not repeat themselves`() {
-        val wrong = DAY_FAMILIES.mapNotNull { f ->
+    fun `the families do not repeat themselves`() {
+        val sizes = english.keys.filter { it.startsWith("reading.") }.groupingBy { it.split('.')[1] }.eachCount()
+        val wrong = (DAY_FAMILIES + sizes.filterValues { it >= 10 }.keys).distinct().mapNotNull { f ->
             val entries = english.filterKeys { it.startsWith("reading.$f.") }.values.map { v ->
                 Regex("[\\p{L}\\p{N}'’-]+").findAll(v.replace(Regex(" ?\\([^()]*[\\u0F00-\\u0FFF][^()]*\\)"), "").lowercase()).map { it.value }.toList()
             }
@@ -742,7 +743,7 @@ class CatalogTest {
                 hit.count { it }
             }
             val share = 100 * repeated / entries.sumOf { it.size }.coerceAtLeast(1)
-            val allowed = REPEATS[f] ?: 5
+            val allowed = REPEATS[f] ?: if (f in DAY_FAMILIES) 5 else RECKONING_REPEATS
             if (share > allowed) "$f: $share% repeated, allowed $allowed%" else null
         }
         assertEquals("", wrong.joinToString("\n"))
@@ -810,7 +811,12 @@ class CatalogTest {
             "ElementPair" to 9, "Weekday" to 14, "LunarDayClass" to 16, "LunarDate" to 38, "Mansion" to 34, "Trigram" to 20, "DateTrigram" to 41,
             "DateSmeBa" to 55, "TwelveLinks" to 12, "SpecialDay" to 20, "RahuGeneral" to 38, "RahuMonth" to 14, "GreatBlackDay" to 9, "HundredFeet" to 17, "EarthLord" to 21,
             "PersonalMansion" to 27, "OwnDay" to 33, "KyuSei" to 14, "Senjitsu" to 13, "Zassetsu" to 23, "SolarTerm" to 11,
+            // Its remedies stand alone in the list of the rites for a death, so each is a whole sentence.
+            "DeadRitesTrigram" to 19, "TibetanFestival" to 16,
         )
+
+        /** The share a family of the reckonings, rewritten in block 105 (ROADMAP X17), may repeat at most; before it the worst stood at 87. */
+        const val RECKONING_REPEATS = 15
 
         /** The Tibetan page's and the year sheet's reading families, by the ROADMAP item that brings each to the shape. */
         val FAMILIES: Map<String, String> = mapOf(

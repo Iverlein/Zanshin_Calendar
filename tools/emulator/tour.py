@@ -68,7 +68,7 @@ if tap(r"· Moon ·|· Sun ·|· Mars ·|· Mercury ·|· Jupiter ·|· Venus ·
 drawer()
 up()
 up()
-if tap(r"^Vitality"):
+if tap(r"^Life force"):
     shot("pebble-sheet")
     back()
 

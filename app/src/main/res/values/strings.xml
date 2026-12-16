@@ -154,7 +154,7 @@
     <string name="hours_now">now</string>
     <string name="hours_previous">Previous hour</string>
     <string name="hours_next">Next hour</string>
-    <string name="hours_dial_description">Dial of the twelve hours: inner ring the combination period, then body and vitality, coloured by their pebbles; dots mark the nectar periods</string>
+    <string name="hours_dial_description">Dial of the twelve hours: inner ring the combination period, then body and life force, coloured by their pebbles; dots mark the nectar periods</string>
     <string name="hours_dial_description_period">Dial of the twelve hours, coloured by the combination period, the sign rising in each; dots mark the nectar periods</string>
     <string name="hours_period_title">Combination period: %1$s rises</string>
     <string name="hours_period_good">to be accomplished</string>
@@ -163,9 +163,9 @@
     <string name="hours_works_title">The works\' own hours</string>
     <string name="hours_works_subtitle">%1$s rising, work by work</string>
     <string name="hours_note_period">The ring shows the combination period, the sign rising in each hour, coloured lucky where its reading says to accomplish it; dots mark Jupiter\'s nectar periods, the arc inside the rings Viṣṭi\'s span. Clock time at your place: the hours run from the hare hour at 05:00 to the tiger hour ending at 05:00 the next morning.</string>
-    <string name="hours_note">Inner ring: each hour\'s combination period, the sign then rising, coloured lucky where it is a period to use. The dots are Jupiter\'s nectar periods, the arc inside the rings Viṣṭi\'s span. Outer rings: your vitality and body, coloured by their pebbles. The hours are clock time at your place and run from the hare hour at 05:00 to 05:00 the next morning.</string>
+    <string name="hours_note">Inner ring: each hour\'s combination period, the sign then rising, coloured lucky where it is a period to use. The dots are Jupiter\'s nectar periods, the arc inside the rings Viṣṭi\'s span. Outer rings: your life force and body, coloured by their pebbles. The hours are clock time at your place and run from the hare hour at 05:00 to 05:00 the next morning.</string>
     <string name="pebble_subtitle_hour">%1$s: the hour\'s %2$s to your %3$s</string>
-    <string name="pebble_note">Your vitality and body, from your birth year, are set against the lunar date\'s and each two-hour period\'s, as the divination of health does. The hours go by the clock at your place, the first from 05:00.</string>
+    <string name="pebble_note">Your life force and body, from your birth year, are set against the lunar date\'s and each two-hour period\'s, as the divination of health does. The hours go by the clock at your place, the first from 05:00.</string>
     <string name="detail_hour">Hour</string>
     <string name="detail_hour_value">%1$s · %2$s · %3$s</string>
     <string name="detail_counted_hour">The hour\'s element follows from the lunar date\'s (%1$s) by the hour\'s animal: hare, monkey and ox hours take its son; dragon, bird and tiger its friend; snake and dog its enemy; horse and pig its mother; sheep and mouse the same element.</string>
@@ -900,7 +900,7 @@
     <string name="menu_group_closed">closed</string>
     <string name="menu_group_close">close the group</string>
     <string name="menu_group_expand">open the group</string>
-    <string name="your_day_health">Your element, the la, the vitality and body</string>
+    <string name="your_day_health">Your element, the la, the life force and body</string>
     <string name="health_day_before">Day before</string>
     <string name="health_day_after">Day after</string>
     <string name="health_not_advice">The readings of the tradition, not medical advice.</string>
@@ -922,7 +922,7 @@
     <string name="health_la_title">The la today</string>
     <string name="health_la_subtitle">%1$s; no treatment there</string>
     <string name="health_la_on_date">On the %1$s</string>
-    <string name="health_no_person">Your element, your la and the vitality and body of the date need a birth date.</string>
+    <string name="health_no_person">Your element, your la and the life force and body of the date need a birth date.</string>
     <string name="health_choose_person">Choose a person, or add one</string>
     <string name="health_section_element">Your element</string>
     <string name="health_quarter_subtitle">%1$s, in the quarter of %2$s</string>
@@ -994,7 +994,7 @@
     <string name="moment_kin_title">Kin and enemy · %1$s</string>
     <string name="moment_own_place">%1$s · %2$s</string>
     <string name="moment_squares_section">The three mewa joined</string>
-    <string name="moment_squares_subtitle">The power %1$d %2$s, four down from the year\'s %5$d %6$s, against the nine squares, the day\'s %3$d %4$s in the centre</string>
+    <string name="moment_squares_subtitle">The destiny %1$d %2$s, four down from the year\'s %5$d %6$s, against the nine squares, the day\'s %3$d %4$s in the centre</string>
     <string name="moment_square_title">%1$s · %2$d %3$s</string>
     <string name="moment_square_meet">%1$s · %2$s pebble</string>
     <string name="moment_square_fate">The square\'s kin</string>
@@ -1022,7 +1022,7 @@
     <string name="moment_small_section">Wealth, beer and the houses</string>
     <string name="moment_wealth_present">The wealth · there</string>
     <string name="moment_wealth_absent">The wealth · not there</string>
-    <string name="moment_body_power">the body on the %1$s, the power on the %2$s</string>
+    <string name="moment_body_power">the body on the %1$s, the destiny on the %2$s</string>
     <string name="moment_demon_title">The demon · %1$s</string>
     <string name="moment_beer_title">The beer</string>
     <string name="moment_beer_there">Beer · there</string>
@@ -1156,7 +1156,7 @@
     <string name="illness_note">An illness is read from the moment it began and, with a person chosen, from their birth year too: what the illness is, which spirit stands behind it and which rites meet it. No verdict is given on whether the sick person will live.</string>
     <string name="circles_title">The thirteen circles</string>
     <string name="reckonings_circles_subtitle">Your %1$s year · %2$d white, %3$d black</string>
-    <string name="circles_subtitle">%1$s · %2$s year of age · born in the %3$s year, its power %4$s</string>
+    <string name="circles_subtitle">%1$s · %2$s year of age · born in the %3$s year, its destiny %4$s</string>
     <string name="circles_counted">from the %1$s year, reached the %2$s</string>
     <string name="circles_turtle_title">The golden turtle · %1$s</string>
     <string name="circles_turtle_with">With %1$s · %2$s</string>
@@ -1226,7 +1226,7 @@
     <string name="small_gender_needed">The grave and the womb go by the trigram of the year, which needs your sex: set it in People.</string>
     <string name="small_mother_needed">The end of the womb needs your trigram of birth, from your mother\'s birth year: add her among your relatives in People.</string>
     <string name="small_section_birth">Your birth</string>
-    <string name="small_birth_title">Born a %1$s · the year\'s power %2$s</string>
+    <string name="small_birth_title">Born a %1$s · the year\'s destiny %2$s</string>
     <string name="small_son">son</string>
     <string name="small_daughter">daughter</string>
     <string name="small_note">Short reckonings for one year of your life: the checks by age, then what the year does to your la, the life-spirit (བླ, bla), and your life force, and last your birth. × is a check that cuts inward, a bad sign; ○ is one that does not.</string>
@@ -1420,7 +1420,7 @@
     <string name="year_colour_black">black</string>
     <string name="year_colour_speckled">speckled</string>
     <string name="year_grade_enemy">enemy of your %1$s</string>
-    <string name="year_grade_vitality">meets your vitality as %1$s</string>
+    <string name="year_grade_vitality">meets your life force as %1$s</string>
     <string name="year_grade_also">also %1$s</string>
     <string name="birth_precious_speckled">%1$s, by the %2$s, is speckled, half white and half black.</string>
     <string name="birth_triad_title">The year\'s luck triad</string>
