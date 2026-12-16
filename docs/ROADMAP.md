@@ -49,6 +49,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 26 | R6–R8 Ch. 27's small reckonings: by the year, the rounds by age, and those of the asking time — R6, R7 and R8 built 2026-10-31 (blocks 61–63) | M | What WB gathers at the end of the circles' chapter and the app left out: the four starting points of p. 17, the la's wandering and decline, the grave entered, the end of the womb, the birth by the year's power (R6); the rounds by age of pp. 18–19 (R7); the month for one gone abroad and the reckonings of the asking time, pp. 13–14 and 19 (R8). The meadow's ornament (p. 22) stays out: what the five of a group are is open (question 216), and KD's worked sheet, recomputed, fits its first group only (claims/kd-meadow-sheet-not-reproduced.md) | R6 first |
 | 27 | [U22–U26](#u22-26) The third UX review: the common day's first screen — planned 2026-12-12, built 2026-12-13 (blocks 93–95) | M | The common Tibetan day reads as a trading screen: red and green told apart by hue alone (1.33–1.47:1 between them), counters, pills, a filled toggle. Five items by the studies the section names: tones with a shape each and, by D25, without green; the tone beside the numeral; the counts only where they say something; marks that are not buttons; the header and the sky line quieter. No side, tone or reading changes | D25–D28 decided 2026-12-13, the recommended option of each |
 | 28 | [U27–U29](#u27-29) The fourth UX review: the day as a leaf — planned and built 2026-12-13 (blocks 96–98) | M | The third review took the colours off the common day and left its forty-odd marks on one screen. Of five front pages built as prototypes the owner chose the leaf and the drawer (D29): the first screen holds the date, the month and year, the day's statement and the hour strip, and everything else stands in a drawer whose edge names the sections; both pages (D30), the In brief row first in the drawer (D31) | D29–D31, decided |
+| 29 | [X11–X18](#x11-18) The readings for a beginner — planned 2026-12-16 (blocks 99–105) | L | The texts say what the verse says and not what it means: terms, rites and spirits are never explained, five families of the day pages repeat most of their words, and the strongest voices answer in images. A card per term, class texts written once, the day pages reworded, then the reckonings | D32–D36; four small readings |
 
 ## Blocks
 
@@ -155,6 +156,13 @@ moves up as soon as it is unblocked.
 | <a id="block-96"></a>96 | [U27](#u27) The leaf and the drawer: the page's frame — built 2026-12-13 | — | D29, D31 | Built: `PageColumns` in one column a leaf with a drawer over its foot, the sections' names on its edge, one drawer for the pager's days. Was: Build block 96: U27. |
 | <a id="block-97"></a>97 | [U28](#u28) The Tibetan leaf — built 2026-12-13 | — | [96](#block-96) | Built: the numeral, the month and year on one line, the tone, the strip and the present period's line; the In brief row first in the drawer. Was: Build block 97: U28. |
 | <a id="block-98"></a>98 | [U29](#u29) The 旧暦 leaf — built 2026-12-13 | — | [96](#block-96); D30 | Built: the numeral, the moon by the month, the 六曜 as the statement, the solar term on the day it begins; the In brief row and the term's box first in the drawer. Was: Build block 98: U29. |
+| <a id="block-99"></a>99 | [X11](#x11) The measure and the rule — planned 2026-12-16 | — | D32–D35 | Build block 99: X11, tools/text_audit.py, the form of a reading for a beginner in SPEC §8.1 and the repetition ceiling in CatalogTest. |
+| <a id="block-100"></a>100 | [X12](#x12) The cards — planned 2026-12-16 | A, B for the rites and spirits | [99](#block-99) | Build block 100: X12, a card per term opened from the sheet, the calendar terms first. |
+| <a id="block-101"></a>101 | [X13](#x13) Written once — planned 2026-12-16 | — | [99](#block-99), [100](#block-100) for the la | Build block 101: X13, the lunar dates, mansions, lodges and Rāhu's months composed from class texts; one bracket per sheet and the omens folded. |
+| <a id="block-102"></a>102 | [X14](#x14) The strongest voices in plain words — planned 2026-12-16 | C, D | [101](#block-101) | Build block 102: X14, the combinations, pairs, yogas, weekdays, mansions, special days, periods and links rewritten from the Tibetan. |
+| <a id="block-103"></a>103 | [X15](#x15) Fragments and notes — planned 2026-12-16 | A, C, D | [100](#block-100) | Build block 103: X15, every fragment a whole phrase, every note over 60 words cut. |
+| <a id="block-104"></a>104 | [X16](#x16) The 旧暦 page — planned 2026-12-16 | — | [99](#block-99), [101](#block-101) | Build block 104: X16, the stations, lodges, stars, markers and selected days in the 六曜's manner. |
+| <a id="block-105"></a>105 | [X17](#x17) The reckonings — planned 2026-12-16 | A, B | [99](#block-99)–[104](#block-104); D36 | Build block 105: X17, the reckonings' readings, section by section, the most repeated first. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -4472,6 +4480,202 @@ X, so that the owner reads the wording once. The blocks are
   `CatalogTest` with no allowance left; store shot 3 retaken in both
   languages, since it shows a reading opened; the listing's "every
   reading explained" line read against a sheet.
+
+### <a id="x11-18"></a>X11–X18. The readings for a beginner — planned 2026-12-16
+
+The owner, 2026-12-16: the texts are a direct translation in which "a lot
+of repeating fragments" bloat the notes and "short translated fragments"
+do not explain enough; good for a specialist, "both brief and vague for
+the beginner". X1–X10 gave every reading one shape, the ruling first and
+the facts as rows. They moved and reworded the facts and added none, so
+the shape is right and the words in it are still the verse's.
+
+**What was found** (the English catalog of 3.8: 6,052 entries and 148,600
+words of readings, counted whole; the main families of the two day pages
+read, the others and the reckonings by sample, with the sheet's code and
+a store shot; the app itself was not walked, since the emulator was in
+use).
+
+1. **Nothing says what a thing is.** A sheet opens on "A mixed yoga", "An
+   unlucky karaṇa", "one of the four unstable and changing mansions", and
+   neither the sheet nor any note says what a yoga, a karaṇa or a lunar
+   mansion is. The rites and spirits are named and never explained: the
+   thread-cross in 182 readings, the ransom in 153, the torma in 105,
+   burnt and smoke offerings in 35, the nāgas in 206, the gyalpo in 146,
+   the tsen in 126, the mamo and the theurang in 48 each. Of 1,174 Remedy
+   rows 427 name such a rite, so the row that says what to do cannot be
+   acted on.
+2. **Fragments without a meaning.** "Repeated nine or seven times" (a
+   death on Sunday), "it is the door of heaven", "bind the wealth
+   pledge", "Its nature is linked with enemies" (all 27 mansions),
+   "screen the day with a butcher's skull with a makara riding on it",
+   "Rāhu moves like a messenger turning its head; today it is in its
+   eye", "the fourth station before the handle … it settles every guest".
+   317 entries are four words or fewer. Many are names and foods and
+   need no more; the dates' "bad" and "good" under *A death today* do not
+   say for whom.
+3. **Images in place of a ruling.** The 28 combinations and the 27 yogas
+   answer "what does this mean today" with a string of nouns ("Life,
+   lustre and splendour grow, and glory, riches and merit blaze"). The
+   combination is the strongest voice of the day.
+4. **The same words every few days.** Share of a family's words that
+   stand in a run of six or more words found in at least three of its
+   entries, brackets taken out:
+
+   | Family | Repeated | What repeats |
+   | --- | --- | --- |
+   | Lunar dates | 88% | five classes' paragraphs written six times each; the la's rule 30 times (836 of the family's 3,798 words) |
+   | 28 lodges | 87% | seven classes' sentence |
+   | Grave entered | 83% | one paragraph with the aspect changed |
+   | Starting points' cuts | 78% | |
+   | Mansions | 71% | seven classes' sentence |
+   | Birth aspects | 64% | five results written for each aspect |
+   | Abroad | 53% | |
+   | The bride's going | 46% | 4,600 words, the largest by count |
+   | Thirty starting points | 35% | 4,200 words |
+
+   Within one sheet the same bracket returns in the paragraph and in each
+   row; brackets are 12,700 words, 9% of all readings.
+5. **The app's own rule is the hardest text.** `brief_note_tibetan`, which
+   explains the day's tone, is 164 words in one paragraph;
+   `illness_note` 203, `moment_note` 195, `small_note` 170.
+6. **The 旧暦 page is nearer the mark.** The 六曜 read plainly ("Act early:
+   the morning is lucky, the afternoon unlucky") and are the model for
+   the rest. The twelve stations and the 28 lodges are not: "One of the
+   four gentle lodges (和善宿) of the 宿曜経" explains nothing, though the
+   pool holds what each class is for (sources/kyureki.md, §59), and it
+   names its source, against SPEC §8.1.
+
+**The form.** Each text has one of three jobs, and says it once:
+
+- **What it means today:** the paragraph, readable with no other
+  knowledge. First the verdict and what it touches in life, then what to
+  do or leave, then the image if it helps. The 六曜's tone.
+- **What this is:** a card per term, opened from the sheet's gloss line or
+  from the word in a text ("What is a yoga?"). Two to four sentences,
+  written once in the catalog (`about.<TERM>`), never repeated in a
+  reading.
+- **What the almanac adds:** the rows. A row is a whole phrase that says
+  who or what it is about.
+
+**Samples** (for the owner's judgement; every fact is in the pool):
+
+| Stands | Would read |
+| --- | --- |
+| The 4th of the month is an empty day (སྟོང་པ, stong pa), not a virtuous one: in general, any work goes badly on it. | An empty day (སྟོང་པ, stong pa): whatever work is done on it goes badly. Leave what can wait for another day; for what cannot, there is the remedy below. |
+| *La today:* the la, the life-spirit (བླ, bla), sits in the waist; in horses and other livestock, in the hock (སྲེ་ལོང, sre long); no bloodletting, moxibustion or other treatment there | *La today:* in the waist: no bloodletting, moxibustion or other treatment there. In livestock, the hock (སྲེ་ལོང, sre long). (*la* opens its card) |
+| An unlucky yoga, avoided for its whole length: its image is death in prison. Dealings with māras, fear of enemies, stolen glory, illness and unforeseen ruin come under it. | An unlucky yoga: start nothing while it lasts. Enemies, illness, the loss of a good name and sudden ruin are feared under it, and dealings with māras. Its image is death in prison. |
+| One of the four gentle lodges (和善宿) of the 宿曜経. | A gentle lodge (和善宿), one of four: a day for learning, for asking and for setting out, from the first lesson in an art to a talk of marriage or a visit to someone of rank. |
+
+#### Owner decisions
+
+None is taken yet; each has a recommendation, and X12 on waits on them.
+
+- **D32 The reader.** On 2026-10-16 the readings were set for a ngakpa;
+  this request sets them for a beginner. *Recommended:* the paragraph
+  and the cards for a beginner, the rows and remedies as full as now for
+  the practitioner. *Or* everything for the beginner, the rites reduced.
+- **D33 The card opens on a tap.** *Recommended:* on a tap, by the rule
+  that nothing repeats which does not change with the day. *Or* one line
+  always under the title.
+- **D34 One bracket per sheet.** D7 brackets a word in every text of a
+  sheet. *Recommended:* the catalog stays as D7 has it, and the sheet
+  leaves out a bracket it has already shown above. *Or* D7 as it is.
+- **D35 The omens folded.** D6 keeps births, deaths, livestock, caste and
+  foods as last rows. *Recommended:* kept in full under one line, "More
+  from the almanac", closed until tapped. *Or* open as now.
+- **D36 How far.** *Recommended:* the two day pages first (23,100 words,
+  X11–X16), then the reckonings (125,400 words, X17) once those have been
+  read on the phone. *Or* everything in one run.
+
+#### <a id="x11"></a>X11 The measure and the rule — S
+
+- **Work.** `tools/text_audit.py`: the repeated share per family as above,
+  the entries of four words or fewer, terms used without a card, notes
+  over 60 words. SPEC §8.1 takes the form above, with D32–D35; its rule 2
+  now forbids the paragraph to name works the lists hold, and will let it
+  name what they have in common. `CatalogTest` gets a repetition ceiling
+  per family that may only fall, as X2's allowance did.
+- **Block.** [99](#block-99); no reading; D32–D35.
+
+#### <a id="x12"></a>X12 The cards — M
+
+- **Work.** About forty: the day's factors (combination, element pair,
+  weekday's planet, mansion, lunar date and its five classes, karaṇa,
+  yoga, Rāhu, special day, date's animal, trigram, mewa, twelve links,
+  combination period); the person (la, vitality, body, destiny, luck,
+  pebble, progressed sign); the rites (thread-cross, ransom, torma, zor,
+  burnt and smoke offering, summoning the fortune, screening); the
+  spirits (nāga, tsen, gyalpo, mamo, theurang, nyen, demon, earth lord,
+  sri); the 旧暦's stations, lodges, stars and bands. The calendar's own
+  terms rest on sources already used (Janson, the 暦林問答集); the rites
+  and spirits wait on the readings below. Each card has its `Source`.
+- **Block.** [100](#block-100); the rites' and spirits' cards wait on
+  readings A and B, the others on none.
+
+#### <a id="x13"></a>X13 Written once — M
+
+- **Work.** The lunar dates, mansions, lodges and Rāhu's months composed
+  from a class text and the day's own part, so that a class is written
+  and translated once; the la's rule short, its meaning on the card; D34
+  and D35 in the sheet. No fact dropped.
+- **Done when.** Each of these families is under 25% on X11's measure.
+- **Block.** [101](#block-101); no reading.
+
+#### <a id="x14"></a>X14 The strongest voices in plain words — M
+
+- **Work.** The 28 combinations, the ten element pairs, the 27 yogas, the
+  weekdays, the mansions, the special days, the combination periods and
+  the twelve links: verdict, what it touches, what to do or leave, one
+  image at most. The wording goes back to the Tibetan in the pool, not
+  to the present English.
+- **Block.** [102](#block-102); readings C and D for the rows they name.
+
+#### <a id="x15"></a>X15 Fragments and notes — M
+
+- **Work.** Every row of finding 2 made a whole phrase, or taken to its
+  topic file where the source itself does not explain it (rule 7). The
+  day's rule in three sentences, the order of strength as a list under
+  it; every note over 60 words cut the same way.
+- **Block.** [103](#block-103); readings A, C and D.
+
+#### <a id="x16"></a>X16 The 旧暦 page — S
+
+- **Work.** The twelve stations, the lodges, the stars, the seasonal
+  markers and the selected days in the 六曜's manner; source names out of
+  the lodges' readings.
+- **Block.** [104](#block-104); no reading: the pool holds §22 and §59.
+
+#### <a id="x17"></a>X17 The reckonings — L
+
+- **Work.** By repeated words, most first: the bride's going, the thirty
+  starting points, the signs of the moment, the year's and the month's
+  earth lords, the birth, the match, the illness, the dead. Repeated
+  paragraphs composed as in X13, each section opened by its card.
+- **Block.** [105](#block-105), split by section when D36 is settled.
+
+#### <a id="x18"></a>X18 The check — S, after each block
+
+- **Work.** Two people who do not know the calendar read ten sheets and
+  say what each tells them to do; a sheet that one of them cannot answer
+  for is rewritten. The Russian goes with each block
+  (translation-style.md); both languages on the emulator; listing, store
+  shots and website by release.md.
+- **Block.** Part of each of [100](#block-100)–[105](#block-105).
+
+#### Readings needed
+
+Four, each small. They are made with `readings.py new` when D32 is
+settled, since D32 says whether the rites need explaining. Their
+questions name X12, X14 or X15 as what waits.
+
+| | What must be settled | What the answer changes |
+| --- | --- | --- |
+| A | What each rite is and what a person does in it: thread-cross, ransom, torma, zor, burnt and smoke offering, summoning the fortune, binding the wealth pledge; and how a day is "screened" with a skull and a rider (made, painted or pictured) | eight cards; the 427 Remedy rows that name a rite |
+| B | What each class of spirits is, where it lives and what offends it: nāga, tsen, gyalpo, mamo, theurang, nyen, demon (the sri are read: sources/sri.md) | seven cards; *Spirits that harm* and *Illness* rows |
+| C | What "repeated" counts in the weekdays' deaths (WB vol. 2, from p. 308), and why Sunday is the door of heaven and Monday the nāgas' | the seven weekdays' *A death today*, two paragraphs |
+| D | What Henning's "linked with" (enemies, pollution, repetition, the traveller) means for a mansion, and whether WB has it | one sentence in all 27 mansions: explained or dropped |
+
 
 ## Election
 
