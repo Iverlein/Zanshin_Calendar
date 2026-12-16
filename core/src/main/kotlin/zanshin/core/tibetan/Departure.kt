@@ -183,7 +183,9 @@ data class DepartureDay(val date: LocalDate, val day: TibetanDay, val findings: 
  * times of day (no hour animal is named), its body by the old and new reckonings; the mewa's gods met with the mewa
  * by the general rule (only the nine meetings WB names are read); where she is placed (part 17, no reckoning).
  *
- * **The catalog keys** the texts need (each `reading.Departure.<PART>.<case>`; `.remedy` where marked R):
+ * **The catalog keys** the cases have (each `reading.Departure.<PART>.<case>`; `.remedy` where marked R). What several
+ * cases share is one text of their class, which `DepartureTexts` joins to the case's own: a case may then have only its
+ * rows (a kham yu station), or no text at all (a bad or a good mansion):
  * - KHAM_YU: `GROOM.<ANIMAL>`, `BRIDE.<ANIMAL>` (24, the stations of the two cycles, p. 365).
  * - TWENTY_BRIDES (pp. 365–368): `GREAT_OMEN` R, `MIDDLING_OMEN` R, `SMALL_OMEN` R, `ILL_SPEECH` R, `SORROW` R,
  *   `SCATTERED_WARES` R, `RAZOR` R, `LADLE` R, `FIREBRAND` R, `EARTH_SACK` R, `BROOM` R, `IRON_HOOK` R, `CROW` R,
