@@ -60,7 +60,7 @@ class SeasonReckoningTest {
         assertEquals(setOf(9, 11, 13, 16, 19), dates(12))
         for (month in 5..7) assertEquals(setOf(4, 8, 11, 15, 22, 25, 29), dates(month), "month $month")
         assertEquals(setOf(5, 6, 7, 11, 12), rahu.keys.map { it.first }.toSet())
-        assertEquals("reading.RahuMonth.earlySpring.6", rahu.getValue(11 to 6).arg)
-        assertEquals("reading.RahuMonth.autumn.15", rahu.getValue(5 to 15).arg)
+        assertEquals(listOf("reading.RahuMonth.SPRING", "reading.RahuMonth.SPRING.eye"), rahu.getValue(11 to 6).then)
+        assertEquals(listOf("reading.RahuMonth.autumn.15"), rahu.getValue(5 to 15).then)
     }
 }

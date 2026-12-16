@@ -171,8 +171,16 @@ data class Source(val title: String, val publisher: String, val url: String)
  * the catalog term `ReadingRow.<NAME>`, so that it translates. No other rows: `CatalogTest` fails on
  * a row key that is not one of these.
  */
-enum class ReadingRow(val key: String) {
+enum class ReadingRow(
+    val key: String,
+    /**
+     * An omen or an attribute the almanac adds, not a ruling on the day's works: the sheet folds it under "More
+     * from the almanac" (ROADMAP X13, the owner's D35), as it does the [ILLNESS] of an entry that has a [BIRTH].
+     */
+    val almanac: Boolean = false,
+) {
     ALSO_CALLED("also_called"),
+    NATURE("nature", almanac = true),
     DIRECTION("direction"),
     PRACTICE("practice"),
     STRONG("strong"),
@@ -184,11 +192,11 @@ enum class ReadingRow(val key: String) {
     ILLNESS("illness"),
     RITES("rites"),
     LA("la"),
-    BIRTH("birth"),
-    DEATH("death"),
-    LIVESTOCK("livestock"),
-    PLANET("planet"),
-    FOODS("foods"),
+    BIRTH("birth", almanac = true),
+    DEATH("death", almanac = true),
+    LIVESTOCK("livestock", almanac = true),
+    PLANET("planet", almanac = true),
+    FOODS("foods", almanac = true),
     THROUGH_DAY("through_day"),
     WANDERS("wanders"),
     FREE_DAYS("free_days"),
@@ -229,11 +237,29 @@ data class Reading(
      * that bears on the entry (a bad stage's rite beside its aspect's decline).
      */
     val alsoRows: List<String> = emptyList(),
+    /**
+     * Catalog keys of the texts that follow the one under [key] in the paragraph: what the entry adds to its
+     * class, whose text is written once under [key] (SPEC §8.1, rule 5; ROADMAP X13). A key with no text is left out.
+     */
+    val then: List<String> = emptyList(),
+    /** The family whose one line [about] shows, where it is not [key]'s own. */
+    val aboutOf: String? = null,
     /** A Together's Remedy row: [rowKeys]' remedies listed rite by rite, the most general first ([Rites]), not joined. */
     val listsRites: Boolean = false,
 ) {
     val summary: String
-        get() = Catalog.textOrNull(key)?.let { fill(it) } ?: ""
+        get() = (listOf(key) + then).mapNotNull { Catalog.textOrNull(it) }.joinToString(" ") { fill(it) }
+
+    /**
+     * The one line that says what a thing of this family is ("What a lunar mansion is"), shown on every sheet under
+     * its title (SPEC §8.1, ROADMAP X12; the owner's D33): `about.<Family>` of the catalog, the family the second
+     * part of [key]. Null for a family whose readings explain themselves.
+     */
+    val about: String?
+        get() = aboutKey?.let { Catalog.textOrNull(it) }
+
+    val aboutKey: String?
+        get() = (aboutOf ?: key.split('.').takeIf { it.size > 1 && it[0] == "reading" }?.get(1))?.let { "about.${ABOUT_OF[it] ?: it}" }
 
     /**
      * The catalog key the reading's rows stand beside: under a family's note (`reading.<Family>`,
@@ -262,8 +288,20 @@ data class Reading(
 
     private fun fill(text: String): String = arg?.let { a -> Catalog.fill(text, (listOf(a) + moreArgs).joinToString(" ") { Catalog.text(it) }) } ?: text
 
+    /** Whether [row] stands folded under "More from the almanac" ([ReadingRow.almanac]). */
+    fun folds(row: ReadingRow): Boolean =
+        row.almanac || row == ReadingRow.ILLNESS && rowKeys.any { Catalog.textOrNull("$it.${ReadingRow.BIRTH.key}") != null }
+
     val good: List<String> get() = goodKeys.map { Catalog.text("wording.$it") }
     val avoid: List<String> get() = avoidKeys.map { Catalog.text("wording.$it") }
+
+    private companion object {
+        /** The families explained by another's line: Rāhu's courses, the two spears, what stands by its class. */
+        val ABOUT_OF = mapOf(
+            "RahuGeneral" to "Rahu", "RahuMonth" to "Rahu", "RahuSeason" to "Rahu", "GreatSpear" to "Spear",
+            "WorksSign" to "DusSbyor", "Mansion" to "MansionClass", "GreatBlackDay" to "EarthLord",
+        )
+    }
 }
 
 /**
@@ -494,6 +532,12 @@ object Sources {
             "the four aspects ff. 156a/b, 158a",
         "BDRC W1KG12714",
         "https://library.bdrc.io/show/bdr:MW1KG12714",
+    )
+    /** The senses of the rites and spirits behind the catalog's `word.*` lines ([Words]); the lines are our own. */
+    val DICTIONARIES = Source(
+        "The Great Tibetan-Chinese Dictionary (བོད་རྒྱ་ཚིག་མཛོད་ཆེན་མོ, Bod rgya tshig mdzod chen mo), with the Rangjung Yeshe and Ives Waldo dictionaries, as keyed in Christian Steinert's Tibetan dictionary set",
+        "Christian Steinert",
+        "https://github.com/christiansteinert/tibetan-dictionary",
     )
     /** The White Beryl, 1996 edition; [pages] names the section, the pages are the printed ones (chapter 33 in vol. 2). */
     private fun whiteBeryl(pages: String, volume: Int = 2) = Source(
@@ -984,7 +1028,7 @@ object Texts {
         Rokuyo.BUTSUMETSU to Reading(avoidKeys = listOf("new_beginnings", "weddings"), source = Sources.TODAN_ROKUYO),
         Rokuyo.TAIAN to Reading(goodKeys = listOf("travel", "moving_house", "marriage", "opening_a_shop", "everything"), source = Sources.TODAN_ROKUYO),
         Rokuyo.SHAKKO to Reading(goodKeys = listOf("around_noon"), avoidKeys = listOf("celebrations", "fire", "blades"), source = Sources.TODAN_ROKUYO),
-    ).underNote().mapValues { (_, r) -> r.copy(also = listOf(Sources.WP_ROKUYO)) }
+    ).mapValues { (_, r) -> r.copy(also = listOf(Sources.WP_ROKUYO)) }
 
     /**
      * The 十二直 by the 暦林問答集 §22 (GR img. 32–34; docs/sources/kyureki.md, *The 中段*): what each station is, and
@@ -1012,39 +1056,31 @@ object Texts {
      * every day; the text names none to avoid (the owner, 2026-12-02). They count only where stem and branch are good
      * (§64, `DaySummary.held`).
      */
-    val SHUKU: Map<Shuku, Reading> = keyed(
-        Shuku.KAKU to Reading(goodKeys = listOf("learning_arts_and_crafts", "learning_mantras", "receiving_consecration", "marriage_talks", "lending_money", "meeting_great_people", "capping", "setting_out", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.KO to Reading(goodKeys = listOf("learning_to_ride", "sowing", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.TEI to Reading(goodKeys = listOf("making_household_goods", "funerals", "kindling_fire", "taking_a_new_home", "covenants"), source = Sources.RYAKURIN),
-        Shuku.BO to Reading(goodKeys = listOf("learning_arts_and_crafts", "learning_mantras", "receiving_consecration", "marriage_talks", "lending_money", "meeting_great_people", "capping", "setting_out", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.SHIN to Reading(goodKeys = listOf("besieging_towns", "raising_troops", "attacking_enemies"), source = Sources.RYAKURIN),
-        Shuku.BI to Reading(goodKeys = listOf("besieging_towns", "raising_troops", "attacking_enemies"), source = Sources.RYAKURIN),
-        Shuku.KI to Reading(goodKeys = listOf("hunting", "sacrifice_to_heaven", "seeking_military_might"), source = Sources.RYAKURIN),
-        Shuku.TO to Reading(goodKeys = listOf("building_palaces_temples_and_houses", "sowing", "weddings", "making_household_goods", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.GYU to Reading(goodKeys = listOf("around_noon"), source = Sources.RYAKURIN),
-        Shuku.JO to Reading(goodKeys = listOf("learning_to_ride", "sowing", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.KYO to Reading(goodKeys = listOf("learning_to_ride", "sowing", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.KIH to Reading(goodKeys = listOf("learning_to_ride", "sowing", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.SHITSU to Reading(goodKeys = listOf("hunting", "sacrifice_to_heaven", "seeking_military_might"), source = Sources.RYAKURIN),
-        Shuku.HEKI to Reading(goodKeys = listOf("building_palaces_temples_and_houses", "sowing", "weddings", "making_household_goods", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.KEI to Reading(goodKeys = listOf("learning_arts_and_crafts", "learning_mantras", "receiving_consecration", "marriage_talks", "lending_money", "meeting_great_people", "capping", "setting_out", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.RO to Reading(goodKeys = listOf("setting_out", "starting_school", "taking_medicine", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.I to Reading(goodKeys = listOf("setting_out", "starting_school", "taking_medicine", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.BO2 to Reading(goodKeys = listOf("making_household_goods", "funerals", "kindling_fire", "taking_a_new_home", "covenants"), source = Sources.RYAKURIN),
-        Shuku.HITSU to Reading(goodKeys = listOf("building_palaces_temples_and_houses", "sowing", "weddings", "making_household_goods", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.SHI to Reading(goodKeys = listOf("learning_arts_and_crafts", "learning_mantras", "receiving_consecration", "marriage_talks", "lending_money", "meeting_great_people", "capping", "setting_out", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.SHIN2 to Reading(goodKeys = listOf("besieging_towns", "raising_troops", "attacking_enemies"), source = Sources.RYAKURIN),
-        Shuku.SEI to Reading(goodKeys = listOf("learning_to_ride", "sowing", "taking_medicine"), source = Sources.RYAKURIN),
-        Shuku.KI2 to Reading(goodKeys = listOf("setting_out", "starting_school", "taking_medicine", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.RYU to Reading(goodKeys = listOf("besieging_towns", "raising_troops", "attacking_enemies"), source = Sources.RYAKURIN),
-        Shuku.SEI2 to Reading(goodKeys = listOf("hunting", "sacrifice_to_heaven", "seeking_military_might"), source = Sources.RYAKURIN),
-        Shuku.CHO to Reading(goodKeys = listOf("hunting", "sacrifice_to_heaven", "seeking_military_might"), source = Sources.RYAKURIN),
-        Shuku.YOKU to Reading(goodKeys = listOf("building_palaces_temples_and_houses", "sowing", "weddings", "making_household_goods", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-        Shuku.SHIN3 to Reading(goodKeys = listOf("setting_out", "starting_school", "taking_medicine", "entering_the_practice_hall", "receiving_consecration"), source = Sources.RYAKURIN),
-    )
+    val SHUKU: Map<Shuku, Reading> = mapOf(
+        "STEADY" to (listOf(Shuku.HITSU, Shuku.YOKU, Shuku.TO, Shuku.HEKI) to
+            listOf("building_palaces_temples_and_houses", "sowing", "weddings", "making_household_goods", "entering_the_practice_hall", "receiving_consecration")),
+        "GENTLE" to (listOf(Shuku.SHI, Shuku.KAKU, Shuku.BO, Shuku.KEI) to
+            listOf("learning_arts_and_crafts", "learning_mantras", "receiving_consecration", "marriage_talks", "lending_money", "meeting_great_people", "capping", "setting_out", "taking_medicine")),
+        "HARMFUL" to (listOf(Shuku.SHIN2, Shuku.RYU, Shuku.SHIN, Shuku.BI) to
+            listOf("besieging_towns", "raising_troops", "attacking_enemies")),
+        "SWIFT" to (listOf(Shuku.KI2, Shuku.SHIN3, Shuku.I, Shuku.RO) to
+            listOf("setting_out", "starting_school", "taking_medicine", "entering_the_practice_hall", "receiving_consecration")),
+        "FIERCE" to (listOf(Shuku.SEI2, Shuku.CHO, Shuku.KI, Shuku.SHITSU) to
+            listOf("hunting", "sacrifice_to_heaven", "seeking_military_might")),
+        "LIGHT" to (listOf(Shuku.SEI, Shuku.KO, Shuku.JO, Shuku.KYO, Shuku.KIH) to
+            listOf("learning_to_ride", "sowing", "taking_medicine")),
+        "MIXED" to (listOf(Shuku.BO2, Shuku.TEI) to
+            listOf("making_household_goods", "funerals", "kindling_fire", "taking_a_new_home", "covenants")),
+        "AUSPICIOUS" to (listOf(Shuku.GYU) to
+            listOf("around_noon")),
+    ).flatMap { (kind, lodges) ->
+        val (members, good) = lodges
+        // The seven classes are written once each (ROADMAP X16): the lodges of one class have one text and one list.
+        members.map { it to Reading(goodKeys = good, source = Sources.RYAKURIN, key = "reading.ShukuClass.$kind") }
+    }.toMap()
 
     val KYUSEI: Map<KyuSei, Reading> = KyuSei.entries.associateWith {
-        Reading(key = "reading.KyuSei", arg = "reading.${glossKey(it)}", source = Sources.WP_KYUSEI, license = License.CC_BY_SA)
+        Reading(key = "reading.${glossKey(it)}", source = Sources.WP_KYUSEI, license = License.CC_BY_SA)
     }
 
     /**
@@ -1053,7 +1089,7 @@ object Texts {
      */
     val KIGAKU: Map<StarRelation, Reading> = StarRelation.entries.associateWith {
         Reading(
-            key = "reading.StarRelation", arg = "reading.${glossKey(it)}",
+            key = "reading.${glossKey(it)}",
             source = Sources.WP_KYUSEI, license = License.CC_BY_SA, also = listOf(Sources.WP_KIGAKU),
         )
     }
@@ -1181,6 +1217,20 @@ object Texts {
     }
 
     /**
+     * The White Beryl's seven classes of mansions (vol. 2, pp. 328–329; docs/sources/mansions.md), by which the
+     * readings of 26 are written; Bharaṇī is in none of them in the print and has a text of its own.
+     */
+    private val MANSION_CLASS: Map<Mansion, String> = mapOf(
+        "UNSTABLE" to listOf(Mansion.PUSHYA, Mansion.HASTA, Mansion.REVATI, Mansion.ASHVINI),
+        "VERY_STABLE" to listOf(Mansion.ROHINI, Mansion.UTTARAPHALGUNI, Mansion.UTTARASHADHA, Mansion.SHATABHISHAJ),
+        "QUICK_GOOD" to listOf(Mansion.MRIGASHIRAS, Mansion.CITRA, Mansion.ANURADHA, Mansion.UTTARABHADRAPADA),
+        "BAD_RESULT" to listOf(Mansion.ARDRA, Mansion.ASHLESHA, Mansion.JYESHTHA, Mansion.MULA),
+        "QUICK_CHANGING" to listOf(Mansion.PUNARVASU, Mansion.SVATI, Mansion.SHRAVANA, Mansion.DHANISHTHA),
+        "ACCOMPLISHING" to listOf(Mansion.MAGHA, Mansion.PURVAPHALGUNI, Mansion.PURVASHADHA, Mansion.PURVABHADRAPADA),
+        "NEUTRAL" to listOf(Mansion.KRITTIKA, Mansion.VISHAKHA),
+    ).flatMap { (c, ms) -> ms.map { it to c } }.toMap()
+
+    /**
      * The lunar mansion: its kind of work and nature, its planet and foods as
      * rows, and what the White Beryl's verse on it, the list of mansions and the
      * activity lists name it good or bad for, the verse first (SPEC §5.10).
@@ -1195,7 +1245,10 @@ object Texts {
             avoidKeys = (verseAvoid + Electional.bad { m in it.mansions }).distinct(),
             source = Sources.HENNING_ELECTIONAL,
             also = listOf(Sources.WHITE_BERYL_MANSION_VERSES, Sources.KUN_PHAN_ME_LONG, Sources.WHITE_BERYL_WORKS, Sources.WHITE_BERYL_MANSION_CLASSES),
-            key = "reading.${glossKey(m)}",
+            // The class is written once, with what is good in it; then what the mansion adds (ROADMAP X14).
+            key = MANSION_CLASS[m]?.let { "reading.MansionClass.$it" } ?: "reading.${glossKey(m)}",
+            then = listOfNotNull("reading.${glossKey(m)}".takeIf { m in MANSION_CLASS }),
+            alsoRows = listOfNotNull("reading.${glossKey(m)}".takeIf { m in MANSION_CLASS }),
         )
     }
 
@@ -1247,6 +1300,9 @@ object Texts {
      */
     val KARANA_TONE: Map<Karana, Tone> = Karana.entries.associateWith { if (it == Karana.VISHTI) Tone.BAD else Tone.GOOD }
 
+    /** The four perilous dates of every month (the White Beryl, p. 302). */
+    val PERILOUS_DATES: Set<Int> = setOf(8, 15, 22, 30)
+
     /**
      * The lunar date, 1–30: the White Beryl's good and bad activities, with its
      * place in the five-fold cycle, a birth and a death on it, the four
@@ -1284,7 +1340,17 @@ object Texts {
         Reading(goodKeys = listOf("fire_offerings", "building_dams", "power_rites"), avoidKeys = listOf("washing_the_hair", "setting_out", "funeral_rites", "taking_servants", "digging_ponds_and_canals", "marriage", "enthronement", "consecration", "sowing", "buying_goods", "buying_livestock", "war_south_or_west"), source = Sources.WHITE_BERYL_LUNAR_DATES, key = "reading.LunarDate.28"),
         Reading(goodKeys = listOf("teaching_dharma", "subduing_enemies", "setting_out", "suppressing_sri", "fierce_rites"), avoidKeys = listOf("sowing", "taking_servants", "breaking_in_livestock", "brewing_beer", "washing_the_hair", "consecration", "funeral_rites", "enthronement", "bloodletting_and_moxibustion", "making_images", "buying_livestock"), source = Sources.WHITE_BERYL_LUNAR_DATES, key = "reading.LunarDate.29"),
         Reading(goodKeys = listOf("power_rites", "sowing"), avoidKeys = listOf("consecration", "enthronement", "washing_the_hair", "setting_out", "bloodletting_and_moxibustion", "funeral_rites", "marriage", "buying_servants_and_goods", "buying_livestock"), source = Sources.WHITE_BERYL_LUNAR_DATES, key = "reading.LunarDate.30"),
-    ).map { it.copy(also = listOf(Sources.WHITE_BERYL_HAIR_DATES)) }
+    ).mapIndexed { i, r ->
+        // The date's class is written once (ROADMAP X13): its paragraph, name and remedy, then what the date adds, the
+        // la's rule of every date and the illness of its place in the cycle of eight.
+        val date = i + 1
+        r.copy(
+            key = "reading.${glossKey(LunarDayClass.of(date))}",
+            then = listOf(r.key) + if (date in PERILOUS_DATES) listOf("reading.LunarDate.perilous") else emptyList(),
+            alsoRows = listOf(r.key, "reading.LunarDate.every", "reading.LunarDateIllness.${i % 8 + 1}"),
+            also = listOf(Sources.WHITE_BERYL_HAIR_DATES),
+        )
+    }
 
     /**
      * What washing the hair on the date brings, 1–30: the White Beryl's "hair dates", which it says differ a
@@ -1293,9 +1359,6 @@ object Texts {
      * follow them are the list of box 37 (docs/sources/hair-dates.md).
      */
     fun hairDate(date: Int): String = Catalog.text("HairDate.$date")
-
-    /** The four perilous dates of every month (the White Beryl, p. 302). */
-    val PERILOUS_DATES: Set<Int> = setOf(8, 15, 22, 30)
 
     /**
      * The lunar date's dot: lucky on the three virtuous days of the five-fold
@@ -1495,7 +1558,7 @@ object Texts {
      * White Beryl's verse on the ten (vol. 2, p. 333), with what each is good
      * for; the names as Rabten prints them. The verse's close, that the pair
      * makes every work good or bad over the weekday and the mansion, is the
-     * family's note, and each pair's grade its *Rank* row.
+     * family's line (`about.ElementPair`), and each pair's grade its *Rank* row.
      */
     val ELEMENT_PAIR: Map<ElementPair, Reading> = keyed(
         ElementPair.EARTH_EARTH to wbPair("setting_up_supports", "building", "buying_fields", "increasing_rites", "council", "lasting_work"),
@@ -1508,7 +1571,7 @@ object Texts {
         ElementPair.WATER_WIND to wbPair(),
         ElementPair.EARTH_FIRE to wbPair("leading_an_army", "subduing_enemies", "fierce_rites", "disputes"),
         ElementPair.FIRE_WATER to wbPair("killing_others", "directing_magic", "preparing_poison"),
-    ).underNote()
+    )
 
     private fun wbPair(vararg good: String) = Reading(goodKeys = good.toList(), source = Sources.WHITE_BERYL_COMBINATIONS, also = listOf(Sources.RABTEN))
 
@@ -1539,7 +1602,7 @@ object Texts {
     )
 
     private fun rahu(date: Int, good: List<String> = emptyList(), avoid: List<String> = emptyList()) = Reading(
-        goodKeys = good, avoidKeys = avoid, source = Sources.WHITE_BERYL_RAHU, key = "reading.Rahu", arg = "reading.Rahu.$date",
+        goodKeys = good, avoidKeys = avoid, source = Sources.WHITE_BERYL_RAHU, key = "reading.Rahu.$date",
         alsoRows = listOf("reading.Rahu"),
     )
 
@@ -1568,7 +1631,7 @@ object Texts {
 
     private fun dusSbyor(sign: String, tone: Tone, good: List<String>, avoid: List<String>) = tone to Reading(
         goodKeys = good, avoidKeys = avoid, source = Sources.WHITE_BERYL_DUS_SBYOR, also = listOf(Sources.KUN_PHAN_ME_LONG_DUS_SBYOR),
-        key = "reading.DusSbyor", arg = "reading.DusSbyor.$sign",
+        key = "reading.DusSbyor.$sign",
     )
 
     /**
@@ -1617,16 +1680,20 @@ object Texts {
      */
     val RAHU_MONTH: Map<Pair<Int, Int>, Reading> = buildMap {
         val chinese = SeasonReckoning.CHINESE
-        val spring = listOf(setOf(6, 9, 11, 13), setOf(16, 9, 11, 13, 19))
-        for ((season, dates) in spring.withIndex()) {
-            for (date in dates) put(chinese.month(season) to date, rahuMonth("${if (season == 0) "earlySpring" else "midSpring"}.$date", MonthFall(season, date, dates)))
+        // In spring the part of its body Rāhu stands in, by the date.
+        val spring = listOf(
+            mapOf(6 to "eye", 9 to "right_shoulder", 11 to "left_shoulder", 13 to "heart"),
+            mapOf(16 to "eye", 9 to "head", 11 to "heart", 13 to "left_shoulder", 19 to "right_shoulder"),
+        )
+        for ((season, parts) in spring.withIndex()) {
+            for ((date, part) in parts) put(chinese.month(season) to date, rahuMonth(MonthFall(season, date, parts.keys), "SPRING", "SPRING.$part"))
         }
         val autumn = setOf(15, 11, 8, 4, 22, 25, 29)
-        for (season in 6..8) for (date in autumn) put(chinese.month(season) to date, rahuMonth("autumn.$date", MonthFall(season, date, autumn)))
+        for (season in 6..8) for (date in autumn) put(chinese.month(season) to date, rahuMonth(MonthFall(season, date, autumn), "autumn.$date"))
     }
 
-    private fun rahuMonth(arg: String, fall: Fall) = Reading(
-        goodKeys = listOf("fierce_rites"), source = Sources.WHITE_BERYL_RAHU, key = "reading.RahuMonth", arg = "reading.RahuMonth.$arg",
+    private fun rahuMonth(fall: Fall, vararg then: String) = Reading(
+        goodKeys = listOf("fierce_rites"), source = Sources.WHITE_BERYL_RAHU, key = "reading.RahuMonth", then = then.map { "reading.RahuMonth.$it" },
         falls = listOf(fall),
     )
 
@@ -1866,8 +1933,7 @@ object Texts {
         val (good, avoid) = verseFirst(DateSignVerses.SME_BA.getValue(n), Electional.good { n in it.smeBa }, Electional.bad { n in it.smeBa })
         Reading(
             goodKeys = good, avoidKeys = avoid,
-            source = Sources.KUN_PHAN_ME_LONG, also = listOf(Sources.WHITE_BERYL_LETTERS, Sources.WHITE_BERYL_DATE_SIGNS), key = "reading.DateSmeBa",
-            alsoRows = listOf("reading.DateSmeBa.$n"),
+            source = Sources.KUN_PHAN_ME_LONG, also = listOf(Sources.WHITE_BERYL_LETTERS, Sources.WHITE_BERYL_DATE_SIGNS), key = "reading.DateSmeBa.$n",
         )
     }
 
@@ -1888,13 +1954,13 @@ object Texts {
 
     /**
      * The fangs of the hundred feet on a person's birth mansion ([HundredFeet.of], WB vol. 1, pp. 97–98): the day's
-     * result in {0} of the family's note, which names the malefics and benefics; the wheel is the note's *How it
+     * result; the family's line (`about.HundredFeet`) names the malefics and benefics, the wheel is the family's *How it
      * falls* row, and what a malefic brings on each of the six holders their details (`Holder.<NAME>.struck`).
      * Shown, not weighed.
      */
     val HUNDRED_FEET: Map<HundredFeet.Result, Reading> = HundredFeet.Result.entries.associateWith {
         Reading(
-            source = Sources.WHITE_BERYL_LETTERS, key = "reading.HundredFeet", arg = "reading.HundredFeet.${it.name}",
+            source = Sources.WHITE_BERYL_LETTERS, key = "reading.HundredFeet.${it.name}",
             alsoRows = listOf("reading.HundredFeet"),
         )
     }
@@ -2071,7 +2137,7 @@ object Texts {
     val RAHU_GENERAL: Map<Int, Reading> = (1..30).filter { it !in RAHU }.associateWith {
         Reading(
             source = Sources.WHITE_BERYL_RAHU, also = listOf(Sources.KUN_PHAN_ME_LONG_RAHU),
-            key = "reading.Rahu", arg = "reading.RahuGeneral.$it", alsoRows = listOf("reading.Rahu"),
+            key = "reading.RahuGeneral.$it", alsoRows = listOf("reading.Rahu"),
         )
     }
 
@@ -2080,7 +2146,7 @@ object Texts {
      * table p. 341; docs/sources/combinations.md), with what each names good
      * and to avoid. In the weighing they speak as one, below the weekday and
      * the mansion, whose own results "are the main thing" (p. 337; SPEC §5.12),
-     * which the family's note says.
+     * which the family's line (`about.CombinationDay`) says.
      */
     val COMBINATION_DAY: Map<CombinationDay, Reading> = keyed(
         CombinationDay.GRUB_SBYOR to wbDay(good = listOf("everything")),
@@ -2098,7 +2164,7 @@ object Texts {
         CombinationDay.MI_MTHUN_NYI to wbDay(avoid = listOf("marriage", "funerals", "virtuous_work")),
         CombinationDay.JIG_NYI to wbDay(avoid = listOf("marriage", "funerals", "setting_out")),
         CombinationDay.GTAN_SPANG to wbDay(avoid = listOf("everything", "bloodletting_and_moxibustion")),
-    ).underNote()
+    )
 
     private fun wbDay(good: List<String> = emptyList(), avoid: List<String> = emptyList()) =
         Reading(goodKeys = good, avoidKeys = avoid, source = Sources.WHITE_BERYL_COMBINATION_DAYS)
@@ -2108,8 +2174,8 @@ object Texts {
      * which WB quotes after its own (p. 337, with the table p. 342;
      * docs/sources/combinations.md): each summary gives WB's own reading of
      * the kind, whose lists and rows it keeps, then what that text says of the
-     * day where it says something, then the family's note that it is that
-     * text's reckoning.
+     * day where it says something; the family's line (`about.GtsugLagDay`) says
+     * that it is that text's reckoning.
      */
     private val GTSUG_LAG_OWN = setOf(CombinationDay.GRUB_NYI, CombinationDay.MI_PHROD_NYI)
 
@@ -2120,8 +2186,8 @@ object Texts {
                 Reading(
                     goodKeys = own.goodKeys + listOfNotNull("dharma_practice".takeIf { c == CombinationDay.GRUB_NYI }),
                     avoidKeys = own.avoidKeys, source = Sources.WHITE_BERYL_GTSUG_LAG_DAYS,
-                    key = "reading.GtsugLagDay", arg = "reading.CombinationDay.${c.name}",
-                    moreArgs = listOfNotNull("reading.GtsugLagDay.${c.name}".takeIf { c in GTSUG_LAG_OWN }),
+                    key = "reading.CombinationDay.${c.name}", aboutOf = "GtsugLagDay",
+                    then = listOfNotNull("reading.GtsugLagDay.${c.name}".takeIf { c in GTSUG_LAG_OWN }),
                 )
             }
 

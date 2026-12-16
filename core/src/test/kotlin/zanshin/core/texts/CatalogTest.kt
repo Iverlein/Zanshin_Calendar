@@ -438,7 +438,7 @@ class CatalogTest {
 
     /**
      * The White Beryl (vol. 2, pp. 303–304) places the la on every date for people and for horses and other
-     * livestock: in the reading, or in its *La today* row once the date has its rows (ROADMAP X3).
+     * livestock: in the date's *La today* row (ROADMAP X3).
      */
     @Test
     fun `every lunar date gives the la's place in a person and in livestock`() {
@@ -446,7 +446,7 @@ class CatalogTest {
         for ((suffix, words) in livestock) {
             val t = Catalog.entries(suffix)
             for (date in 1..30) {
-                val reading = t.getValue("reading.LunarDate.$date") + " " + t["reading.LunarDate.$date.${ReadingRow.LA.key}"].orEmpty()
+                val reading = t.getValue("reading.LunarDate.$date.${ReadingRow.LA.key}")
                 assertTrue("(བླ, bla)" in reading && words in reading, "texts$suffix reading.LunarDate.$date")
             }
         }
@@ -624,7 +624,7 @@ class CatalogTest {
         val orphans = english.keys.filter { isRow(it) && it.substringBeforeLast('.') !in entries }
         assertEquals(emptyList<String>(), orphans.sorted(), "rows of no reading")
         assertEquals(
-            listOf(ReadingRow.ALSO_CALLED, ReadingRow.ILLNESS, ReadingRow.LA, ReadingRow.BIRTH, ReadingRow.DEATH, ReadingRow.LIVESTOCK),
+            listOf(ReadingRow.ILLNESS, ReadingRow.LA, ReadingRow.BIRTH, ReadingRow.DEATH, ReadingRow.LIVESTOCK),
             Texts.LUNAR_DATE.first().rows.map { it.first },
         )
     }
@@ -686,7 +686,9 @@ class CatalogTest {
     /**
      * Rule 2's lower bound: every paragraph a reading shows of 20 words at least, measured as the sheet
      * shows it, a family's note filled with the entry's own text; a reading with no text of its own (the
-     * source gives only its lists) has no paragraph. The break stands at the entry's own text.
+     * source gives only its lists) has no paragraph. The family's one line ([Reading.about]) stands over the
+     * paragraph on every sheet and counts with it (D33), so that no entry is padded to the floor with what the line
+     * says. The break stands at the entry's own text.
      */
     private fun shortParagraphs(suffix: String): List<Pair<String, String>> {
         val t = Catalog.entries(suffix)
@@ -694,10 +696,56 @@ class CatalogTest {
         return allReadings.mapNotNull { r ->
             val where = "texts$suffix:${r.rowKey}"
             if (family(where) in KYUREKI) return@mapNotNull null
-            val paragraph = text(r.key) ?: return@mapNotNull null
-            val n = ReadingShape.words(r.arg?.let { Catalog.fill(paragraph, text(it) ?: it) } ?: paragraph)
+            val paragraph = (listOf(r.key) + r.then).mapNotNull(::text).joinToString(" ").ifEmpty { return@mapNotNull null }
+            val n = ReadingShape.words(r.arg?.let { Catalog.fill(paragraph, text(it) ?: it) } ?: paragraph) +
+                (r.aboutKey?.let(::text)?.let(ReadingShape::words) ?: 0)
             if (n < 20) where to "paragraph of $n words" else null
         }.distinctBy { it.first }
+    }
+
+    /**
+     * ROADMAP X12 (D33): a family's line stands for a family the readings have, says it in one or two sentences of at
+     * most 40 words, and is there in both languages; a rite's or a spirit's line has a reading that names the word.
+     */
+    @Test
+    fun `every one-line explanation is short and has its readings`() {
+        val families = allReadings.mapNotNull { it.aboutKey }.toSet()
+        val named = english.filterKeys { !it.startsWith("word.") }.values.flatMap(SheetText::named).toSet()
+        val wrong = mutableListOf<String>()
+        for (suffix in listOf("", "_ru")) {
+            val t = Catalog.entries(suffix)
+            for ((k, v) in t.filterKeys { it.startsWith("about.") || it.startsWith("word.") }) {
+                if (ReadingShape.words(v) > 40) wrong += "texts$suffix $k: ${ReadingShape.words(v)} words"
+                if (!v.endsWith(".")) wrong += "texts$suffix $k: no full stop"
+                if (k.startsWith("about.") && k !in families) wrong += "$k: no reading of that family"
+                if (k.startsWith("word.") && named.none { Words.leads(it, k) }) wrong += "$k: no text names the word"
+            }
+        }
+        assertEquals("", wrong.joinToString("\n"))
+    }
+
+    /**
+     * ROADMAP X11: what share of a family's words stand in a run of six that three or more of its entries repeat, in
+     * the families of the two day pages, as `tools/text_audit.py` measures it. A text all entries share is written
+     * once, as the family's line or the class's text; the share may only fall.
+     */
+    @Test
+    fun `the day pages' families do not repeat themselves`() {
+        val wrong = DAY_FAMILIES.mapNotNull { f ->
+            val entries = english.filterKeys { it.startsWith("reading.$f.") }.values.map { v ->
+                Regex("[\\p{L}\\p{N}'’-]+").findAll(v.replace(Regex(" ?\\([^()]*[\\u0F00-\\u0FFF][^()]*\\)"), "").lowercase()).map { it.value }.toList()
+            }
+            val runs = entries.flatMap { e -> e.windowed(6).distinct() }.groupingBy { it }.eachCount().filterValues { it >= 3 }.keys
+            val repeated = entries.sumOf { e ->
+                val hit = BooleanArray(e.size)
+                e.windowed(6).forEachIndexed { i, run -> if (run in runs) for (j in i until i + 6) hit[j] = true }
+                hit.count { it }
+            }
+            val share = 100 * repeated / entries.sumOf { it.size }.coerceAtLeast(1)
+            val allowed = REPEATS[f] ?: 5
+            if (share > allowed) "$f: $share% repeated, allowed $allowed%" else null
+        }
+        assertEquals("", wrong.joinToString("\n"))
     }
 
     /** The catalog's texts, the interface strings and the store listing in one language; changelogs are past releases' and stay as written. */
@@ -745,14 +793,31 @@ class CatalogTest {
         val NAMED_TWO_WAYS = setOf("bla gza'")
 
         /** The 旧暦 page's readings, from other sources and not in ROADMAP X's review: outside the shape's checks. */
-        val KYUREKI = setOf("Rokuyo", "Choku", "Shuku", "Senjitsu", "Zassetsu", "KyuSei", "StarRelation", "Ehou", "Festival")
+        val KYUREKI = setOf("Rokuyo", "Choku", "ShukuClass", "Senjitsu", "Zassetsu", "KyuSei", "StarRelation", "Ehou", "Festival")
+
+        /** The families of the two day pages, rewritten for a beginner in blocks 99–104 (ROADMAP X11–X16). */
+        val DAY_FAMILIES = listOf(
+            "GreatCombination", "ElementPair", "Yoga", "Weekday", "LunarDayClass", "LunarDate", "LunarDateIllness", "MansionClass", "Mansion",
+            "Karana", "Trigram", "DateTrigram", "DateSmeBa", "TwelveLinks", "CombinationDay", "GtsugLagDay", "DusSbyor", "SpecialDay", "Rahu", "RahuGeneral", "RahuMonth",
+            "HundredFeet", "GreatBlackDay", "EarthLord", "PersonalMansion", "OwnDay", "Rokuyo", "Choku", "ShukuClass", "KyuSei", "StarRelation", "Senjitsu", "Zassetsu", "SolarTerm",
+        )
+
+        /**
+         * The share in percent a day page's family still repeats, where it is over 5; it may only fall. What is left
+         * are rows of one form, of which a sheet shows one (the la's two seats, "screen off the day's harm with …").
+         */
+        val REPEATS: Map<String, Int> = mapOf(
+            "ElementPair" to 9, "Weekday" to 14, "LunarDayClass" to 16, "LunarDate" to 38, "Mansion" to 34, "Trigram" to 20, "DateTrigram" to 41,
+            "DateSmeBa" to 55, "TwelveLinks" to 12, "SpecialDay" to 20, "RahuGeneral" to 38, "RahuMonth" to 14, "GreatBlackDay" to 9, "HundredFeet" to 17, "EarthLord" to 21,
+            "PersonalMansion" to 27, "OwnDay" to 33, "KyuSei" to 14, "Senjitsu" to 13, "Zassetsu" to 23, "SolarTerm" to 11,
+        )
 
         /** The Tibetan page's and the year sheet's reading families, by the ROADMAP item that brings each to the shape. */
         val FAMILIES: Map<String, String> = mapOf(
-            "X3" to listOf("LunarDate"),
+            "X3" to listOf("LunarDate", "LunarDayClass", "LunarDateIllness"),
             "X4" to listOf("Weekday", "Trigram"),
             "X5" to listOf("GreatCombination", "ElementPair", "CombinationDay", "SpecialDay", "GtsugLagDay", "BurningDate", "RisingDate", "TibetanFestival"),
-            "X6" to listOf("Yoga", "Mansion", "Karana", "Electional"),
+            "X6" to listOf("Yoga", "Mansion", "MansionClass", "Karana", "Electional"),
             "X7" to listOf("EarthLord", "Rahu", "RahuGeneral", "RahuMonth", "RahuSeason", "GreatBlackDay", "Eclipse", "SeasonSign", "Comet", "YearLord", "MonthLord", "Departure"),
             "X8" to listOf("PersonalDay", "OwnDay", "PersonalMansion", "Kinship", "HundredFeet", "Spear", "GreatSpear"),
             "X9" to listOf(
