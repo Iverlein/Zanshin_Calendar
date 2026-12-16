@@ -74,7 +74,10 @@ object Words {
     private val SAME_AS = mapOf("btsan mdos" to "mdos", "rgyal mdos" to "mdos", "bsangs" to "bsang")
 
     /** The families whose own line under the title says what a word's line would say again. */
-    private val TOLD_BY = mapOf("about.EarthLord" to "sa bdag")
+    private val TOLD_BY = mapOf(
+        "about.EarthLord" to "sa bdag", "about.LogMen" to "log men", "about.YearTrigram" to "spar kha", "about.Trigram" to "spar kha", "about.DateTrigram" to "spar kha",
+        "about.DateSmeBa" to "sme ba", "about.YearMewa" to "sme ba", "about.YearSector" to "dar gud", "about.RiseDecline" to "dar gud",
+    )
 
     private fun key(wylie: String) = "word." + (SAME_AS[wylie] ?: wylie).replace(' ', '_')
 

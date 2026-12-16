@@ -299,7 +299,7 @@ data class Reading(
         /** The families explained by another's line: Rāhu's courses, the two spears, what stands by its class. */
         val ABOUT_OF = mapOf(
             "RahuGeneral" to "Rahu", "RahuMonth" to "Rahu", "RahuSeason" to "Rahu", "GreatSpear" to "Spear",
-            "WorksSign" to "DusSbyor", "Mansion" to "MansionClass", "GreatBlackDay" to "EarthLord",
+            "WorksSign" to "DusSbyor", "YearDecline" to "YearSector", "Mansion" to "MansionClass", "GreatBlackDay" to "EarthLord",
         )
     }
 }
@@ -2094,7 +2094,7 @@ object Texts {
         Animal.OX to listOf("fierce_mantras"),
         Animal.TIGER to listOf("mantras_slaying_enemies"),
     ).mapValues { (animal, good) ->
-        Reading(goodKeys = good, source = Sources.WHITE_BERYL_HOURS, key = "reading.HourWorks", arg = "reading.HourWorks.${animal.name}")
+        Reading(goodKeys = good, source = Sources.WHITE_BERYL_HOURS, key = "reading.HourWorks.${animal.name}")
     }
 
     /**
@@ -2395,7 +2395,7 @@ object Texts {
      * avoid, and as an Illness row the signs when it takes hold at its own time.
      */
     val ELEMENT_ILLNESS: Map<Element, Reading> = Element.entries.associateWith {
-        Reading(key = "reading.ElementIllness", arg = "reading.ElementIllness.${it.name}", source = Sources.WHITE_BERYL_ELEMENT_ILLNESS)
+        Reading(key = "reading.ElementIllness.${it.name}", source = Sources.WHITE_BERYL_ELEMENT_ILLNESS)
     }
 
     /** The Explanatory Tantra's six seasons, their food and conduct (ch. 14). */
@@ -2424,9 +2424,9 @@ object Texts {
         Reading(key = "reading.Kinship", arg = "reading.${glossKey(it)}", source = Sources.WHITE_BERYL_PEBBLES, also = listOf(Sources.BERZIN_ASTROLOGY_1))
     }
 
-    /** A reading of the year of life (SPEC §5.9): the section's text with the item's in its {0}, its rows and those of [alsoRows]. */
+    /** A reading of the year of life (SPEC §5.9): [item] of the family [key], its rows and those of [alsoRows]. */
     private fun yearOfLife(key: String, item: String, alsoRows: List<String> = emptyList()) =
-        Reading(key = "reading.$key", arg = "reading.$key.$item", source = Sources.WHITE_BERYL_YEAR_OF_LIFE, also = listOf(Sources.MOONBEAMS), alsoRows = alsoRows)
+        Reading(key = "reading.$key.$item", source = Sources.WHITE_BERYL_YEAR_OF_LIFE, also = listOf(Sources.MOONBEAMS), alsoRows = alsoRows)
 
     /** The remedies of every nine-multiple, whatever its kind (WB vol. 1, p. 414): rows of their own, beside each one's. */
     private const val NINE_REMEDIES = "reading.NineMultiple"
@@ -2436,7 +2436,7 @@ object Texts {
      * the vitality, for a child the body, for a woman the destiny; with no gender, all three.
      */
     fun yearCare(care: Care): Reading =
-        Reading(key = "reading.YearCare", arg = "reading.YearCare.${care.name}", source = Sources.WHITE_BERYL_YEAR_CARE)
+        Reading(key = "reading.YearCare.${care.name}", source = Sources.WHITE_BERYL_YEAR_CARE)
 
     /** The catalog's name of a pebble group: three, two or one white, two or one black, or one of each. */
     fun pebbleGroup(p: Pebbles): String = when (p) {
@@ -2457,8 +2457,7 @@ object Texts {
      */
     fun yearPredictive(force: Force?, colour: PebbleColour): Reading =
         Reading(
-            key = "reading.YearPredictive",
-            arg = "reading.YearPredictive." + if (force == null) "ALL_${colour.name}" else "${force.name}.${colour.name}",
+            key = "reading.YearPredictive." + if (force == null) "ALL_${colour.name}" else "${force.name}.${colour.name}",
             source = Sources.WHITE_BERYL_PREDICTIVE,
             also = listOf(Sources.MOONBEAMS),
         )
@@ -2509,23 +2508,23 @@ object Texts {
      * aspect that matters most (WB vol. 1, ch. 24, p. 385); [remedies] the catalog keys whose Remedy rows join its own.
      */
     fun yearTogether(colour: PebbleColour, remedies: List<String>): Reading = Reading(
-        key = "reading.YearTogether", arg = "reading.YearTogether.${colour.name}", source = Sources.WHITE_BERYL_YEAR_TOGETHER, alsoRows = remedies, listsRites = true,
+        key = "reading.YearTogether.${colour.name}", source = Sources.WHITE_BERYL_YEAR_TOGETHER, alsoRows = remedies, listsRites = true,
     )
 
     /** One reading of the household round (pp. 385–387). */
     fun householdRead(r: RoundRead): Reading = Reading(
-        key = "reading.${r.family}", arg = "reading.${r.family}.${r.key}",
+        key = "reading.${r.family}.${r.key}",
         source = if (r.family == "MewaVessel") Sources.WHITE_BERYL_MEWA_VESSEL else Sources.WHITE_BERYL_HOUSEHOLD,
     )
 
     /** The household's pebbles taken together (p. 415), with the Remedy rows of the round's readings gathered. */
     fun householdTogether(blackTheMore: Boolean, remedies: List<String>): Reading = Reading(
-        key = "reading.HouseholdTogether", arg = "reading.HouseholdTogether.${if (blackTheMore) "BLACK" else "WHITE"}", source = Sources.WHITE_BERYL_HOUSEHOLD, alsoRows = remedies, listsRites = true,
+        key = "reading.HouseholdTogether.${if (blackTheMore) "BLACK" else "WHITE"}", source = Sources.WHITE_BERYL_HOUSEHOLD, alsoRows = remedies, listsRites = true,
     )
 
     /** An obstacle of the year graded by Mipham's notes (vol. 2, pp. 492–494; D17). */
     fun yearGrade(g: GradedObstacle): Reading =
-        Reading(key = "reading.YearGrade", arg = "reading.YearGrade.${g.kind.name}.${g.grade.name}", source = Sources.WHITE_BERYL_YEAR_TOGETHER)
+        Reading(key = "reading.YearGrade.${g.kind.name}.${g.grade.name}", source = Sources.WHITE_BERYL_YEAR_TOGETHER)
 
     /** A year of the nine-multiples, by gender and age (pp. 410–411), with the nine-multiples' remedies (p. 414). */
     fun nineMultiple(gender: Gender, age: Int): Reading = yearOfLife("NineMultiple", "${gender.name}.$age", listOf(NINE_REMEDIES))
@@ -2536,43 +2535,42 @@ object Texts {
 
     /** What the natal trigram brings the one born on it (WB vol. 1, ch. 22, pp. 286–288). */
     fun natalTrigram(t: Trigram): Reading =
-        Reading(key = "reading.NatalTrigram", arg = "reading.NatalTrigram.${t.name}", source = Sources.WHITE_BERYL_BIRTH, also = listOf(Sources.MOONBEAMS))
+        Reading(key = "reading.NatalTrigram.${t.name}", source = Sources.WHITE_BERYL_BIRTH, also = listOf(Sources.MOONBEAMS))
 
     /**
      * What one born in a year of life force [vitality] on the natal trigram is (WB vol. 1, ch. 22, p. 294); a child of
      * a demon's reading names the age at which its life force dies.
      */
     fun birthChild(c: BirthChild, vitality: Element): Reading = Reading(
-        key = "reading.BirthChild",
-        arg = "reading.BirthChild.${c.name}" + if (c == BirthChild.DEMON) ".${vitality.name}" else "",
+        key = "reading.BirthChild.${c.name}" + if (c == BirthChild.DEMON) ".${vitality.name}" else "",
         source = Sources.WHITE_BERYL_BIRTH_CHILDREN,
         also = listOf(Sources.MOONBEAMS),
     )
 
     /** The kind of the birth year by its destiny against its life force (WB vol. 1, ch. 22, pp. 275–280). */
     fun powerYear(y: PowerYear): Reading =
-        Reading(key = "reading.PowerYear", arg = "reading.PowerYear.${y.name}", source = Sources.WHITE_BERYL_POWER_YEAR)
+        Reading(key = "reading.PowerYear.${y.name}", source = Sources.WHITE_BERYL_POWER_YEAR)
 
     /** Whose side of the family the kind [y] of a year of destiny [element] falls on (WB vol. 1, ch. 22, pp. 275–280). */
     fun powerYearOf(y: PowerYear, element: Element): Reading =
-        Reading(key = "reading.PowerYearOf", arg = "reading.PowerYearOf.${y.name}.${element.name}", source = Sources.WHITE_BERYL_POWER_YEAR)
+        Reading(key = "reading.PowerYearOf.${y.name}.${element.name}", source = Sources.WHITE_BERYL_POWER_YEAR)
 
     /** The nature of one born in a year of [animal], the twelve in brief (WB vol. 1, ch. 22, pp. 263–264). */
     fun yearNature(animal: Animal): Reading =
-        Reading(key = "reading.YearNature", arg = "reading.YearNature.${animal.name}", source = Sources.WHITE_BERYL_SIXTY_YEARS)
+        Reading(key = "reading.YearNature.${animal.name}", source = Sources.WHITE_BERYL_SIXTY_YEARS)
 
     /** The reading of the birth year [birth] among the sixty (WB vol. 1, ch. 22, pp. 264–271). */
     fun sixtyYear(birth: Sign): Reading =
-        Reading(key = "reading.SixtyYear", arg = "reading.SixtyYear.${birth.element.name}_${birth.animal.name}", source = Sources.WHITE_BERYL_SIXTY_YEARS)
+        Reading(key = "reading.SixtyYear.${birth.element.name}_${birth.animal.name}", source = Sources.WHITE_BERYL_SIXTY_YEARS)
 
     /** The body [body], the element of the birth year's body, in brief (WB vol. 1, ch. 22, p. 271). */
     fun bodyNature(body: Element): Reading =
-        Reading(key = "reading.BodyNature", arg = "reading.BodyNature.${body.name}", source = Sources.WHITE_BERYL_BODIES)
+        Reading(key = "reading.BodyNature.${body.name}", source = Sources.WHITE_BERYL_BODIES)
 
     /** The reading of the pair of years [birth] falls in among the thirty paired-year elements (WB vol. 1, ch. 22, pp. 271–275). */
     fun khaSrog(birth: Sign): Reading {
         val first = BirthReckoning.pairFirst(birth)
-        return Reading(key = "reading.KhaSrog", arg = "reading.KhaSrog.${first.element.name}_${first.animal.name}", source = Sources.WHITE_BERYL_BODIES)
+        return Reading(key = "reading.KhaSrog.${first.element.name}_${first.animal.name}", source = Sources.WHITE_BERYL_BODIES)
     }
 
     /**
@@ -2580,8 +2578,7 @@ object Texts {
      * that share (WB vol. 1, ch. 22, pp. 294–295); a demon's reading is the demon's element's.
      */
     fun birthAspect(share: BirthShare, kind: BirthChild, against: Element): Reading = Reading(
-        key = "reading.BirthAspect",
-        arg = "reading.BirthAspect.${share.name}.${kind.name}" + if (kind == BirthChild.DEMON) ".${against.name}" else "",
+        key = "reading.BirthAspect.${share.name}.${kind.name}" + if (kind == BirthChild.DEMON) ".${against.name}" else "",
         source = Sources.WHITE_BERYL_BIRTH_SHARES,
     )
 
@@ -2590,22 +2587,22 @@ object Texts {
      * p. 349); [remedies] the catalog keys of the readings whose Remedy rows are gathered into its own.
      */
     fun birthTogether(w: BirthWhole, remedies: List<String>): Reading =
-        Reading(key = "reading.BirthTogether", arg = "reading.BirthTogether.${w.name}", source = Sources.WHITE_BERYL_BIRTH_WHOLE, alsoRows = remedies, listsRites = true)
+        Reading(key = "reading.BirthTogether.${w.name}", source = Sources.WHITE_BERYL_BIRTH_WHOLE, alsoRows = remedies, listsRites = true)
 
     /** A set [set] of the hundred's deciding pebbles read whole (WB vol. 1, ch. 22, p. 338; the notes, vol. 2, p. 484). */
-    fun birthSet(set: BirthSet): Reading = Reading(key = "reading.BirthSet", arg = "reading.BirthSet.${set.name}", source = Sources.WHITE_BERYL_BIRTH_WHOLE)
+    fun birthSet(set: BirthSet): Reading = Reading(key = "reading.BirthSet.${set.name}", source = Sources.WHITE_BERYL_BIRTH_WHOLE)
 
     /** The general verdict read from where the hundred lie on the board (WB vol. 1, ch. 22, p. 331). */
     fun birthBoard(): Reading = Reading(key = "reading.BirthBoard", source = Sources.WHITE_BERYL_BIRTH_WHOLE)
 
     /** The element [e] of the moment's hour (WB vol. 2, ch. 30, pp. 157–161). */
-    fun momentElement(e: Element): Reading = Reading(key = "reading.MomentElement", arg = "reading.MomentElement.${e.name}", source = Sources.WHITE_BERYL_MOMENT)
+    fun momentElement(e: Element): Reading = Reading(key = "reading.MomentElement.${e.name}", source = Sources.WHITE_BERYL_MOMENT)
 
     /** The moment's mewa [n] as a spirit claiming its share, its harm and rite (WB vol. 2, ch. 30, pp. 164–165). */
-    fun momentSpirit(n: Int): Reading = Reading(key = "reading.MomentSpirit", arg = "reading.MomentSpirit.$n", source = Sources.WHITE_BERYL_MOMENT_LATER)
+    fun momentSpirit(n: Int): Reading = Reading(key = "reading.MomentSpirit.$n", source = Sources.WHITE_BERYL_MOMENT_LATER)
 
     /** Wealth, illness and the harming spirit by the moment's element [e], the hour's power (WB vol. 2, ch. 30, pp. 168–170; D24). */
-    fun momentWealth(e: Element): Reading = Reading(key = "reading.MomentWealth", arg = "reading.MomentWealth.${e.name}", source = Sources.WHITE_BERYL_MOMENT_LATER)
+    fun momentWealth(e: Element): Reading = Reading(key = "reading.MomentWealth.${e.name}", source = Sources.WHITE_BERYL_MOMENT_LATER)
 
     /**
      * The moment together (ROADMAP R5): the rites the moment's own readings lay, by the hour's element and the trigram
@@ -2614,26 +2611,26 @@ object Texts {
     fun momentTogether(remedies: List<String>): Reading = Reading(key = "reading.MomentTogether", source = Sources.WHITE_BERYL_MOMENT, alsoRows = remedies, listsRites = true)
 
     /** The moment's period of the day [p] (WB vol. 2, ch. 30, pp. 156–157). */
-    fun momentPeriod(p: MomentPeriod): Reading = Reading(key = "reading.MomentPeriod", arg = "reading.MomentPeriod.${p.name}", source = Sources.WHITE_BERYL_MOMENT)
+    fun momentPeriod(p: MomentPeriod): Reading = Reading(key = "reading.MomentPeriod.${p.name}", source = Sources.WHITE_BERYL_MOMENT)
 
     /** The moment's trigram [t] (WB vol. 2, ch. 30, p. 161). */
-    fun momentTrigram(t: Trigram): Reading = Reading(key = "reading.MomentTrigram", arg = "reading.MomentTrigram.${t.name}", source = Sources.WHITE_BERYL_MOMENT)
+    fun momentTrigram(t: Trigram): Reading = Reading(key = "reading.MomentTrigram.${t.name}", source = Sources.WHITE_BERYL_MOMENT)
 
     /** The moment's mewa [n] (WB vol. 2, ch. 30, p. 162). */
-    fun momentMewa(n: Int): Reading = Reading(key = "reading.MomentMewa", arg = "reading.MomentMewa.$n", source = Sources.WHITE_BERYL_MOMENT)
+    fun momentMewa(n: Int): Reading = Reading(key = "reading.MomentMewa.$n", source = Sources.WHITE_BERYL_MOMENT)
 
     /** The moment's mewa [n] as a place and a shape, with its foods (WB vol. 2, ch. 30, pp. 162–166; ROADMAP R2z). */
-    fun momentMewaPlace(n: Int): Reading = Reading(key = "reading.MomentMewaPlace", arg = "reading.MomentMewaPlace.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+    fun momentMewaPlace(n: Int): Reading = Reading(key = "reading.MomentMewaPlace.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The mewa [n] falling in the forefathers' place (WB vol. 2, ch. 30, pp. 163–164; the notes, p. 535). */
-    fun momentForefathers(n: Int): Reading = Reading(key = "reading.MomentForefathers", arg = "reading.MomentForefathers.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+    fun momentForefathers(n: Int): Reading = Reading(key = "reading.MomentForefathers.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The fate of the kin of square [square] in the three mewa joined (WB vol. 2, ch. 30, p. 165). */
     fun momentSquare(square: MomentSquare, fate: SquareFate): Reading =
-        Reading(key = "reading.MomentSquare", arg = "reading.MomentSquare.${square.number}.${fate.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        Reading(key = "reading.MomentSquare.${square.number}.${fate.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The guardians a square's meeting shows (WB vol. 2, ch. 30, p. 165; the notes, p. 536). */
-    fun momentGuard(guard: SquareGuard): Reading = Reading(key = "reading.MomentGuard", arg = "reading.MomentGuard.${guard.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+    fun momentGuard(guard: SquareGuard): Reading = Reading(key = "reading.MomentGuard.${guard.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /**
      * The asker's house, field or grave fought by the moment (WB vol. 2, ch. 30, pp. 166–168; the notes, p. 536): by
@@ -2648,22 +2645,22 @@ object Texts {
         }
         val part = if (m.place == AskerPlace.GRAVE) MomentPlaces.graveKey(m) ?: return null
         else if (m.kinship == Kinship.IDENTITY) "SAME.${m.asker.name}" else m.kinship.name
-        return Reading(key = "reading.$family", arg = "reading.$family.$part", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        return Reading(key = "reading.$family.$part", source = Sources.WHITE_BERYL_MOMENT_PLACES)
     }
 
     /** Whether there is a field, by the asker's power's stage at the moment (WB vol. 2, ch. 30, p. 167). */
     fun momentFieldThere(there: Boolean): Reading =
-        Reading(key = "reading.MomentFieldThere", arg = "reading.MomentFieldThere.${if (there) "YES" else "NO"}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        Reading(key = "reading.MomentFieldThere.${if (there) "YES" else "NO"}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The grave's luck declining at the moment (WB vol. 2, ch. 30, p. 168). */
     fun momentGraveDecline(): Reading = Reading(key = "reading.MomentGraveDecline", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** Kin and enemy at one's own place, by the moment's power's stage (WB vol. 2, ch. 30, p. 168; the notes, p. 536). */
     fun momentKin(good: Boolean): Reading =
-        Reading(key = "reading.MomentKin", arg = "reading.MomentKin.${if (good) "GOOD" else "BAD"}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        Reading(key = "reading.MomentKin.${if (good) "GOOD" else "BAD"}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The nine eyes: who the mewa [n] falling in a place shows near it (WB vol. 2, ch. 30, p. 165; the notes, p. 536). */
-    fun momentEye(n: Int): Reading = Reading(key = "reading.MomentEye", arg = "reading.MomentEye.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+    fun momentEye(n: Int): Reading = Reading(key = "reading.MomentEye.$n", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** Where the grave's back faces, by the moment's element (WB vol. 2, ch. 30, p. 168). */
     fun momentGraveBack(): Reading = Reading(key = "reading.MomentGraveBack", source = Sources.WHITE_BERYL_MOMENT_PLACES)
@@ -2678,52 +2675,52 @@ object Texts {
             gate.checks.size > 1 -> "${gate.name}.${if (offset > 0) "UP" else "DOWN"}"
             else -> gate.name
         }
-        return Reading(key = "reading.MomentGate", arg = "reading.MomentGate.$part", source = Sources.WHITE_BERYL_MOMENT_GATES)
+        return Reading(key = "reading.MomentGate.$part", source = Sources.WHITE_BERYL_MOMENT_GATES)
     }
 
     /** A count after the gates falling on the asker (WB vol. 2, ch. 30, pp. 171–172). */
-    fun momentSixty(count: SixtyCount): Reading = Reading(key = "reading.MomentSixty", arg = "reading.MomentSixty.${count.name}", source = Sources.WHITE_BERYL_MOMENT_GATES)
+    fun momentSixty(count: SixtyCount): Reading = Reading(key = "reading.MomentSixty.${count.name}", source = Sources.WHITE_BERYL_MOMENT_GATES)
 
     /** The moment's small examinations of the asker (WB vol. 2, ch. 30, pp. 168–170; the notes, p. 536; ROADMAP R2z). */
-    fun momentWealthThere(present: Boolean): Reading = Reading(key = "reading.MomentWealthThere", arg = "reading.MomentWealthThere.${if (present) "PRESENT" else "ABSENT"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentDemonMeet(k: Kinship): Reading = Reading(key = "reading.MomentDemonMeet", arg = "reading.MomentDemonMeet.${k.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentBeer(there: Boolean): Reading = Reading(key = "reading.MomentBeer", arg = "reading.MomentBeer.${if (there) "THERE" else "NONE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentBeerGiven(g: BeerGiven): Reading = Reading(key = "reading.MomentBeerGiven", arg = "reading.MomentBeerGiven.${g.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentBeerDrunk(d: BeerDrunk): Reading = Reading(key = "reading.MomentBeerDrunk", arg = "reading.MomentBeerDrunk.${d.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentBeerTaste(e: Element): Reading = Reading(key = "reading.MomentBeerTaste", arg = "reading.MomentBeerTaste.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentWealthThere(present: Boolean): Reading = Reading(key = "reading.MomentWealthThere.${if (present) "PRESENT" else "ABSENT"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentDemonMeet(k: Kinship): Reading = Reading(key = "reading.MomentDemonMeet.${k.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentBeer(there: Boolean): Reading = Reading(key = "reading.MomentBeer.${if (there) "THERE" else "NONE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentBeerGiven(g: BeerGiven): Reading = Reading(key = "reading.MomentBeerGiven.${g.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentBeerDrunk(d: BeerDrunk): Reading = Reading(key = "reading.MomentBeerDrunk.${d.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentBeerTaste(e: Element): Reading = Reading(key = "reading.MomentBeerTaste.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
     fun momentHouses(): Reading = Reading(key = "reading.MomentHouses", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentSickCause(e: Element): Reading = Reading(key = "reading.MomentSickCause", arg = "reading.MomentSickCause.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentSickLife(l: SickLife): Reading = Reading(key = "reading.MomentSickLife", arg = "reading.MomentSickLife.${l.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentSickCause(e: Element): Reading = Reading(key = "reading.MomentSickCause.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentSickLife(l: SickLife): Reading = Reading(key = "reading.MomentSickLife.${l.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
     fun momentSickBed(): Reading = Reading(key = "reading.MomentSickBed", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentEaten(e: Element): Reading = Reading(key = "reading.MomentEaten", arg = "reading.MomentEaten.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentEatenCount(c: EatenCount): Reading = Reading(key = "reading.MomentEatenCount", arg = "reading.MomentEatenCount.${c.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentEaten(e: Element): Reading = Reading(key = "reading.MomentEaten.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentEatenCount(c: EatenCount): Reading = Reading(key = "reading.MomentEatenCount.${c.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
     fun momentIllnessSeat(): Reading = Reading(key = "reading.MomentIllnessSeat", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
     /** The asker's hair by the moment's element; none for earth, whose word the scan leaves doubtful. */
-    fun momentHair(e: Element): Reading? = if (e == Element.EARTH) null else Reading(key = "reading.MomentHair", arg = "reading.MomentHair.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentTrade(win: Boolean): Reading = Reading(key = "reading.MomentTrade", arg = "reading.MomentTrade.${if (win) "WIN" else "LOSE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
-    fun momentDispute(win: Boolean): Reading = Reading(key = "reading.MomentDispute", arg = "reading.MomentDispute.${if (win) "WIN" else "LOSE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentHair(e: Element): Reading? = if (e == Element.EARTH) null else Reading(key = "reading.MomentHair.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentTrade(win: Boolean): Reading = Reading(key = "reading.MomentTrade.${if (win) "WIN" else "LOSE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentDispute(win: Boolean): Reading = Reading(key = "reading.MomentDispute.${if (win) "WIN" else "LOSE"}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
 
     /** A part of a kin's life by the cutting on the figure (WB vol. 2, ch. 30, p. 163; the notes, pp. 535–536). */
     fun momentLifePart(part: LifePart, verdict: LifeVerdict): Reading =
-        Reading(key = "reading.MomentLifePart", arg = "reading.MomentLifePart.${part.name}.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        Reading(key = "reading.MomentLifePart.${part.name}.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The forefathers' year against the moment: a fault in the grave or none (WB vol. 2, ch. 30, p. 168). */
     fun momentForefathersYear(fault: Boolean): Reading =
-        Reading(key = "reading.MomentForefathersYear", arg = "reading.MomentForefathersYear.${if (fault) "FAULT" else "NO_FAULT"}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
+        Reading(key = "reading.MomentForefathersYear.${if (fault) "FAULT" else "NO_FAULT"}", source = Sources.WHITE_BERYL_MOMENT_PLACES)
 
     /** The grain of the casting by the moment's life force (WB vol. 2, ch. 30, p. 170). */
-    fun momentGrain(g: GrainMeasure): Reading = Reading(key = "reading.MomentGrain", arg = "reading.MomentGrain.${g.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
+    fun momentGrain(g: GrainMeasure): Reading = Reading(key = "reading.MomentGrain.${g.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
 
     /** Where the casting's grain comes from and its vessel (WB vol. 2, ch. 30, p. 170). */
     fun momentGrainVessel(): Reading = Reading(key = "reading.MomentGrainVessel", source = Sources.WHITE_BERYL_MOMENT_SIGNS)
 
     /** The marks on the body by the moment's element, iron and water only, the rest of the line unsettled (WB vol. 2, ch. 30, p. 170). */
     /** The fighting enemies' verdict (WB vol. 2, ch. 30, p. 172; the notes, p. 537). */
-    fun momentFight(verdict: PebbleColour): Reading = Reading(key = "reading.MomentFight", arg = "reading.MomentFight.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_GATES)
+    fun momentFight(verdict: PebbleColour): Reading = Reading(key = "reading.MomentFight.${verdict.name}", source = Sources.WHITE_BERYL_MOMENT_GATES)
 
     /** A sign met at the reckoning of the moment, of [group] (WB vol. 2, ch. 30, pp. 144–151, 170; ROADMAP R2z). */
     fun momentSign(group: String, key: String): Reading =
-        Reading(key = "reading.MomentSign", arg = "reading.MomentSign.$group.$key", source = Sources.WHITE_BERYL_MOMENT_OBSERVED)
+        Reading(key = "reading.MomentSign.$group.$key", source = Sources.WHITE_BERYL_MOMENT_OBSERVED)
 
     /** The source of each dream text's verdicts (ROADMAP S2); WB's are its moment signs'. */
     val DREAM_SOURCES: Map<zanshin.core.tibetan.DreamText, Source> = zanshin.core.tibetan.DreamText.entries.associateWith {
@@ -2741,75 +2738,74 @@ object Texts {
     }
 
     fun momentMarks(e: Element): Reading? =
-        if (e == Element.IRON || e == Element.WATER) Reading(key = "reading.MomentMarks", arg = "reading.MomentMarks.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS) else null
+        if (e == Element.IRON || e == Element.WATER) Reading(key = "reading.MomentMarks.${e.name}", source = Sources.WHITE_BERYL_MOMENT_SIGNS) else null
 
     /** The illness, spirits and rite of the trigram [t] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 427–428). */
-    fun illnessTrigram(t: Trigram): Reading = Reading(key = "reading.IllnessTrigram", arg = "reading.IllnessTrigram.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+    fun illnessTrigram(t: Trigram): Reading = Reading(key = "reading.IllnessTrigram.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
 
     /** The illness, spirits and rite of the day animal [a] of falling ill (ROADMAP H2b; WB vol. 1, ch. 25, pp. 428–429). */
-    fun illnessDay(a: Animal): Reading = Reading(key = "reading.IllnessDay", arg = "reading.IllnessDay.${a.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+    fun illnessDay(a: Animal): Reading = Reading(key = "reading.IllnessDay.${a.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
 
     /** The illness, spirits, rites and ransom of the mewa [n] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 431–433). */
-    fun illnessMewa(n: Int): Reading = Reading(key = "reading.IllnessMewa", arg = "reading.IllnessMewa.$n", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+    fun illnessMewa(n: Int): Reading = Reading(key = "reading.IllnessMewa.$n", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
 
     /** The spirit of [kind] under the mewa [n] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 433–435). */
     fun illnessSpirit(n: Int, kind: IllnessSpiritKind): Reading =
-        Reading(key = "reading.IllnessSpirit", arg = "reading.IllnessSpirit.$n.${kind.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+        Reading(key = "reading.IllnessSpirit.$n.${kind.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
 
     /** The illness of the five pebbles' [split], keyed `FIRE4_EARTH1` (ROADMAP H2c; WB vol. 1, ch. 25, pp. 435–436). */
-    fun illnessSplit(split: String): Reading = Reading(key = "reading.IllnessSplit", arg = "reading.IllnessSplit.$split", source = Sources.WHITE_BERYL_ILLNESS_FIVE)
+    fun illnessSplit(split: String): Reading = Reading(key = "reading.IllnessSplit.$split", source = Sources.WHITE_BERYL_ILLNESS_FIVE)
 
     /** One of the sixteen fought pebbles, white or black (ROADMAP H2d; WB vol. 1, ch. 25, pp. 445–447). */
     fun illnessPebble(p: IllnessPebble): Reading = Reading(
-        key = "reading.IllnessPebble",
-        arg = "reading.IllnessPebble.${p.time.name}.${p.aspect.name}.${if (p.white) "WHITE" else "BLACK"}",
+        key = "reading.IllnessPebble.${p.time.name}.${p.aspect.name}.${if (p.white) "WHITE" else "BLACK"}",
         source = Sources.WHITE_BERYL_ILLNESS_NINETEEN,
     )
 
     /** The spirit by the planet of the weekday [w] of falling ill (ROADMAP H2d; WB vol. 1, ch. 25, p. 447). */
-    fun illnessPlanet(w: Weekday): Reading = Reading(key = "reading.IllnessPlanet", arg = "reading.IllnessPlanet.${w.name}", source = Sources.WHITE_BERYL_ILLNESS_NINETEEN)
+    fun illnessPlanet(w: Weekday): Reading = Reading(key = "reading.IllnessPlanet.${w.name}", source = Sources.WHITE_BERYL_ILLNESS_NINETEEN)
 
     /** What an illness on the trigram [t] repays, and its spirits (ROADMAP H2d; WB vol. 1, ch. 25, pp. 447–448). */
     fun illnessTrigramCause(t: Trigram): Reading =
-        Reading(key = "reading.IllnessTrigramCause", arg = "reading.IllnessTrigramCause.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_NINETEEN)
+        Reading(key = "reading.IllnessTrigramCause.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_NINETEEN)
 
     /** The ransom sent for an illness on the trigram [t] (ROADMAP H2d; WB vol. 1, ch. 25, pp. 443–444). */
     fun illnessTrigramRansom(t: Trigram): Reading =
-        Reading(key = "reading.IllnessTrigramRansom", arg = "reading.IllnessTrigramRansom.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_RITES)
+        Reading(key = "reading.IllnessTrigramRansom.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_RITES)
 
     /** Where the sick flee, and the rite, for an illness on the trigram [t] (ROADMAP H2d; WB vol. 1, ch. 25, pp. 444–445). */
-    fun illnessFlee(t: Trigram): Reading = Reading(key = "reading.IllnessFlee", arg = "reading.IllnessFlee.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_RITES)
+    fun illnessFlee(t: Trigram): Reading = Reading(key = "reading.IllnessFlee.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_RITES)
 
     /** Where the progressed year reaches, the life force against its life force [k] (ROADMAP H2e; WB vol. 1, ch. 25, p. 426). */
-    fun illnessReach(k: Kinship): Reading = Reading(key = "reading.IllnessReach", arg = "reading.IllnessReach.${k.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
+    fun illnessReach(k: Kinship): Reading = Reading(key = "reading.IllnessReach.${k.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
 
     /** The spirit by the power [e] and the sky year's pair [pair] (ROADMAP H2e; WB vol. 1, ch. 25, pp. 426–427). */
     fun illnessYear(e: Element, pair: IllnessYearPair): Reading =
-        Reading(key = "reading.IllnessYear", arg = "reading.IllnessYear.${e.name}.${pair.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
+        Reading(key = "reading.IllnessYear.${e.name}.${pair.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
 
     /** The ransom sent for a sick person of the year animal [a] (ROADMAP H2e; WB vol. 1, ch. 25, pp. 429–431). */
-    fun illnessRansom(a: Animal): Reading = Reading(key = "reading.IllnessRansom", arg = "reading.IllnessRansom.${a.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
+    fun illnessRansom(a: Animal): Reading = Reading(key = "reading.IllnessRansom.${a.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
 
     /** The harmer of the hearth-keeper's stage [s] (ROADMAP H2f; WB vol. 1, ch. 25, pp. 440–442). */
-    fun illnessStage(s: Sector): Reading = Reading(key = "reading.IllnessStage", arg = "reading.IllnessStage.${s.name}", source = Sources.WHITE_BERYL_ILLNESS_STAGES)
+    fun illnessStage(s: Sector): Reading = Reading(key = "reading.IllnessStage.${s.name}", source = Sources.WHITE_BERYL_ILLNESS_STAGES)
 
     /** The starting point [n] of the board (ROADMAP H2g; WB vol. 1, ch. 25, pp. 417–419). */
-    fun illnessPoint(n: Int): Reading = Reading(key = "reading.IllnessPoint", arg = "reading.IllnessPoint.$n", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
+    fun illnessPoint(n: Int): Reading = Reading(key = "reading.IllnessPoint.$n", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
 
     /** The pebble door of [force] blocked, or all four with null (ROADMAP H2g; WB vol. 1, ch. 25, p. 419). */
-    fun illnessDoor(force: Force?): Reading = Reading(key = "reading.IllnessDoor", arg = "reading.IllnessDoor.${force?.let { DOOR.getValue(it) } ?: "ALL"}", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
+    fun illnessDoor(force: Force?): Reading = Reading(key = "reading.IllnessDoor.${force?.let { DOOR.getValue(it) } ?: "ALL"}", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
     private val DOOR = mapOf(Force.VITALITY to "LIFE", Force.BODY to "BODY", Force.DESTINY to "POWER", Force.LUCK to "LUCK")
 
     /** The verdict [v] of [force]'s plank-tree (ROADMAP H2g; WB vol. 1, ch. 25, pp. 422–423). */
     fun illnessTree(force: Force, v: IllnessTreeVerdict): Reading =
-        Reading(key = "reading.IllnessTree", arg = "reading.IllnessTree.${force.name}.${v.name}", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
+        Reading(key = "reading.IllnessTree.${force.name}.${v.name}", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
 
     /** The spirit named by [n] black pebbles in the body's plank-tree (ROADMAP H2g; WB vol. 1, ch. 25, p. 425). */
-    fun illnessBlack(n: Int): Reading = Reading(key = "reading.IllnessBlack", arg = "reading.IllnessBlack.$n", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
+    fun illnessBlack(n: Int): Reading = Reading(key = "reading.IllnessBlack.$n", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
 
     /** The class [c] of the body's fifteen pebbles, with its rites (ROADMAP R5; WB vol. 1, ch. 25, p. 425; the notes, vol. 2, p. 496). */
     fun illnessClass(c: IllnessClass): Reading =
-        Reading(key = "reading.IllnessClass", arg = "reading.IllnessClass.${c.name}", source = Sources.WHITE_BERYL_ILLNESS_CLASSES)
+        Reading(key = "reading.IllnessClass.${c.name}", source = Sources.WHITE_BERYL_ILLNESS_CLASSES)
 
     /**
      * The illness together (ROADMAP R5): the rites the reckonings of the illness lay, gathered; [remedies] the catalog keys
@@ -2819,194 +2815,192 @@ object Texts {
         Reading(key = "reading.IllnessTogether", source = Sources.WHITE_BERYL_ILLNESS_ONSET, also = listOf(Sources.WHITE_BERYL_ILLNESS_BOARD), alsoRows = remedies, listsRites = true)
 
     /** The helper [h] the sick need (ROADMAP H2f; WB vol. 1, ch. 25, p. 445). */
-    fun illnessHelper(h: IllnessHelper): Reading = Reading(key = "reading.IllnessHelper", arg = "reading.IllnessHelper.${h.name}", source = Sources.WHITE_BERYL_ILLNESS_STAGES)
+    fun illnessHelper(h: IllnessHelper): Reading = Reading(key = "reading.IllnessHelper.${h.name}", source = Sources.WHITE_BERYL_ILLNESS_STAGES)
 
     /** The dead's deciding pebble of [force], [colour] white or black: has the time of death come (WB vol. 2, ch. 29, pp. 55–56). */
     fun deadPebble(force: Force, colour: PebbleColour): Reading =
-        Reading(key = "reading.DeadPebble", arg = "reading.DeadPebble.${force.name}.${colour.name}", source = Sources.WHITE_BERYL_DEAD_TIME)
+        Reading(key = "reading.DeadPebble.${force.name}.${colour.name}", source = Sources.WHITE_BERYL_DEAD_TIME)
 
     /** The dead's mewa test, [time] whether its small obstacles fell (WB vol. 2, ch. 29, p. 56). */
-    fun deadMewa(time: Boolean): Reading = Reading(key = "reading.DeadMewa", arg = "reading.DeadMewa.${if (time) "TIME" else "NONE"}", source = Sources.WHITE_BERYL_DEAD_TIME)
+    fun deadMewa(time: Boolean): Reading = Reading(key = "reading.DeadMewa.${if (time) "TIME" else "NONE"}", source = Sources.WHITE_BERYL_DEAD_TIME)
 
     /** The dead's course of the years, fallen on its obstacles (WB vol. 2, ch. 29, p. 56). */
-    fun deadCourse(): Reading = Reading(key = "reading.DeadCourse", arg = "reading.DeadCourse.TIME", source = Sources.WHITE_BERYL_DEAD_TIME)
+    fun deadCourse(): Reading = Reading(key = "reading.DeadCourse.TIME", source = Sources.WHITE_BERYL_DEAD_TIME)
 
     /** The reason the death met by [force]'s deciding pebble of colour [colour] (WB vol. 2, ch. 29, p. 57; *Removing the Tarnish*, reply 148). */
     fun deadCause(force: Force, colour: PebbleColour): Reading = Reading(
-        key = "reading.DeadCause", arg = "reading.DeadCause.${force.name}.${colour.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE,
+        key = "reading.DeadCause.${force.name}.${colour.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE,
         also = listOf(Sources.REMOVING_THE_TARNISH),
     )
 
     /** The reason by the elements' cut [c] found most often among the dead's pebbles (WB vol. 2, ch. 29, p. 57; the notes, p. 503). */
-    fun deadCut(c: DeadCut): Reading = Reading(key = "reading.DeadCut", arg = "reading.DeadCut.${c.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE)
+    fun deadCut(c: DeadCut): Reading = Reading(key = "reading.DeadCut.${c.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE)
 
     /** Which demon carried off one born in [animal]'s year, where it hides and its rite (WB vol. 2, ch. 29, pp. 58–60). */
     fun deadDemonYear(animal: Animal): Reading =
-        Reading(key = "reading.DeadDemonYear", arg = "reading.DeadDemonYear.${animal.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
+        Reading(key = "reading.DeadDemonYear.${animal.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** What the day's animal [animal] of death says (WB vol. 2, ch. 29, p. 63). */
     fun deadDemonDay(animal: Animal): Reading =
-        Reading(key = "reading.DeadDemonDay", arg = "reading.DeadDemonDay.${animal.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
+        Reading(key = "reading.DeadDemonDay.${animal.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** Where the devouring spirit hides on the weekday [w] of death, on whom the death repeats, and the rite (WB vol. 2, ch. 29, pp. 63–65). */
     fun deadDemonWeekday(w: Weekday): Reading =
-        Reading(key = "reading.DeadDemonWeekday", arg = "reading.DeadDemonWeekday.${w.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
+        Reading(key = "reading.DeadDemonWeekday.${w.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** The mansion [m] of death: the cause or carrier, who is at risk, and what is laid on the corpse (WB vol. 2, ch. 29, pp. 65–66). */
     fun deadDemonMansion(m: Mansion): Reading =
-        Reading(key = "reading.DeadDemonMansion", arg = "reading.DeadDemonMansion.${m.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
+        Reading(key = "reading.DeadDemonMansion.${m.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** The dead's former and next life by the day's animal [animal] of death (WB vol. 2, ch. 29, p. 71). */
     fun deadRebirthDay(animal: Animal): Reading =
-        Reading(key = "reading.DeadRebirthDay", arg = "reading.DeadRebirthDay.${animal.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
+        Reading(key = "reading.DeadRebirthDay.${animal.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
 
     /** The realm [r] the dead is born into by the hour of death (WB vol. 2, ch. 29, p. 71). */
     fun deadRebirthHour(r: DeadRebirth): Reading =
-        Reading(key = "reading.DeadRebirthHour", arg = "reading.DeadRebirthHour.${r.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
+        Reading(key = "reading.DeadRebirthHour.${r.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
 
     /** Check [n] (1–8) of the thirty's [point], of colour [colour], and for a black one its remedy (WB vol. 1, ch. 26, pp. 454–471; D23). */
     fun thirtyCheck(point: ThirtyPoint, n: Int, colour: PebbleColour): Reading = Reading(
-        key = "reading.ThirtyCheck", arg = "reading.ThirtyCheck.${point.name}.$n.${colour.name}", source = Sources.WHITE_BERYL_THIRTY,
+        key = "reading.ThirtyCheck.${point.name}.$n.${colour.name}", source = Sources.WHITE_BERYL_THIRTY,
     )
 
     /** A point's board read whole [b] (WB vol. 1, ch. 26, pp. 471–472; the notes, vol. 2, p. 533). */
-    fun thirtyBoard(b: ThirtyBoard): Reading = Reading(key = "reading.ThirtyBoard", arg = "reading.ThirtyBoard.${b.name}", source = Sources.WHITE_BERYL_THIRTY)
+    fun thirtyBoard(b: ThirtyBoard): Reading = Reading(key = "reading.ThirtyBoard.${b.name}", source = Sources.WHITE_BERYL_THIRTY)
 
     /** The corpse's provisions by the dead's trigram [t] at death (the ninth examination, WB vol. 2, ch. 29, p. 75; D18). */
-    fun deadProvisions(t: Trigram): Reading = Reading(key = "reading.DeadProvisions", arg = "reading.DeadProvisions.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadProvisions(t: Trigram): Reading = Reading(key = "reading.DeadProvisions.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The grave provisions by the dead's trigram [t] (the fifteenth examination, WB vol. 2, ch. 29, pp. 129–132; D18). */
     fun deadGraveProvisions(t: Trigram): Reading =
-        Reading(key = "reading.DeadGraveProvisions", arg = "reading.DeadGraveProvisions.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+        Reading(key = "reading.DeadGraveProvisions.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The nine-eye strike at the dead's year of age [age] (the tenth examination, WB vol. 2, ch. 29, pp. 87–88). */
-    fun deadNineEye(age: Int): Reading = Reading(key = "reading.DeadNineEye", arg = "reading.DeadNineEye.$age", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadNineEye(age: Int): Reading = Reading(key = "reading.DeadNineEye.$age", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The grave-day strike (the tenth examination, WB vol. 2, ch. 29, p. 88). */
-    fun deadGraveDay(): Reading = Reading(key = "reading.DeadGraveDay", arg = "reading.DeadGraveDay.STRIKE", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadGraveDay(): Reading = Reading(key = "reading.DeadGraveDay.STRIKE", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The old kind [k] (the provisions of the old, WB vol. 2, ch. 29, pp. 77–79). */
-    fun deadOldKind(k: DeadOldKind): Reading = Reading(key = "reading.DeadOldKind", arg = "reading.DeadOldKind.${k.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadOldKind(k: DeadOldKind): Reading = Reading(key = "reading.DeadOldKind.${k.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The other round of the old, by companion and son, for one of [g] whose age no kind names (WB vol. 2, ch. 29, p. 79). */
-    fun deadOldRound(g: Gender): Reading = Reading(key = "reading.DeadOldRound", arg = "reading.DeadOldRound.${g.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadOldRound(g: Gender): Reading = Reading(key = "reading.DeadOldRound.${g.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** Who may not handle the corpse by the mewa of death [m] (WB vol. 2, ch. 29, p. 93). */
-    fun deadHandlerMewa(m: Int): Reading = Reading(key = "reading.DeadHandlerMewa", arg = "reading.DeadHandlerMewa.$m", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadHandlerMewa(m: Int): Reading = Reading(key = "reading.DeadHandlerMewa.$m", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** Who may not handle the corpse by the trigram of death [t] (WB vol. 2, ch. 29, p. 93). */
-    fun deadHandlerTrigram(t: Trigram): Reading = Reading(key = "reading.DeadHandlerTrigram", arg = "reading.DeadHandlerTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadHandlerTrigram(t: Trigram): Reading = Reading(key = "reading.DeadHandlerTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The bird's sending place of the death's eye by the trigram of death [t] (the eleventh examination, WB vol. 2, ch. 29, p. 94). */
-    fun deadEye(t: Trigram): Reading = Reading(key = "reading.DeadEye", arg = "reading.DeadEye.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadEye(t: Trigram): Reading = Reading(key = "reading.DeadEye.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The living the death's eye looks at (WB vol. 2, ch. 29, p. 94). */
-    fun deadEyeLooks(): Reading = Reading(key = "reading.DeadEyeLooks", arg = "reading.DeadEyeLooks.LOOKS", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadEyeLooks(): Reading = Reading(key = "reading.DeadEyeLooks.LOOKS", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** One of the old not made an old one, by the mewa of birth and death (WB vol. 2, ch. 29, p. 82). */
-    fun deadOldNotMade(): Reading = Reading(key = "reading.DeadOldNotMade", arg = "reading.DeadOldNotMade.TWO_BLACK", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadOldNotMade(): Reading = Reading(key = "reading.DeadOldNotMade.TWO_BLACK", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The thirteenth examination's rites for a death on the lunar date [d] (WB vol. 2, ch. 29, pp. 116–118). */
-    fun deadRitesDate(d: Int): Reading = Reading(key = "reading.DeadRitesDate", arg = "reading.DeadRitesDate.$d", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadRitesDate(d: Int): Reading = Reading(key = "reading.DeadRitesDate.$d", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The thirteenth examination's wheel for a death on the weekday [w]'s planet (WB vol. 2, ch. 29, pp. 118–119). */
-    fun deadRitesPlanet(w: Weekday): Reading = Reading(key = "reading.DeadRitesPlanet", arg = "reading.DeadRitesPlanet.${w.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadRitesPlanet(w: Weekday): Reading = Reading(key = "reading.DeadRitesPlanet.${w.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The thirteenth examination's wheel for a death on the mewa [n] (WB vol. 2, ch. 29, p. 112; D18). */
-    fun deadRitesMewa(n: Int): Reading = Reading(key = "reading.DeadRitesMewa", arg = "reading.DeadRitesMewa.$n", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadRitesMewa(n: Int): Reading = Reading(key = "reading.DeadRitesMewa.$n", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The thirteenth examination's white and black rites for a death on the trigram [t] (WB vol. 2, ch. 29, pp. 104–108; D18). */
-    fun deadRitesTrigram(t: Trigram): Reading = Reading(key = "reading.DeadRitesTrigram", arg = "reading.DeadRitesTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadRitesTrigram(t: Trigram): Reading = Reading(key = "reading.DeadRitesTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** The golden turtle's class [c] of a birth year, its pebbles, strength and rites (WB vol. 2, ch. 27, pp. 20–22). */
-    fun turtleClass(c: TurtleClass): Reading = Reading(key = "reading.TurtleClass", arg = "reading.TurtleClass.${c.name}", source = Sources.WHITE_BERYL_CIRCLES)
+    fun turtleClass(c: TurtleClass): Reading = Reading(key = "reading.TurtleClass.${c.name}", source = Sources.WHITE_BERYL_CIRCLES)
 
     /** A parent and child both of the class [c] (WB vol. 2, ch. 27, p. 21). */
-    fun turtleKin(c: TurtleClass): Reading = Reading(key = "reading.TurtleKin", arg = "reading.TurtleKin.${c.name}", source = Sources.WHITE_BERYL_CIRCLES)
+    fun turtleKin(c: TurtleClass): Reading = Reading(key = "reading.TurtleKin.${c.name}", source = Sources.WHITE_BERYL_CIRCLES)
 
     /** Two of a household whose classes [pair] are each other's executioners (WB vol. 2, ch. 27, p. 21). */
     fun turtleEnemy(pair: Pair<TurtleClass, TurtleClass>): Reading =
-        Reading(key = "reading.TurtleEnemy", arg = "reading.TurtleEnemy.${pair.first.name}_${pair.second.name}", source = Sources.WHITE_BERYL_CIRCLES)
+        Reading(key = "reading.TurtleEnemy.${pair.first.name}_${pair.second.name}", source = Sources.WHITE_BERYL_CIRCLES)
 
     /** A building sign [s] on the door [d] (WB vol. 2, ch. 28, p. 42). */
     fun building(s: BuildingSign, d: BuildingDoor): Reading =
-        Reading(key = "reading.Building", arg = "reading.Building.${s.name}.${d.name}", source = Sources.WHITE_BERYL_SMALL_SIGNS)
+        Reading(key = "reading.Building.${s.name}.${d.name}", source = Sources.WHITE_BERYL_SMALL_SIGNS)
 
     /** A starting point of p. 17 [p] cut inward on its check [c]; the weapons' cut reads alike on all four (WB vol. 2, ch. 27, p. 17). */
     fun startingCut(p: StartingPoint, c: StartingCheck): Reading = Reading(
-        key = "reading.StartingCut",
-        arg = if (p == StartingPoint.WEAPONS) "reading.StartingCut.WEAPONS" else "reading.StartingCut.${p.name}.${c.name}",
+        key = if (p == StartingPoint.WEAPONS) "reading.StartingCut.WEAPONS" else "reading.StartingCut.${p.name}.${c.name}",
         source = Sources.WHITE_BERYL_SMALL_RECKONINGS,
     )
 
     /** A round's check cut inward, by its [key] (WB vol. 2, ch. 27, pp. 18–19). */
-    fun roundCut(key: String): Reading = Reading(key = "reading.RoundCut", arg = "reading.RoundCut.$key", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    fun roundCut(key: String): Reading = Reading(key = "reading.RoundCut.$key", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
     /** A round's sign, by its [key] (WB vol. 2, ch. 27, pp. 18–19). */
-    fun roundSign(key: String): Reading = Reading(key = "reading.RoundSign", arg = "reading.RoundSign.$key", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    fun roundSign(key: String): Reading = Reading(key = "reading.RoundSign.$key", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
     /** One gone abroad: an aspect met by the month of asking, by [key], or the month's element, "MONTH.<element>" (WB vol. 2, ch. 27, pp. 13–14). */
-    fun abroad(key: String): Reading = Reading(key = "reading.Abroad", arg = "reading.Abroad.$key", source = Sources.WHITE_BERYL_ASKING)
+    fun abroad(key: String): Reading = Reading(key = "reading.Abroad.$key", source = Sources.WHITE_BERYL_ASKING)
 
     /** A sign of the time of asking (WB vol. 2, ch. 27, p. 19). */
-    fun askingSign(s: AskingSign): Reading = Reading(key = "reading.AskingSign", arg = "reading.AskingSign.${s.name}", source = Sources.WHITE_BERYL_ASKING)
+    fun askingSign(s: AskingSign): Reading = Reading(key = "reading.AskingSign.${s.name}", source = Sources.WHITE_BERYL_ASKING)
 
     /** The la wandering in the sky year (WB vol. 2, ch. 27, p. 16). */
-    fun laWander(w: LaWander): Reading = Reading(key = "reading.LaWander", arg = "reading.LaWander.${w.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    fun laWander(w: LaWander): Reading = Reading(key = "reading.LaWander.${w.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
     /** The la and life in decline in the sky year (WB vol. 2, ch. 27, pp. 16–17). */
-    fun laDecline(d: LaDecline): Reading = Reading(key = "reading.LaDecline", arg = "reading.LaDecline.${d.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    fun laDecline(d: LaDecline): Reading = Reading(key = "reading.LaDecline.${d.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
     /** The grave of [grave] entered by one of [gender]; the water grave alike for both (WB vol. 2, ch. 27, p. 16). */
     fun graveEntered(grave: Element, gender: Gender?): Reading = Reading(
-        key = "reading.GraveEntered",
-        arg = if (grave == Element.WATER || gender == null) "reading.GraveEntered.${grave.name}" else "reading.GraveEntered.${grave.name}.${gender.name}",
+        key = if (grave == Element.WATER || gender == null) "reading.GraveEntered.${grave.name}" else "reading.GraveEntered.${grave.name}.${gender.name}",
         source = Sources.WHITE_BERYL_SMALL_RECKONINGS,
     )
 
     /** The inner end of the womb reached (WB vol. 2, ch. 27, p. 20). */
-    fun wombEnd(w: WombEnd): Reading = Reading(key = "reading.WombEnd", arg = "reading.WombEnd.${w.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+    fun wombEnd(w: WombEnd): Reading = Reading(key = "reading.WombEnd.${w.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
     /** A son or daughter born in a year of the power [element] (WB vol. 2, ch. 27, p. 17). */
     fun birthPower(element: Element, gender: Gender): Reading =
-        Reading(key = "reading.BirthPower", arg = "reading.BirthPower.${element.name}.${gender.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
+        Reading(key = "reading.BirthPower.${element.name}.${gender.name}", source = Sources.WHITE_BERYL_SMALL_RECKONINGS)
 
     /** The pebble of [force] in [circle], of colour [colour], and for a black one its remedy (WB vol. 2, ch. 27, pp. 3–21). */
     fun circlePebble(circle: Circle, force: Force, colour: PebbleColour): Reading = Reading(
-        key = "reading.CirclePebble", arg = "reading.CirclePebble.${circle.name}.${force.name}.${colour.name}", source = Sources.WHITE_BERYL_CIRCLES,
+        key = "reading.CirclePebble.${circle.name}.${force.name}.${colour.name}", source = Sources.WHITE_BERYL_CIRCLES,
     )
 
     /** The inner reason by the dead's trigram [t] at death (WB vol. 2, ch. 29, p. 58; D18). */
     fun deadCauseTrigram(t: Trigram): Reading =
-        Reading(key = "reading.DeadCauseTrigram", arg = "reading.DeadCauseTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE)
+        Reading(key = "reading.DeadCauseTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE)
 
     /** The speckled middle reason by the dead's mewa [n] at death (WB vol. 2, ch. 29, p. 58; D18). */
-    fun deadCauseMewa(n: Int): Reading = Reading(key = "reading.DeadCauseMewa", arg = "reading.DeadCauseMewa.$n", source = Sources.WHITE_BERYL_DEAD_CAUSE)
+    fun deadCauseMewa(n: Int): Reading = Reading(key = "reading.DeadCauseMewa.$n", source = Sources.WHITE_BERYL_DEAD_CAUSE)
 
     /** The spirit that carried the dead off by its trigram [t] at death, and the rite (WB vol. 2, ch. 29, pp. 60–62; D18). */
     fun deadDemonTrigram(t: Trigram): Reading =
-        Reading(key = "reading.DeadDemonTrigram", arg = "reading.DeadDemonTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
+        Reading(key = "reading.DeadDemonTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** The reading by the dead's mewa [n] at death, the devouring spirit and the rite (WB vol. 2, ch. 29, pp. 62–63; D18). */
-    fun deadDemonMewa(n: Int): Reading = Reading(key = "reading.DeadDemonMewa", arg = "reading.DeadDemonMewa.$n", source = Sources.WHITE_BERYL_DEAD_DEMON)
+    fun deadDemonMewa(n: Int): Reading = Reading(key = "reading.DeadDemonMewa.$n", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** The rebirth by the dead's mewa [n] at death, with the image that turns it (WB vol. 2, ch. 29, p. 71; D18). */
-    fun deadRebirthMewa(n: Int): Reading = Reading(key = "reading.DeadRebirthMewa", arg = "reading.DeadRebirthMewa.$n", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
+    fun deadRebirthMewa(n: Int): Reading = Reading(key = "reading.DeadRebirthMewa.$n", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
 
     /** Help by virtue for one who died in [animal]'s year (WB vol. 2, ch. 29, p. 72). */
     fun deadVirtue(animal: Animal): Reading =
-        Reading(key = "reading.DeadVirtue", arg = "reading.DeadVirtue.${animal.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
+        Reading(key = "reading.DeadVirtue.${animal.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
 
     /** The hour of death, of [animal]: the month the life was cut, the devouring spirit and its rite (WB vol. 2, ch. 29, pp. 66–68). */
     fun deadDemonHour(animal: Animal): Reading =
-        Reading(key = "reading.DeadDemonHour", arg = "reading.DeadDemonHour.${animal.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
+        Reading(key = "reading.DeadDemonHour.${animal.name}", source = Sources.WHITE_BERYL_DEAD_DEMON)
 
     /** The reason by the animal [animal] of a time of death, the demon's cut in its seventh month (WB vol. 2, ch. 29, p. 58). */
     fun deadCauseTime(animal: Animal): Reading =
-        Reading(key = "reading.DeadCauseTime", arg = "reading.DeadCauseTime.${animal.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE)
+        Reading(key = "reading.DeadCauseTime.${animal.name}", source = Sources.WHITE_BERYL_DEAD_CAUSE)
 
     /** The dead's first examination read whole [w] (WB vol. 2, ch. 29, pp. 56–57). */
-    fun deadWhole(w: DeadWhole): Reading = Reading(key = "reading.DeadWhole", arg = "reading.DeadWhole.${w.name}", source = Sources.WHITE_BERYL_DEAD_TIME)
+    fun deadWhole(w: DeadWhole): Reading = Reading(key = "reading.DeadWhole.${w.name}", source = Sources.WHITE_BERYL_DEAD_TIME)
 
     /**
      * The dead together (ROADMAP R5): the rites and provisions the examinations lay for one dead, gathered (WB vol. 2,
@@ -3018,50 +3012,46 @@ object Texts {
 
     /** The deciding pebble of the hundred's column [kin] of [force], of colour [colour] (WB vol. 1, ch. 22, pp. 329–331). */
     fun hundredPebble(force: Force, kin: HundredKin, colour: PebbleColour): Reading = Reading(
-        key = "reading.HundredPebble",
-        arg = "reading.HundredPebble.${force.name}.${kin.name}.${colour.name}",
+        key = "reading.HundredPebble.${force.name}.${kin.name}.${colour.name}",
         source = Sources.WHITE_BERYL_HUNDRED,
     )
 
     /** Glory and misfortune [result] of one's aspect [force], of element [element] (WB vol. 1, ch. 22, pp. 295–297). */
     fun dpalByur(force: Force, result: DpalByur, element: Element): Reading = Reading(
-        key = "reading.DpalByur",
-        arg = "reading.DpalByur.${force.name}.${result.name}" + if (force == Force.VITALITY && result == DpalByur.OWN_FOOT) ".${element.name}" else "",
+        key = "reading.DpalByur.${force.name}.${result.name}" + if (force == Force.VITALITY && result == DpalByur.OWN_FOOT) ".${element.name}" else "",
         source = Sources.WHITE_BERYL_DPAL_BYUR,
     )
 
     /** The line of births [stage] under a forefather of [group]'s years (WB vol. 1, ch. 22, pp. 297–299); the crowded line's reading is the group's. */
     fun birthLine(stage: LineStage, group: LineGroup): Reading = Reading(
-        key = "reading.BirthLine",
-        arg = "reading.BirthLine.${stage.name}" + if (stage == LineStage.CROWDED) ".${group.name}" else "",
+        key = "reading.BirthLine.${stage.name}" + if (stage == LineStage.CROWDED) ".${group.name}" else "",
         source = Sources.WHITE_BERYL_BIRTH_LINE,
     )
 
     /** How the spouses' aspect [force] meets in the single match (WB vol. 1, ch. 23, pp. 355–357). */
     fun matchAspect(force: Force, meeting: MatchMeeting): Reading = Reading(
-        key = "reading.MatchAspect",
-        arg = if (meeting == MatchMeeting.MIDDLING) "reading.MatchAspect.MIDDLING" else "reading.MatchAspect.${force.name}.${meeting.name}",
+        key = if (meeting == MatchMeeting.MIDDLING) "reading.MatchAspect.MIDDLING" else "reading.MatchAspect.${force.name}.${meeting.name}",
         source = Sources.WHITE_BERYL_MATCH,
     )
 
     /** The wife of karma: all four aspects met as mother and son (WB vol. 1, ch. 23, p. 355). */
-    fun matchKarma(): Reading = Reading(key = "reading.MatchAspect", arg = "reading.MatchAspect.KARMA", source = Sources.WHITE_BERYL_MATCH)
+    fun matchKarma(): Reading = Reading(key = "reading.MatchAspect.KARMA", source = Sources.WHITE_BERYL_MATCH)
 
     /** The wheel [w] two mewas fall on in the hidden, or with [deeper] the deeper hidden (WB vol. 1, ch. 23, pp. 357–359). */
     fun matchHidden(w: HiddenWheel, deeper: Boolean = false): Reading =
-        Reading(key = if (deeper) "reading.MatchDeepHidden" else "reading.MatchHidden", arg = "reading.MatchHidden.${w.name}", source = Sources.WHITE_BERYL_MATCH_HIDDEN)
+        Reading(key = "reading.MatchHidden.${w.name}", aboutOf = if (deeper) "MatchDeepHidden" else null, source = Sources.WHITE_BERYL_MATCH_HIDDEN)
 
     /** Point 7's comparison [w] of the two sums (WB vol. 1, ch. 23, p. 359). */
     fun matchSiblings(w: SiblingsWin): Reading =
-        Reading(key = "reading.MatchSiblings", arg = "reading.MatchSiblings.${w.name}", source = Sources.WHITE_BERYL_MATCH_SIBLINGS)
+        Reading(key = "reading.MatchSiblings.${w.name}", source = Sources.WHITE_BERYL_MATCH_SIBLINGS)
 
     /** Point 7's agreement on the two sums together (WB vol. 1, ch. 23, p. 359). */
     fun matchSiblingsAgree(agree: Boolean): Reading =
-        Reading(key = "reading.MatchSiblings", arg = "reading.MatchSiblings.${if (agree) "AGREE" else "DISAGREE"}", source = Sources.WHITE_BERYL_MATCH_SIBLINGS)
+        Reading(key = "reading.MatchSiblings.${if (agree) "AGREE" else "DISAGREE"}", source = Sources.WHITE_BERYL_MATCH_SIBLINGS)
 
     /** The couple's deciding pebble [p] over the bad years (WB vol. 1, ch. 23, pp. 353–354, and the notes). */
     fun badYearPebble(p: BadYearPebble): Reading =
-        Reading(key = "reading.BadYearPebble", arg = "reading.BadYearPebble.${p.name}", source = Sources.WHITE_BERYL_MATCH_PEBBLE)
+        Reading(key = "reading.BadYearPebble.${p.name}", source = Sources.WHITE_BERYL_MATCH_PEBBLE)
 
     /**
      * The match together [w] (ROADMAP R4): the kinds of wife read as a whole, in general, and over them the karma
@@ -3069,34 +3059,34 @@ object Texts {
      * Remedy rows are gathered into its own.
      */
     fun matchTogether(w: MatchWhole, remedies: List<String>): Reading = Reading(
-        key = "reading.MatchTogether", arg = "reading.MatchTogether.${w.name}", source = Sources.WHITE_BERYL_MATCH_TOGETHER,
+        key = "reading.MatchTogether.${w.name}", source = Sources.WHITE_BERYL_MATCH_TOGETHER,
         also = listOf(Sources.REMOVING_THE_TARNISH), alsoRows = remedies, listsRites = true,
     )
 
     /** The kind of spouse [k] an aspect makes (WB vol. 1, ch. 23, p. 355; *Removing the Tarnish*, reply 113). */
     fun spouseKind(k: SpouseKind): Reading =
-        Reading(key = "reading.SpouseKind", arg = "reading.SpouseKind.${k.name}", source = Sources.WHITE_BERYL_SPOUSE_KIND, also = listOf(Sources.REMOVING_THE_TARNISH))
+        Reading(key = "reading.SpouseKind.${k.name}", source = Sources.WHITE_BERYL_SPOUSE_KIND, also = listOf(Sources.REMOVING_THE_TARNISH))
 
     /** The two destinies' elements [pair] set together (WB vol. 1, ch. 23, p. 357). */
     fun matchDestiny(pair: Pair<Element, Element>): Reading =
-        Reading(key = "reading.MatchDestiny", arg = "reading.MatchDestiny.${pair.first.name}_${pair.second.name}", source = Sources.WHITE_BERYL_MATCH)
+        Reading(key = "reading.MatchDestiny.${pair.first.name}_${pair.second.name}", source = Sources.WHITE_BERYL_MATCH)
 
     /** A bad year for marriage [y] a spouse is born in (WB vol. 1, ch. 23, pp. 353–354). */
-    fun badYear(y: BadYear): Reading = Reading(key = "reading.BadYear", arg = "reading.BadYear.${y.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    fun badYear(y: BadYear): Reading = Reading(key = "reading.BadYear.${y.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
 
     /** Two spouses of the same kind of year [k], not to be joined (WB vol. 1, ch. 23, pp. 351–352). */
-    fun matchSameKind(k: PowerYear): Reading = Reading(key = "reading.MatchSameKind", arg = "reading.MatchSameKind.${k.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    fun matchSameKind(k: PowerYear): Reading = Reading(key = "reading.MatchSameKind.${k.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
 
     /** Husband and wife of one year animal [a] (WB vol. 1, ch. 23, p. 353). */
-    fun matchSameAnimal(a: Animal): Reading = Reading(key = "reading.MatchSameAnimal", arg = "reading.MatchSameAnimal.${a.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    fun matchSameAnimal(a: Animal): Reading = Reading(key = "reading.MatchSameAnimal.${a.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
 
     /** Husband and wife of one element [e] with years of sexes [s] (WB vol. 1, ch. 23, p. 353); null where WB's line is not read. */
     fun matchSameElement(e: Element, s: YearSexes): Reading? = "reading.MatchSameElement.${e.name}_${s.name}".let { k ->
-        if (Catalog.textOrNull(k) == null) null else Reading(key = "reading.MatchSameElement", arg = k, source = Sources.WHITE_BERYL_MATCH_YEARS)
+        if (Catalog.textOrNull(k) == null) null else Reading(key = k, source = Sources.WHITE_BERYL_MATCH_YEARS)
     }
 
     /** The two birth mewas meeting as [m] (WB vol. 1, ch. 23, p. 363). */
-    fun matchMewa(m: MatchMewa): Reading = Reading(key = "reading.MatchMewa", arg = "reading.MatchMewa.${m.name}", source = Sources.WHITE_BERYL_MATCH_MEWA)
+    fun matchMewa(m: MatchMewa): Reading = Reading(key = "reading.MatchMewa.${m.name}", source = Sources.WHITE_BERYL_MATCH_MEWA)
 
     /** The natal trigrams [a] and [b] meeting (WB vol. 1, ch. 23, pp. 361–362); null where they meet in no kind read. */
     fun matchTrigram(a: Trigram, b: Trigram): Reading? {
@@ -3106,89 +3096,89 @@ object Texts {
             kind.good -> kind.name
             else -> kind.pair(a, b)!!.let { (x, y) -> "${kind.name}.${x.name}_${y.name}" }
         }
-        return Reading(key = "reading.MatchTrigram", arg = "reading.MatchTrigram.$arg", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
+        return Reading(key = "reading.MatchTrigram.$arg", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
     }
 
     /** The children of the natal trigrams [a] and [b] (WB vol. 1, ch. 23, p. 363); null where WB names no number. */
     fun matchTrigramChildren(a: Trigram, b: Trigram): Reading? = MatchReckoning.trigramChildren(a, b)?.let { (x, y) ->
-        Reading(key = "reading.MatchTrigramChildren", arg = "reading.MatchTrigramChildren.${x.name}_${y.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
+        Reading(key = "reading.MatchTrigramChildren.${x.name}_${y.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
     }
 
     /** One of the eight hand-wavers, born on the natal trigram [t] (WB vol. 1, ch. 23, p. 362). */
-    fun matchHandWaver(t: Trigram): Reading = Reading(key = "reading.MatchHandWaver", arg = "reading.MatchHandWaver.${t.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
+    fun matchHandWaver(t: Trigram): Reading = Reading(key = "reading.MatchHandWaver.${t.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
 
     /** A spouse's life force falling on the stage [s] of the other's year (WB vol. 1, ch. 23, pp. 363–364). */
-    fun matchRiseDecline(s: Sector): Reading = Reading(key = "reading.MatchRiseDecline", arg = "reading.MatchRiseDecline.${s.name}", source = Sources.WHITE_BERYL_MATCH_RISE)
+    fun matchRiseDecline(s: Sector): Reading = Reading(key = "reading.MatchRiseDecline.${s.name}", source = Sources.WHITE_BERYL_MATCH_RISE)
 
     /** A spouse's stage counted from the parent [p], among the good six or not (WB vol. 1, ch. 23, pp. 359–360). */
     fun matchParentStage(p: MatchParent, good: Boolean): Reading =
-        Reading(key = "reading.MatchParentStage", arg = "reading.MatchParentStage.${p.name}.${if (good) "GOOD" else "BAD"}", source = Sources.WHITE_BERYL_MATCH_PARENTS)
+        Reading(key = "reading.MatchParentStage.${p.name}.${if (good) "GOOD" else "BAD"}", source = Sources.WHITE_BERYL_MATCH_PARENTS)
 
     /** A bad year by mewa path [y] (WB vol. 1, ch. 23, p. 354). */
-    fun mewaPathYear(y: MewaPathYear): Reading = Reading(key = "reading.MewaPathYear", arg = "reading.MewaPathYear.${y.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    fun mewaPathYear(y: MewaPathYear): Reading = Reading(key = "reading.MewaPathYear.${y.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
 
     /** A birth on a natal trigram read one by one [l] (WB vol. 1, ch. 23, p. 362). */
-    fun matchTrigramLine(l: MatchTrigramLine): Reading = Reading(key = "reading.MatchTrigramLine", arg = "reading.MatchTrigramLine.${l.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
+    fun matchTrigramLine(l: MatchTrigramLine): Reading = Reading(key = "reading.MatchTrigramLine.${l.name}", source = Sources.WHITE_BERYL_MATCH_TRIGRAM)
 
     /** A named list of pairs of year animals [l] (WB vol. 1, ch. 23, pp. 352–353). */
-    fun matchPairList(l: PairList): Reading = Reading(key = "reading.MatchPairList", arg = "reading.MatchPairList.${l.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    fun matchPairList(l: PairList): Reading = Reading(key = "reading.MatchPairList.${l.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
 
     /** A pair of year animals read one by one [l] (WB vol. 1, ch. 23, pp. 352–353). */
-    fun matchPairLine(l: PairLine): Reading = Reading(key = "reading.MatchPairLine", arg = "reading.MatchPairLine.${l.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
+    fun matchPairLine(l: PairLine): Reading = Reading(key = "reading.MatchPairLine.${l.name}", source = Sources.WHITE_BERYL_MATCH_YEARS)
 
     /** Husband and wife joined in the planet [p] (WB vol. 1, ch. 23, p. 360). */
-    fun matchPlanet(p: MatchPlanet): Reading = Reading(key = "reading.MatchPlanet", arg = "reading.MatchPlanet.${p.name}", source = Sources.WHITE_BERYL_MATCH_PLANET)
+    fun matchPlanet(p: MatchPlanet): Reading = Reading(key = "reading.MatchPlanet.${p.name}", source = Sources.WHITE_BERYL_MATCH_PLANET)
     /** Point 10 for one pair of birth months or days: they [agree] when they meet as nothing bad. */
-    fun matchTime(agree: Boolean): Reading = Reading(key = "reading.MatchTime", arg = "reading.MatchTime.${if (agree) "AGREE" else "DISAGREE"}", source = Sources.WHITE_BERYL_MATCH_TIMES)
+    fun matchTime(agree: Boolean): Reading = Reading(key = "reading.MatchTime.${if (agree) "AGREE" else "DISAGREE"}", source = Sources.WHITE_BERYL_MATCH_TIMES)
 
     /** The *ni sha* reckoning [r] (WB vol. 1, ch. 23, p. 359). */
-    fun matchNiSha(r: NiSha): Reading = Reading(key = "reading.MatchNiSha", arg = "reading.MatchNiSha.${r.name}", source = Sources.WHITE_BERYL_MATCH)
+    fun matchNiSha(r: NiSha): Reading = Reading(key = "reading.MatchNiSha.${r.name}", source = Sources.WHITE_BERYL_MATCH)
 
     /** The aspect [force] in the stage [sector] of its rise and decline at the birth (WB vol. 1, ch. 22, pp. 331–333). */
     fun riseDecline(force: Force, sector: Sector): Reading =
-        Reading(key = "reading.RiseDecline", arg = "reading.RiseDecline.${force.name}.${sector.name}", source = Sources.WHITE_BERYL_RISE_DECLINE)
+        Reading(key = "reading.RiseDecline.${force.name}.${sector.name}", source = Sources.WHITE_BERYL_RISE_DECLINE)
 
     /** The precious pebble [p] white or black (WB vol. 1, ch. 22, p. 262); a speckled one has no reading. */
     fun preciousPebble(p: PreciousPebble, colour: PebbleColour): Reading? = if (colour == PebbleColour.SPECKLED) null else
-        Reading(key = "reading.PreciousPebble", arg = "reading.PreciousPebble.${p.name}.${colour.name}", source = Sources.WHITE_BERYL_PRECIOUS)
+        Reading(key = "reading.PreciousPebble.${p.name}.${colour.name}", source = Sources.WHITE_BERYL_PRECIOUS)
 
     /** Whom the birth month bears on (WB vol. 1, ch. 22, p. 348). */
-    fun raisingMonth(r: RaisingMonth): Reading = Reading(key = "reading.RaisingMonth", arg = "reading.RaisingMonth.${r.name}", source = Sources.WHITE_BERYL_RAISING)
+    fun raisingMonth(r: RaisingMonth): Reading = Reading(key = "reading.RaisingMonth.${r.name}", source = Sources.WHITE_BERYL_RAISING)
 
     /** Whether the birth day makes the child hard or easy to raise (WB vol. 1, ch. 22, p. 348). */
-    fun raisingDay(r: RaisingDay): Reading = Reading(key = "reading.RaisingDay", arg = "reading.RaisingDay.${r.name}", source = Sources.WHITE_BERYL_RAISING)
+    fun raisingDay(r: RaisingDay): Reading = Reading(key = "reading.RaisingDay.${r.name}", source = Sources.WHITE_BERYL_RAISING)
 
     /** The births under the natal mewa [natal], 1 to 9 (WB vol. 1, ch. 22, pp. 288–294). */
     fun birthMewa(natal: Int): Reading =
-        Reading(key = "reading.BirthMewa", arg = "reading.BirthMewa.N$natal", source = Sources.WHITE_BERYL_BIRTH_MEWA)
+        Reading(key = "reading.BirthMewa.N$natal", source = Sources.WHITE_BERYL_BIRTH_MEWA)
 
     /** The reading of the triad of birth years whose luck is [luck] (WB vol. 1, ch. 22, pp. 280–281). */
     fun luckTriad(luck: Element): Reading =
-        Reading(key = "reading.LuckTriad", arg = "reading.LuckTriad.${luck.name}", source = Sources.WHITE_BERYL_LUCK_TRIAD)
+        Reading(key = "reading.LuckTriad.${luck.name}", source = Sources.WHITE_BERYL_LUCK_TRIAD)
 
     /** The reading of a first, middle or last birth year (WB vol. 1, ch. 22, p. 283). */
     fun yearPlace(y: YearPlace): Reading =
-        Reading(key = "reading.YearPlace", arg = "reading.YearPlace.${y.name}", source = Sources.WHITE_BERYL_YEAR_PLACE)
+        Reading(key = "reading.YearPlace.${y.name}", source = Sources.WHITE_BERYL_YEAR_PLACE)
 
     /** The reading of the birth year's aspect [cutter] cutting its aspect [cut] (WB vol. 1, ch. 22, pp. 281–282). */
     fun birthCut(cutter: Force, cut: Force): Reading =
-        Reading(key = "reading.BirthCut", arg = "reading.BirthCut.${cutter.name}_${cut.name}", source = Sources.WHITE_BERYL_CUTS)
+        Reading(key = "reading.BirthCut.${cutter.name}_${cut.name}", source = Sources.WHITE_BERYL_CUTS)
 
     /** A cut of several of the birth year's aspects together (WB vol. 1, ch. 22, pp. 282–283). */
     fun groupCut(g: GroupCut): Reading =
-        Reading(key = "reading.GroupCut", arg = "reading.GroupCut.${g.name}", source = Sources.WHITE_BERYL_CUTS)
+        Reading(key = "reading.GroupCut.${g.name}", source = Sources.WHITE_BERYL_CUTS)
 
     /** The full reading of a first, middle or last birth year (WB vol. 1, ch. 22, pp. 283–284). */
     fun yearPlaceFull(y: YearPlace): Reading =
-        Reading(key = "reading.YearPlaceFull", arg = "reading.YearPlaceFull.${y.name}", source = Sources.WHITE_BERYL_YEAR_PLACE)
+        Reading(key = "reading.YearPlaceFull.${y.name}", source = Sources.WHITE_BERYL_YEAR_PLACE)
 
     /** A reading of the parents' trigrams at the birth (WB vol. 1, ch. 22, p. 326). */
     fun birthOmen(o: BirthOmen): Reading =
-        Reading(key = "reading.BirthOmen", arg = "reading.BirthOmen.${o.name}", source = Sources.WHITE_BERYL_PARENTS_TRIGRAMS)
+        Reading(key = "reading.BirthOmen.${o.name}", source = Sources.WHITE_BERYL_PARENTS_TRIGRAMS)
 
     /** An obstacle of the year that comes with a spouse's, a parent's or a son's signs (WB vol. 1, ch. 24, pp. 388, 390, 409). */
     fun kinObstacle(o: KinObstacle): Reading =
-        Reading(key = "reading.KinObstacle", arg = "reading.KinObstacle.${o.name}", source = Sources.WHITE_BERYL_KIN_OBSTACLES)
+        Reading(key = "reading.KinObstacle.${o.name}", source = Sources.WHITE_BERYL_KIN_OBSTACLES)
 
     /** The mewa of each natal group and the year's mewa its readings name (pp. 405–408); a natal mewa of the three whites is "W". */
     val YEAR_MEWA: Map<String, List<String>> = mapOf(
