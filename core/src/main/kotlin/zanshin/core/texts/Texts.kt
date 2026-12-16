@@ -2453,14 +2453,19 @@ object Texts {
 
     /**
      * The predictive pebble of [force], white, black or speckled (pp. 384–385; a speckled one reads p. 381–384's one
-     * white and one black, D16); with [force] null, all four white or all four black.
+     * white and one black, D16: that pebble's own text and remedy, after what makes it weaker); with [force] null, all
+     * four white or all four black.
      */
-    fun yearPredictive(force: Force?, colour: PebbleColour): Reading =
-        Reading(
-            key = "reading.YearPredictive." + if (force == null) "ALL_${colour.name}" else "${force.name}.${colour.name}",
+    fun yearPredictive(force: Force?, colour: PebbleColour): Reading {
+        val mixed = force?.takeIf { colour == PebbleColour.SPECKLED }?.let { "reading.YearPebble.${it.name}.WB" }
+        return Reading(
+            key = "reading.YearPredictive." + if (force == null) "ALL_${colour.name}" else if (mixed != null) colour.name else "${force.name}.${colour.name}",
+            arg = mixed,
+            alsoRows = listOfNotNull(mixed),
             source = Sources.WHITE_BERYL_PREDICTIVE,
             also = listOf(Sources.MOONBEAMS),
         )
+    }
 
     /**
      * A stage of the energy; an aspect in one of the six bad stages also reads its decline (WB vol. 1, p. 409), whose
