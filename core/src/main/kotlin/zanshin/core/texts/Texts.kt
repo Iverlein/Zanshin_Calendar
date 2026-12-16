@@ -66,6 +66,7 @@ import zanshin.core.tibetan.IllnessPebble
 import zanshin.core.tibetan.IllnessYearPair
 import zanshin.core.tibetan.IllnessHelper
 import zanshin.core.tibetan.IllnessTreeVerdict
+import zanshin.core.tibetan.IllnessAspect
 import zanshin.core.tibetan.IllnessClass
 import zanshin.core.tibetan.LineGroup
 import zanshin.core.tibetan.LineStage
@@ -2375,9 +2376,9 @@ object Texts {
         ElementQuarter.CHILD, ElementQuarter.ENEMY -> Tone.NEUTRAL
     }
 
-    /** The grave mansions, reckoned for the dead and with no reading for the living's day (docs/sources/personal-mansions.md). */
+    /** The grave mansions, reckoned for the dead and with no reading for the living's day, one text for both (docs/sources/personal-mansions.md). */
     val GRAVE_MANSION: Map<GraveMansion, Reading> =
-        keyed(*GraveMansion.entries.map { it to Reading(source = Sources.WHITE_BERYL_ELEMENT_MANSIONS) }.toTypedArray())
+        GraveMansion.entries.associateWith { Reading(key = "reading.GraveMansion", source = Sources.WHITE_BERYL_ELEMENT_MANSIONS) }
 
     /** The la's element, the mother of the life force's (WB vol. 1, p. 253). */
     val LA_ELEMENT = Reading(source = Sources.WHITE_BERYL_LA, key = "reading.LaElement")
@@ -2400,9 +2401,14 @@ object Texts {
         Reading(key = "reading.ElementIllness.${it.name}", source = Sources.WHITE_BERYL_ELEMENT_ILLNESS)
     }
 
-    /** The Explanatory Tantra's six seasons, their food and conduct (ch. 14). */
-    val MEDICAL_SEASON: Map<MedicalSeason, Reading> =
-        keyed(*MedicalSeason.entries.map { it to Reading(source = Sources.FOUR_TANTRAS_SEASONS) }.toTypedArray())
+    /** The Explanatory Tantra's six seasons, their food and conduct (ch. 14); the two halves of winter share theirs. */
+    val MEDICAL_SEASON: Map<MedicalSeason, Reading> = MedicalSeason.entries.associateWith {
+        val winter = it == MedicalSeason.EARLY_WINTER || it == MedicalSeason.LATE_WINTER
+        Reading(
+            key = "reading.MedicalSeason.${it.name}", source = Sources.FOUR_TANTRAS_SEASONS,
+            then = if (winter) listOf("reading.MedicalSeason.WINTER") else emptyList(),
+        )
+    }
 
     fun ownDayTone(d: OwnDay): Tone = when (d) {
         OwnDay.ENEMY_WEEKDAY -> Tone.BAD
@@ -2805,24 +2811,53 @@ object Texts {
     /** The illness, spirits and rite of the trigram [t] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 427–428). */
     fun illnessTrigram(t: Trigram): Reading = Reading(key = "reading.IllnessTrigram.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
 
-    /** The illness, spirits and rite of the day animal [a] of falling ill (ROADMAP H2b; WB vol. 1, ch. 25, pp. 428–429). */
-    fun illnessDay(a: Animal): Reading = Reading(key = "reading.IllnessDay.${a.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+    /**
+     * The illness, spirits and rite of the day animal [a] of falling ill (ROADMAP H2b; WB vol. 1, ch. 25, pp. 428–429),
+     * then whom it falls heavier on.
+     */
+    fun illnessDay(a: Animal): Reading = Reading(
+        key = "reading.IllnessDay.${a.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET,
+        then = listOf("reading.IllnessDay.${if (a in ILLNESS_DAY_MEN) "MAN" else "WOMAN"}"),
+    )
+    private val ILLNESS_DAY_MEN = setOf(Animal.TIGER, Animal.DRAGON, Animal.HORSE)
 
-    /** The illness, spirits, rites and ransom of the mewa [n] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 431–433). */
-    fun illnessMewa(n: Int): Reading = Reading(key = "reading.IllnessMewa.$n", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+    /**
+     * The illness, spirits, rites and ransom of the mewa [n] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25,
+     * pp. 431–433), then when its ransom is sent, the green's to the water in its own text, and what is counted with it.
+     */
+    fun illnessMewa(n: Int): Reading = Reading(
+        key = "reading.IllnessMewa.$n", source = Sources.WHITE_BERYL_ILLNESS_ONSET,
+        then = listOfNotNull(
+            when (n) { 1, 6, 8 -> "SUNRISE"; 2, 3 -> "SUNSET"; 5, 7, 9 -> "NOON"; else -> null },
+            "COUNT",
+        ).map { "reading.IllnessMewa.$it" },
+    )
 
-    /** The spirit of [kind] under the mewa [n] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 433–435). */
-    fun illnessSpirit(n: Int, kind: IllnessSpiritKind): Reading =
-        Reading(key = "reading.IllnessSpirit.$n.${kind.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET)
+    /**
+     * The spirit of [kind] under the mewa [n] one fell ill under (ROADMAP H2b; WB vol. 1, ch. 25, pp. 433–435): its
+     * name and rite are the kind's rows, what raises the danger and the illness the mewa's.
+     */
+    fun illnessSpirit(n: Int, kind: IllnessSpiritKind): Reading = "reading.IllnessSpirit.$n".let {
+        Reading(key = "$it.${kind.name}", source = Sources.WHITE_BERYL_ILLNESS_ONSET, then = listOf(it), alsoRows = listOf(it))
+    }
 
     /** The illness of the five pebbles' [split], keyed `FIRE4_EARTH1` (ROADMAP H2c; WB vol. 1, ch. 25, pp. 435–436). */
     fun illnessSplit(split: String): Reading = Reading(key = "reading.IllnessSplit.$split", source = Sources.WHITE_BERYL_ILLNESS_FIVE)
 
-    /** One of the sixteen fought pebbles, white or black (ROADMAP H2d; WB vol. 1, ch. 25, pp. 445–447). */
-    fun illnessPebble(p: IllnessPebble): Reading = Reading(
-        key = "reading.IllnessPebble.${p.time.name}.${p.aspect.name}.${if (p.white) "WHITE" else "BLACK"}",
-        source = Sources.WHITE_BERYL_ILLNESS_NINETEEN,
-    )
+    /**
+     * One of the sixteen fought pebbles, white or black (ROADMAP H2d; WB vol. 1, ch. 25, pp. 445–447); a black one of
+     * the rise and decline says first that the aspect stands in decline.
+     */
+    fun illnessPebble(p: IllnessPebble): Reading {
+        val entry = "reading.IllnessPebble.${p.time.name}.${p.aspect.name}.${if (p.white) "WHITE" else "BLACK"}"
+        val declines = !p.white && (p.aspect == IllnessAspect.LIFE_RISE || p.aspect == IllnessAspect.BODY_RISE)
+        return if (declines) classed("reading.IllnessPebble.${p.aspect.name}.BLACK", entry, Sources.WHITE_BERYL_ILLNESS_NINETEEN)
+        else Reading(key = entry, source = Sources.WHITE_BERYL_ILLNESS_NINETEEN)
+    }
+
+    /** The text of the class [key] first, then the [entry]'s own text and rows. */
+    private fun classed(key: String, entry: String, source: Source): Reading =
+        Reading(key = key, source = source, then = listOf(entry), alsoRows = listOf(entry))
 
     /** The spirit by the planet of the weekday [w] of falling ill (ROADMAP H2d; WB vol. 1, ch. 25, p. 447). */
     fun illnessPlanet(w: Weekday): Reading = Reading(key = "reading.IllnessPlanet.${w.name}", source = Sources.WHITE_BERYL_ILLNESS_NINETEEN)
@@ -2839,7 +2874,10 @@ object Texts {
     fun illnessFlee(t: Trigram): Reading = Reading(key = "reading.IllnessFlee.${t.name}", source = Sources.WHITE_BERYL_ILLNESS_RITES)
 
     /** Where the progressed year reaches, the life force against its life force [k] (ROADMAP H2e; WB vol. 1, ch. 25, p. 426). */
-    fun illnessReach(k: Kinship): Reading = Reading(key = "reading.IllnessReach.${k.name}", source = Sources.WHITE_BERYL_ILLNESS_YEAR)
+    fun illnessReach(k: Kinship): Reading = Reading(
+        key = "reading.IllnessReach.${if (k == Kinship.MOTHER || k == Kinship.FRIEND) "RECOVERS" else k.name}",
+        source = Sources.WHITE_BERYL_ILLNESS_YEAR,
+    )
 
     /** The spirit by the power [e] and the sky year's pair [pair] (ROADMAP H2e; WB vol. 1, ch. 25, pp. 426–427). */
     fun illnessYear(e: Element, pair: IllnessYearPair): Reading =
@@ -2866,8 +2904,10 @@ object Texts {
     fun illnessBlack(n: Int): Reading = Reading(key = "reading.IllnessBlack.$n", source = Sources.WHITE_BERYL_ILLNESS_BOARD)
 
     /** The class [c] of the body's fifteen pebbles, with its rites (ROADMAP R5; WB vol. 1, ch. 25, p. 425; the notes, vol. 2, p. 496). */
-    fun illnessClass(c: IllnessClass): Reading =
-        Reading(key = "reading.IllnessClass.${c.name}", source = Sources.WHITE_BERYL_ILLNESS_CLASSES)
+    fun illnessClass(c: IllnessClass): Reading = "reading.IllnessClass.${c.name}".let {
+        if (c == IllnessClass.WHITE_THIRD) Reading(key = it, source = Sources.WHITE_BERYL_ILLNESS_CLASSES)
+        else classed("reading.IllnessClass.CONDITIONS", it, Sources.WHITE_BERYL_ILLNESS_CLASSES)
+    }
 
     /**
      * The illness together (ROADMAP R5): the rites the reckonings of the illness lay, gathered; [remedies] the catalog keys
@@ -2919,8 +2959,10 @@ object Texts {
         Reading(key = "reading.DeadRebirthDay.${animal.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
 
     /** The realm [r] the dead is born into by the hour of death (WB vol. 2, ch. 29, p. 71). */
-    fun deadRebirthHour(r: DeadRebirth): Reading =
-        Reading(key = "reading.DeadRebirthHour.${r.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH)
+    fun deadRebirthHour(r: DeadRebirth): Reading = Reading(
+        key = "reading.DeadRebirthHour.${r.name}", source = Sources.WHITE_BERYL_DEAD_REBIRTH,
+        alsoRows = if (r == DeadRebirth.GOD || r == DeadRebirth.HUMAN) emptyList() else listOf("reading.DeadRebirthHour.TURNED"),
+    )
 
     /** Check [n] (1–8) of the thirty's [point], of colour [colour], and for a black one its remedy (WB vol. 1, ch. 26, pp. 454–471; D23). */
     fun thirtyCheck(point: ThirtyPoint, n: Int, colour: PebbleColour): Reading = Reading(
@@ -2946,11 +2988,14 @@ object Texts {
     /** The old kind [k] (the provisions of the old, WB vol. 2, ch. 29, pp. 77–79). */
     fun deadOldKind(k: DeadOldKind): Reading = Reading(key = "reading.DeadOldKind.${k.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
 
-    /** The other round of the old, by companion and son, for one of [g] whose age no kind names (WB vol. 2, ch. 29, p. 79). */
-    fun deadOldRound(g: Gender): Reading = Reading(key = "reading.DeadOldRound.${g.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
+    /** The other round of the old, by companion and son, alike for a man and a woman whose age no kind names (WB vol. 2, ch. 29, p. 79). */
+    fun deadOldRound(@Suppress("UNUSED_PARAMETER") g: Gender): Reading = Reading(key = "reading.DeadOldRound", source = Sources.WHITE_BERYL_DEAD_LATER)
 
     /** Who may not handle the corpse by the mewa of death [m] (WB vol. 2, ch. 29, p. 93). */
-    fun deadHandlerMewa(m: Int): Reading = Reading(key = "reading.DeadHandlerMewa.$m", source = Sources.WHITE_BERYL_DEAD_LATER)
+    fun deadHandlerMewa(m: Int): Reading = Reading(
+        key = "reading.DeadHandlerMewa.$m", source = Sources.WHITE_BERYL_DEAD_LATER,
+        then = if (m in setOf(3, 5, 6)) listOf("reading.DeadHandlerMewa.NO_TASK") else emptyList(),
+    )
 
     /** Who may not handle the corpse by the trigram of death [t] (WB vol. 2, ch. 29, p. 93). */
     fun deadHandlerTrigram(t: Trigram): Reading = Reading(key = "reading.DeadHandlerTrigram.${t.name}", source = Sources.WHITE_BERYL_DEAD_LATER)
