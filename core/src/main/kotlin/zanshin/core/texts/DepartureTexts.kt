@@ -46,7 +46,7 @@ object DepartureTexts {
             under("KHAM_YU") -> listOf("${case.substringBeforeLast('.')}.${f.tone.name}")
             under("TRIGRAM.SAME") -> listOf("TRIGRAM.SAME", case)
             under("MEWA.OBSTACLE") -> listOf("MEWA.OBSTACLE", case)
-            under("YEAR.LOG_MEN") && last != "GAIN" -> listOf("YEAR.LOG_MEN.BAD", case)
+            under("YEAR.LOG_MEN") && last != "GAIN" -> listOf(case, "YEAR.LOG_MEN.BAD")
             under("YEAR.FLOURISH") -> listOf(case, "YEAR.FLOURISH")
             under("YEAR.AGE") -> listOf("YEAR.AGE", case)
             under("MANSION.GOOD") -> listOf("MANSION.GOOD")
