@@ -49,7 +49,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 26 | R6–R8 Ch. 27's small reckonings: by the year, the rounds by age, and those of the asking time — R6, R7 and R8 built 2026-10-31 (blocks 61–63) | M | What WB gathers at the end of the circles' chapter and the app left out: the four starting points of p. 17, the la's wandering and decline, the grave entered, the end of the womb, the birth by the year's power (R6); the rounds by age of pp. 18–19 (R7); the month for one gone abroad and the reckonings of the asking time, pp. 13–14 and 19 (R8). The meadow's ornament (p. 22) stays out: what the five of a group are is open (question 216), and KD's worked sheet, recomputed, fits its first group only (claims/kd-meadow-sheet-not-reproduced.md) | R6 first |
 | 27 | [U22–U26](#u22-26) The third UX review: the common day's first screen — planned 2026-12-12, built 2026-12-13 (blocks 93–95) | M | The common Tibetan day reads as a trading screen: red and green told apart by hue alone (1.33–1.47:1 between them), counters, pills, a filled toggle. Five items by the studies the section names: tones with a shape each and, by D25, without green; the tone beside the numeral; the counts only where they say something; marks that are not buttons; the header and the sky line quieter. No side, tone or reading changes | D25–D28 decided 2026-12-13, the recommended option of each |
 | 28 | [U27–U29](#u27-29) The fourth UX review: the day as a leaf — planned and built 2026-12-13 (blocks 96–98) | M | The third review took the colours off the common day and left its forty-odd marks on one screen. Of five front pages built as prototypes the owner chose the leaf and the drawer (D29): the first screen holds the date, the month and year, the day's statement and the hour strip, and everything else stands in a drawer whose edge names the sections; both pages (D30), the In brief row first in the drawer (D31) | D29–D31, decided |
-| 29 | [X11–X18](#x11-18) The readings for a beginner — the two day pages built 2026-12-16 (blocks 99–104); the reckonings (block 105) wait for the owner's reading (D36) | L | The texts say what the verse says and not what it means: terms, rites and spirits are never explained, five families of the day pages repeat most of their words, and the strongest voices answer in images. A card per term, class texts written once, the day pages reworded, then the reckonings | D32–D36; four small readings |
+| 29 | [X11–X18](#x11-18) The readings for a beginner — built 2026-12-16 (blocks 99–105); X18's two readers are still to read ten sheets | L | The texts say what the verse says and not what it means: terms, rites and spirits are never explained, five families of the day pages repeat most of their words, and the strongest voices answer in images. A card per term, class texts written once, the day pages reworded, then the reckonings | D32–D36; four small readings |
 
 ## Blocks
 
@@ -162,7 +162,7 @@ moves up as soon as it is unblocked.
 | <a id="block-102"></a>102 | [X14](#x14) The strongest voices in plain words — built 2026-12-16 | C, D | [101](#block-101) | Built: the combinations, pairs, yogas, weekdays, mansions, special days and periods reworded from the Tibetan. Was: Build block 102: X14, the combinations, pairs, yogas, weekdays, mansions, special days, periods and links rewritten from the Tibetan. |
 | <a id="block-103"></a>103 | [X15](#x15) Fragments and notes — built 2026-12-16 | A, C, D | [100](#block-100) | Built: the weekdays' and dates' fragments whole phrases, eleven notes of the day pages cut. Was: Build block 103: X15, every fragment a whole phrase, every note over 60 words cut. |
 | <a id="block-104"></a>104 | [X16](#x16) The 旧暦 page — built 2026-12-16 | — | [99](#block-99), [101](#block-101) | Built: the stations, lodges, stars, markers and selected days. Was: Build block 104: X16, the stations, lodges, stars, markers and selected days in the 六曜's manner. |
-| <a id="block-105"></a>105 | [X17](#x17) The reckonings — planned 2026-12-16 | A, B | [99](#block-99)–[104](#block-104); D36 | Build block 105: X17, the reckonings' readings, section by section, the most repeated first. |
+| <a id="block-105"></a>105 | [X17](#x17) The reckonings — built 2026-12-16 | A, B | [99](#block-99)–[104](#block-104); D36 | Built: some 190 families with their line under the title, crossed readings composed, 36 words explained, eleven long notes cut. Was: Build block 105: X17, the reckonings' readings, section by section, the most repeated first. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -4481,7 +4481,7 @@ X, so that the owner reads the wording once. The blocks are
   languages, since it shows a reading opened; the listing's "every
   reading explained" line read against a sheet.
 
-### <a id="x11-18"></a>X11–X18. The readings for a beginner — planned 2026-12-16, the day pages built the same day
+### <a id="x11-18"></a>X11–X18. The readings for a beginner — planned and built 2026-12-16
 
 The owner, 2026-12-16: the texts are a direct translation in which "a lot
 of repeating fragments" bloat the notes and "short translated fragments"
@@ -4695,7 +4695,25 @@ As they were put:
   the lodges' readings.
 - **Block.** [104](#block-104); no reading: the pool holds §22 and §59.
 
-#### <a id="x17"></a>X17 The reckonings — L
+#### <a id="x17"></a>X17 The reckonings — L — built 2026-12-16
+
+- **Built.** The owner read the day pages and asked for the reckonings the
+  same way (D36). The sentence each family carried in every entry stands
+  once under the title; 36 words of the reckonings (the aspects of a birth
+  year, the rites, the spirits) have their line at the foot of the sheet,
+  from the dictionaries ([tmz:box425](sources/corpus/tmz/tmz.md#tmz-box425)).
+  Readings crossed from two values are composed from the two. The
+  families' text fell from 112,400 words to 88,600, the worst share of
+  repeated words from 87 % to 19 %. "Vitality" and "life force", "power"
+  and "destiny" were two names for one aspect each, and are one; "cuts
+  inward" is "overcomes" wherever a reader would meet it unexplained. The
+  eleven notes of the screens, up to 204 words, are 27 to 47.
+- **Left as the source leaves them.** Names and images whose sense no
+  dictionary and no passage of the pool settles stand as plainly as they
+  can be said: the *rnga zor*, *mdun bsdebs* and *gru khyer* years, the
+  market wood of one bride, the beer's mouth, the dagger-mouth, the foot
+  pebble, the corpse's load and the bone sent into the ground of the
+  burning, the red hill and the water tips among the reasons of a death.
 
 - **Work.** By repeated words, most first: the bride's going, the thirty
   starting points, the signs of the moment, the year's and the month's

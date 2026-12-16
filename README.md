@@ -66,7 +66,7 @@ readings of that day and sunrise, solar noon and sunset for your place.
 - **Health:** what falling ill today means by the date, the weekday,
   the link and the goddess of the day, the four perilous days; where the
   la sits by the date and moves through the day; the day's mansion as a
-  quarter of your element, the la's element, the vitality and body of
+  quarter of your element, the la's element, the life force and body of
   the date and the year of age on the seven-red; the medical works as
   the day is weighed; the Four Tantras' humours and seasons; and each
   element's illness, where it lies, its door and its signs; and the
@@ -116,8 +116,8 @@ readings of that day and sunrise, solar noon and sunset for your place.
   turning slowly by itself; a tap quickens it a bit, a swipe a lot,
   and a finger held on it holds it until released. Shown alone on the whole screen if you wish, the screen kept on
   if you ask. Also a live wallpaper, the same wheel on the home screen.
-- The day's readings are written for a beginner: one line on what the thing is, then
-  what it means today; the almanac's omens for a birth or a death are folded
+- The readings of the day and of the reckonings are written for a beginner: one line
+  on what the thing is, then what it means for you; the almanac's omens for a birth or a death are folded
   below, and the rites and spirits a sheet names are explained at its foot.
 - Every Tibetan term and kanji shows its English on tap; every reading comes
   from a published source, listed in About & sources.

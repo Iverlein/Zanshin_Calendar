@@ -295,7 +295,7 @@ f. 156a/b, f. 158a; Moonbeams ff. 5b–6b), in `Forces.kt`:
 
 | Aspect | Rule |
 | --- | --- |
-| Vitality (srog) | the element of the animal's direction: tiger, hare wood; snake, horse fire; monkey, bird iron; mouse, pig water; ox, dragon, sheep, dog earth |
+| Life force (srog) | the element of the animal's direction: tiger, hare wood; snake, horse fire; monkey, bird iron; mouse, pig water; ox, dragon, sheep, dog earth |
 | Body (lus) | from a key element by animal (water for tiger, hare, bird, monkey; wood for ox, sheep, horse, mouse; iron for dog, dragon, pig, snake): the year's element the same as the key gives iron, feeding it wood, fed by it water, overcoming it earth, overcome by it fire |
 | Destiny (dbang thang) | the element of the year |
 | Luck (klung rta) | tiger, horse, dog iron; mouse, dragon, monkey wood; bird, ox, snake water; pig, sheep, hare fire |
@@ -307,7 +307,7 @@ it), enemy (it overcomes yours). Two readings use it:
 
 - **The day, the month and the hours**, from the divination of health
   (White Beryl ff. 295b–299a; Moonbeams ff. 31b–32a), which sets the
-  person's vitality and body against those of the present year, month, day
+  person's life force and body against those of the present year, month, day
   and hour. The month's destiny element follows from the year's
   by the month's animal: tiger, hare, mouse and ox months take its son,
   dragon and snake its friend, horse and sheep its enemy, monkey and bird
@@ -339,7 +339,7 @@ black for wood, fire or iron, son one white and one black, enemy two black
 schematic charts write them, ○ for white and × for black. The year's
 balloon shows these four; the full reckoning of the year, with the other
 basic signs, is the year of age below. The life-spirit (bla, the element
-that feeds the vitality) is not one of the four aspects the charts
+that feeds the life force) is not one of the four aspects the charts
 compare, so it is not shown.
 
 The rules and the direction were read in Gyurme Dorje's edition, *Tibetan
@@ -391,7 +391,7 @@ notes, pp. 495, 502; D16, decided 2026-10-20). The predictive pebble goes
 on whichever places are more, and on a tie a speckled one is laid (p. 490)
 (`YearReckoning.places`, `predictive`). Gyurme Dorje's chart 6.2 counts a
 son's meeting black, which the notes' own table (p. 489) rules out; on his
-chart the count gives the vitality speckled (3:3), the body white, the
+chart the count gives the life force speckled (3:3), the body white, the
 destiny white where he prints a white and a black, and the luck black.
 
 **Readings.** Each pebble cell reads WB's prediction for that many white or
@@ -415,7 +415,7 @@ mother, 61 own); the seventh (7 enemy, 19 mother, 31 own, 43 son, 55
 friend); the two others of one's triad; the fourth animal counted up
 (backward, illness) and down (forward, death); the progressed sign on
 one's birth sign, on its seventh, or its element the enemy of one's
-vitality; the nine-multiples, the 9th to the 81st, a man's counted up
+life force; the nine-multiples, the 9th to the 81st, a man's counted up
 from the mouse, a woman's from the bird; the combined nine-multiple, the
 9th, 21st … 81st, when every aspect reaches its tomb counting up from its
 element's key (earth and water the wood mouse, wood the fire hare, fire
@@ -429,7 +429,7 @@ the seventh, of its own element and of the element that slays it (wood:
 wood sheep and wood ox, iron sheep and iron ox), the own great tomb as one
 of the four black undertakers (water dragon, wood sheep, fire dog, iron
 ox), and the progressed sign on a tomb year, "slightly bad" (p. 412); the
-tomb sign, the trigram of the year on the tomb trigram of the vitality
+tomb sign, the trigram of the year on the tomb trigram of the life force
 (wood khon, fire khen, iron gin, earth and water zon; p. 415); and the
 mewa's small obstacles: on the present year's mewa (house), on the natal
 (bed), on the two-black (land), the enemy of the natal or fire against
@@ -447,7 +447,7 @@ read for action, as WB itself reads it: «དེ་ལྟར་རྡེལ་�
 treat the black pebbles in earnest", the rites fitted to what matters
 most, to one's means, the place and the time (pp. 415–416). So:
 
-- **What matters most** opens the pebbles: for a man the vitality, for a
+- **What matters most** opens the pebbles: for a man the life force, for a
   child the body, for a woman the destiny, "held the most precious and
   reckoned" (ch. 20, p. 242; p. 416, where people of rank or learning
   hold the luck). WB gives no age for a child; one counts as a child
@@ -458,7 +458,7 @@ most, to one's means, the place and the time (pp. 415–416). So:
 - **Each aspect's predictive pebble** follows, the year's verdict on it,
   with the stage its element's energy stands in under it, then the grid
   of the twenty-four they are counted from.
-- **The stages are named as the energy's**: "Vitality · energy: death
+- **The stages are named as the energy's**: "Life force · energy: death
   stage", never a bare "death"; the reading says the element's energy is
   in its death stage and what WB glosses it as, "prosperity wanes".
 - **Every remedy WB gives is a *Remedy* row**, one row for what the
@@ -482,7 +482,7 @@ WB closes its verdicts: "though the obstacles of the mewa, the trigram and
 the rest are many, in brief they come to four; above all, the verdicts of
 the four classes are gathered" (p. 385). With all six signs reckoned, a
 row reads the four predictive pebbles by the one that matters most
-("The year together · black", "Vitality: white · Body: black · …"), white
+("The year together · black", "Life force: white · Body: black · …"), white
 read beside the others, black or speckled to be mended first; its Remedy
 row gathers the Remedy rows of every black or speckled predictive pebble
 (the one that matters most first), all four black, every bad stage, every
@@ -501,13 +501,13 @@ Then each obstacle of the year graded by Mipham's notes (vol. 2,
 pp. 492–494; `YearReckoning.graded`, `together`, `ObstacleClass`,
 `ObstacleGrade`, family `YearGrade`), its year (the progressed sign's
 for the progressed sign's own) fought against the four aspects, the
-vitality first:
+life force first:
 
 | Obstacles | Grade |
 | --- | --- |
-| The own year, the seventh, the triad, the fourths, the progressed sign on the own and the seventh and against the vitality | harsh where the year meets an aspect as enemy (the notes gloss the triad's "in decline" as meeting the enemy, p. 492); cleared otherwise |
-| The four tomb years, the progressed sign on a tomb | a great danger where the year meets the vitality as itself or its enemy, a small one as mother, friend or son (p. 493) |
-| The combined nine-multiple (once for its elements), the nine-multiple meeting the tomb | the aspects fought against the year's destiny: bad as itself or enemy, mild otherwise, by the vitality (p. 494) |
+| The own year, the seventh, the triad, the fourths, the progressed sign on the own and the seventh and against the life force | harsh where the year meets an aspect as enemy (the notes gloss the triad's "in decline" as meeting the enemy, p. 492); cleared otherwise |
+| The four tomb years, the progressed sign on a tomb | a great danger where the year meets the life force as itself or its enemy, a small one as mother, friend or son (p. 493) |
+| The combined nine-multiple (once for its elements), the nine-multiple meeting the tomb | the aspects fought against the year's destiny: bad as itself or enemy, mild otherwise, by the life force (p. 494) |
 | The black undertaker | bad where the year meets an aspect as enemy (p. 494); cleared otherwise |
 
 An obstacle cleared, and the own year and the seventh at their mother
@@ -782,7 +782,7 @@ relatives (the spouse taken as the other sex where theirs is not set).
   or mixed, weighed "in general" with no count of kinds (the notes,
   p. 524; open question 209), with the couple's one pebble over the bad
   years and the siblings' number; and over the match, that those whose
-  life or vitality is spent, the chronically ill, the poor, those in
+  life or life force is spent, the chronically ill, the poor, those in
   danger of ill speech and those of bad karma are bad even when it agrees
   (WB p. 364; the notes, p. 526), stated, not reckoned (open question
   210). Its Remedy row gathers the Remedy rows of every bad or mixed
@@ -999,7 +999,7 @@ relation's) and a whole date of death (`DeadReckoning`, core
 `tibetan/Dead.kt`; `Reckonings.dead`).
 
 - **The pebbles** (pp. 45–46, with the notes, vol. 2, p. 500): the dead's
-  vitality, body, destiny and luck fight the year of death, the dead's
+  life force, body, destiny and luck fight the year of death, the dead's
   progressed sign, trigram and mewa of the year of age, the rise and
   decline on the year of death, the month and the day of death and, where
   its time is known, the hour of death, the Tibetan day turning at 05:00
@@ -1159,17 +1159,17 @@ has died, a heading with the relation, the name and the dates; under
 "Together" the whole where it holds ("The time of death · the life
 spent") or the line that it falls on neither, and "The remedies
 together"; under "Whether the time of death had come" each aspect's
-deciding pebble ("Vitality · black", "0 places white, 4 black"), its sheet
+deciding pebble ("Life force · black", "0 places white, 4 black"), its sheet
 listing each root's pebbles, or a line for a speckled one; under "The
 reason the death met" each white or black aspect's reason ("Reason by the
-vitality · black"), the elements' cut ("The elements' cut · iron cut by
+life force · black"), the elements' cut ("The elements' cut · iron cut by
 fire") and each time of death ("Hour of death · sheep", "the la cut in the
 ox month"); under "Which spirit carried the dead off" the dead's year
 ("Born in the horse year"), the day where it is named, the weekday ("Died
 on a Tuesday"), the mansion ("Died under Kṛttikā") and the hour; under "Where the dead is reborn, and
 help by virtue" the day, the hour with its realm ("Hour of death · sheep ·
 a hungry ghost") and the year's help by virtue; a line asking
-for what is missing; a closing note on what is reckoned.
+for what is missing; a closing note on what the reckoning asks.
 
 **Not calculated** yet: the element's pebble and the funeral share (the
 fourth examination), the trigram's test of the first examination (its
@@ -1479,7 +1479,7 @@ element (the notes, vol. 2, p. 533; Zhechen Gyaltsab's worked king, a wood
 monkey from the iron bird). Each circle is counted upward through the
 sixty years by the years lived, man or woman alike (reply 139), the
 starting year the first (the owner, 2026-10-25, D19); the year reached is
-fought against the person's vitality, body, destiny and luck, one pebble
+fought against the person's life force, body, destiny and luck, one pebble
 each by ch. 27's rule (p. 3): mother or friend white, son or enemy black,
 earth or water met by itself white, wood, iron or fire black; no
 speckled pebble. Each white or black pebble reads its circle's line for
@@ -1532,9 +1532,9 @@ D21–D23 (open questions 259, 301, 306):
   pair's male year downward, a female one from its female year upward,
   as many places as the years of age, the pair's year the first.
 - **The eight pebbles** (pp. 453–454): from the year reached, the fourth
-  up against the vitality, the fourth down against the body, the
+  up against the life force, the fourth down against the body, the
   eleventh up against the destiny, the eleventh down against the luck,
-  the seventh up and down against the vitality and the body, the year
+  the seventh up and down against the life force and the body, the year
   itself against the destiny and the luck, coloured as the circles'
   (§5.9.6); each is the point's check of the same number (family
   `ThirtyCheck`, a black check's remedy as its Remedy row).
@@ -1818,7 +1818,7 @@ and the claims beside it).
   others are named on the screen as not counted.
 - **What each brings.** Five pebbles: the deciding pebble of each aspect of
   their year of age at the present hour (§5.9.1), and one of the colour of
-  their mewa of the year. Each column runs body, vitality, destiny, luck,
+  their mewa of the year. Each column runs body, life force, destiny, luck,
   mewa, the first two exchanged as the oral instruction (the notes, p. 490).
 - **The order.** Men first, then women, each eldest to youngest; of two
   in one year the earlier birth first.
@@ -2579,7 +2579,7 @@ voices, so that the tone and the lists cannot go separate ways.
   voice's dot is solid: the other rows' dots are outlines, so that the
   column of dots reads as each voice's own tone and not as a count of
   sides, which the White Beryl does not make (above). What is shown but not weighed stands apart: the person's
-  own days and mansions in "Your day", the vitality and body on the Health screen (§10.10); the
+  own days and mansions in "Your day", the life force and body on the Health screen (§10.10); the
   *bla mkhyen*, the great black day, the rising date and the earth lords' courses (§5.13) in "Also today". The nectar periods, times within the day
   (§5.13), are in the brief's "By the hour" and on the hours panel, not
   in the Almanac.
@@ -3397,7 +3397,7 @@ title alone. So a text says what the verse means and not only what it
 says, each thing once (ROADMAP X11–X16): the family's line what this kind
 of thing is, the paragraph what it means today, a row what the almanac
 adds, and a word's line what a rite or a spirit is. The two day pages
-are written so since 2026-12-16; the reckonings follow (X17).
+and the reckonings are written so since 2026-12-16 (X11–X17).
 
 1. **The reader's order, not the source's.** A sheet runs: the title and
    gloss (the app's), the family's one line, the paragraph, the Good-for
@@ -3458,10 +3458,16 @@ are written so since 2026-12-16; the reckonings follow (X17).
    reading. A family whose readings say what they are has no line: the
    special days, the festivals, the burning and the rising date, the
    eclipses, the *bla mkhyen* days, the haircut, the hours' own earth lords,
-   the year's direction gods and one's own days. A family still under a
-   note filled with {0} (`reading.<Family>`) keeps it until its block.
+   the year's direction gods and one's own days. Where a family holds
+   several checks, each has its line (`about.Departure.<PART>`,
+   `about.MomentSign.<GROUP>`). A reading crossed from two values (a cut and
+   its starting point, a share and its element) is composed from the two
+   texts, never written out for each pair. A few families of the day pages
+   keep a note filled with {0} (`reading.<Family>`), the festivals' and the
+   earth lords' among them.
    `tools/text_audit.py` measures what a family repeats, and `CatalogTest`
-   lets the share only fall in the day pages' families.
+   holds each family of the day pages to its share, which may only fall, and
+   every other family of ten entries or more to 15 %.
 6. **One vocabulary.** A work in prose "goes well" or "goes badly"; the
    lists say "Good for" and "Avoid"; a whole entry is "to be avoided" or
    "avoided for its whole length"; a day is lucky, unlucky, mixed or
@@ -3809,7 +3815,7 @@ missing is skipped, not failed, so a fresh clone still builds and passes.
 | `naoj-2026-2027.tsv` | Solar terms, new moons and 雑節 with JST times, 2026–2027 | NAOJ 暦要項 |
 | `koyomi8-2026-2027.tsv` | Every day of 2026–2027: 干支, 十二直, 二十八宿, 旧暦 date, 六曜, 九星, 選日 | こよみのページ (koyomi8.com), an independent computation |
 | `crosscheck-new-moons.tsv`, `crosscheck-solar-terms.tsv` | New moons and 15° solar terms 1900–2100, UTC | Computed with PyEphem 4.2.1 — a cross-check, not a published table. Worst differences: 34 s and 36 s |
-| `gyurme-dorje-forces.tsv` | Vitality, body, destiny and luck of all 60 years, and the relationship of destiny to vitality (kha-yan, khong-nong, …) | Gyurme Dorje (2001), charts to Plates 3–8, pp. 70–85, extracted from the archive.org OCR by `tools/extract_gyurme_dorje.py`. One body and three relationship rows are lost in the OCR; year 57 prints destiny wood where its own relationship row and every other year give the year's element, iron |
+| `gyurme-dorje-forces.tsv` | Life force, body, destiny and luck of all 60 years, and the relationship of destiny to life force (kha-yan, khong-nong, …) | Gyurme Dorje (2001), charts to Plates 3–8, pp. 70–85, extracted from the archive.org OCR by `tools/extract_gyurme_dorje.py`. One body and three relationship rows are lost in the OCR; year 57 prints destiny wood where its own relationship row and every other year give the year's element, iron |
 | *(in `ForcesTest`)* | Table 2.5, the destiny elements of the twelve months for each yearly element (p. 91); chart 8.1, the month, day and hour pebbles of the health divination (p. 296); Table 2.7, the hours' destiny elements (p. 91) | Gyurme Dorje (2001) |
 | *(in `ForcesTest`)* | Chart 6.2: the four aspects of a fire dragon, an earth tiger and an iron mouse year, and all 20 elemental cells of the obstacle-year chart | Gyurme Dorje (2001), p. 228 |
 | *(in `YearOfLifeTest`)* | The natal mewa of the captions to the 180-year charts; Table 2.11, the mewa of each age 1–90 for every natal mewa, male and female years (p. 103); chart 6.2, the 23rd year of a man born in a fire dragon year: progressed sign iron mouse, trigram zin, mewa 7 and all 24 decisive pebbles, the sectors and the hour included (p. 229) | Gyurme Dorje (2001); WB vol. 1, p. 255 (1687's mewa) |
@@ -4048,7 +4054,7 @@ canvas "Zanshin Calendar — basic design".
   Kikang's black month when it falls in this month, with its date, time
   and work; the sage's and the pig's seven days from their dates when they
   begin in it; a comet when the count marks the month; then the month's
-  element and its vitality and body (§5.9), with a birth date set each with its pebbles
+  element and its life force and body (§5.9), with a birth date set each with its pebbles
   and relation to yours, as in the year's balloon.
 - **Repeated day:** each of the two days carries a short note in muted
   text, "first of two" / "second of two" (a pill until ROADMAP U25, which
@@ -4338,7 +4344,7 @@ canvas "Zanshin Calendar — basic design".
   bo) and does print yongs 'joms; the Sakya *nor bu'i me long* has yongs su
   bsnun beside it ([yogas.md](sources/yogas.md)). The font is Noto Serif Tibetan (OFL), one weight,
   subset to the Tibetan block with its shaping features.
-- **Year balloon** also lists the year's four aspects: vitality, body,
+- **Year balloon** also lists the year's four aspects: life force, body,
   destiny and luck with their elements (§5.9); with a birth date set, each
   with its pebbles and relation to yours ("Fire · ○○○ mother"). The year's
   contrast lives there rather than on the page, where it would repeat for
@@ -4356,7 +4362,7 @@ canvas "Zanshin Calendar — basic design".
   that it is the almanac's mansion of the birth date, the hour of birth
   not asked (`tib_birth_mansion_note`); the hundred feet. Last a row
   "Health" that opens the Health screen on the day (§10.10), where the
-  vitality and body of the date stand since ROADMAP H1 (2026-10-15).
+  life force and body of the date stand since ROADMAP H1 (2026-10-15).
 - **Also today:** after Your day, what the day holds that the weighing
   does not count: the *bla mkhyen*'s direction (§5.11), with its compass,
   and on its dates the great black day (§5.11), its title the meeting of
@@ -4386,7 +4392,7 @@ canvas "Zanshin Calendar — basic design".
   periods named by their animals. Its inner ring is the combination period
   (§5.13), each hour coloured by the White Beryl's verdict on its rising
   sign, with dots on Jupiter's nectar periods; with a birth date two outer
-  rings show the pebbles of the hour's vitality and body against the birth
+  rings show the pebbles of the hour's life force and body against the birth
   year's (§5.9). On today's page a hand marks the present moment and the
   current hour is selected. Tapping an hour, or stepping with the arrows
   beside its sign, shows its rows: the combination period, without the
@@ -4397,7 +4403,7 @@ canvas "Zanshin Calendar — basic design".
   black hour on its hours, the earth lords of the hour on the hour's
   animal's place, the hour's *bla mkhyen* and *sa rgyal* on theirs, the
   hidden earth lord and the sky
-  dog (§5.13), and with a birth date vitality and body. Among them the
+  dog (§5.13), and with a birth date life force and body. Among them the
   hour's own readings (§5.13): "What the hour is for", a rough time with
   its moment ("the sun's rays gathering, 16:59") where one falls in the
   hour, "Your own year's hour" with a birth date, and "Against the day's
@@ -5138,7 +5144,7 @@ the readings are the tradition's, not medical advice.
 - **You** (with a person chosen; else the way to People): the day's
   mansion as a quarter of the life force's element, with its reading;
   the grave mansion where the day's is one; the la's element; the
-  vitality and body of the date against the birth year (§5.9; until
+  life force and body of the date against the birth year (§5.9; until
   H1 in Your day), each row as before: the aspect, its pebbles, the
   relation and both elements, its sheet the relation's reading and how
   it was worked out, the dot lucky for white pebbles only, unlucky for
@@ -5231,7 +5237,7 @@ Tibetan, and no reckoning in it is cast, as Mo is not (T4).
 - **The marriage match** (§5.9.3): Back, the title and the person's
   name; the man's and the woman's birth years; under "Together" the match
   together ("The match together · kinds mixed · a wife of karma · luck ·
-  a wife of kin · vitality, destiny"), its sheet with the remedies of the
+  a wife of kin · life force, destiny"), its sheet with the remedies of the
   points below gathered; under "The years" the
   same kind ("Both of one kind · life force and destiny one"), the same
   animal ("Both of one animal · Dragon") and the same element ("Both of
@@ -5251,7 +5257,7 @@ Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   and each
   bad year ("The man's year · a harsh year · Fire Dragon"), or a line
   that there is none; under "The single match"
-  each aspect ("Vitality · agrees · The man's earth · the woman's
+  each aspect ("Life force · agrees · The man's earth · the woman's
   earth") and the wife of karma where it holds, or each kind of wife
   with its aspects ("A wife of kin · destiny, luck"); after the years the
   couple's pebble ("The bad years for the couple · a black pebble");
@@ -5275,7 +5281,7 @@ Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   the same five for the body, destiny and the luck ("Body · the
   children's glory · Body earth · natal trigram lake (དྭ, dwa), iron");
   under "Glory and misfortune" each aspect against the parent's
-  ("Vitality · life taken · Yours earth · the father's water"), with a
+  ("Life force · life taken · Yours earth · the father's water"), with a
   line asking for the father's year where it is missing; under "The line
   of births" the father's and the grandfather's line where it falls on
   one of the four ("The father's line · torn · Born in the Earth Mouse
@@ -5305,7 +5311,7 @@ Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   the twenty deciding pebbles in good and bad colours, then the five
   lucks numbered ("2 · the mother's progressed sign · Iron Horse"), a
   line on the rows and columns, and the twenty deciding pebbles as rows
-  ("Vitality · own · white", "water · 4 white, 1 black"), or a line
+  ("Life force · own · white", "water · 4 white, 1 black"), or a line
   asking for the gender and a son's father's year; a closing note on
   what of the reckoning is reckoned. Each row opens its reading, whose workings give the life
   force, the trigram and its element, a demon's age, both parents'
@@ -5317,13 +5323,13 @@ Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   2026–2027"), and the year before and after; the year before the
   person's birth year cannot be reached. Under it: the person's age and
   signs; under "Together" the year together and each graded obstacle
-  ("Your great tomb · a great danger", "meets your vitality as
+  ("Your great tomb · a great danger", "meets your life force as
   identity"), or a line that it needs the gender; the signs of the year (the mewa of the year of age with the
   natal one, and with a gender the trigram and the progressed sign with
   its place); under the pebbles, first what matters most for the person
   (§5.9.1, *What to do*), then for each aspect its predictive pebble, the
   one that matters most marked "matters most for you", with under it the
-  stage its element's energy stands in ("Vitality · energy: death
+  stage its element's energy stands in ("Life force · energy: death
   stage"); all four alike; then the pebbles as a grid, drawn as the
   charts draw them (○ white, × black), a row for each basic sign and a
   column for each aspect as chart 6.2 lays them, the white and black
