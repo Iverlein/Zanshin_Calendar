@@ -357,3 +357,8 @@ on some of them the only one.
 ## Open
 
 - Open questions 146–147 ([open-questions.md](open-questions.md)), answered 2026-10-18 (above).
+
+**For a beginner (2026-12-16, ROADMAP X14).** The 28 named combinations are
+reworded from the Tibetan above, the ruling first and one image at most. The
+endless knot's «ལྷ་མོའི་ལས», "the work of the goddess", is not in the app's
+text, since the verse does not say what is meant.

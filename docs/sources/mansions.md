@@ -309,3 +309,11 @@ to coronations, sowing and other lasting works; its nature quickly
 changing and permanent", Revatī "suited to love, making friends,
 ornaments and marriage; its nature quickly good, mild and tender". The
 mansion's planet and foods are rows.
+
+**For a beginner (2026-12-16, ROADMAP X13, X14).** The seven classes are
+written once each (`reading.MansionClass.<CLASS>`), and a mansion adds only
+what is its own. Henning's one-word nature ("linked with enemies",
+"pollution", "repetition", "the traveller" and the rest, one for each of
+the 27) is left out of the readings: it is a keyword of his table's, it says
+neither what goes well nor what to leave, and the White Beryl's verses,
+read for the lists, do not have it.

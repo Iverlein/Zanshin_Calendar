@@ -208,6 +208,17 @@ middling for putting on (2026-10-15).
   mother, own, child, enemy) bring gain, good news, quarrels, separation
   and strife. None of this is a day reading; the app does not use it.
 
+**For a beginner (2026-12-16, ROADMAP X14).** Two of the verses' short
+phrases read as riddles in the app, and the Tibetan settles both. A death
+"repeats" («ཤི་ན་དགུ་འམ་བདུན་ལ་ཟློས», Sunday; «ཤི་ན་གསུམ་ཟློས», Tuesday;
+«མི་ཤི་བདུན་ཟློས», Friday) counts the deaths that follow it, as the earth
+lords' lines do (earth-lords.md), and «ཟློས་མེད» (Monday, Saturday) says that
+none does; the row now reads "others follow, nine or seven". The door of
+heaven and the door of the nāgas («གནམ་སྒོ», «ཀླུ་སྒོ») are each the reason of
+the one ban that stands even when the planet is strong, a funeral on the Sun
+and a fire offering on the Moon, so the reading gives the ban first and the
+door as its reason.
+
 ## Readings settled on the scan
 
 Line numbers are Yigdzin-1's lines of the 1996 scan. "Scan" is the 1996

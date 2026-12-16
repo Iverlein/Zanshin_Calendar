@@ -41,11 +41,16 @@ paths:
   badly, Good for, Avoid, Remedy:), a verse's image marked as an image,
   nothing about the app and no editor's note in a reading, plain
   sentences, names uniform, the family's pattern matched, the Russian
-  the same shape. Read the rule and its three examples before writing
+  the same shape. The reader is a beginner (D32, 2026-12-16): the text says
+  what the verse means, what a family's entries share stands once, as its
+  line `about.<Family>` or its class's text, and a rite or a spirit has its
+  line `word.<Wylie>`; run `python3 tools/text_audit.py <Family>` on what
+  was written, since `CatalogTest` lets a family's repeated share only
+  fall. Read the rule and its three examples before writing
   any reading; the old readings are brought to it by ROADMAP X3–X10.
   A row is a catalog entry `<reading>.<row>` (SPEC §8.2), never a
   sentence of the paragraph. `CatalogTest` holds the shape: rows only
-  of the sixteen (`ReadingRow`), the Russian with every row, no
+  of `ReadingRow`'s, the Russian with every row, no
   paragraph over 60 words, none of rule 8's and 9's words, and D7's
   one name and one bracket per Tibetan word across the catalog, the
   interface and the listing (`ReadingShape.kt`). Families not yet in

@@ -3390,10 +3390,21 @@ came last, facts the day cannot use stood in the main text, the strongest
 voice had the thinnest text, and no two families said "good" or "avoid"
 the same way.
 
+The reader is a beginner or an intermediate practitioner (the owner, D32,
+2026-12-16): the professional astrologer knows what they need from the
+title alone. So a text says what the verse means and not only what it
+says, each thing once (ROADMAP X11–X16): the family's line what this kind
+of thing is, the paragraph what it means today, a row what the almanac
+adds, and a word's line what a rite or a spirit is. The two day pages
+are written so since 2026-12-16; the reckonings follow (X17).
+
 1. **The reader's order, not the source's.** A sheet runs: the title and
-   gloss (the app's), the paragraph, the Good-for and Avoid lists, the
-   rows, then the app's workings (how the entry was counted). A reading
-   gives its facts in that order whatever order its source gives them in.
+   gloss (the app's), the family's one line, the paragraph, the Good-for
+   and Avoid lists, the rows, the app's workings (how the entry was
+   counted), then, folded under "More from the almanac", the omens (rule
+   3), and at its foot the lines of the rites and spirits it names. A
+   reading gives its facts in that order whatever order its source gives
+   them in.
 2. **The paragraph is the ruling.** One to three sentences, 20 to 60
    words (the lower bound in the English only: a translation follows its sense
    and may be shorter, the owner, 2026-11-25). The first sentence says what this is on the shown day and which
@@ -3403,10 +3414,13 @@ the same way.
    it carry only what changes the ruling: the one prohibition the source
    ties to the entry itself ("Hold no funeral on it, even when the Sun is
    strong: it is the door of heaven"), a perilous day's warning, a
-   condition ("except on Thursday"). The paragraph never lists works that
-   the sheet's lists repeat under it, and never explains a mechanism.
+   condition ("except on Thursday"). It may name what the works of the
+   sheet's lists have in common ("what is meant to last goes well"), and
+   never lists them again; it never explains a mechanism. The family's line
+   stands over it on every sheet and counts towards its 20 words.
 3. **Every other fact is a row**, a label and a value, in this order and
-   with these labels and no others: *Also called* · *Direction* (a solar
+   with these labels and no others: *Also called* · *Nature* (a weekday's
+   temper, colour, element and caste) · *Direction* (a solar
    term's, §10.4) · *Practice* (a practice day's, §5.8) · *Strong when* ·
    *Avoid its start* · *Setting out* · *Rank* · *Remedy* · *Spirits that
    harm* · *Illness* · *Rites* · *La today* · *A birth today* · *A death
@@ -3415,10 +3429,13 @@ the same way.
    *Planet* and *Foods* joined with ROADMAP X6; *Through the day*,
    Rāhu's course over the hours of every day, with X7). A row is a phrase or one sentence;
    it holds names and brackets well, where a sentence does not. The
-   omens (*A birth today*, *A death today*, *Livestock*, the planet's
-   caste and colour under *Also called*, a mansion's *Planet* and *Foods*)
-   stay: they are the source's content, kept as the last rows and never
-   in the paragraph (D6). Each row is a catalog entry of its own,
+   omens (*A birth today*, *A death today*, *Livestock*, *Nature*, a
+   mansion's *Planet* and *Foods*, and the *Illness* of an entry that has a
+   birth row) stay: they are the source's content, never in the paragraph
+   (D6), and since 2026-12-16 folded under one line, "More from the
+   almanac", which names them and opens on a tap (D35, `Reading.folds`). A
+   row is a whole phrase that says who or what it is about ("others follow,
+   nine or seven", not "repeated nine or seven times"). Each row is a catalog entry of its own,
    `<reading>.<row>` (§8.2), shown in the sheet's label column (§10.3);
    its value starts in lower case, as a phrase does, and carries no full
    stop.
@@ -3428,11 +3445,22 @@ the same way.
    dog, the seven weekdays' burning dates, lives in the entry's topic
    file in `docs/sources/`, which About points to; a reading never
    writes a table out as prose.
-5. **Boilerplate once.** A sentence that would be the same in every
-   reading of a family is the family's note (`reading.<Family>`, filled
-   with {0}) or a row's label, never a sentence repeated in each reading:
-   the la's seat is a *La today* row, not thirty sentences; Rāhu's course
-   through the hours stands once in Rāhu's note.
+5. **Boilerplate once.** What a thing of this kind is, is the family's
+   one line (`about.<Family>`, at most 40 words), always shown under the
+   title (D33) and once on a sheet of several entries: "A yoga is one of 27
+   stretches of time, counted from the places of the sun and the moon added
+   together." What a class of entries shares is the class's text
+   (`reading.MansionClass.<CLASS>`, `reading.LunarDayClass.<CLASS>`,
+   `reading.ShukuClass.<CLASS>`), which the entry's own text follows
+   (`Reading.then`), and a row the whole family shares stands beside the
+   family's key (`Reading.alsoRows`); never a sentence repeated in each
+   reading. A family whose readings say what they are has no line: the
+   special days, the festivals, the burning and the rising date, the
+   eclipses, the *bla mkhyen* days, the haircut, the hours' own earth lords,
+   the year's direction gods and one's own days. A family still under a
+   note filled with {0} (`reading.<Family>`) keeps it until its block.
+   `tools/text_audit.py` measures what a family repeats, and `CatalogTest`
+   lets the share only fall in the day pages' families.
 6. **One vocabulary.** A work in prose "goes well" or "goes badly"; the
    lists say "Good for" and "Avoid"; a whole entry is "to be avoided" or
    "avoided for its whole length"; a day is lucky, unlucky, mixed or
@@ -3473,13 +3501,20 @@ the same way.
     north and the intermediate directions". No chain of clauses on
     semicolons; a list of three or more things is a row.
 11. **Names as §8.1 says, uniform.** Each word named at its first mention
-    in each text, the paragraph, each row and the title being texts of
-    their own, so the title's bracket does not spare the paragraph's
-    (D7); and the same word bracketed the same way everywhere, one English
+    in each text of the catalog, the paragraph, each row and the title being
+    texts of their own (D7), since a text does not know what stands above
+    it; the sheet does, and shows a bracket at the word's first mention on it
+    only (D34, `SheetText`), leaving out a *Tibetan* row whose word it has
+    named. A rite or a spirit that the sheet names has its line at the foot,
+    "Words on this sheet" (`word.<Wylie>`, `Words`): "A ransom is a
+    substitute for the sick person, given to the spirit in their place"; a
+    word only the folded rows name has it there. And the same word bracketed the same way everywhere, one English
     name and one Wylie per word across the catalog, the interface and the
     listing. The words the sources themselves name two ways are listed
     with the test (the la weekday, *bla gza'*, both the birth animal's
     luck day and the element's own weekday).
+    A diagram's caption leaves out a bracket the sheet shows, and keeps that
+    of another cell the reader taps.
 12. **A family reads as one.** Before writing a reading, read its
     family's readings and the comment above them in the catalog, and
     match the first sentence's pattern and the rows present; a family
@@ -3492,10 +3527,12 @@ the same way.
     the head of `texts_ru.properties`.
 
 `CatalogTest` holds what of the rules a test can see (ROADMAP X2, built
-2026-10-11): every row key one of the seventeen; the Russian with every
+2026-10-11; X11, 2026-12-16): every row key one of `ReadingRow`'s; the Russian with every
 row the English has; no paragraph over 60 words (a Tibetan bracket adds
 none, a {0} counts one) and none under 20, measured as the sheet shows
-it, a family's note filled with the entry's own text; none of rule 8's and 9's words in a reading
+it, the family's line and the class's text with it, a family's note filled
+with the entry's own text; every family's and word's line short and with a
+reading that leads to it; none of rule 8's and 9's words in a reading
 ("the lists", "the day in brief", "the works below", "not identified",
 "word for word", "the print", and their Russian); and rule 11's
 uniformity across the catalog, the interface strings and the store
@@ -3526,7 +3563,7 @@ work. A child born today: children follow one another, and wide
 learning. A death today is bad. Livestock bought today increases a
 thousandfold. The la, the life-spirit (བླ, bla), sits in the big toe
 today, and in horses and other livestock in the sole of the foot: no
-bloodletting, moxibustion or other treatment there." After: "The 1st of
+bloodletting, moxibustion or other treatment there." After (as it stood until 2026-12-16): "The 1st of
 the month is a virtuous day, the day of joy (དགའ་བ, dga' ba): pacifying
 rites, crafts, games and all white work go well." (23 words, the Russian
 20: «Первое число месяца — благой день, … идут в этот день хорошо».) *Also called* · Nandā. *La today* · the la,
@@ -3536,9 +3573,16 @@ treatment there (the row names the la, as rule 11 asks of each row; the
 label is a short name, as the Lunar day section's labels are, §10.3).
 *A birth today* · children follow one another, and wide learning. *A
 death today* · bad. *Livestock* · bought today, increases a
-thousandfold.
+thousandfold. For a beginner (ROADMAP X13) the date's class is written
+once for its six dates, "The joyful day …", after the family's line "The
+lunar month has 30 dates, and five kinds of day follow one another through
+them, six times over"; the la's row says only where it sits, what the la is
+standing at the foot, and the omens are folded, as whole phrases: "a bad
+sign", "an animal bought today multiplies a thousandfold".
 
-*Sunday*, before: 105 words opening "The Sun: the la weekday (བླ་གཟའ, bla
+*Sunday* (as it stood until 2026-12-16; the caste, colour and element are
+its *Nature* row now, and the death row "others follow, nine or seven"),
+before: 105 words opening "The Sun: the la weekday (བླ་གཟའ, bla
 gza') of kings, of the royal caste; peaceful, pale red, of fire." After:
 "The Sun's day. Setting out goes badly, above all to the south, the north
 and the directions between. Hold no funeral on it, even when the Sun is
@@ -3577,12 +3621,19 @@ for running text, `Mansion.ASHVINI.sanskrit` and `MonthNames.8.sanskrit`
 for the Sanskrit name of a month, mansion, yoga, karaṇa or lunar-date
 class: its IAST in English, its Russian transcription in Russian, §8.1;
 the engines keep the IAST as `iast`); `reading.<Enum>.<NAME>` for a reading's summary;
+`about.<Family>` for the line that says what a thing of the family is, the
+family the second part of the reading's key, or the one `Reading.ABOUT_OF`
+names where another's line explains it (Rāhu's courses, the great spear);
+`word.<Wylie>`, its spaces written "_", for the line of a rite or a spirit
+(§8.1, rules 5 and 11; ROADMAP X12; their senses from the dictionaries,
+`Sources.DICTIONARIES`, and the claim *rites-and-spirits-in-one-line* of the
+pool);
 `<reading>.<row>` for each of its rows (§8.1, rule 3; ROADMAP X2), beside
 the entry's own text (`reading.LunarDate.1.la`, `reading.Weekday.SUNDAY.strong`;
 under a family's note, beside the entry the note's {0} takes,
 `reading.NatalTrigram.LI.spirits`; for a group's shared rows, beside a key
 the readings name in `Reading.alsoRows`, `reading.NineMultiple.remedy`),
-`<row>` one of `also_called`, `strong`, `setting_out`, `rank`, `remedy`,
+`<row>` one of `also_called`, `nature`, `strong`, `setting_out`, `rank`, `remedy`,
 `spirits`, `illness`, `rites`, `la`, `birth`, `death`, `livestock`,
 `avoid_start`, `planet`, `foods`, `through_day`, `falls`, each label a
 term of its own (`ReadingRow.LA`, "La today"), and a row filled as its
@@ -3609,8 +3660,10 @@ lines; a black month's line is its reading's own row, under its third
 (`reading.EarthLord.ZLA_NAG.<UPPER|MIDDLE|LOWER>.falls`) or its year
 (`…KI_KANG_ZLA_NAG.<animal>.falls`), and the eclipses', the seasonal
 signs' and the comet's are the rule that marks them; `wording.<key>` for each wording of the lists. Readings that share a sentence
-keep it once, as a pattern whose `{0}` takes the entry (`reading.KyuSei`,
-`reading.Haircut.GOOD` and `.AVOID`, a good date's and one to avoid). A translation may be partial, since Weblate commits
+keep it once, as a pattern whose `{0}` takes the entry
+(`reading.Haircut.GOOD` and `.AVOID`, a good date's and one to avoid), or as
+a class's text that the entry's own follows (`Reading.then`,
+`reading.MansionClass.<CLASS>` before `reading.Mansion.HASTA`). A translation may be partial, since Weblate commits
 only reviewed strings ([weblate.md](weblate.md)): a key it lacks, or leaves
 empty, falls back to English, in the catalog as in `strings.xml`.
 `CatalogTest` and the app's `TranslationsTest` fail when a translation has a
@@ -4227,7 +4280,7 @@ canvas "Zanshin Calendar — basic design".
   days a fang is on the birth mansion or malefics hold it, the place of
   work and the 23rd at once; its second line names the bodies ("Sun"),
   its sheet the day's result as its reading (ROADMAP X8: the result first,
-  the family's note naming the malefics and benefics, the wheel as the
+  the family's line naming the malefics and benefics, the wheel as the
   *How it falls* row), the birth mansion, the fangs on it and the holders
   struck, each with the bodies and what a malefic there brings ("Mars:
   epidemics and grave illness", `Holder.<NAME>.struck`). The holders alone
@@ -4357,20 +4410,28 @@ canvas "Zanshin Calendar — basic design".
 - **The sheet** (SPEC §8.1, *The shape of a reading*; ROADMAP X1, X2,
   built 2026-10-11): a row opens its reading in a bottom sheet, a band in
   its tone at the top, and the sheet runs in the reader's order: the title
-  and the gloss with the tone, under them the decides note or the
-  outweighed note (`brief_outweighed_note`), the entry's own note where
+  and the gloss with the tone, under them the family's one line, what a
+  thing of this kind is (D33; ROADMAP X12, built 2026-12-16), the decides
+  note or the outweighed note (`brief_outweighed_note`), the entry's own note where
   it has one (the mansion's, how its lists are joined,
   `tib_mansion_lists_note`), and the "Tibetan" line, a
   diagram where the entry has one; then the paragraph, the ruling; the
   "Good for" and "Avoid" lists; the reading's rows in their fixed order,
-  *Also called* · *Strong when* · *Avoid its start* · *Setting out* ·
+  *Also called* · *Nature* · *Strong when* · *Avoid its start* · *Setting out* ·
   *Rank* · *Remedy* · *Spirits that harm* · *Illness* · *Rites* · *La
   today* · *A birth today* · *A death today* · *Livestock* · *Planet* ·
   *Foods* · *Through the day* · *How it falls*, each
-  shown only where the catalog has it; and last the app's workings rows,
+  shown only where the catalog has it; and then the app's workings rows,
   how the entry was counted (the hair date, Viṣṭi's span, the pebbles'
-  count). Rows and workings share one label column, as wide as the
-  longest of the seventeen labels in the shown language on one line at the
+  count). The omens (§8.1, rule 3) stand after them behind a line of 48 dp,
+  "More from the almanac +", with the labels of what it holds in small
+  text under it; a tap opens it ("−"), with the lines of the words only
+  they name (D35, X13). At the sheet's foot, under a rule, "Words on this
+  sheet" explains each rite and spirit the open texts name, in a line each
+  (X12). A Tibetan word's bracket stands at its first mention on the sheet
+  and not again, and a "Tibetan" row whose word the sheet has named is left
+  out (D34, `SheetText`). Rows and workings share one label column, as wide as the
+  longest of the rows' labels in the shown language on one line at the
   phone's font scale, never under 112 dp and at most half the
   sheet, where a longer workings label wraps; the "Tibetan" line keeps the
   same column. A sheet of several parts (the combination, the special

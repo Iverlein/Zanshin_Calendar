@@ -116,6 +116,9 @@ readings of that day and sunrise, solar noon and sunset for your place.
   turning slowly by itself; a tap quickens it a bit, a swipe a lot,
   and a finger held on it holds it until released. Shown alone on the whole screen if you wish, the screen kept on
   if you ask. Also a live wallpaper, the same wheel on the home screen.
+- The day's readings are written for a beginner: one line on what the thing is, then
+  what it means today; the almanac's omens for a birth or a death are folded
+  below, and the rites and spirits a sheet names are explained at its foot.
 - Every Tibetan term and kanji shows its English on tap; every reading comes
   from a published source, listed in About & sources.
 - Six themes: Ink (dark, the default), Paper (light), Night (black, for

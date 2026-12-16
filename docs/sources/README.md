@@ -969,6 +969,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/rgd-dream-prophecy-rite.md](claims/rgd-dream-prophecy-rite.md) | claim, rule | Rat+na gling pa's treasure: asking in a dream about the lifespan and the next birth | cites rgd:p973-975; feeds S1 |
 | [claims/rgya-bal-kha-cig-three-works-and-three-places-in-the-mchog-dga.md](claims/rgya-bal-kha-cig-three-works-and-three-places-in-the-mchog-dga.md) | claim, note | «རྒྱ་བལ་ཁ་ཅིག» is found in three works only and stands for a reckoning of vowels and planets by direction, set beside the Kālacakra (RD396, q1074) | cites kd.3:p71, kd.3:p77, kd.3:p87, kd.3:p177-179; feeds S1 |
 | [claims/rgya-bal-saturn-dream-verse-not-in-any-print-of-the-root.md](claims/rgya-bal-saturn-dream-verse-not-in-any-print-of-the-root.md) | claim, note | «Some of the Chinese and Nepalese say: by Saturn, bad company, and climbing hills are dreamt»: the lines are in no print of the root | cites kd.3:p177-179, dyc:p121-122, dycn:i127-128, dycp:i119-120, dycg:i176-178; feeds block-73 |
+| [claims/rites-and-spirits-in-one-line.md](claims/rites-and-spirits-in-one-line.md) | claim, definition | The rites and spirits the day pages name, each in one line | cites tmz:box424; feeds X12 |
 | [claims/rmang-po-childless-as-printed.md](claims/rmang-po-childless-as-printed.md) | claim, note | «རྨང་པོར་འགྲོ» as printed: to go to rmang po, bereft | cites wb.2:p104; feeds block-31 |
 | [claims/rme-bdun-great-bear-corpse-facing.md](claims/rme-bdun-great-bear-corpse-facing.md) | claim, note | «རྨེ་བདུན» in the corpse's facing is the Great Bear | cites wb.2:p97-100, wb.2:p283-285, wb.2:p31-32; feeds block-31 |
 | [claims/rmi-lam-gyi-zla-ba-is-smin-drug-zla-ba.md](claims/rmi-lam-gyi-zla-ba-is-smin-drug-zla-ba.md) | claim, definition | The Dream month of the Catuṣpīṭha list is the Pleiades month; the name is not explained (RD395, q1035) | cites svo:p395d, dds.10:p38; feeds S1 |
@@ -1905,7 +1906,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/tdr/tdr.md](corpus/tdr/tdr.md) | corpus | TDR | 8 passages: 1 scan, 1 machine, 6 etext |
 | [corpus/tgb/tgb.md](corpus/tgb/tgb.md) | corpus | Tsong kha pa's Sngags rim chen mo, the vows part (RD401) | 1 passages: 1 etext |
 | [corpus/tkg/tkg.md](corpus/tkg/tkg.md) | corpus | TKG | 1 passages: 1 machine |
-| [corpus/tmz/tmz.md](corpus/tmz/tmz.md) | corpus | TMZ | 11 passages: 11 etext |
+| [corpus/tmz/tmz.md](corpus/tmz/tmz.md) | corpus | TMZ | 12 passages: 12 etext |
 | [corpus/trt/trt.md](corpus/trt/trt.md) | corpus | TRT | 2 passages: 2 etext |
 | [corpus/tsd/tsd.md](corpus/tsd/tsd.md) | corpus | TSD | 2 passages: 2 etext |
 | [corpus/tsl/tsl.md](corpus/tsl/tsl.md) | corpus | TSL | 52 passages: 13 scan, 39 etext |
@@ -3789,6 +3790,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1812.md](questions/q1812.md) | question q1812 | WB ch. 13 model almanac: the last letter of zin phung on the 11th month's boxes 19 and 25 | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
 | [questions/q1813.md](questions/q1813.md) | question q1813 | WB ch. 13 model almanac: the stage word of the 2nd month's box 5, byis or smin | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
 | [questions/q1814.md](questions/q1814.md) | question q1814 | WB ch. 13 model almanac: the 2nd month's box 25, the first two stacks and pho phying | dropped; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
+| [questions/q1815.md](questions/q1815.md) | question q1815 | How is a day screened: is the skull with its rider, or the animal on another, made, painted or pictured? | parked; cites wb.2:p367-368 |
 
 <!-- end pool index -->
 

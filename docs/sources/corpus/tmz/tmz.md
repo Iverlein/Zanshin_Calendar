@@ -225,3 +225,111 @@ Look-ups of 2026-12-09 (RD423) in the clone of Steinert's dictionary set (`locat
 sa zla: the Great Dictionary and the Bod yig tshig gter give two senses, (mngon) "gold" and "the shortened word for the Sa ga month" (sa ga zla ba); Ives Waldo and Rangjung Yeshe "the 4th (sa ga) month"; the Brda dkrol gser gyi me long calls it a name of "the month of time/season" (dus kyi zla ba), quoting the Dag yig shes bya rab gsal: for the month of the sky gnam zla, for the month of time sa zla. tshes shar: "the month's head rising; the beginning of the month" (the example sentence: "on the beginning of the next month the journey was settled"); Ives Waldo "beginning of the month", Valby "early part of, first days of the month". rab rgyal: "the name of the 16th rab byung (sixty-year cycle)"; Ives Waldo glosses it as the "16th year of the rabjung", which the Great Dictionary's wording (rab byung bcu drug pa) does not support. rdzogs pa: the six "completion" days of the month: waxing first, second, third completion = the 5th, 10th and 15th, waning first, second, third = the 20th, 25th and the 30th (gnam stong); Ives Waldo adds the entries rdzogs pa dang po dkar phyogs "the 5th", nag phyogs "the 20th", and the same for the second and third. nag zla: the third month ("hor zla gsum pa" in the Great Dictionary, "bod zla gsum pa" in the Bod yig tshig gter). The year names: dpal gdong the water-bird year (the 7th year of the cycle); 'bru mang the earth-tiger year; myos byed the wood-sheep year (the 29th) and also the third month; the three agree with the cycle table of WB (wb.1:p104-108, claim wb-ch13-sixty-years-1-30: year 7 Dpal gdong water bird, year 29 Myos byed wood sheep; year 12 is 'Bru mang po, earth tiger). rgyu mi rgyu: Negi's Sanskrit dictionary glosses it "rgyu ba dang mi rgyu ba", "the moving and the not moving".
 
 No headword found in the 64 dictionaries for: mgo nyar, sher phyogs, shar phyogs as a time word (only "the east"), nag pa nya ba, 'gro dbyar, g.yu'i khyi mo.
+
+## <a id="tmz-box424"></a>tmz:box424 The rites and spirits of the day pages in the keyed Tibetan dictionaries: the la, the thread-cross, the ransom, the torma, zor, the spirits' classes (ROADMAP X12)
+
+*Read: etext, 2026-12-16.*
+
+> bla | … dkar rtsis las bshad pa'i srog rten/ bla gnas/ }2. {rung dang/ chog pa dang/ bzod pa/ spyi la phan na sger la gnod kyang bla/ mi dmangs la phan thogs yod pa'i las don tshang ma byed bla/ rang dbang med par 'tsho ba las shi ba bla'o/ rang …   (Tshig mdzod chen mo)
+> mdos | {mchod sbyin gyi tshab bam glud rdzas 'di la gnyis dbye rgyu yod pa'i yas stags ni lha la mchod pa 'bul rgyu dang/ mas stags ni gdon bgegs rnams la sbyin pa gtong rgyu yin/}   (Tshig mdzod chen mo)
+> glud | {lus tshab/ gzugs kyi glud/ rta glud/ phyugs glud/ srog gi glud/ mi glud/ 'dre shar sgor bzhag nas glud nub sgor gtong ba/ sngar lung pa der nad pa'i don du 'dre la glud gtong ba'i srol 'dug}   (Tshig mdzod chen mo)
+> gtor ma | {mchod sbyin la bsngo rgyu'i zan gong/ gtor ma gtong ba/ gtor ma 'bul ba/ gtor ma sbyin pa/}   (Tshig mdzod chen mo)
+> chu gtor | {chu sbyin gtor ma ste zangs sogs kyi snod du 'o chu dang zan ril lam nas yos sogs blugs nas mchod pa dang bsngo ba byed pa'i cho ga zhig}   (Tshig mdzod chen mo)
+> zor | 1) {mthu/ sngags zor/ gtor zor/ mda' zor/ dmag zor/ yungs zor/ mtshe zor/} 2) {lci yang gi khyad par/ yig zor yang ba/ lus zor yang po/ lus zor ljid po/}   (Tshig mdzod chen mo)
+> gsur | {bod kyi yul srol du bar do ba rnams la sbyin rgyu dkar gsum dmar gsum bsres pa'i rtsam pa mer bsregs pa'i dud pa/ dkar gsur/ dmar gsur/ ja gsur/ mar gsur/ gsur ngad/ gsur gtong ba/}   (Tshig mdzod chen mo)
+> bsang | {mchod pa'i dud pa ste nang gses la ri bsang dang klung bsang sogs phye srol yod cing/ bod kyi goms gshis su bla sprul che khag phebs dus bsang btang nas bsu ma byed srol yang yod/ bsang gtong ba/}   (Tshig mdzod chen mo)
+> sbyin sreg | <{hom}:>{ yam shing sogs 'bar ba'i me'i mchod sbyin/}   (Tshig mdzod chen mo)
+> hom | {bgegs kyi ling ga'am drag po'i mngon spyod/}   (Tshig mdzod chen mo)
+> bskang bshags | {lha srung gsol ba dang 'brel 'gal 'khrul bshags pa 'bul ba/}   (Tshig mdzod chen mo)
+> bskang gso | {lha dang srung ma'i thugs dgyes par byed cing/ nyams chag gi nyes pa gso bar byed pa'i cho ga/}   (Tshig mdzod chen mo)
+> tshogs | … rnal 'byor pa dag gis bza' btung gi rdzas rnams bde stong gi ngo bor byin gyis brlabs nas rgyal ba'i dkyil 'khor la mchod cing tshim pa drug ldan gyi ngang du rol ba'i rdzas/} 3) {dge ba'i las/}   (Tshig mdzod chen mo)
+> tshe thar | {gzhan gyis gsod rgyu'i sems can ra lug sogs srog blu gtong srol zhig bshas lug tshe thar btang ba/}   (Tshig mdzod chen mo)
+> phur pa | … 2) {gdon bgegs 'dul byed kyi sngags chas shig}   (Tshig mdzod chen mo)
+> klu | {(nAga)} 1) {sde brgyad kyi nang tshan chu la gnas pa'i dud 'gro'i rigs shig} 2) {byed pa bcu gcig nang gi rtog byed cig} 3) {(mngon) klu chen la mtha' yas dang/ 'jog po/ stobs rgyu/ rigs ldan/ nor rgyas bu/ dung skyong/ pad ma/ pad ma …   (Tshig mdzod chen mo)
+> btsan | {'dre'i nang gses shig ri btsan/ chu btsan/}   (Tshig mdzod chen mo)
+> rgyal po | 1) {sa skyong/ mi'i rgyal po/ mi nor yag rigs yag tshad rgyal pos bkrabs pa/ yab rgyal po thugs mug ste zhal nag rog ge spyan dmar 'tshub 'tshub tu bzhugs/ ming gi rnam grangs la skye dgu'i bdag po dang/ 'khor los sgyur ba/ 'gro ba'i dbang …   (Tshig mdzod chen mo)
+> rgyal 'gong | {gdon 'dre zhig}   (Tshig mdzod chen mo)
+> ma mo | … 4) {sha za 'byung po'i rigs shig} 5) {lha mo/}   (Tshig mdzod chen mo)
+> the'u rang | {mkha' la rgyu ba'i 'byung po'am/ yi dwags kyi rigs shig}   (Tshig mdzod chen mo)
+> gnyan | … 3) {gnyan nad skyel ba'i sa bdag cig sa gnyan/ chu gnyan/ shing gnyan/ rdo gnyan/}   (Tshig mdzod chen mo)
+> bdud | 1) <{mAr}>{ sems can la gnod 'tshe dang dge ba la bar chad byed mkhan/ 'dod lha rigs drug gi nang gses shig bdud kyis brlams pa/ bdud stobs thams cad las rnam par rgyal ba/ bdud phyir rgol ba/ bdud kyis mi bskyod pa/} 2) {(mngon) bdud la …   (Tshig mdzod chen mo)
+> sa bdag | 1) {yul gyi rgyal po/} 2) {sa zhing bdag po/} 3) {sa bdag zer ba'i mi ma yin/}   (Tshig mdzod chen mo)
+> gre bo | {pho gdon gyi bye brag cig}   (Tshig mdzod chen mo)
+> gre mo | {mo gdon gyi bye brag cig}   (Tshig mdzod chen mo)
+> srin po | <{rAk+Shasa}:> 1) {gdug 'dre spyi'i ming/ srin po lang ka mgrin bcu/ bu 'di ni srin po lta bur bzhin dang skra dmar zhing mche ba dang ldan pa'i mtshan ltas ngan pa zhig go / ming gi rnam grangs la kun gsod dang/ mkha' 'gro skyes/ mgrin …   (Tshig mdzod chen mo)
+> dam sri | {dam sel 'jug mkhan gdon zhig}   (Tshig mdzod chen mo)
+> dgra lha | {dgra 'thab kyi lha/}   (Tshig mdzod chen mo)
+> chos skyong | {bstan pa'i chos tshul bzhin skyong bar mdzad pa'i dam tshig la gnas pa'i srung ma/}   (Tshig mdzod chen mo)
+> mkha' 'gro | {(mngon)} 1) {bya rigs/} 2) {lha/} 3) {mkha' 'gro ma/}   (Tshig mdzod chen mo)
+> yi dam | 1) {rgyud sde las bshad pa'i thun mong min pa'i bsten bya'i lha sangs rgyas byang sems rnams/ yi dam gyi lha/} 2) {dam bca' dang/ khas len/ yi dam bca' ba/ yi dam brtan pa/}   (Tshig mdzod chen mo)
+> chu tshod | … 3) {sngar rgya gar du dus tshod 'jal byed kyi tshad gzhi zhig ste nyin mtshan gcig gi dus yun cha drug cur bgos pa'i cha re'i ming yin pa de'i yun tshad deng skabs kyi chu tshod skar ma nyi shu rtsa bzhi dang mtshungs/}   (Tshig mdzod chen mo)
+
+Look-ups of 2026-12-16 in Steinert's dictionary set for the rites and spirits the day pages' readings name (ROADMAP X12). Each headword in Wylie as the set keys it; the Great Dictionary's own words above, cut at "…"; the English dictionaries here.
+
+bla: Rangjung Yeshe: life-force/ supreme; life energy, vital principle, energy, [the basis, support for life force and life span], vital basis, over, above. {bla} is a {bon} term for soul; Ives Waldo: 1) over above, before, upper part, superior, higher; 2) astr life support, bla gnas, life energy, vital principle, energy (the basis/ support for life force and life ….
+
+mdos: Rangjung Yeshe: 1) thread-cross [R]; 2) B"n ransom offering [offering-substitute or glud rdzas [things given w] ransom torma]/ divided in two yas stags: to be offered to the deities, …; Ives Waldo: thread-cross [a wooden-framed structure crossed with many layers of thread or silk as a device for trapping and exorcising evil forces (Gd-mk) (tserig). 1) thread-cross ….
+
+glud: Rangjung Yeshe: 1) Ransom ritual. Safeguard-ransoms. A ceremony in which evil spirits are given an effigy of the afflicted person. 2) ransom, redemption, pawn, pledge; Ives Waldo: ransom, redemption, pawn, pledge [could be anything].
+
+gtor ma: Rangjung Yeshe: dough/ torma offerings [of various shapes and colors, SK balingta [R]; Ives Waldo: dough offerings of various shapes and colors, torma [S. balingta- torma-offering, [ceremonially presented to deities or spiritual beings for diverse purposes connected w ….
+
+chu gtor: Rangjung Yeshe: 1) to sprinkle, splash, scatter water. 2) water torma, water-torma offering; Ives Waldo: 1) water torma [liturgy] [in a vessel of copper etc. having put 'o chu and zan ril or nas yos etc doing offering/ dedicating liturgy]; 2) sprinkle/ splash/ scatter ….
+
+zor: Rangjung Yeshe: malign torma; magic weapons; Ives Waldo: 1) sorcery, magic, enchanted, magic weapons- malign torma Gd; 2) degree of light/ heavy; 3) sickle, knife. 1) sorcery, magic, enchanted, magic weapons- malign torma ….
+
+gsur: Rangjung Yeshe: burnt offerings. Smoke produced by burning flour mixed with pure food and sacred substances. This smoke, offered during a meditation on Avalokiteshvara, the bodhisattva …; Ives Waldo: Tibetan custom du to be offered to those in the bardo smoke of tsampa mixed w three whites and three reds or whites reds tea etc.
+
+bsang: Rangjung Yeshe: smoke offering; purify with incense; consecrate, bless, cleanse, purify, sanctify, clear away; (incense); purification and payment" offering. smoke-puja; Ives Waldo: offering of smoke [among which are {ri bsang} {klung bsang} {phye srol}. There is also a tradition that after a great lama khag pheb dus after a smoke offering bsu ma ….
+
+sbyin sreg: Rangjung Yeshe: fire puja; homa; burnt offerings. fire offering, "burning-offering", sacrifice, fire puja; Ives Waldo: burnt offerings GD fire offering, fire puja TSE.
+
+hom: Ives Waldo: 1) effigy of obstructing spirits; 2) wrathful application practice.
+
+bskang bshags: Rangjung Yeshe: amendment-confession offering; during a feast is the second feast offering (tshogs bar pa) among the three feast offerings; bar pa bskang bshags; Ives Waldo: fulfillment and confession [offering to the deities and protectors to fulfull and confessing transgressions and errors].
+
+bskang gso: Rangjung Yeshe: 1) fulfilling and mending. 2) satisfaction. 3) a religious service propitiating deities; Ives Waldo: amending and restoring/ fulfilling and amending liturgy [satisfaction, a religious service propitiating and pleasing deities and protectors, amending faults and ….
+
+tshogs: Rangjung Yeshe: accumulation. Provisions for the path. See 'two accumulations.'; Ives Waldo: 1) dwangs snyigs 'byed pa!; 2) feast gathering/ offering, ganachakra; 3) accumulation/ collection [of good karma]/ merit]; 4) [community/ sangha] collection/ gathering/ ….
+
+tshe thar: Rangjung Yeshe: to free / save the life of, [Syn {srog blu}, [to buy animals supposed to be killed and set them free]; Ives Waldo: custom of freeing/ saving the life of animals to be killed by others [srog blu [gtong] //bshas lug, [= {srog blu}, [to buy animals supposed to be killed and set them ….
+
+phur pa: Rangjung Yeshe: Kilaya. Syn {phur ba}; kila; dagger, peg, pin, nail. {phur ba}; Ives Waldo: 1) stake for tying animals etc. [//lcags phur,//shing phur,//gur phur,//gdang phur]; 2) kila [gdon bgegs taming tantrika implement {phur ba}; 3) dagger; 4) peg, pin, ….
+
+klu: Rangjung Yeshe: 1) naga, serpent spirit / deity, serpent, snake. spirits of the water. 2) beings, half-human and half-serpent, who live in the ocean. myth. naga, snake; Ives Waldo: naga ; 1) among the sde brgyad kind of water-dwelling animal; 2) among the Byed pa bcu gcig nang gi rtog byed cig; 3) (met) 8 [klu chen la mtha' yas dang, 'jog po, stobs ….
+
+btsan: Rangjung Yeshe: a disease-causing demon; authority; demon, spirit/ immediate; powerful, secure, lord, king, force, power, might, king, strong, mighty, powerful, ruler, tsen spirits. …; Ives Waldo: 1) tsan [kind of 'dre demon of mountains, rivers etc.]; 2) powerful ghosts of hunting; 3) secure, strong, mighty; 4) lord, king, ruler; 5) force, power, might, strength ….
+
+rgyal po: Rangjung Yeshe: 1) king, ruler, monarch, emperor; regent king. 2) rule, penalties. [in case of danger / fears to be protected from]; 3) sky-traveling preta-demon; gyalpo spirits. "king" …; Ives Waldo: king; 1) king, ruler, monarch, emperor [syn: sa skyong skye dgu'i bdag po dang, 'khor los sgyur ba, 'gro ba'i dbang po, 'jigs sel byed, gnam bskos, gnam gyi rgyal, rnam ….
+
+rgyal 'gong: Rangjung Yeshe: Spirit King; Gyalgong, "monk-demon"; Ives Waldo: gdon 'dre zhig, gyalgong, "monk-demon".
+
+ma mo: Rangjung Yeshe: Mamo. Abbreviation of 'Mundane Mother Deities' ('jig rten ma mo). One of the Eight Sadhana Teachings. Female divinities manifested out of dharmadhatu but appearing in …; Ives Waldo: 1) mother, grandmother; 2) ewe w lamb; 3) <m'atrika> diagram chos mngon pa; 4) kind of flesh-eating spirit/ demoness; 5) goddess M tar s GD mamo, mother goddess TSE (6) ….
+
+the'u rang: Rangjung Yeshe: a demon that possesses kids/ poltergeist; sky-traveling preta-demon that possesses kids; a demon (who attacks kids); [hob]goblin, demons; Ives Waldo: a kind of sky-going spirit ['byung po], a kind of preta, [hob]goblin, demons.
+
+gnyan: Rangjung Yeshe: 1) kind of wild sheep [in the case of aging horn sgor sgor du 'khyil nas skyes pa very long and heavy, bending downward skom grir 'chi ba]; 2) gnyan clan; 3) {gnyan nad …; Ives Waldo: 1) kind of wild sheep [in the case of aging horn sgor sgor du 'khyil nas skyes pa very long and heavy, bending downward skom grir 'chi ba]; 2) gnyan clan; 3) {gnyan nad ….
+
+bdud: Rangjung Yeshe: demonic forces; Mara, demon, [mara]; Mara, demon; evil, obstruction; fiendish; demonic forces. monster, evil. deadening influence; ex. {bdud 'dul} tamer of Mara; Ives Waldo: Mara[s] [1) being who harms sentient beings and opposes what is virtuous ad wholesome [one of six kinds of gods of the desire realm {'dod lha rigs drug}; 2) evil/ ….
+
+sa bdag: Rangjung Yeshe: earth lords, world-ruler. earth lords, a ruler, world-ruler; Ives Waldo: 1) [regional] king/ ruler; 2) owner of the land; 3) kind of non-human spirit, earth lords; 4) world-ruler.
+
+gre bo: Ives Waldo: kind of male gdon.
+
+gre mo: Ives Waldo: kind of female gdon.
+
+bse rag: Rangjung Yeshe: a type of preta; ghost of poverty; Ives Waldo: spirit eating the essence of food and wealth, ghost of poverty.
+
+srin po: Rangjung Yeshe: cannibal demons, type of spirit / beings included among humans. ogre. one of the {phyogs skyong bcu} the ten guardians of the directions. bloodthirsty demon; Ives Waldo: 1) rakshasa; 2) vicious demon; 3) the rakshasa lang ka mgrin bcu; 4) 9; 5) wood rabbit year.
+
+dam sri: Rangjung Yeshe: demons; samaya violator, transgressor; evil spirit; a demon; Damsi. samaya violator, transgressor, {dam tshig la gnod pa'i sri}. damsi demons. nine sibling spirits who …; Ives Waldo: samaya violator; Damsi samaya violator/ transgressor/ harming demon, [nine sibling spirits who have violated their samaya book 2].
+
+dgra lha: Rangjung Yeshe: war-god, deity of war; Ives Waldo: war-god.
+
+chos skyong: Rangjung Yeshe: 1) Dharmapalas, Dharma protector, protectors of the Dharma, protective deity, guardians of the Dharma, protectors of the Buddhist teachings. 2) Dharma ruler; guardian of …; Ives Waldo: dharma protectors, dharmapala, guardian of the teachings, defender of the faith, oracle, embodiment of wisdom, protect by justice [keep samaya and make sure teachings ….
+
+mkha' 'gro: Rangjung Yeshe: a daka; Ives Waldo: [ka &] kin, birds, devas [possessor of spiritual ka power in male form, a class of sky going beings, goddess or female tantric deities who protect and serve the tantric ….
+
+yi dam: Rangjung Yeshe: tutelary deity, SA {kye rdo rje}, {ma ha ma ya}, {dzam bha la}, {kalachakra}, {dpal gsang ba bsdus pa}, {gsang ba bdus pa}. Solemn promise, vow, oath, confirmation by …; Ives Waldo: 1) yidam; 2) promise, vow, oath.
+
+chu tshod: Rangjung Yeshe: 1) hour, o'clock. 2) Abhidharma: a period of twenty-four minutes. 3) clock, watch, wrist watch; Ives Waldo: 1) hour [one day and night/ 24]; 2) clock/ watch; 3) in Indian astr 1/60 day = 24 min.. 1) hour; 2) clock/ watch; 3) in Indian astr 1/60 day = 24 min..
