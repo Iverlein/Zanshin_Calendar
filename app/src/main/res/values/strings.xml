@@ -1153,7 +1153,7 @@
     <string name="illness_point_spoken">Point %1$d: %2$d white, %3$d black</string>
     <string name="illness_trigram_ransom_title">The ransom · %1$s</string>
     <string name="illness_flee_title">Fleeing · %1$s</string>
-    <string name="illness_note">Reckoned by the moment of falling ill: its trigram, day animal, mewa and planet, and the five pebbles, the life force of the year, month, day and hour with the element most among their trigrams; the trigram and mewa are the date\'s own at dawn, 05:00, run on through the day, and the year\'s trigram follows its animal as a month\'s does. With a person: the kind of spirit by the birth mewa, the progressed sign, the destiny and the sky year, the ransom of the birth year, the sixteen fought pebbles, the people the sick need, the hearth-keeper\'s stage at the hour of asking, and the board of the fifteen starting points, each counted from its start as many years as lived, “down” forward through the sixty; a plank-tree stands all white and is broken all black; the nine classes by how many more white or black the body\'s fifteen hold, a speckled pebble in neither. Together, at the top: the illness, the spirit, the plank-trees, the blocked doors and the class, with the remedies of every row not white gathered. Not reckoned: a class for one, two, or seven and more of one colour, the pillow-guard and the verdict on death.</string>
+    <string name="illness_note">An illness is read from the moment it began and, with a person chosen, from their birth year too: what the illness is, which spirit stands behind it and which rites meet it. No verdict is given on whether the sick person will live.</string>
     <string name="circles_title">The thirteen circles</string>
     <string name="reckonings_circles_subtitle">Your %1$s year · %2$d white, %3$d black</string>
     <string name="circles_subtitle">%1$s · %2$s year of age · born in the %3$s year, its power %4$s</string>
@@ -1246,7 +1246,7 @@
     <string name="dead_mewa_title">The mewa in the year of death</string>
     <string name="dead_course_title">The course of the years</string>
     <string name="dead_course_stage">%1$s on a bad stage</string>
-    <string name="dead_note">Of the reckoning for the dead\'s fifteen examinations these are reckoned: whether the time of death had come; the reason the death met; which spirit carried the dead off; where it is reborn and help by virtue; the corpse\'s and the grave\'s provisions; the nine-eye and grave-day strikes; and the rites by the trigram, the mewa, the planet and the date, each from the dead\'s birth year and the date and, where known, the hour of death. The trigram and the mewa of death are those of the year of age at the year of death, the ones fallen to. The planet and the mansion fought by element, the funeral share, the rebirth by the deciding pebble, the strikes that need the household, and the observed signs are not reckoned.</string>
+    <string name="dead_note">The reckoning for the dead asks whether the time of death had come, what the death is owed to, which spirit carried the dead off, where the dead is born next and which rites help. The hour of death adds more, where it is known.</string>
     <string name="dead_cause_head">The reason the death met</string>
     <string name="dead_time_head">Whether the time of death had come</string>
     <string name="dead_cause_title">Reason by the %1$s</string>
