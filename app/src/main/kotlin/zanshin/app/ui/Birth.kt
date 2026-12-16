@@ -590,6 +590,7 @@ private fun shareAnnotation(share: BirthShare, kind: BirthChild, against: Elemen
     reading = Texts.birthAspect(share, kind, against),
     subtitle = subtitle,
     titleIsKanji = false,
+    tibetan = kind.wylie to kind.english,
 )
 
 private fun childAnnotation(b: BirthReading, labels: Labels): Annotation {

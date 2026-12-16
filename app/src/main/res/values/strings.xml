@@ -1293,7 +1293,7 @@
     <string name="birth_father_needed">With your father\'s birth year among your relatives, the readings that ask for his trigram are read too.</string>
     <string name="birth_gender_needed">Some readings of the parents\' trigrams are for a son or a daughter: set the gender in People to see them.</string>
     <string name="birth_parents_none">None of the readings of the parents\' trigrams holds for this birth.</string>
-    <string name="birth_note">Of the reckoning of the birth, the parts reckoned here follow from the dates of the birth and the parents: the year\'s destiny, luck triad and place, the cutting among its aspects, the five by the natal trigram, the parents\' trigrams at the birth and the hundred pebbles, read together. The pebble of the time and the twenty-one children are not reckoned.</string>
+    <string name="birth_note">Read here is what follows from the dates of the birth and the parents: the year\'s destiny, luck triad and place, the cuts among its aspects, the five by the natal trigram, the parents\' trigrams and the hundred pebbles.</string>
     <string name="reckonings_birth_subtitle">Natal trigram %1$s · %2$s</string>
     <string name="reckonings_birth_needed">Needs your mother\'s birth year</string>
     <string name="birth_section_year">The birth year</string>
