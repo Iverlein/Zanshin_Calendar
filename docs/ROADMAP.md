@@ -50,6 +50,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 27 | [U22–U26](#u22-26) The third UX review: the common day's first screen — planned 2026-12-12, built 2026-12-13 (blocks 93–95) | M | The common Tibetan day reads as a trading screen: red and green told apart by hue alone (1.33–1.47:1 between them), counters, pills, a filled toggle. Five items by the studies the section names: tones with a shape each and, by D25, without green; the tone beside the numeral; the counts only where they say something; marks that are not buttons; the header and the sky line quieter. No side, tone or reading changes | D25–D28 decided 2026-12-13, the recommended option of each |
 | 28 | [U27–U29](#u27-29) The fourth UX review: the day as a leaf — planned and built 2026-12-13 (blocks 96–98) | M | The third review took the colours off the common day and left its forty-odd marks on one screen. Of five front pages built as prototypes the owner chose the leaf and the drawer (D29): the first screen holds the date, the month and year, the day's statement and the hour strip, and everything else stands in a drawer whose edge names the sections; both pages (D30), the In brief row first in the drawer (D31) | D29–D31, decided |
 | 29 | [X11–X18](#x11-18) The readings for a beginner — built 2026-12-16 (blocks 99–105); X18's two readers are still to read ten sheets | L | The texts say what the verse says and not what it means: terms, rites and spirits are never explained, five families of the day pages repeat most of their words, and the strongest voices answer in images. A card per term, class texts written once, the day pages reworded, then the reckonings | D32–D36; four small readings |
+| 30 | [U30–U35](#u30-35) The fifth UX review: the reckonings and Health — planned 2026-12-17 (blocks 106–109) | L | The Reckonings are a list of eleven in the White Beryl's chapter order, ten of them under one icon, and each opens on up to five screens of rows of one weight; the illness is reckoned unasked for the moment the screen is opened. The front page leads with the year's verdict, each reckoning with its answer and what to do, and an illness is asked about before it is read | D37–D43 |
 
 ## Blocks
 
@@ -163,6 +164,10 @@ moves up as soon as it is unblocked.
 | <a id="block-103"></a>103 | [X15](#x15) Fragments and notes — built 2026-12-16 | A, C, D | [100](#block-100) | Built: the weekdays' and dates' fragments whole phrases, eleven notes of the day pages cut. Was: Build block 103: X15, every fragment a whole phrase, every note over 60 words cut. |
 | <a id="block-104"></a>104 | [X16](#x16) The 旧暦 page — built 2026-12-16 | — | [99](#block-99), [101](#block-101) | Built: the stations, lodges, stars, markers and selected days. Was: Build block 104: X16, the stations, lodges, stars, markers and selected days in the 六曜's manner. |
 | <a id="block-105"></a>105 | [X17](#x17) The reckonings — built 2026-12-16 | A, B | [99](#block-99)–[104](#block-104); D36 | Built: some 190 families with their line under the title, crossed readings composed, 36 words explained, eleven long notes cut. Was: Build block 105: X17, the reckonings' readings, section by section, the most repeated first. |
+| <a id="block-106"></a>106 | [U30](#u30) + [U31](#u31) The Reckonings' front page, and what is missing asked for where it is missing | — | D37, D42, D43 | Build block 106: U30 and U31, the front page with the year first, the family and what happened under it, each row with its verdict, and a missing birth year asked for from its own row. |
+| <a id="block-107"></a>107 | [U32](#u32) + [U33](#u33) One form for every reckoning, the year first, with its counts gathered into it | — | [106](#block-106); D38, D39 | Build block 107: U32 on the year of age and U33, the answer, what to do, what to watch, the sections folded, the workings last, and the circles, the starting points and the small reckonings opened from the year. |
+| <a id="block-108"></a>108 | [U32](#u32) The form on the birth, the match, the household, the dead and the moment | — | [107](#block-107); D39, D41 | Build block 108: U32 on the other five, the birth first. |
+| <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page | — | [107](#block-107); D40 | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -3799,6 +3804,269 @@ day), your works (the pinned works and the hour's word on each).
 - **Done when.** A common day, a festival, a day a term begins and a
   marked day, in both languages; the store shots and their captions;
   SPEC §10.4.
+
+### <a id="u30-35"></a>U30–U35. The fifth review: the reckonings and Health — planned 2026-12-17
+
+The owner, 2026-12-17: the reckonings section "has bad UX. It is merely a
+list of all possible variations", and the task: a plan to redesign it,
+Health included, backed by what is known of how people use screens. Every
+reckoning and Health tab was walked on the emulator (English, font scale
+1.0, 411 × 914 dp) with a test person of 1976, his parents, a wife, her
+son and a grandmother who has died, and the list and the match with a
+birth date alone; the proposed screens were built as a prototype (never merged) and
+photographed. **No reading:** no source, side, tone or reading's text
+changes, so SPEC §8 does not apply; new interface words do wait on the
+owner.
+
+#### What was measured
+
+| Screen | Screens to scroll | Rows that open | Words | Sections |
+| --- | --- | --- | --- | --- |
+| The birth | 5.0 | 55 | 677 | 9 |
+| The moment | 4.9 | 43 | 492 | 9 |
+| The illness reckoning | 4.7 | 68 | 591 | 7 |
+| The marriage match | 3.7 | 40 | 525 | 12 |
+| The dead | 3.4 | 41 | 407 | 1 for each relative, 7 parts under it |
+| The thirty starting points | 2.8 | 26 | 403 | 0 |
+| Year of age | 2.2 | 24 | 320 | 5 |
+| The small reckonings | 1.9 | 6 | 380 | 4 |
+| The household round | 1.7 | 11 | 161 | 7 |
+| The thirteen circles | 1.4 | 14 | 249 | 0 |
+| Read a dream, before an image is chosen | 1.0 | 4 | 118 | 2 |
+| Health: Today, You, Treatment | 1.0 each | 2, 4, 1 | 41, 58, 40 | 2, 2, 1 |
+| Health: Medicine | 1.3 | 15 | 172 | 3 |
+
+About 330 rows open from the eleven reckonings.
+
+#### What is wrong
+
+1. **The list is in the book's order, not the reader's.** Eleven rows of
+   one weight follow the chapters of the White Beryl (`Reckoning`'s
+   order), ten under one icon. Four of them (the year of age, the
+   circles, the starting points, the small reckonings) speak of the same
+   year, and nothing says which to open first.
+2. **The names are the book's.** "The thirty starting points", "The
+   small reckonings" and "The moment" do not say what they answer.
+3. **The second line gives the working, not the result:** "Natal trigram
+   lake · the children's glory", "87 white, 121 black". No text gives a
+   verdict by those counts (SPEC §5.9.8 says so of the nineteen), so the
+   figure invites a conclusion the source does not draw.
+4. **The answer is there and does not stand out.** "Together" (R4, R5)
+   comes first in seven of the eleven, as rows of the same size and
+   weight as the fifty after it.
+5. **Nothing says what to do.** The remedies are gathered in the sheet
+   of one row, or in a row with no line under it.
+6. **Words and marks pull apart.** "Life force · life taken" and
+   "Life force · enemy · black" carry the good mark, since it is the
+   father's element that is overcome and a black enemy is a weak one. "Luck · a
+   demon that cannot be survived" is read in passing, with no context.
+7. **With a birth date alone four of the eleven rows stop at "Needs …".** "The
+   marriage match" opens a page with one sentence and a way to People,
+   where the reader has to find the person, the relatives and the
+   relation.
+8. **The illness is reckoned unasked.** Opened by someone well, the
+   Illness tab says "Fell ill at 00:06" for the present minute, then
+   names illnesses of wood, fire, iron and water, a spirit and two
+   blocked doors. The same view stands in two places under two names.
+9. **Only the chosen person can be the sick one,** though the reckoning
+   needs a birth and a gender, which the relatives have.
+10. **Health's five tabs cut by five principles:** a time (Today), a
+    person (You), an event (Illness), an act (Treatment) and a book
+    (Medicine). Three hold one to four rows. Whether today is good for a
+    treatment is in two tabs: the works under Treatment, the place to
+    leave alone under Today. The first thing read on Health is what
+    falling ill today means.
+
+11. **The year's verdict changes with the hour it is opened at,** and only
+    a grey line at the foot of the pebbles says so. One of the six basic
+    signs is the hour of reckoning, the present one (SPEC §5.9.1). Reckoned
+    for both genders of the birth years 1940–2005 over the twelve hours of
+    17 December 2026, the pebble of the aspect that matters most changes
+    within the day for 56 of 132, and for 23 of them goes from white to
+    black; some aspect changes for 120. The household round takes the same
+    hour.
+
+#### What the studies say
+
+Read on the publishers' pages on 2026-12-17: the papers by their
+abstracts, the review of Barnes et al. and the Nielsen Norman Group's
+(NN/g) articles by the passages used. The NN/g articles are guidance from a
+consultancy's own tests, not controlled studies. None looked at an almanac;
+their use here is an inference.
+
+| Study | Finding | Here |
+| --- | --- | --- |
+| [Larson and Czerwinski 1998](https://www.microsoft.com/en-us/research/publication/web-page-design-implications-memory-structure-scent-information-retrieval/), CHI | Depth harms search, but a medium depth and breadth did better than the broadest, shallowest structure | Groups on one page (U30), not a flat list and not a menu of menus |
+| [Chernev et al. 2015](https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/), *J. Consumer Psychology*, 99 observations, N = 7202 | More options harm when the set is complex, the task hard, the preference unsure and the aim is to spend little effort. An earlier meta-analysis (Scheibehenne et al. 2010) found a mean effect near zero | Eleven is not the fault by itself: eleven unexplained names are. So the rows are named and ordered rather than only made fewer |
+| [NN/g, information scent](https://www.nngroup.com/articles/information-scent/) and [category names](https://www.nngroup.com/articles/category-names-suck/) | People choose the link whose words best promise the answer and skip a vague name even where it leads to what they want | Plain names (D42), the result in the second line |
+| [NN/g, progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/) | The few important things first, the rest on request, helps learning, speed and errors; past two levels people get lost | Answer, then sections folded on the same page; the sheet stays the last level (U32) |
+| [Peters et al. 2007](https://pubmed.ncbi.nlm.nih.gov/17406019/), *Medical Care Research and Review*, three studies | Less information, with the meaning of the important part made plain, was understood better and led to better choices, most of all for readers weaker with numbers | A verdict in words over the pebbles' counts |
+| [NN/g, layer-cake scanning](https://www.nngroup.com/articles/layer-cake-pattern-scanning/), eyetracking, and [accordions on mobile](https://www.nngroup.com/articles/mobile-accordions/) | Short of reading all, going from heading to heading is the most effective way to scan; folded headings serve as a table of contents, if the page does not jump when one opens | Sections named and folded, opened in place (U32) |
+| [NN/g, empty states](https://www.nngroup.com/articles/empty-state-interface-design/) | Say what is missing and link straight to the step that fills it | U31 |
+| [NN/g, tabs](https://www.nngroup.com/articles/tabs-used-right/) | Tabs suit content that need not be seen together; switching between them taxes memory | Health on one page (U35) |
+| [White and Horvitz 2009](https://www.microsoft.com/en-us/research/publication/cyberchondria-studies-of-the-escalation-of-medical-concerns-in-web-search/), *ACM TOIS*, search logs and a survey of 515 | Worry about common symptoms grows with the amount of medical content seen and with alarming words, and lasts after the session | No illness named until one is told of; the hardest words on a tap (U34, D41) |
+| [Barnes et al. 2019](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2019.00167/full), *Frontiers in Pharmacology*, a review | Warnings can bring on the side effects they name; in all but one of six studies the framing changed at least one measure | The same: a caution, since side effects of drugs are not readings |
+
+#### Owner decisions
+
+- **D37 The front page.** (a) *The same list in groups,* with plain names
+  and verdicts: the smallest change, and eleven rows stay. (b) *This year
+  first, recommended:* the year's verdict as a card, then "You and your
+  family", then "When something happens": eight things on one screen.
+  The year leads because it is the one reckoning that changes for everyone,
+  needs a birth date and a gender only, and has a verdict of WB's own. (c)
+  *Four questions,* each opening its own list: the calmest screen, one tap
+  more to every answer and no verdict in sight.
+- **D38 The circles, the starting points and the small reckonings inside
+  the year.** *Recommended:* yes, under "Other counts for this year", as they
+  count the same year of age. The other way: rows of their own under "This
+  year".
+- **D39 The sections folded.** *Recommended:* yes, each with its name, how
+  many readings it holds and their marks; nothing is taken out, and what
+  was opened stays open while the screen is. The other way: all open
+  under the answer.
+- **D40 The illness asked first.** *Recommended:* yes: who and when, then
+  the reading, for the person or any relative with a birth year; and
+  "Falling ill today" leaves the front of Health for the illness reckoning
+  of that day. This changes H1's first tab and H2's present time as the
+  start.
+- **D41 The hardest words on a tap.** *Recommended:* a row names the
+  aspect and what it means in plain words ("Luck · needs the most care"), and
+  WB's own term ("a demon that cannot be survived") opens the sheet.
+  No fact is dropped (D35). The other way: the term stays in the row.
+- **D42 The names.** Proposed, the book's name kept as the line under the
+  title of the opened screen:
+
+| Now | Proposed |
+| --- | --- |
+| Element reckoning | Reckonings |
+| Year of age | Your 51st year |
+| The birth | Your birth |
+| The marriage match | You and Dolma |
+| The household round | Your household |
+| The dead | A death |
+| The illness reckoning | Someone fell ill |
+| Read a dream | A dream |
+| The moment | A question or a sign |
+| The small reckonings | Checks by age |
+| The thirty starting points, the thirteen circles | as they are, inside the year |
+
+- **D43 The hour of the year's reckoning.** A verdict on the front page
+  cannot turn from lucky to unlucky between two looks. (a) *Kept,
+  recommended:* the hour at which a person's year is first opened is kept
+  with it, the card says so ("Reckoned on 17 December, in the Bird hour"),
+  and "Reckon again" takes the present one; it is still an hour of
+  reckoning, as
+  WB asks (p. 380). (b) The present hour each time, as now, named on
+  the card. (c) No hour: five signs of WB's six, which no text allows.
+
+#### What stays
+
+- **Every reading, row and source.** Rows move or fold; none goes.
+- **The moment whole** (the owner, 2026-10-27): no question picker and no
+  examination filtered out. Its sections fold like the others' and all
+  stand named on the page.
+- **No verdict of the app's own.** A row has a tone only where a text gives
+  one: the birth (the twenty deciding pebbles), the match, the year, the
+  household (p. 415). The circles and the starting points show their count
+  with the neutral mark.
+- **The year's balloon** opens the year directly, Back returning to the page.
+- **No measuring from afar:** the app has no `INTERNET` permission, so
+  whether this works is learnt by watching people (below).
+
+#### <a id="u30"></a>U30 The front page — block [106](#block-106)
+
+- **Gap.** 1, 2 and 3 above.
+- **Build.** By D37 (b): the header with the person and "Change", which
+  opens People; the card (the year's line, the verdict in a sentence, the
+  four aspects with their marks, whose matters most, the hour it was reckoned at by D43, "What to do this
+  year"), a tap on it opening the year; "You and your family": the birth,
+  the match, the household, each with its verdict and mark; "When something
+  happens": an illness, a dream, a death, a question or a sign, each with an icon
+  of its own. The paragraph on the pebbles moves into the workings (U32).
+  The menu's group holds Reckonings and Health together. With no one
+  chosen: the card asks for a birth date, and the dream and the illness
+  still open.
+- **Done when** all of it stands on one screen at scale 1.0, reads whole
+  at 2.0 and in landscape (A2), and the year's verdict is seen without a tap
+  on the page.
+
+#### <a id="u31"></a>U31 What is missing, asked for where it is missing — block [106](#block-106)
+
+- **Gap.** 7.
+- **Build.** A row without its data keeps its place and says the one
+  thing to add, in the accent ("Add your mother's birth year"); a tap
+  opens the relative's dialog at that relation, and saving returns to the
+  reckoning, now reckoned. The same inside a reckoning, in place of the
+  grey notes. Without a gender the card asks for it: the year's pebbles
+  are not complete without one, nor is it known which aspect matters most.
+- **Done when** from a birth date alone each of the four rows is filled
+  without passing through People.
+
+#### <a id="u32"></a>U32 One form for every reckoning — blocks [107](#block-107), [108](#block-108)
+
+- **Gap.** 4, 5 and 6.
+- **Build.** The same five parts in the same order on each: **the answer**
+  (a card: the verdict in a sentence and the figure it rests on), **what to
+  do** (the gathered remedies, from the card), **what to watch** (the rows
+  that weigh most, by the Together as built; the black and the obstacles
+  before the white), **read further** (the sections folded, each a line
+  with its count and marks), **how it is reckoned** (the boards, the grids
+  and the note). Where WB gives no verdict the card says what was counted
+  and no more. A row's words say what its mark says: the result first
+  ("The enemy is weak"), the pebble's colour in the second line.
+- **Done when** the answer and what to do are on the first screen of each,
+  no screen is longer than 1.5 with its sections folded, and a count of the
+  rows before and after is the same.
+
+#### <a id="u33"></a>U33 The year gathers its counts — block [107](#block-107)
+
+- **Gap.** 1: four rows for one year.
+- **Build.** By D38: "Other counts for this year" in the year, with the
+  thirteen circles, the thirty starting points and the checks by age, all
+  stepped with the year (the circles and the points know only the present
+  one now).
+- **Done when** the three open from the year and on the year shown.
+
+#### <a id="u34"></a>U34 The illness asked before it is read — block [109](#block-109)
+
+- **Gap.** 8 and 9.
+- **Build.** By D40: "Who" (the person, the living relatives with a birth
+  year, someone else by a birth date), "When it began" (just now, this morning,
+  a time of one's own), then "Read the illness"; nothing is named before
+  it. The result takes U32's form: where it comes from, what to do, the doors to open,
+  who can help, the rest folded. "Falling ill today"'s four readings join
+  it as the day's part. One screen, one name, from Health and from the
+  Reckonings. Under both steps: the tradition's reading is not a
+  diagnosis, and for an illness that worries you see a doctor first. To
+  settle in the block: the household's nurse, physician and messenger when
+  the sick one is a relative, and a relative known by year alone.
+- **Done when** no illness, spirit or blocked door is on the screen before
+  the button, and WB's worked examples reckon as before (`IllnessTest`).
+
+#### <a id="u35"></a>U35 Health on one page — block [109](#block-109)
+
+- **Gap.** 10.
+- **Build.** No tabs. A card, "Treatment today": the day's medical works
+  in a sentence with their reason, and "Find a day for a treatment", which
+  opens the election (§10.8) at the medical works; "Your body today": the
+  place to leave alone (the la), the life force and body of the date, the
+  mansion, the seven-red year where it holds; "When something happens":
+  someone fell ill; "To read": the humours, the seasons and the elements'
+  illnesses behind one row, grey as before (D14's dot).
+- **Done when** it stands on one screen at scale 1.0 and everything of the
+  five tabs is reached from it.
+
+#### The check with people
+
+Before block 108, on blocks 106 and 107: five people who have not seen the
+screens, the old build and the new in turn, each given the same five
+tasks: how is your year and what would you do about it; your wife fell ill
+last night; is today good for bloodletting; your mother's birth year is
+missing, add it; you dreamt of a fire at dawn. Noted for each: the first
+tap, whether the answer was found, and what they say it means. The plan goes on when
+four of five make the right first tap on each task; five people show
+where a screen fails, not by how much.
 
 ### <a id="x"></a>X1–X10. The readings' wording — planned 2026-10-11
 
