@@ -69,12 +69,16 @@ paths:
   §10.3, ROADMAP T6.1, T6.2), never redrawn in code. The sources are
   `art/practice/` and `art/festivals/` as they were painted, on a flat
   magenta key; `tools/practice_frames.py cut art/practice art/festivals`
-  (`--only festival_` for one set) first scales a festival painting so its
-  disc lies on the practice frames' and evens out an off-key background,
+  (`--only festival_` for one set; `art/kyureki` the 旧暦 festivals') first
+  fits a circle to a festival painting's plain disc and scales it so the
+  disc lies on the practice frames', a 旧暦 cartouche's centre on the
+  numeral's, and evens out an off-key background,
   then keys them out, takes the part each frame uses, clears the
   plain disc round the numeral to a faint glow and writes
   `res/drawable-nodpi/practice_*.webp`; `practice_frames.py sheet OUT.png`
-  shows them on four page colours with the numeral in each. The window the
+  shows them on four page colours with the numeral in each: look at every
+  frame of the set after a cut, at its size beside the others and at the
+  seat's edge (five went out shrunk and half erased in 3.6). The window the
   numeral stands in is in two places, `LARGE` in the script and `frameOf`
   in `PracticeDay.kt`: change both. Any picture the app needs is painted
   by Gemini, never drawn in code (the owner, 2026-11-22; machine rule 15):

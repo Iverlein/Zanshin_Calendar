@@ -4037,7 +4037,8 @@ canvas "Zanshin Calendar — basic design".
   a sun disc on the seat for the thanksgiving to the protectors
   (`res/drawable-nodpi/festival_*.webp`, the paintings in `art/festivals/`,
   cut by `tools/practice_frames.py`, which scales each so its disc lies on
-  the practice days'). The Nyingma days of §5.7 (T6.4) have a frame each,
+  the practice days' and clears the disc by the painting's own rim and
+  seat). The Nyingma days of §5.7 (T6.4) have a frame each,
   like the other festivals, which on Mipham's 29th and the Guru's 10th
   stands in place of the practice day's.
 - **Month:** its number, "4th month", on one line with the year. Tapping it

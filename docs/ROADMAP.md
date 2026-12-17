@@ -2461,6 +2461,16 @@ in T6.
   repainted without the blue plinth, which moved the festivals' shared
   disc, so all fourteen festival frames were recut; the owner accepted the
   Tibetan frames on 2026-11-26; released in 3.6 (versionCode 21).
+- **Recut (2026-12-17).** The owner, on the frame of the 18th: "just
+  dark background laid over the picture, not even well-centered". The
+  paintings were sound, the cut was not: one off-key pixel in the corner of
+  each of the five counted as painting, so they were shrunk to about two
+  thirds, and the disc's mask, the median of all fourteen, erased half the
+  aureole and the seat. `practice_frames.py` now leaves stray pixels out,
+  finds each disc by a fitted circle and clears it by the painting's own rim
+  and seat; all festival frames recut, the ragged seat edge of the older nine
+  gone too. The 旧暦 frames are placed by the same circle, so the numeral
+  stands at the cartouche's centre.
 
 **Done when** the chosen days stand on the Tibetan page with their readings
 and frames, in both languages.
