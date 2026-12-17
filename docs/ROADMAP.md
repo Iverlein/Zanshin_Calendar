@@ -4057,6 +4057,41 @@ their use here is an inference.
 - **Done when** it stands on one screen at scale 1.0 and everything of the
   five tabs is reached from it.
 
+#### Where the code is
+
+Under `app/src/main/kotlin/zanshin/app/` unless said otherwise, as of
+2026-12-17. The prototype is gone and its values were typed in by hand:
+each block is built from this text, with nothing to recover.
+
+- **U30.** `ui/ReckoningsScreen.kt`: `ReckoningsScreen` (which reckoning is
+  open), `ReckoningList` (the list to replace); `Reckoning` and
+  `Reckonings.built` in `Reckonings.kt`, held by `ReckoningsTest`; the menu
+  and the year's balloon in `ui/ZanshinApp.kt`; new icons in `ui/Icons.kt`.
+- **D43.** `hourOfReckoning` in `ui/YearOfAge.kt`, called three times from
+  `ui/ReckoningsScreen.kt` (the list, the household, the year). A kept hour
+  needs a place of its own, by person and year, beside the people in
+  `Settings.kt`; the household takes the same one.
+- **U31.** `NoPerson` in `ui/ReckoningsScreen.kt`, `PersonDialog` in
+  `ui/PeopleDialog.kt`, `RelativeDialog` in `ui/RelativesDialog.kt` (private
+  to that file, to be opened at a relation), `Relatives.kt`, stored by
+  `Settings.kt` (`RelativesTest`, `PeopleTest`: what is stored today must
+  still be read).
+- **U32.** The "Together" rows and `gatheredRemedies` (`ui/YearOfAge.kt`),
+  used by `ui/Birth.kt`, `Match.kt`, `Household.kt`, `Dead.kt`, `Moment.kt`
+  and `Illness.kt`. The card and the folded section are new, shared by all;
+  count each screen's rows before the first change.
+- **U33.** `ui/Circles.kt`, `ui/Thirty.kt` and `ui/SmallReckonings.kt`. The
+  first two already take an age, which their callers draw from
+  `Reckonings.presentYear()`.
+- **U34, U35.** `ui/Illness.kt`, `IllnessView` in `ui/ReckoningsScreen.kt`
+  and the tabs of `ui/HealthScreen.kt`; `IllnessTest` and `HealthTest` in
+  `core/`.
+- **Specification.** SPEC §5.9.1–§5.9.11 (the reckonings), §10.10 (Health)
+  and §10.11 (the Reckonings) change with the blocks.
+- **Checked on each block.** The walk of *What was measured*, again at font
+  scale 2.0, in landscape and in Russian: the plan's screens were looked at
+  in English at scale 1.0 only.
+
 #### The check with people
 
 Before block 108, on blocks 106 and 107: five people who have not seen the
