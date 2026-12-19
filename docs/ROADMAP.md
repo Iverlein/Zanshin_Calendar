@@ -164,7 +164,7 @@ moves up as soon as it is unblocked.
 | <a id="block-103"></a>103 | [X15](#x15) Fragments and notes — built 2026-12-16 | A, C, D | [100](#block-100) | Built: the weekdays' and dates' fragments whole phrases, eleven notes of the day pages cut. Was: Build block 103: X15, every fragment a whole phrase, every note over 60 words cut. |
 | <a id="block-104"></a>104 | [X16](#x16) The 旧暦 page — built 2026-12-16 | — | [99](#block-99), [101](#block-101) | Built: the stations, lodges, stars, markers and selected days. Was: Build block 104: X16, the stations, lodges, stars, markers and selected days in the 六曜's manner. |
 | <a id="block-105"></a>105 | [X17](#x17) The reckonings — built 2026-12-16 | A, B | [99](#block-99)–[104](#block-104); D36 | Built: some 190 families with their line under the title, crossed readings composed, 36 words explained, eleven long notes cut. Was: Build block 105: X17, the reckonings' readings, section by section, the most repeated first. |
-| <a id="block-106"></a>106 | [U30](#u30) + [U31](#u31) The Reckonings' front page, and what is missing asked for where it is missing | — | — (D37, D42, D43 decided) | Build block 106: U30 and U31, the front page with the year first, the family and what happened under it, each row with its verdict, and a missing birth year asked for from its own row. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
+| <a id="block-106"></a>106 | [U30](#u30) + [U31](#u31) The Reckonings' front page, and what is missing asked for where it is missing — built 2026-12-19 | — | — (D37, D42, D43 decided) | Build block 106: U30 and U31, the front page with the year first, the family and what happened under it, each row with its verdict, and a missing birth year asked for from its own row. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-107"></a>107 | [U32](#u32) + [U33](#u33) One form for every reckoning, the year first, with its counts gathered into it | — | [106](#block-106) (D38, D39 decided) | Build block 107: U32 on the year of age and U33, the answer, what to do, what to watch, the sections folded, the workings last, and the circles, the starting points and the small reckonings opened from the year. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-108"></a>108 | [U32](#u32) The form on the birth, the match, the household, the dead and the moment | — | [107](#block-107) and [the check with people](#u30-35) (D39, D41 decided) | Build block 108: U32 on the other five, the birth first. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page | — | [107](#block-107) (D40 decided) | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
@@ -3979,7 +3979,7 @@ each; blocks 106–109 wait on no further decision.
 - **No measuring from afar:** the app has no `INTERNET` permission, so
   whether this works is learnt by watching people (below).
 
-#### <a id="u30"></a>U30 The front page — block [106](#block-106)
+#### <a id="u30"></a>U30 The front page — block [106](#block-106), built 2026-12-19
 
 - **Gap.** 1, 2 and 3 above.
 - **Build.** By D37 (b): the header with the person and "Change", which
@@ -3995,8 +3995,33 @@ each; blocks 106–109 wait on no further decision.
 - **Done when** all of it stands on one screen at scale 1.0, reads whole
   at 2.0 and in landscape (A2), and the year's verdict is seen without a tap
   on the page.
+- **Built** 2026-12-19 (SPEC §10.5, §10.11): `FrontPage`, `YearCard` and
+  `FrontRow` in `ui/ReckoningsScreen.kt`; the year together's row made
+  `yearTogetherAnnotation` so that the card and the year share it;
+  `Reckonings.birthWhole` and `matchWhole` for the rows' verdicts; icons
+  `Moon`, `Lamp` and `Question`; Health moved into the Reckonings group of
+  the menu; the opened views titled by D42 with the book's name under
+  them. D43: `ReckoningHours`, kept in `reckoning_hours` by person (birth
+  date and name) and Tibetan year, at most 200, read by the year, its card
+  and the household round; "Reckon again" on the card and under the
+  year's pebbles (`ReckoningsTest`). The paragraph on the pebbles stands
+  at the head of the year's pebbles until U32 moves it into the workings.
+  Until block 107 the circles, the thirty starting points and the checks
+  by age stand on the front page under "Other counts for this year", so
+  that nothing is lost on the way to U33. **Checked** on the emulator
+  with `tools/emulator/scales.py OUT s10,s20,land,land20 en,ru
+  reckonings` (the walk added for this block, in three states: no one
+  chosen, a birth date alone, the test family): at 1.0 upright the test
+  family's front page shows the card, the three family rows and the four
+  of "When something happens" on one screen, with the year's other counts
+  below until 107. At 2.0 "Reckon again" broke a letter to a line beside
+  "What to do this year" and a mark stood between the two lines of a
+  wrapped verdict: the buttons now wrap one under the other and each mark
+  stands on its text's first line, and the walk was run again on that
+  build. Landscape, large text and Russian: see *Large text, landscape and
+  Russian* below.
 
-#### <a id="u31"></a>U31 What is missing, asked for where it is missing — block [106](#block-106)
+#### <a id="u31"></a>U31 What is missing, asked for where it is missing — block [106](#block-106), built 2026-12-19
 
 - **Gap.** 7.
 - **Build.** A row without its data keeps its place and says the one
@@ -4007,6 +4032,13 @@ each; blocks 106–109 wait on no further decision.
   are not complete without one, nor is it known which aspect matters most.
 - **Done when** from a birth date alone each of the four rows is filled
   without passing through People.
+- **Built** 2026-12-19 (SPEC §10.11): `Ask` and `AskRow` in
+  `ui/ReckoningsScreen.kt`, the person's dialog for the gender and
+  `RelativeDialog` (now internal, opened at a relation, as having died or
+  of the household) for a relative, the one already entered without the
+  date where there is one; saved through `onSavePerson`, which replaces
+  the chosen person. The same rows inside the birth, the match, the
+  household round, the dead and the year, in place of the way to People.
 
 #### <a id="u32"></a>U32 One form for every reckoning — blocks [107](#block-107), [108](#block-108)
 

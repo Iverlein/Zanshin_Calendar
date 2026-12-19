@@ -4720,10 +4720,12 @@ its stay, opening §53's reading with the course as a row. Each 干支
   screen. Until U8 the place stood on a second line, the two about 110 dp.
 - **Choose a day**, under the two calendars: the election (§10.8) of the
   calendar shown, from the shown day, its work not yet picked.
-- **Health**, under Choose a day: the Health screen (§10.10) on the
-  shown day.
-- **Element reckoning**, the Reckonings group's row: the Reckonings
-  (§10.11) for the person chosen, at the shown day's Tibetan year.
+- **Reckonings**, the Reckonings group's first row ("Your year, your
+  family, and when something happens"; "Element reckoning" until
+  ROADMAP U30, 2026-12-19): the Reckonings (§10.11) for the person
+  chosen, at the shown day's Tibetan year.
+- **Health**, under Reckonings in their group (ROADMAP U30; under Choose
+  a day until then): the Health screen (§10.10) on the shown day.
 - **People from a screen**: the way to People that Health's You tab and
   the Reckonings show without a person opens the same list and dialogs
   over that screen. (Until R1 they opened only over the day pages, so on
@@ -5221,20 +5223,53 @@ Reckonings group of the menu (§10.5), and the year's balloon on the
 Tibetan page (§10.3), which opens its year of age directly. Its pebbles
 are counters laid by how two elements meet, white or black by a fixed
 rule, not a throw of chance (WB vol. 1, p. 417; the notes, vol. 2,
-p. 474): the screen's first line says so, naming the reckoning in
-Tibetan, and no reckoning in it is cast, as Mo is not (T4).
+p. 474): the year's pebbles open with a line that says so, naming the
+reckoning in Tibetan, and no reckoning in it is cast, as Mo is not (T4).
 
-- **The list**: Back, the title "Element reckoning" and the person's
-  name; the line on the pebbles; under "Your reckonings" one row for
-  each reckoning built, with the person's value for the year (today
-  "Your 51st year · Fire Horse year"), opening its own view. With no one
-  chosen, a line that the reckonings are made from a birth date and the
-  way to People (§10.5). Built: the birth, its row "Natal trigram lake
-  (དྭ, dwa) · the children's glory", or "Needs your mother's birth year";
-  the marriage match, "With Dolma", or "Needs your gender and a spouse's
-  birth year"; the year of age. WB's other reckonings, chapters 23–30, join them one
-  by one as R2… (ROADMAP R), in the order of the inventory (RD11, RD17);
-  `Reckoning` in the app lists them.
+- **The front page** (ROADMAP U30, D37 (b), built 2026-12-19; a list of
+  eleven rows in the book's order until then): Back, the title
+  "Reckonings" and the person's name, and "Change", which opens People.
+  Then the year's card: "Your 51st year" and the year's sign and span,
+  the verdict in a sentence by the aspect that matters most (the year
+  together's text, "Lucky: the aspect that matters most for you is
+  white this year …"), the four aspects each with its mark, the one
+  that matters most in bold, "What matters most: the destiny", the hour
+  it was reckoned at ("Reckoned on 19 Dec, in the Snake hour"), and the
+  buttons "What to do this year", which opens the year together's sheet
+  with its remedies, and "Reckon again"; a tap elsewhere on the card
+  opens the year. Under "You and your family" the birth, the match and
+  the household, each with its verdict and mark ("Your birth · Weighs
+  good", "You and Dolma · Kinds mixed", "Your household · More black
+  pebbles than white"); under "When something happens" "Someone fell
+  ill", "A dream", "A death" and "A question or a sign", each with an
+  icon of its own (a pulse, a moon, a butter lamp, a question mark);
+  under "Other counts for this year" the thirteen circles, the thirty
+  starting points and the checks by age, with their counts, until they
+  move into the year (U33). With no one chosen the card says the
+  reckonings are made from a birth date with "Add a birth date", which
+  opens People, and the illness, the dream and the question still open.
+  The names are D42's; each opened view keeps the book's name in the
+  line under its title ("Your 51st year" over "Year of age · Fire Horse
+  year · 2026–2027"; "You and Dolma" over "The marriage match"; the
+  circles and the thirty starting points keep theirs). `Reckoning` in
+  the app lists the reckonings built.
+- **What is missing, asked where it is missing** (ROADMAP U31, built
+  2026-12-19): a row without its data keeps its place and says in the
+  accent the one thing to add ("Add your mother's birth year", "Add your
+  gender", "Add your spouse's birth year", "Add who lives with you: 2 of
+  4", "Add the birth year and gender of Dolma", "Add a relative who has
+  died", "Add the birth year, gender and date of death of mother"); a tap
+  opens the person's dialog, or the relative's at that relation, the one
+  already entered without the date where there is one, and saving
+  returns to the page, now reckoned. Inside a reckoning the same rows
+  stand in place of the way to People.
+- **The hour of reckoning kept** (ROADMAP D43, built 2026-12-19): the
+  year's verdict rests on the hour of reckoning, one of its six signs, so
+  the moment a person's year is first opened is kept with the person
+  (by birth date and name) and the Tibetan year, at most 200 kept
+  (`reckoning_hours`, `ReckoningHours`); the year, its card and the
+  household round reckon at that moment's hour until "Reckon again" keeps
+  the present one.
 - **The marriage match** (§5.9.3): Back, the title and the person's
   name; the man's and the woman's birth years; under "Together" the match
   together ("The match together · kinds mixed · a wife of karma · luck ·
@@ -5336,10 +5371,10 @@ Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   column for each aspect as chart 6.2 lays them, the white and black
   places counted under it ("White · black places"), each predictive
   pebble white, black or speckled with its places ("Destiny: predictive
-  pebble speckled · White places 3 · black places 3"), and the hour of reckoning, the present one whatever
-  the year, named; and the year's obstacles, or a line saying there are
+  pebble speckled · White places 3 · black places 3"), and the hour of reckoning, the kept one (D43
+  above), named with the day it was kept, and "Reckon again"; and the year's obstacles, or a line saying there are
   none. Every row and cell opens its reading with its
-  workings. Without a gender a note asks for it in People. A year
+  workings. Without a gender, or the mother's birth year, a row asks for it (U31). A year
   stepped to is reckoned from its place in the sixty-year cycle
   (`YearOfLife.yearSign`), the same as from any day in it
   (`ReckoningsTest`).

@@ -46,7 +46,12 @@ readings of that day and sunrise, solar noon and sunset for your place.
   weighs it, and the haircut as it stands in the hour now, and personal
   days and mansions for a birth year.
 - **Reckonings:** the White Beryl's element reckoning for each person,
-  its pebbles counted, not cast: the year of age, year by year, with its
+  its pebbles counted, not cast, on one page: this year first, its
+  verdict by the aspect that matters most, the four aspects' marks, the
+  hour it was reckoned at, kept until reckoned again, and what to do;
+  then the birth, the match and the household, each with its verdict;
+  then an illness, a dream, a death and a question or a sign; what a
+  reckoning lacks is asked for where it is missing. The year of age, year by year, with its
   mewa, trigram and progressed sign, the aspect that matters most for the
   person, the pebbles with their predictions, the stage of each aspect's
   energy, and the year's obstacles, each with the remedies the White
