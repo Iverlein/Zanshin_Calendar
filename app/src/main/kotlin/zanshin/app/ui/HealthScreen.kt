@@ -77,31 +77,26 @@ import zanshin.core.tibetan.YearReckoning
 import java.time.LocalDate
 import java.time.ZoneId
 
-/** The Health screen's tabs, by subject (ROADMAP H1). */
-private enum class HealthTab(val label: Int) {
-    TODAY(R.string.health_tab_today),
-    YOU(R.string.health_tab_you),
-    ILLNESS(R.string.health_tab_illness),
-    TREATMENT(R.string.health_tab_treatment),
-    MEDICINE(R.string.health_tab_medicine),
-}
+/** The pages Health opens on itself: the illness asked and read (U34) and what the medical texts add (U35). */
+private enum class HealthPage { ILLNESS, READ }
 
 /**
- * The Health screen (SPEC §10.10, ROADMAP H1), opened from the menu or from Your day on [from], the day
- * shown there, and stepped day by day: the day's illness readings and the la's place (Today), the
- * person's element, the la's element, the vitality and body of the date and the year on the seven-red
- * (You), the medical works as the day's weighing gives them (Treatment), and the Four Tantras' humours
- * and seasons, which the White Beryl does not reckon, each with the grey dot (Medicine).
+ * The Health screen (SPEC §10.10, ROADMAP H1, U35), opened from the menu or from Your day on [from], the day shown
+ * there, and stepped day by day; one page without tabs: "Treatment today", the day's medical works in a sentence,
+ * their voices on a tap, and "Find a day for a treatment" ([onElect], the election at the medical works); "Your body
+ * today", the la's place and course, and for the person their element, the la's element, the life force and body of
+ * the date and the year on the seven-red; "When something happens", someone fell ill, which opens the illness asked
+ * first (U34); "To read", the humours, the seasons and the elements' illnesses behind one row with the grey dot.
  */
 @Composable
-fun HealthScreen(from: LocalDate, zone: ZoneId, person: Person?, onPeople: () -> Unit, onBack: () -> Unit) {
+fun HealthScreen(from: LocalDate, zone: ZoneId, person: Person?, onPeople: () -> Unit, onElect: (LocalDate) -> Unit, onBack: () -> Unit) {
     val labels = LocalLabels.current
     var date by rememberSaveable { mutableStateOf(from) }
-    var tab by rememberSaveable { mutableStateOf(HealthTab.TODAY) }
+    var page by rememberSaveable { mutableStateOf<HealthPage?>(null) }
     var sheet by remember { mutableStateOf<Annotation?>(null) }
-    // The time of falling ill on the shown day, for the illness reckoning (H2b); the present time to begin with.
-    var illTime by rememberSaveable { mutableStateOf(java.time.LocalTime.now(zone).withSecond(0).withNano(0)) }
     val info = remember(date, zone, person) { DayInfo.of(date, zone, person?.birth) }
+    val back = { if (page != null) page = null else onBack() }
+    androidx.activity.compose.BackHandler(onBack = back)
     Column(
         Modifier
             .fillMaxSize()
@@ -109,15 +104,32 @@ fun HealthScreen(from: LocalDate, zone: ZoneId, person: Person?, onPeople: () ->
             .windowInsetsPadding(WindowInsets.safeDrawing),
     ) {
         Row(Modifier.fillMaxWidth().heightIn(min = 64.dp).padding(start = 6.dp, end = 6.dp, top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            IconButton(onClick = onBack) { Icon(Icons.ChevronLeft, contentDescription = stringResource(R.string.back), tint = Palette.text) }
+            IconButton(onClick = back) { Icon(Icons.ChevronLeft, contentDescription = stringResource(R.string.back), tint = Palette.text) }
             Column(Modifier.weight(1f)) {
-                Text(stringResource(R.string.menu_health), style = body.copy(fontSize = 18.sp, fontWeight = FontWeight.SemiBold))
-                Text(date.format(labels.headerDate), style = body.copy(fontSize = 13.sp, color = Palette.muted))
+                Text(
+                    stringResource(
+                        when (page) {
+                            null -> R.string.menu_health
+                            HealthPage.ILLNESS -> R.string.reckonings_illness_name
+                            HealthPage.READ -> R.string.health_to_read
+                        },
+                    ),
+                    style = body.copy(fontSize = 18.sp, fontWeight = FontWeight.SemiBold),
+                )
+                Text(
+                    when (page) {
+                        null -> date.format(labels.headerDate)
+                        HealthPage.ILLNESS -> stringResource(R.string.illness_title)
+                        HealthPage.READ -> stringResource(R.string.menu_health)
+                    },
+                    style = body.copy(fontSize = 13.sp, color = Palette.muted),
+                )
             }
-            IconButton(onClick = { date = date.minusDays(1) }) { Icon(Icons.ChevronLeft, contentDescription = stringResource(R.string.health_day_before), tint = Palette.muted) }
-            IconButton(onClick = { date = date.plusDays(1) }) { Icon(Icons.ChevronRight, contentDescription = stringResource(R.string.health_day_after), tint = Palette.muted) }
+            if (page == null) {
+                IconButton(onClick = { date = date.minusDays(1) }) { Icon(Icons.ChevronLeft, contentDescription = stringResource(R.string.health_day_before), tint = Palette.muted) }
+                IconButton(onClick = { date = date.plusDays(1) }) { Icon(Icons.ChevronRight, contentDescription = stringResource(R.string.health_day_after), tint = Palette.muted) }
+            }
         }
-        SegmentTabs(HealthTab.entries.map { stringResource(it.label) }, tab.ordinal) { tab = HealthTab.entries[it] }
         Column(
             Modifier
                 .weight(1f)
@@ -125,106 +137,49 @@ fun HealthScreen(from: LocalDate, zone: ZoneId, person: Person?, onPeople: () ->
                 .padding(start = 24.dp, end = 24.dp, top = 12.dp, bottom = 32.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp),
         ) {
-            Text(stringResource(R.string.health_not_advice), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.faint))
             val open: (Annotation) -> Unit = { sheet = it }
-            when (tab) {
-                HealthTab.TODAY -> TodayTab(info, labels, open)
-                HealthTab.YOU -> YouTab(info, person, labels, onPeople, open)
-                HealthTab.ILLNESS -> IllnessReckoningView(person, date, illTime, zone, { illTime = it }, onPeople, open)
-                HealthTab.TREATMENT -> TreatmentTab(info, open)
-                HealthTab.MEDICINE -> MedicineTab(open)
+            when (page) {
+                null -> {
+                    Text(stringResource(R.string.health_not_advice), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.faint))
+                    TreatmentCard(info, open) { onElect(date) }
+                    Section(stringResource(R.string.health_your_body))
+                    AnnotationRow(laAnnotation(info, labels), open)
+                    YourBody(info, person, labels, onPeople, open)
+                    Section(stringResource(R.string.reckonings_section_happens))
+                    ScreenLinkRow(stringResource(R.string.reckonings_illness_name), stringResource(R.string.reckonings_illness_subtitle), { page = HealthPage.ILLNESS }, Icons.Pulse)
+                    Section(stringResource(R.string.health_to_read))
+                    AnnotationRow(
+                        Annotation(
+                            stringResource(R.string.health_to_read_title),
+                            "",
+                            Tone.NEUTRAL,
+                            null,
+                            titleIsKanji = false,
+                        ),
+                    ) { page = HealthPage.READ }
+                }
+                HealthPage.ILLNESS -> IllnessPage(person, zone, open)
+                HealthPage.READ -> MedicineTab(open)
             }
         }
     }
     sheet?.let { ReadingSheet(it) { sheet = null } }
 }
 
-
-/**
- * The day's illness and the la (ROADMAP H1): what falling ill today means by the date's round of eight, the
- * weekday, the link and the goddess of the day; the la's place by the date, and its course within the day.
- */
+/** The la's place on the shown date and its course within the day (ROADMAP H1). */
 @Composable
-private fun TodayTab(info: DayInfo, labels: Labels, open: (Annotation) -> Unit) {
+private fun laAnnotation(info: DayInfo, labels: Labels): Annotation {
     val day = info.tibetan
-    val illness = ReadingRow.ILLNESS.label
-    val tibetanLabel = stringResource(R.string.row_tibetan)
-    val perilous = day.day in Health.PERILOUS_DATES
-    val round = Health.illnessDate(day.day)
-    val dateTitle = labels.string(R.string.health_date_title, labels.ordinal(day.day))
-    val parts = buildList {
-        add(
-            Annotation(
-                dateTitle,
-                if (round == day.day) labels.string(R.string.health_date_own) else labels.string(R.string.health_date_round, labels.ordinal(round)),
-                if (perilous) Tone.BAD else Tone.NEUTRAL,
-                null,
-                titleIsKanji = false,
-                details = listOf(illness to Catalog.text("reading.LunarDateIllness.$round.illness")),
-            ),
-        )
-        add(
-            Annotation(
-                day.weekday.english,
-                stringResource(R.string.health_weekday_note),
-                Tone.NEUTRAL,
-                null,
-                titleIsKanji = false,
-                details = listOf(illness to Catalog.text("reading.Weekday.${day.weekday.name}.illness")),
-            ),
-        )
-        remember(day.jd) { DayLetters.link(day) }?.let { linkDay ->
-            add(
-                Annotation(
-                    Ewts.named(linkDay.link.english.replaceFirstChar(Char::uppercase), linkDay.link.wylie),
-                    stringResource(R.string.health_link_note),
-                    Tone.NEUTRAL,
-                    null,
-                    titleIsKanji = false,
-                    details = listOf(illness to Catalog.text("reading.TwelveLinks.${linkDay.link.name}.illness")),
-                ),
-            )
-        }
-        val goddess = Ewts.named(day.trigram.goddessName, day.trigram.goddess)
-        add(
-            Annotation(
-                goddess,
-                stringResource(R.string.tib_trigram_subtitle, day.trigram.english),
-                Tone.NEUTRAL,
-                Texts.TRIGRAM[day.trigram],
-                titleIsKanji = false,
-                details = listOf(tibetanLabel to goddess),
-            ),
-        )
-    }
-    SectionTitle(stringResource(R.string.health_section_illness))
-    AnnotationRow(
-        Annotation(
-            stringResource(R.string.health_illness_title),
-            stringResource(if (perilous) R.string.health_illness_note_perilous else R.string.health_illness_note),
-            if (perilous) Tone.BAD else Tone.NEUTRAL,
-            null,
-            subtitle = parts.joinToString(" · ") { it.title.substringBefore(" (") } + if (perilous) " · " + stringResource(R.string.health_perilous) else "",
-            titleIsKanji = false,
-            parts = parts,
-        ),
-        open,
-    )
-
-    SectionTitle(stringResource(R.string.health_section_la))
     val place = Catalog.text("LaPlace.${day.day}")
-    AnnotationRow(
-        Annotation(
-            stringResource(R.string.health_la_title),
-            place,
-            Tone.NEUTRAL,
-            Texts.LA_HOURS,
-            subtitle = labels.string(R.string.health_la_subtitle, place),
-            titleIsKanji = false,
-            details = listOf(labels.string(R.string.health_la_on_date, labels.ordinal(day.day)) to place) +
-                LaHour.entries.map { it.english to it.place },
-        ),
-        open,
+    return Annotation(
+        stringResource(R.string.health_la_title),
+        place,
+        Tone.NEUTRAL,
+        Texts.LA_HOURS,
+        subtitle = labels.string(R.string.health_la_subtitle, place),
+        titleIsKanji = false,
+        details = listOf(labels.string(R.string.health_la_on_date, labels.ordinal(day.day)) to place) +
+            LaHour.entries.map { it.english to it.place },
     )
 }
 
@@ -234,7 +189,7 @@ private fun TodayTab(info: DayInfo, labels: Labels, open: (Annotation) -> Unit) 
  * Your day; the year of age on the seven-red. Without a birth date, the way to choose a person.
  */
 @Composable
-private fun YouTab(info: DayInfo, person: Person?, labels: Labels, onPeople: () -> Unit, open: (Annotation) -> Unit) {
+private fun YourBody(info: DayInfo, person: Person?, labels: Labels, onPeople: () -> Unit, open: (Annotation) -> Unit) {
     val day = info.tibetan
     val element = info.ownElement
     val birth = info.birthSign
@@ -245,7 +200,6 @@ private fun YouTab(info: DayInfo, person: Person?, labels: Labels, onPeople: () 
     }
     val tibetanLabel = stringResource(R.string.row_tibetan)
     val lifeForce = gloss(element, "inText")
-    SectionTitle(stringResource(R.string.health_section_element))
     val quarter = Health.quarter(element, day.mansion)
     val mansionName = Ewts.named(day.mansion.sanskrit, day.mansion.wylie)
     val quarterElement = gloss(Health.quarterElement(day.mansion), "inText")
@@ -297,7 +251,6 @@ private fun YouTab(info: DayInfo, person: Person?, labels: Labels, onPeople: () 
         open,
     )
 
-    SectionTitle(stringResource(R.string.health_section_pebbles))
     for (force in listOf(Force.VITALITY, Force.BODY)) AnnotationRow(pebbleAnnotation(force, birth, info.signs, day, labels), open)
 
     // The year of age on the seven-red (WB vol. 1, pp. 403–404); by the natal mewa, the year sheet's own reading.
@@ -306,7 +259,6 @@ private fun YouTab(info: DayInfo, person: Person?, labels: Labels, onPeople: () 
         YearReckoning(Sign(born.yearElement, born.yearAnimal), born.year, Sign(day.yearElement, day.yearAnimal), day.year, person.gender, null)
     }
     if (year.currentSmeBa == 7) {
-        SectionTitle(stringResource(R.string.health_section_year))
         AnnotationRow(
             Annotation(
                 stringResource(R.string.health_seven_red_title),
@@ -321,31 +273,24 @@ private fun YouTab(info: DayInfo, person: Person?, labels: Labels, onPeople: () 
 }
 
 /**
- * The medical works (ROADMAP H1) as the day's weighing gives them, each with the voices on its side: the same
- * sides the day page and the election show (SPEC §5.12). On the person's day of every work avoided, that first, and
- * no work good.
+ * "Treatment today" (ROADMAP H1, U35): the medical works as the day's weighing gives them in a sentence, each named
+ * with the voices on its side, the same sides the day page and the election show (SPEC §5.12); a tap opens them one by
+ * one. On the person's day of every work avoided, that first, and no work good. "Find a day for a treatment" opens the
+ * election at the medical works ([onElect]).
  */
 @Composable
-private fun TreatmentTab(info: DayInfo, open: (Annotation) -> Unit) {
+private fun TreatmentCard(info: DayInfo, open: (Annotation) -> Unit, onElect: () -> Unit) {
     val day = info.tibetan
-    val locale = LocalLabels.current.locale
-    val summary = remember(day.jd, locale, info.personalDay, info.personalMansions, info.ownDays) {
+    val labels = LocalLabels.current
+    val summary = remember(day.jd, labels.locale, info.personalDay, info.personalMansions, info.ownDays) {
         DaySummary.of(day, info.personalDay, info.personalMansions, info.ownDays)
-    }
-    SectionTitle(stringResource(R.string.health_section_works))
-    Text(stringResource(R.string.health_works_note), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.faint))
-    for (e in summary.avoidAll) {
-        AnnotationRow(Annotation(e.kanji, stringResource(R.string.health_avoid_all), Tone.BAD, e.reading, titleIsKanji = !e.latin), open)
     }
     // The person's lists, as the day page gives them: on a day of every work avoided, no good list (SPEC §5.12).
     val works = (summary.good + summary.avoid).distinct().filter { it.activity.family == ActivityFamily.MEDICINE }
-    if (works.isEmpty()) {
-        Text(stringResource(R.string.health_no_works), style = body.copy(color = Palette.muted), modifier = Modifier.padding(vertical = 8.dp))
-    }
-    for (n in works) {
-        val good = n.good.isNotEmpty()
-        val voices = if (good) n.good else n.avoid
-        AnnotationRow(
+    val parts = summary.avoidAll.map { e -> Annotation(e.kanji, stringResource(R.string.health_avoid_all), Tone.BAD, e.reading, titleIsKanji = !e.latin) } +
+        works.map { n ->
+            val good = n.good.isNotEmpty()
+            val voices = if (good) n.good else n.avoid
             Annotation(
                 n.activity.english.replaceFirstChar(Char::uppercase),
                 stringResource(if (good) R.string.health_work_good else R.string.health_work_avoid, voices.joinToString(", ") { it.kanji }),
@@ -353,9 +298,34 @@ private fun TreatmentTab(info: DayInfo, open: (Annotation) -> Unit) {
                 null,
                 titleIsKanji = false,
                 parts = voices.map { Annotation(it.kanji, it.english, it.tone, it.reading, titleIsKanji = !it.latin) },
-            ),
-            open,
-        )
+            )
+        }
+    fun named(list: List<zanshin.core.texts.ActivityNote>) = list.joinToString("; ") { n -> labels.string(R.string.health_work_with, n.activity.english, (n.good.ifEmpty { n.avoid }).joinToString(", ") { it.kanji }) }
+    val good = works.filter { it.good.isNotEmpty() }
+    val avoid = works.filter { it.good.isEmpty() }
+    val sentence = listOfNotNull(
+        summary.avoidAll.takeIf { it.isNotEmpty() }?.let { stringResource(R.string.health_treatment_none) },
+        good.takeIf { it.isNotEmpty() }?.let { labels.string(R.string.health_treatment_good, named(it)) },
+        avoid.takeIf { it.isNotEmpty() }?.let { labels.string(R.string.health_treatment_avoid, named(it)) },
+    ).ifEmpty { listOf(stringResource(R.string.health_no_works)) }.joinToString(" ")
+    val tone = when {
+        summary.avoidAll.isNotEmpty() -> Tone.BAD
+        good.isNotEmpty() && avoid.isEmpty() -> Tone.GOOD
+        good.isEmpty() && avoid.isNotEmpty() -> Tone.BAD
+        works.isEmpty() -> Tone.NEUTRAL
+        else -> Tone.MIXED
+    }
+    val title = stringResource(R.string.health_treatment_today)
+    Section(title)
+    AnswerCard(
+        tone,
+        sentence,
+        stringResource(R.string.health_works_note),
+        onClick = if (parts.isEmpty()) null else ({ open(Annotation(title, "", tone, null, titleIsKanji = false, parts = parts)) }),
+    ) {
+        androidx.compose.material3.TextButton(onClick = onElect, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 0.dp)) {
+            Text(stringResource(R.string.health_find_day), style = body.copy(fontSize = 15.sp, color = Palette.saffron))
+        }
     }
 }
 

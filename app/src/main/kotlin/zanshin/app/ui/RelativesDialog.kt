@@ -349,7 +349,7 @@ private fun Modifier.box(): Modifier = border(1.dp, Palette.lineStrong, RoundedC
 
 /** One of a set of choices, outlined, the chosen one in the accent. */
 @Composable
-private fun Choice(text: String, chosen: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
+internal fun Choice(text: String, chosen: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Text(
         text,
         style = body.copy(

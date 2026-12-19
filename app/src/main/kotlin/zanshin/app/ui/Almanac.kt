@@ -303,7 +303,8 @@ fun AnnotationRow(a: Annotation, onOpen: (Annotation) -> Unit) {
                 a.glyphs?.invoke()
                 if (a.decides) DecidesMark(a.tone)
             }
-            Text(withTibetan(a.subtitle ?: a.english), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.muted))
+            val second = a.subtitle ?: a.english
+            if (second.isNotEmpty()) Text(withTibetan(second), style = body.copy(fontSize = 13.sp, lineHeight = 18.sp, color = Palette.muted))
         }
     }
 }

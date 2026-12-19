@@ -148,6 +148,7 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
     var electionFrom by remember { mutableStateOf(LocalDate.now()) }
     // Which calendar's election: the Tibetan weighing (E1–E3) or the 旧暦 listing (E5).
     var electionKyureki by remember { mutableStateOf(false) }
+    var electionBack by remember { mutableStateOf(Screen.DAYS) }
     var openDay by remember { mutableStateOf<LocalDate?>(null) }
     // The day the Health screen opens on (SPEC §10.10): the page shown when it was opened.
     var healthDay by remember { mutableStateOf(LocalDate.now()) }
@@ -326,6 +327,14 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
                     zone = zone,
                     person = people.current,
                     onPeople = ::openPeople,
+                    onElect = { day ->
+                        electionWork = zanshin.core.texts.Activity.MEDICAL_TREATMENT
+                        electionFrom = day
+                        electionKyureki = false
+                        electionBack = Screen.HEALTH
+                        healthDay = day
+                        screen = Screen.ELECTION
+                    },
                     onBack = { screen = Screen.DAYS },
                 )
             }
@@ -355,7 +364,9 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
             return
         }
         Screen.ELECTION -> {
-            BackHandler { screen = Screen.DAYS }
+            // Back to where the election was opened from: Health's "Find a day for a treatment", or the days.
+            val leave = { screen = electionBack; electionBack = Screen.DAYS }
+            BackHandler(onBack = leave)
             ReadingWidth {
                 ElectionScreen(
                     from = electionFrom,
@@ -368,8 +379,9 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
                         chooseCalendar(if (electionKyureki) CalendarKind.KYUREKI else CalendarKind.TIBETAN)
                         openDay = it
                         screen = Screen.DAYS
+                        electionBack = Screen.DAYS
                     },
-                    onBack = { screen = Screen.DAYS },
+                    onBack = leave,
                 )
             }
             return

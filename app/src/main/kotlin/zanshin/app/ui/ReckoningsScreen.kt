@@ -137,7 +137,7 @@ fun ReckoningsScreen(
             Reckoning.CIRCLES -> CirclesScreen(person, shownYear, onPeople, back, open)
             Reckoning.SMALL -> SmallView(person, shownYear, onYear = { shownYear = it }, onPeople, back, open)
             Reckoning.MOMENT -> MomentView(person, zone, onPeople, back, open) { shown = Reckoning.DREAM }
-            Reckoning.ILLNESS -> IllnessView(person, zone, onPeople, back, open)
+            Reckoning.ILLNESS -> IllnessView(person, zone, back, open)
             Reckoning.DREAM -> DreamScreen(zone, place, back)
         }
     }
@@ -563,15 +563,9 @@ private fun SmallView(person: Person?, year: Int, onYear: (Int) -> Unit, onPeopl
  * begin with at the present time, stepped day by day.
  */
 @Composable
-private fun IllnessView(person: Person?, zone: ZoneId, onPeople: () -> Unit, onBack: () -> Unit, onOpen: (Annotation) -> Unit) {
-    val labels = LocalLabels.current
-    var date by rememberSaveable { mutableStateOf(java.time.LocalDate.now(zone)) }
-    var time by rememberSaveable { mutableStateOf(java.time.LocalTime.now(zone).withSecond(0).withNano(0)) }
-    Header(stringResource(R.string.reckonings_illness_name), bookLine(R.string.illness_title, date.format(labels.headerDate)), onBack) {
-        IconButton(onClick = { date = date.minusDays(1) }) { Icon(Icons.ChevronLeft, contentDescription = stringResource(R.string.health_day_before), tint = Palette.muted) }
-        IconButton(onClick = { date = date.plusDays(1) }) { Icon(Icons.ChevronRight, contentDescription = stringResource(R.string.health_day_after), tint = Palette.muted) }
-    }
-    Body { IllnessReckoningView(person, date, time, zone, { time = it }, onPeople, onOpen) }
+private fun IllnessView(person: Person?, zone: ZoneId, onBack: () -> Unit, onOpen: (Annotation) -> Unit) {
+    Header(stringResource(R.string.reckonings_illness_name), bookLine(R.string.illness_title, null), onBack)
+    Body { IllnessPage(person, zone, onOpen) }
 }
 
 /** The reckoning of the moment (SPEC §5.9.5, ROADMAP R2o), now at [zone]. */
