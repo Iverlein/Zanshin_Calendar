@@ -698,7 +698,7 @@
     <string name="year_predictive_white">предсказательный камень белый</string>
     <string name="year_predictive_black">предсказательный камень чёрный</string>
     <string name="year_predictive_speckled">предсказательный камень пёстрый</string>
-    <string name="year_places_value">Белых мест %1$d · чёрных мест %2$d</string>
+    <string name="year_places_value">Белых мест\u00A0%1$d · чёрных мест\u00A0%2$d</string>
     <string name="year_predictive_incomplete">не все шесть камней рассчитаны</string>
     <string name="year_all_white">Все четыре предсказательных камня белые</string>
     <string name="year_all_black">Все четыре предсказательных камня чёрные</string>

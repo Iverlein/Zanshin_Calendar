@@ -812,7 +812,7 @@
     <string name="year_predictive_white">predictive pebble white</string>
     <string name="year_predictive_black">predictive pebble black</string>
     <string name="year_predictive_speckled">predictive pebble speckled</string>
-    <string name="year_places_value">White places %1$d · black places %2$d</string>
+    <string name="year_places_value">White places\u00A0%1$d · black places\u00A0%2$d</string>
     <string name="year_predictive_incomplete">not all six pebbles are reckoned</string>
     <string name="year_all_white">All four predictive pebbles white</string>
     <string name="year_all_black">All four predictive pebbles black</string>
