@@ -102,7 +102,8 @@ internal fun MarkRow(marks: List<Pair<Tone, String>>, spoken: List<String>, bold
 
 /**
  * What to do (U32): the remedies of the readings the answer gathers, the catalog keys [keys] whose `.remedy` is their
- * Remedy row (`gatheredRemedies`), each on a line of its own in the reading's words; [none] where there is none.
+ * Remedy row (`gatheredRemedies`), each on a line of its own in the reading's words; [none] where there is none. Past
+ * [SHOWN] the rest wait behind "N more", opened in place, so that the page stays short and nothing is taken out.
  */
 @Composable
 internal fun WhatToDo(keys: List<String>, none: String) {
@@ -111,20 +112,34 @@ internal fun WhatToDo(keys: List<String>, none: String) {
         Text(none, style = body.copy(fontSize = 14.sp, lineHeight = 20.sp, color = Palette.muted))
         return
     }
-    val locale = LocalLabels.current.locale
+    val labels = LocalLabels.current
+    var all by rememberSaveable(keys) { mutableStateOf(false) }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        keys.forEach { k ->
+        (if (all) keys else keys.take(SHOWN)).forEach { k ->
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 FirstLine(21.sp) { Box(Modifier.size(5.dp).clip(RoundedCornerShape(50)).background(Palette.saffron)) }
                 Text(
-                    withTibetan(Catalog.text("$k.remedy").replaceFirstChar { it.uppercase(locale) }),
+                    withTibetan(Catalog.text("$k.remedy").replaceFirstChar { it.uppercase(labels.locale) }),
                     style = body.copy(fontSize = 15.sp, lineHeight = 21.sp),
                     modifier = Modifier.weight(1f),
                 )
             }
         }
+        if (!all && keys.size > SHOWN) {
+            Text(
+                labels.plural(R.plurals.form_more, keys.size - SHOWN),
+                style = body.copy(fontSize = 15.sp, color = Palette.saffron),
+                modifier = Modifier
+                    .heightIn(min = 40.dp)
+                    .clickable(role = Role.Button) { all = true }
+                    .padding(vertical = 8.dp),
+            )
+        }
     }
 }
+
+/** The remedies shown before "N more". */
+private const val SHOWN = 3
 
 /**
  * A section folded (U32, D39): its name, how many readings it holds and their marks on the line under it, opened in

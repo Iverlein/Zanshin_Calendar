@@ -38,11 +38,13 @@ LABELS = {
     "en": dict(hours="^Hours", brief="^In brief", mansion="^lunar mansion:", menu="Open menu", calendar="^CALENDAR$",
                practice="^PRACTICE$", election="^Choose a day$", work="^Weddings", meditation="^Meditation$",
                health="^Health$", shuku="^.宿$", group="^RECKONINGS$", reckonings="^Reckonings$", year="^Your \\d+\\w* year$",
-               birth="^Your birth$", match="^You and ", ask="^Add your mother"),
+               birth="^Your birth$", match="^You and ", ask="^Add your mother", pebbles="(?i)^the pebbles",
+               counts="(?i)^other counts for this year", how="(?i)^how it is reckoned", circles="^The thirteen circles"),
     "ru": dict(hours="^Часы", brief="^Вкратце", mansion="^лунное созвездие:", menu="Открыть меню", calendar="^КАЛЕНДАРЬ$",
                practice="^ПРАКТИКА$", election="^Выбрать день$", work="^Свадьбы", meditation="^Медитация$",
                health="^Здоровье$", shuku="^.宿$", group="^РАСЧЁТЫ$", reckonings="^Расчёты$", year="^Ваш \\d+-й год$",
-               birth="^Ваше рождение$", match="^Вы и ", ask="^Добавьте год рождения матери"),
+               birth="^Ваше рождение$", match="^Вы и ", ask="^Добавьте год рождения матери", pebbles="(?i)^камни",
+               counts="(?i)^другие подсчёты этого года", how="(?i)^как это считается", circles="^Тринадцать кругов"),
 }
 
 # The test family of the Reckonings' plan, as Settings stores relatives (app/.../Relatives.kt, Relatives.encode): the
@@ -256,8 +258,28 @@ def reckonings(mode, lang, out):
             shots("ask-dialog")
             emu.back()
         if name == "family":
+            # The year in U32's form: folded, one section opened, the counts and one of them, Back to the year.
+            scroll_top()
+            if find_tap(l["year"]):
+                shots("year")
+                swipe()
+                shots("year-2")
+                if find_tap(l["pebbles"]):
+                    shots("year-pebbles")
+                    find_tap(l["pebbles"])
+                if find_tap(l["counts"]):
+                    shots("year-counts")
+                    if find_tap(l["circles"]):
+                        shots("year-circles")
+                        emu.back()
+                        shots("year-back")
+                if find_tap(l["how"]):
+                    shots("year-how")
+                    swipe()
+                    shots("year-how-2")
+                emu.back()
             # Back from a reckoning returns to the front page, scrolled to its top.
-            for screen in ["year", "birth", "match"]:
+            for screen in ["birth", "match"]:
                 scroll_top()
                 if find_tap(l[screen]):
                     shots(screen)

@@ -840,6 +840,12 @@
     <string name="form_what_to_watch">На что смотреть</string>
     <string name="form_read_further">Читать дальше</string>
     <string name="form_how_reckoned">Как это считается</string>
+    <plurals name="form_more">
+        <item quantity="one">Ещё %d</item>
+        <item quantity="few">Ещё %d</item>
+        <item quantity="many">Ещё %d</item>
+        <item quantity="other">Ещё %d</item>
+    </plurals>
     <plurals name="form_readings">
         <item quantity="one">%d толкование</item>
         <item quantity="few">%d толкования</item>

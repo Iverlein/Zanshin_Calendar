@@ -963,6 +963,10 @@
     <string name="form_what_to_watch">What to watch</string>
     <string name="form_read_further">Read further</string>
     <string name="form_how_reckoned">How it is reckoned</string>
+    <plurals name="form_more">
+        <item quantity="one">%d more</item>
+        <item quantity="other">%d more</item>
+    </plurals>
     <plurals name="form_readings">
         <item quantity="one">%d reading</item>
         <item quantity="other">%d readings</item>
