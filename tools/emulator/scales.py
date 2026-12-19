@@ -21,10 +21,12 @@ tapped only when the row in it is not already in sight.
 The Reckonings (ROADMAP U30–U35, "Large text, landscape and Russian"): the walk "reckonings" opens the section in
 three states, no one chosen, a birth date alone and the whole test family (a man of 1976, his parents, his wife, her
 son and a grandmother who has died), and photographs the front page scrolled through, the year, the birth, the match
-and, from a birth date alone, the dialog one of its asks opens.
+and, from a birth date alone, the dialog one of its asks opens. The walk "health" opens Health (U35) with no one
+chosen and with the test family, scrolls it, opens "To read", then the illness asked first (U34), chooses Dolma,
+reads the illness and opens a fold.
 
 Usage: tools/emulator/scales.py OUTDIR MODE[,MODE…] [LANG,…] [WALK,…]   (languages en and ru, both by default;
-walks pages and reckonings, pages by default)
+walks pages, reckonings and health, pages by default)
 """
 import re
 import sys
@@ -39,12 +41,16 @@ LABELS = {
                practice="^PRACTICE$", election="^Choose a day$", work="^Weddings", meditation="^Meditation$",
                health="^Health$", shuku="^.宿$", group="^RECKONINGS$", reckonings="^Reckonings$", year="^Your \\d+\\w* year$",
                birth="^Your birth$", match="^You and ", ask="^Add your mother", pebbles="(?i)^the pebbles",
-               counts="(?i)^other counts for this year", how="(?i)^how it is reckoned", circles="^The thirteen circles"),
+               counts="(?i)^other counts for this year", how="(?i)^how it is reckoned", circles="^The thirteen circles",
+               ill="^Someone fell ill$", read="^Read the illness$", to_read="^The humours", dolma="^Dolma$",
+               moment="(?i)^the moment of falling ill"),
     "ru": dict(hours="^Часы", brief="^Вкратце", mansion="^лунное созвездие:", menu="Открыть меню", calendar="^КАЛЕНДАРЬ$",
                practice="^ПРАКТИКА$", election="^Выбрать день$", work="^Свадьбы", meditation="^Медитация$",
                health="^Здоровье$", shuku="^.宿$", group="^РАСЧЁТЫ$", reckonings="^Расчёты$", year="^Ваш \\d+-й год$",
                birth="^Ваше рождение$", match="^Вы и ", ask="^Добавьте год рождения матери", pebbles="(?i)^камни",
-               counts="(?i)^другие подсчёты этого года", how="(?i)^как это считается", circles="^Тринадцать кругов"),
+               counts="(?i)^другие подсчёты этого года", how="(?i)^как это считается", circles="^Тринадцать кругов",
+               ill="^Кто-то заболел$", read="^Прочесть болезнь$", to_read="^Жизненные начала", dolma="^Dolma$",
+               moment="(?i)^мгновение"),
 }
 
 # The test family of the Reckonings' plan, as Settings stores relatives (app/.../Relatives.kt, Relatives.encode): the
@@ -125,13 +131,15 @@ def visible(pattern):
     return any(re.search(pattern, t) or re.search(pattern, d) for t, d, _, _ in emu.nodes())
 
 
-def find_tap(pattern, column="left"):
+def find_tap(pattern, column="left", tries=6):
     """Scroll [column] ("left", "right" or "drawer") until [pattern] shows away from the bars, then tap it."""
     w, h = size
     x = column_x(column)
-    for _ in range(6):
+    # held sideways the gesture bar is as thin as upright, but 250 px is a quarter of the height
+    bottom = h - (120 if w > h else 250)
+    for _ in range(tries):
         for t, d, nx, ny in emu.nodes():
-            if (re.search(pattern, t) or re.search(pattern, d)) and 200 < ny < h - 250:
+            if (re.search(pattern, t) or re.search(pattern, d)) and 200 < ny < bottom:
                 emu.adb("shell", "input", "tap", str(nx), str(ny))
                 time.sleep(1.2)
                 return True
@@ -219,7 +227,7 @@ def walk(mode, lang, out):
     emu.back()
 
     start(3)
-    menu_row(l, "calendar", "health")
+    menu_row(l, "group", "health")
     shots("health")
     emu.back()
 
@@ -289,6 +297,46 @@ def reckonings(mode, lang, out):
         emu.back()
 
 
+def health(mode, lang, out):
+    """Health on one page (U35) and the illness asked first (U34): no one chosen, and the test family with Dolma ill."""
+    l = LABELS[lang]
+    states = [
+        ("none", dict(people=[("Tenzin", emu.BIRTH_1976_06_01, "m")], person=-1)),
+        ("family", dict(people=[("Tenzin", emu.BIRTH_1976_06_01, "m")], person=0, strings={"relatives": FAMILY})),
+    ]
+    for name, kwargs in states:
+        emu.prefs("TIBETAN", **kwargs)
+        emu.language(lang)
+        shots = emu.Shots(f"{out}/{mode}-{lang}-health-{name}")
+        start()
+        menu_row(l, "group", "health")
+        time.sleep(1)
+        shots("page")
+        swipe()
+        shots("page-2")
+        swipe()
+        shots("page-3")
+        if find_tap(l["to_read"], tries=12):
+            shots("to-read")
+            emu.back()
+        scroll_top()
+        if find_tap(l["ill"], tries=12):
+            shots("ill-asked")
+            if name == "family" and find_tap(l["dolma"]):
+                shots("ill-dolma")
+            # with no one chosen the button stands disabled: nothing to read
+            if name == "family" and find_tap(l["read"]):
+                shots("ill-read")
+                swipe()
+                shots("ill-read-2")
+                if find_tap(l["moment"]):
+                    shots("ill-moment")
+                swipe()
+                shots("ill-read-3")
+            emu.back()
+        emu.back()
+
+
 def main():
     out, modes = sys.argv[1], sys.argv[2].split(",")
     langs = sys.argv[3].split(",") if len(sys.argv) > 3 else ["en", "ru"]
@@ -301,6 +349,8 @@ def main():
                     walk(mode, lang, out)
                 if "reckonings" in walks:
                     reckonings(mode, lang, out)
+                if "health" in walks:
+                    health(mode, lang, out)
     finally:
         reset()
         emu.restore()
