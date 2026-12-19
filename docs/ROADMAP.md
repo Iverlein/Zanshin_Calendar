@@ -4018,8 +4018,8 @@ each; blocks 106–109 wait on no further decision.
   "What to do this year" and a mark stood between the two lines of a
   wrapped verdict: the buttons now wrap one under the other and each mark
   stands on its text's first line, and the walk was run again on that
-  build. Landscape, large text and Russian: see *Large text, landscape and
-  Russian* below.
+  build; the eight cases of *Large text, landscape and Russian* below
+  were all looked at.
 
 #### <a id="u31"></a>U31 What is missing, asked for where it is missing — block [106](#block-106), built 2026-12-19
 
@@ -4039,6 +4039,14 @@ each; blocks 106–109 wait on no further decision.
   date where there is one; saved through `onSavePerson`, which replaces
   the chosen person. The same rows inside the birth, the match, the
   household round, the dead and the year, in place of the way to People.
+  **Checked** on the emulator from a birth date alone, each row filled by
+  its own ask and none through People: the gender turned the card to its
+  verdict; the mother's year then asked for the father's, since a son's
+  hundred pebbles need it (the row had asked for the gender again: fixed,
+  "Add your father's birth year"); the father's gave the birth "Weighs
+  good", the spouse's the match "A wife of karma", and three members of
+  the household the round "No more black pebbles than white"; the death's
+  ask opened the relative's dialog as having died.
 
 #### <a id="u32"></a>U32 One form for every reckoning — blocks [107](#block-107), [108](#block-108)
 
@@ -4128,9 +4136,14 @@ each block is built from this text, with nothing to recover.
 
 #### <a id="u30-35-looks"></a>Large text, landscape and Russian: required of every block
 
-**None of the three has been looked at.** The plan's screens were seen in
-English, upright, at font scale 1.0 only, so "stands on one screen" is
-shown for that case alone. The cards, the folded headings with their
+**Block 106 looked at all eight** (2026-12-19), with `scales.py OUT
+s10,s20,land,land20 en,ru reckonings`: the front page in the three
+states, the year, the birth and the match. At 2.0 upright "Reckon again"
+broke a letter to a line and a mark stood between two lines of a verdict,
+both fixed; at 2.0 in landscape the header's book line wraps to three
+lines and the page stands in its left column, readable. The plan's
+screens before it were seen in English, upright, at font scale 1.0 only,
+so "stands on one screen" is shown for that case alone. The cards, the folded headings with their
 counts and marks, and the longer names of D42 are where a line can be
 clipped, wrapped badly or pushed off the screen. A block is **not done and
 not merged** until every screen it changes has been opened on the emulator

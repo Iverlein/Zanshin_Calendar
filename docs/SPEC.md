@@ -5256,9 +5256,10 @@ reckoning in Tibetan, and no reckoning in it is cast, as Mo is not (T4).
 - **What is missing, asked where it is missing** (ROADMAP U31, built
   2026-12-19): a row without its data keeps its place and says in the
   accent the one thing to add ("Add your mother's birth year", "Add your
-  gender", "Add your spouse's birth year", "Add who lives with you: 2 of
-  4", "Add the birth year and gender of Dolma", "Add a relative who has
-  died", "Add the birth year, gender and date of death of mother"); a tap
+  gender", "Add your father's birth year", which a son's hundred pebbles
+  need, "Add your spouse's birth year", "Add who lives with you: 2 of 4",
+  "Dolma: add the birth year and gender", "Add a relative who has died",
+  "Mother: add the birth year, gender and date of death"); a tap
   opens the person's dialog, or the relative's at that relation, the one
   already entered without the date where there is one, and saving
   returns to the page, now reckoned. Inside a reckoning the same rows

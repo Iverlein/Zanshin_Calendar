@@ -40,10 +40,10 @@ alt = "Альманах 旧暦 в поднятой панели, открыто�
 file = "5.png"
 [shot.en]
 caption = "The menu"
-alt = "The menu in groups that fold: Tibetan or 旧暦, Choose a day and Health; Meditation; settings closed; about and sources"
+alt = "The menu in groups that fold: Tibetan or 旧暦 and Choose a day; the Reckonings, with Health, closed; Meditation and the prayer wheel; settings closed; about and sources"
 [shot.ru]
 caption = "Меню"
-alt = "Меню в складных группах: тибетский календарь или 旧暦, выбор дня и здоровье; медитация; настройки свёрнуты; о приложении и источниках"
+alt = "Меню в складных группах: тибетский календарь или 旧暦 и выбор дня; расчёты вместе со здоровьем свёрнуты; медитация и молитвенное колесо; настройки свёрнуты; о приложении и источниках"
 
 [[shot]]
 file = "6.png"
@@ -58,10 +58,10 @@ alt = "Таймер медитации: дзадзэн по 20, 10 и 30 мин�
 file = "7.png"
 [shot.en]
 caption = "Your year of age"
-alt = "The year of age in the Reckonings, for a man born in a Fire Dragon year, now in his 51st. His mewa (སྨེ་བ, sme ba) is 8 white, his trigram the lake (དྭ, dwa) and his progressed sign (ལོག་མེན, log men) Earth Dragon. Below them stand what matters most for him, the life force, and each aspect's predictive pebble with the stage of its energy"
+alt = "Your 51st year in the Reckonings, for a man born in a Fire Dragon year: the year together white, life force, destiny and body white and luck black. His mewa (སྨེ་བ, sme ba) is 8 white, his trigram the lake (དྭ, dwa) and his progressed sign (ལོག་མེན, log men) Earth Dragon. Below them stand what matters most for him, the life force, and each aspect's predictive pebble with the stage of its energy"
 [shot.ru]
 caption = "Ваш год жизни"
-alt = "Год жизни в разделе «Расчёты»: мужчина, рождённый в год Огня-Дракона, ему идёт 51-й год. Его мева (སྨེ་བ, sme ba) — 8 белый, триграмма — озеро (དྭ, dwa), смещённый знак (ལོག་མེན, log men) — Земля-Дракон. Ниже — что для него важнее всего, жизненная сила и предсказательный камень каждого аспекта со стадией его энергии"
+alt = "Ваш 51-й год в разделе «Расчёты»: мужчина, рождённый в год Огня-Дракона; год в целом белый, жизненная сила, тело и могущество белые, конь ветра чёрный. Его мева (སྨེ་བ, sme ba) — 8 белый, триграмма — озеро (དྭ, dwa), смещённый знак (ལོག་མེན, log men) — Земля-Дракон. Ниже — что для него важнее всего, жизненная сила и предсказательный камень каждого аспекта со стадией его энергии"
 
 [[shot]]
 file = "8.png"
