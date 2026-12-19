@@ -18,7 +18,13 @@ looked for by scrolling its column; the launcher is upright, and after a Back to
 portrait, so the rotation is set again before every launch; the menu's groups remember being open, so a group is
 tapped only when the row in it is not already in sight.
 
-Usage: tools/emulator/scales.py OUTDIR MODE[,MODE…] [LANG,…]   (languages en and ru; both by default)
+The Reckonings (ROADMAP U30–U35, "Large text, landscape and Russian"): the walk "reckonings" opens the section in
+three states, no one chosen, a birth date alone and the whole test family (a man of 1976, his parents, his wife, her
+son and a grandmother who has died), and photographs the front page scrolled through, the year, the birth, the match
+and, from a birth date alone, the dialog one of its asks opens.
+
+Usage: tools/emulator/scales.py OUTDIR MODE[,MODE…] [LANG,…] [WALK,…]   (languages en and ru, both by default;
+walks pages and reckonings, pages by default)
 """
 import re
 import sys
@@ -31,11 +37,24 @@ SCALE = {"s10": "1.0", "s13": "1.3", "s15": "1.5", "s20": "2.0", "land": "1.0", 
 LABELS = {
     "en": dict(hours="^Hours", brief="^In brief", mansion="^lunar mansion:", menu="Open menu", calendar="^CALENDAR$",
                practice="^PRACTICE$", election="^Choose a day$", work="^Weddings", meditation="^Meditation$",
-               health="^Health$", shuku="^.宿$"),
+               health="^Health$", shuku="^.宿$", group="^RECKONINGS$", reckonings="^Reckonings$", year="^Your \\d+\\w* year$",
+               birth="^Your birth$", match="^You and ", ask="^Add your mother"),
     "ru": dict(hours="^Часы", brief="^Вкратце", mansion="^лунное созвездие:", menu="Открыть меню", calendar="^КАЛЕНДАРЬ$",
                practice="^ПРАКТИКА$", election="^Выбрать день$", work="^Свадьбы", meditation="^Медитация$",
-               health="^Здоровье$", shuku="^.宿$"),
+               health="^Здоровье$", shuku="^.宿$", group="^РАСЧЁТЫ$", reckonings="^Расчёты$", year="^Ваш \\d+-й год$",
+               birth="^Ваше рождение$", match="^Вы и ", ask="^Добавьте год рождения матери"),
 }
+
+# The test family of the Reckonings' plan, as Settings stores relatives (app/.../Relatives.kt, Relatives.encode): the
+# mother and father, the wife, her son entered under her, and the mother's mother, who has died; all but the
+# grandmother of the household.
+FAMILY = "\n".join("\t".join(f) for f in [
+    ["0", "1", "-", "MOTHER", "", "", "1950", "", "h"],
+    ["0", "2", "-", "FATHER", "", "", "1948", "", "h"],
+    ["0", "3", "-", "SPOUSE", "Dolma", "f", "1979-04-12", "", "h"],
+    ["0", "4", "3", "CHILD", "", "m", "2005", "", "h"],
+    ["0", "5", "1", "MOTHER", "", "", "1925", "d1998-03-14T14:30", ""],
+])
 
 size = [1080, 2400]  # the screen in pixels as the mode turns it
 two_columns = [False]
@@ -80,6 +99,14 @@ def swipe(x=None):
     w, h = size
     x = w // 2 if x is None else x
     emu.adb("shell", "input", "swipe", str(x), str(h * 3 // 4), str(x), str(h // 4), "800")
+    time.sleep(0.8)
+
+
+def scroll_top():
+    """Fling the page back to its top, whichever way the screen is held."""
+    w, h = size
+    for _ in range(4):
+        emu.adb("shell", "input", "swipe", str(w // 2), str(h // 4), str(w // 2), str(h * 3 // 4), "150")
     time.sleep(0.8)
 
 
@@ -204,14 +231,54 @@ def walk(mode, lang, out):
         emu.back()
 
 
+def reckonings(mode, lang, out):
+    """The Reckonings in three states: no one chosen, a birth date alone, the test family."""
+    l = LABELS[lang]
+    states = [
+        ("none", dict(people=[("Tenzin", emu.BIRTH_1976_06_01, "m")], person=-1)),
+        ("alone", dict(people=[("Tenzin", emu.BIRTH_1976_06_01)], person=0)),
+        ("family", dict(people=[("Tenzin", emu.BIRTH_1976_06_01, "m")], person=0, strings={"relatives": FAMILY})),
+    ]
+    for name, kwargs in states:
+        emu.prefs("TIBETAN", **kwargs)
+        emu.language(lang)
+        shots = emu.Shots(f"{out}/{mode}-{lang}-reckonings-{name}")
+        start()
+        menu_row(l, "group", "reckonings")
+        time.sleep(1)
+        shots("front")
+        for i in range(3):
+            swipe()
+            shots(f"front-{i + 2}")
+        if name == "alone":
+            scroll_top()
+        if name == "alone" and find_tap(l["ask"]):
+            shots("ask-dialog")
+            emu.back()
+        if name == "family":
+            # Back from a reckoning returns to the front page, scrolled to its top.
+            for screen in ["year", "birth", "match"]:
+                scroll_top()
+                if find_tap(l[screen]):
+                    shots(screen)
+                    swipe()
+                    shots(f"{screen}-2")
+                    emu.back()
+        emu.back()
+
+
 def main():
     out, modes = sys.argv[1], sys.argv[2].split(",")
     langs = sys.argv[3].split(",") if len(sys.argv) > 3 else ["en", "ru"]
+    walks = sys.argv[4].split(",") if len(sys.argv) > 4 else ["pages"]
     try:
         for mode in modes:
             setup(mode)
             for lang in langs:
-                walk(mode, lang, out)
+                if "pages" in walks:
+                    walk(mode, lang, out)
+                if "reckonings" in walks:
+                    reckonings(mode, lang, out)
     finally:
         reset()
         emu.restore()
