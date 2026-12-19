@@ -70,15 +70,17 @@ readings of that day and sunrise, solar noon and sunset for your place.
   the cutting among its aspects, and the readings of the parents' trigrams at the
   birth; and the marriage match with a spouse: the bad years, the four aspects met one
   by one, the two destinies together, a shared year animal or element, the pairs of year animals, the birth mewas, the natal trigrams (with both mothers entered), each life force on the other's year, the stages counted from the parents' years, the same planet of birth, whether the match is reversed, the hidden and the deeper hidden of the four aspects' mewas, the siblings' number, the kind of wife each aspect makes and one pebble for the couple's bad years, and the match read together with its remedies gathered; and for a relative who has died, whether the time of death had come, by the four aspects' deciding pebbles, the reason the death met, which spirit carried the dead off, where it is reborn and the help by virtue for it, the kind of old one, who does not handle the corpse and at whom the death's eye looks, each dead read together with the rites and provisions gathered; the thirty starting points and the thirteen circles of one's year; the small reckonings of a year (the four starting points of p. 17, the rounds by age of pp. 18–19, the la's wandering and decline, the grave entered, the end of the womb, the birth by the year's power; on the moment, the month of asking for one gone abroad and the signs of the time of asking); and the present moment, read together by the fighting enemies' verdict and the wealth with its remedies gathered: its trigram and mewa with their readings, the mewa as a place and in the kin's places, one's house, field and grave against the moment's sign, kin and enemy at one's own place, wealth, beer, the neighbouring houses, the sick, food, trade and disputes, the three mewa joined over the nine squares, the thirteen gates with the counts after them and the fighting enemies, the parts of life of one's kin, and the signs to watch: dreams, the asker's coming and posture, the road's omens, the oath's implements, the voices and callers.
-- **Health:** what falling ill today means by the date, the weekday,
-  the link and the goddess of the day, the four perilous days; where the
+- **Health,** on one page without tabs: the day's medical works in a
+  sentence with a way to the election for a treatment; where the
   la sits by the date and moves through the day; the day's mansion as a
   quarter of your element, the la's element, the life force and body of
-  the date and the year of age on the seven-red; the medical works as
-  the day is weighed; the Four Tantras' humours and seasons; and each
+  the date and the year of age on the seven-red; the Four Tantras'
+  humours and seasons; and each
   element's illness, where it lies, its door and its signs; and the
-  illness reckoning for an illness that came on at a given time: the
-  trigram, day animal, mewa and planet of that moment with their
+  illness reckoning, asked first who fell ill and when, then read in
+  the reckonings' form: what falling ill that day means by the date,
+  the weekday, the link and the goddess of the day, the four perilous
+  days, the trigram, day animal, mewa and planet of that moment with their
   spirits, ransoms and rites, the illness named by five pebbles, the
   kind of harmful spirit, the progressed sign and the sky year, the
   nineteen pebbles, the people the sick need, and the board of the

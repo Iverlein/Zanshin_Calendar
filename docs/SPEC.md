@@ -3778,8 +3778,8 @@ name both. Sewing tents is a third, beside pitching them.
 | The earth lords that move by date, Rāhu's among them | The White Beryl, Beijing 1996, vol. 2, pp. 226–235, with the results pp. 364 and 368–369, and the model almanac, vol. 1, pp. 154–171 (BDRC MW2CZ8040) |
 | The element's mansions and grave mansions | The White Beryl, Beijing 1996, vol. 2, p. 330 and the tables pp. 345–346, with vol. 1, p. 232 for Abhijit (BDRC MW2CZ8040) |
 | The la's element, course and the illness of the day; the year of age on the seven-red | The White Beryl, Beijing 1996, vol. 1, pp. 253 and 403–404, vol. 2, pp. 297–304, 308–312 and 351–356 (BDRC MW2CZ8040) |
-| The elements' illnesses (the Health screen's Medicine tab) | The White Beryl, Beijing 1996, vol. 1, ch. 25, pp. 435 and 438–439 (BDRC MW2CZ8040) |
-| The humours and the seasons (the Health screen's Medicine tab) | The Four Tantras (རྒྱུད་བཞི, rgyud bzhi), the Serthang print, Root Tantra ch. 3 and 6, Explanatory Tantra ch. 14 (BDRC MW3CN5036) |
+| The elements' illnesses (the Health screen's "To read" page) | The White Beryl, Beijing 1996, vol. 1, ch. 25, pp. 435 and 438–439 (BDRC MW2CZ8040) |
+| The humours and the seasons (the Health screen's "To read" page) | The Four Tantras (རྒྱུད་བཞི, rgyud bzhi), the Serthang print, Root Tantra ch. 3 and 6, Explanatory Tantra ch. 14 (BDRC MW3CN5036) |
 | Weighing the day | *'Bras rtsis bai dkar dgongs don kun phan me long*, img. 13–14 (BDRC W4CZ65561), with the White Beryl, vol. 2, pp. 333 and 337 |
 | Tenth day | Jigme Lingpa, tr. Rigpa Translations 2013, Lotsawa House |
 
@@ -4728,7 +4728,7 @@ its stay, opening §53's reading with the course as a row. Each 干支
   chosen, at the shown day's Tibetan year.
 - **Health**, under Reckonings in their group (ROADMAP U30; under Choose
   a day until then): the Health screen (§10.10) on the shown day.
-- **People from a screen**: the way to People that Health's You tab and
+- **People from a screen**: the way to People that Health's "Your body today" and
   the Reckonings show without a person opens the same list and dialogs
   over that screen. (Until R1 they opened only over the day pages, so on
   Health the link did nothing.)
@@ -5137,16 +5137,22 @@ The Tibetan day's illness, the la and the person's element on a screen
 of their own (ROADMAP H1, built 2026-10-15; [sources/health.md](sources/health.md)),
 opened from the menu (§10.5) and from Your day's last row (§10.3) on
 the day shown there. Its header has Back, the title and the date, and
-the day before and after. Under it five tabs by subject, and a line:
-the readings are the tradition's, not medical advice.
+the day before and after. Under it a line, the readings are the
+tradition's, not medical advice, and one page without tabs (ROADMAP U35,
+built 2026-12-19), its parts in this order:
 
-- **Today:** "Falling ill today", one row whose sheet gives in turn the
-  date's, the weekday's and the link's Illness rows (§5.8, *The day's
-  illness*) and the goddess of the day (§5.11); on the four perilous
-  days its dot is unlucky and its line says so. "The la today": the
-  la's place by the date, its sheet the course within the day (§5.8,
-  *The la*).
-- **You** (with a person chosen; else the way to People): the day's
+- **Treatment today**, a card: the medical works (`ActivityFamily.MEDICINE`)
+  as the person's day page gives them (§5.12) in a sentence, each named
+  with the voices on its side ("Good today: taking medicine, by …. Avoid
+  today: surgery, by …"), its mark lucky, unlucky or mixed by the two
+  lists; on the person's day of every work avoided that first, and no
+  work good; with none, that no reading names a medical work today. A tap
+  gives each work in turn with its voices and their readings. "Find a
+  day for a treatment" opens the election (§10.8) at medical treatment
+  from the shown day, Back returning to Health.
+- **Your body today:** "The la today", the la's place by the date, its
+  sheet the course within the day (§5.8, *The la*); then, with a person
+  chosen (else the way to People), the day's
   mansion as a quarter of the life force's element, with its reading;
   the grave mansion where the day's is one; the la's element; the
   life force and body of the date against the birth year (§5.9; until
@@ -5159,41 +5165,12 @@ the readings are the tradition's, not medical advice.
   says they will be done; born under the two-black, p. 405 in the year
   sheet makes moxa good and bloodletting bad, and WB says not which
   leads).
-- **Illness** (ROADMAP H2, 2026-10-26): WB's illness reckoning (§5.9.8)
-  for an illness that came on on the shown day. Its first row, "Fell
-  ill at", is the time, the present time to begin with, which opens a
-  clock (before 05:00 the illness falls in the Tibetan day before), with
-  the Tibetan date under it. Under it "Together" (§5.9.8): the illness
-  named, then with a person chosen the spirit, "The four plank-trees"
-  with each aspect's verdict (its sheet the four), the blocked doors, a
-  line with the body's white and black and "The class · a fourth more
-  white" (or a line that the text names no class for the difference),
-  and "The remedies together"; with no one chosen a line saying what
-  the rest needs. Then "The moment of falling ill": the
-  trigram, what it repays, its ransom and the rite of fleeing, the day
-  animal, the mewa and the planet, each a row opening its reading; "The
-  illness by five pebbles": the five drawn as elements, the split's
-  illness where p. 436 names it, and the element most, opening its
-  H2a reading. With a person chosen (else the way to People): "The
-  harmful spirit", the kind by the birth mewa against the moment's, the
-  progressed sign's reach (with the person's gender), the power and the
-  sky year, and the ransom of the birth year; "The nineteen pebbles",
-  the count of the sixteen and a row for each, white lucky and black
-  unlucky; "The household", the nurse, physician and messenger by their
-  life force's element, and the hearth-keeper's stage at the present
-  hour; "The board of the fifteen starting points", each plank-tree with
-  its verdict and its pebbles drawn by the man's, woman's and children's
-  five, the spirit by the body's black, the blocked doors, and the fifteen
-  points with the year reached and their four pebbles drawn ○ × ◐. A
-  note says what is reckoned, by which clock and choices, and what is
-  not. The same view stands in the Reckonings (§10.11) on a day of its
-  own.
-- **Treatment:** the medical works (`ActivityFamily.MEDICINE`) as the
-  person's day page gives them (§5.12), each with the voices on its
-  side and their readings; on the person's day of every work avoided
-  that first, and no work good.
-- **Medicine:** what the Four Tantras add and the White Beryl does not
-  reckon, with the grey dot (`Tone.NEUTRAL`; the owner, 2026-10-11):
+- **When something happens:** "Someone fell ill", opening the illness
+  asked first, below, on a page of Health's own; Back returns to the
+  page.
+- **To read:** one row with the grey dot, "The humours, the seasons and
+  the elements' illnesses", opening on a page of its own what the Four
+  Tantras add and the White Beryl does not reckon, with the grey dot (`Tone.NEUTRAL`; the owner, 2026-10-11):
   the three humours, the season and the two times each one's illness
   rises, its people and its country and conduct (Root Tantra ch. 3 and
   6), and the six seasons' food and conduct (Explanatory Tantra
@@ -5210,6 +5187,53 @@ the readings are the tradition's, not medical advice.
   Which time of the day or night is whose element is not reckoned: the
   five day-parts and five night-parts are the *dbyangs 'char*'s, and
   which comes first is not settled (open question 48).
+
+**The illness, asked first** (ROADMAP H2, 2026-10-26; U34, D40, built
+2026-12-19): WB's illness reckoning (§5.9.8), one page opened from Health
+and from the Reckonings (§10.11). Nothing is named before it is asked:
+"Who fell ill", the person, each living relative with a birth year (a
+year alone counts as the Tibetan year that begins in it) and "Someone
+else", which asks a birth date; "When it began", "Just now", "This
+morning, 07:00" or "Another time", which asks the day and then the clock
+(before 05:00 the illness falls in the Tibetan day before); then "Read
+the illness". Under both steps: the tradition's reading is not a
+diagnosis, and for an illness that worries you see a doctor first. The
+reading stands under a line saying whose and when ("Dolma · fell ill on
+19 Dec at 14:30") with "Change" back to the questions, in the form of
+ROADMAP U32:
+
+- **Where it comes from**, a card: the illness named by the element most
+  among the five pebbles (p. 435), the five under it, its reading on a tap.
+- **What to do:** the Remedy rows of every reading shown, gathered, the
+  starting points mostly white left out (a rite answering a point lost),
+  the first three and the rest on a tap.
+- **The doors to open:** the blocked pebble doors (p. 419), or a line
+  that none is blocked.
+- **Who can help:** the household's nurse, physician and messenger by
+  the sick one's life force, and the hearth-keeper's stage at the
+  present hour.
+- **Read further:** "Falling ill on this date", one row whose sheet gives
+  in turn the date's, the weekday's and the link's Illness rows (§5.8,
+  *The day's illness*) and the goddess of the day (§5.11), on the four
+  perilous days unlucky with its line saying so (until U35 Health's first
+  row); then folded: "The moment of falling ill", the trigram, what it
+  repays, its ransom and the rite of fleeing, the day animal, the mewa
+  and the planet; "The illness by five pebbles", the five drawn as
+  elements, the split's illness where p. 436 names it, and the element
+  most; "Together", the spirit the body's black pebbles name, "The four
+  plank-trees" with each aspect's verdict (its sheet the four), the
+  blocked doors, "The class · a fourth more white" and a line with the
+  body's white and black (or that the text names no class for the
+  difference); "The harmful spirit", the kind by the birth mewa against
+  the moment's, the progressed sign's reach (with a gender), the power
+  and the sky year, and the ransom of the birth year; "The nineteen
+  pebbles", the count of the sixteen and a row for each, white lucky and
+  black unlucky; "The board of the fifteen starting points", each
+  plank-tree with its verdict and its pebbles drawn by the man's,
+  woman's and children's five, the spirit by the body's black, the
+  blocked doors, and the fifteen points with the year reached and their
+  four pebbles drawn ○ × ◐. A note says what is reckoned, by which clock
+  and choices, and what is not.
 
 Not built: Dr. Nida Chenagtsang's own tables, which are WB's but for the
 six moxa dates and the syllables (RD7–RD9), the la pulse (a sign read at
@@ -5412,11 +5436,10 @@ reckoning in Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   or a gender is named as not counted.
 - **The small reckonings** (§5.9.9, ROADMAP R6): after the circles,
   stepped by year as the year of age is; its rows as §5.9.9 gives them.
-- **The illness reckoning** (§5.9.8, ROADMAP H2): the list's last row,
-  "By the moment of falling ill"; its view has Back, the title, the date
-  and the day before and after, and under them the Health screen's
-  Illness tab (§10.10) for that day, today and the present time to begin
-  with.
+- **Someone fell ill** (§5.9.8, ROADMAP H2, U34): "By the moment of
+  falling ill" under "When something happens"; its view has Back, the
+  title and the book's name ("The illness reckoning"), and under them the
+  illness asked first, the same page as Health's (§10.10).
 - **Read a dream** (§5.9.11, ROADMAP S2): after the illness reckoning,
   "The part of the night and what was dreamt"; with no one chosen it
   stands under the way to People, since it asks for no one. Its view has

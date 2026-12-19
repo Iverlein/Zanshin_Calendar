@@ -167,7 +167,7 @@ moves up as soon as it is unblocked.
 | <a id="block-106"></a>106 | [U30](#u30) + [U31](#u31) The Reckonings' front page, and what is missing asked for where it is missing — built 2026-12-19 | — | — (D37, D42, D43 decided) | Build block 106: U30 and U31, the front page with the year first, the family and what happened under it, each row with its verdict, and a missing birth year asked for from its own row. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-107"></a>107 | [U32](#u32) + [U33](#u33) One form for every reckoning, the year first, with its counts gathered into it — built 2026-12-19 | — | [106](#block-106) (D38, D39 decided) | Build block 107: U32 on the year of age and U33, the answer, what to do, what to watch, the sections folded, the workings last, and the circles, the starting points and the small reckonings opened from the year. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-108"></a>108 | [U32](#u32) The form on the birth, the match, the household, the dead and the moment | — | [107](#block-107) and [the check with people](#u30-35) (D39, D41 decided) | Build block 108: U32 on the other five, the birth first. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
-| <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page | — | [107](#block-107) (D40 decided) | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
+| <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page — built 2026-12-19 | — | [107](#block-107) (D40 decided) | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -4119,6 +4119,19 @@ each; blocks 106–109 wait on no further decision.
   the sick one is a relative, and a relative known by year alone.
 - **Done when** no illness, spirit or blocked door is on the screen before
   the button, and WB's worked examples reckon as before (`IllnessTest`).
+- **Built** 2026-12-19, block 109 (SPEC §10.10, §10.11): `IllnessPage`
+  in `ui/Illness.kt`, the one page Health and the Reckonings open: who
+  (the person, each living relative with a birth year, someone else by a
+  birth date) and when (just now, this morning at 07:00, another day and
+  time), then "Read the illness"; `Sick` carries what the reckoning needs
+  of the one who fell ill, so a relative is read from their own year
+  (a year alone as the Tibetan year that begins in it) and gender, and
+  the household's helpers from their own life force. `IllnessReading`
+  in U32's form: where it comes from (the element most), what to do,
+  the doors to open, who can help, then "Falling ill on this date" (the
+  four day readings, until now Health's first row) and the sections
+  folded. The line that the reading is not a diagnosis stands under both
+  steps. `IllnessTest` and `HealthTest` pass unchanged.
 
 #### <a id="u35"></a>U35 Health on one page — block [109](#block-109)
 
@@ -4132,6 +4145,17 @@ each; blocks 106–109 wait on no further decision.
   illnesses behind one row, grey as before (D14's dot).
 - **Done when** it stands on one screen at scale 1.0 and everything of the
   five tabs is reached from it.
+- **Built** 2026-12-19, block 109 (SPEC §10.10): `HealthScreen` without
+  `SegmentTabs`; "Treatment today" an `AnswerCard` whose sentence names
+  the works with their voices, its sheet the works one by one, and "Find
+  a day for a treatment" opening the election at medical treatment from
+  the shown day (Back returns to Health, `electionBack` in
+  `ZanshinApp`); "Your body today" the la and the old You tab; "When
+  something happens" the illness page; "To read" one grey row opening
+  the old Medicine tab on a page of Health's own. Every row of the five
+  tabs is reached: Today's "Falling ill today" in the illness page as
+  "Falling ill on this date", the la here, Illness behind "Someone fell
+  ill", Treatment in the card, Medicine behind "To read".
 
 #### Where the code is
 
@@ -4167,6 +4191,15 @@ each block is built from this text, with nothing to recover.
 
 #### <a id="u30-35-looks"></a>Large text, landscape and Russian: required of every block
 
+**Block 109 looked at all eight** (2026-12-19), with `scales.py OUT
+s10,s20,land,land20 en,ru health`: Health with no one chosen and with
+the test family, its "To read" page, the illness asked, Dolma chosen,
+read, and its moment fold opened. At 1.0 upright Health with a person
+ran a line past the screen: the three headings inside "Your body today"
+and the "To read" row's second line went, and it stands on one screen
+in both languages; four tied chiefs read as one name, "The illness ·
+wood, fire, earth, water"; "в" before the time kept on its line. At 2.0
+in landscape the page and the illness scroll and read whole.
 **Block 107 looked at all eight** (2026-12-19) on the year, its folds
 and the counts opened from it. **Block 106 looked at all eight**
 (2026-12-19), with `scales.py OUT
