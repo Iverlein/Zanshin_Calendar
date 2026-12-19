@@ -980,11 +980,12 @@
     <string name="reckonings_moment_line">By the moment it is asked or seen</string>
     <string name="reckonings_ask_gender">Add your gender</string>
     <string name="reckonings_ask_mother">Add your mother\'s birth year</string>
+    <string name="reckonings_ask_father">Add your father\'s birth year</string>
     <string name="reckonings_ask_spouse">Add your spouse\'s birth year</string>
     <string name="reckonings_ask_household">Add who lives with you: %1$d of %2$d</string>
-    <string name="reckonings_ask_member">Add the birth year and gender of %1$s</string>
+    <string name="reckonings_ask_member">%1$s: add the birth year and gender</string>
     <string name="reckonings_ask_dead">Add a relative who has died</string>
-    <string name="reckonings_ask_complete">Add the birth year, gender and date of death of %1$s</string>
+    <string name="reckonings_ask_complete">%1$s: add the birth year, gender and date of death</string>
     <string name="reckonings_ask_birth">Add a birth date</string>
     <string name="match_needed_short">Reckoned for a man and a woman</string>
     <string name="reckonings_no_person">The reckonings are made from a birth date.</string>

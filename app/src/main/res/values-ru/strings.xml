@@ -857,6 +857,7 @@
     <string name="reckonings_moment_line">По мгновению, когда задан вопрос или замечен знак</string>
     <string name="reckonings_ask_gender">Укажите свой пол</string>
     <string name="reckonings_ask_mother">Добавьте год рождения матери</string>
+    <string name="reckonings_ask_father">Добавьте год рождения отца</string>
     <string name="reckonings_ask_spouse">Добавьте год рождения супруга</string>
     <string name="reckonings_ask_household">Добавьте, кто живёт с вами: %1$d из %2$d</string>
     <string name="reckonings_ask_member">Добавьте год рождения и пол: %1$s</string>

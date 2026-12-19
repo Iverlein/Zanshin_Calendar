@@ -166,6 +166,9 @@ sealed interface Ask {
         /** The person's mother, entered without a birth year, or a new one. */
         fun mother(p: Person): Ask = Kin(p.relatives.under(null).firstOrNull { it.relation == Relation.MOTHER }, Relation.MOTHER)
 
+        /** The person's father, entered without a birth year, or a new one: a son's hundred pebbles need his year. */
+        fun father(p: Person): Ask = Kin(p.relatives.under(null).firstOrNull { it.relation == Relation.FATHER }, Relation.FATHER)
+
         /** The person's spouse entered without a birth year, or a new one. */
         fun spouse(p: Person): Ask = Kin(p.relatives.under(null).firstOrNull { it.relation == Relation.SPOUSE && it.birth == null }, Relation.SPOUSE)
     }
@@ -273,7 +276,9 @@ private fun FrontPage(
             val whole = remember(person) { Reckonings.birthWhole(person) }
             when {
                 birth == null -> FrontRow(Icons.Pebbles, stringResource(R.string.reckonings_birth_name), null, stringResource(R.string.reckonings_ask_mother)) { onAsk(Ask.mother(person)) }
-                whole == null -> FrontRow(Icons.Pebbles, stringResource(R.string.reckonings_birth_name), null, stringResource(R.string.reckonings_ask_gender)) { onAsk(Ask.Gender) }
+                person.gender == null -> FrontRow(Icons.Pebbles, stringResource(R.string.reckonings_birth_name), null, stringResource(R.string.reckonings_ask_gender)) { onAsk(Ask.Gender) }
+                whole == null && birth.father == null -> FrontRow(Icons.Pebbles, stringResource(R.string.reckonings_birth_name), null, stringResource(R.string.reckonings_ask_father)) { onAsk(Ask.father(person)) }
+                whole == null -> FrontRow(Icons.Pebbles, stringResource(R.string.reckonings_birth_name), null, stringResource(R.string.birth_together_needed), ask = false) { onShow(Reckoning.BIRTH) }
                 else -> FrontRow(
                     Icons.Pebbles, stringResource(R.string.reckonings_birth_name),
                     when (whole) {
@@ -639,6 +644,7 @@ private fun BirthView(person: Person?, onPeople: () -> Unit, onBack: () -> Unit,
             }
             else -> {
                 if (person.gender == null) AskRow(stringResource(R.string.reckonings_ask_gender)) { onAsk(Ask.Gender) }
+                else if (person.gender == zanshin.core.tibetan.Gender.MALE && b.father == null) AskRow(stringResource(R.string.reckonings_ask_father)) { onAsk(Ask.father(person)) }
                 BirthReckoningView(person, b, onOpen)
             }
         }
