@@ -135,10 +135,14 @@ def find_tap(pattern, column="left", tries=6):
     """Scroll [column] ("left", "right" or "drawer") until [pattern] shows away from the bars, then tap it."""
     w, h = size
     x = column_x(column)
-    # held sideways the gesture bar is as thin as upright, but 250 px is a quarter of the height
-    bottom = h - (120 if w > h else 250)
+    # Upright the bottom 250 px are kept clear of the day page's drawer edge; held sideways that is a quarter of the
+    # height, and at a page's end (a swipe moved nothing) its last row sits there: down to 120 px then.
+    previous = None
     for _ in range(tries):
-        for t, d, nx, ny in emu.nodes():
+        found = emu.nodes()
+        bottom = h - (120 if w > h or found == previous else 250)
+        previous = found
+        for t, d, nx, ny in found:
             if (re.search(pattern, t) or re.search(pattern, d)) and 200 < ny < bottom:
                 emu.adb("shell", "input", "tap", str(nx), str(ny))
                 time.sleep(1.2)
@@ -281,7 +285,7 @@ def reckonings(mode, lang, out):
                         shots("year-circles")
                         emu.back()
                         shots("year-back")
-                if find_tap(l["how"]):
+                if find_tap(l["how"], tries=12):
                     shots("year-how")
                     swipe()
                     shots("year-how-2")
