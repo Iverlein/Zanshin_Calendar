@@ -1488,8 +1488,9 @@ that aspect, a black one its remedy as a Remedy row (family
 count, a wood person's starts, the four nails as the older text's fixed
 years seen from wood, the colours).
 
-The screen (§10.11): "The thirteen circles" in the Reckonings list ("Your
-51st year · 30 white, 22 black"); on it the person's age, birth year and
+The screen (§10.11): "The thirteen circles" under "Other counts for this
+year" in the year of age ("Your 51st year · 30 white, 22 black"), reckoned
+for the year shown there (ROADMAP U33); on it the person's age, birth year and
 power, a row for each circle with its four pebbles drawn ○ × and the
 years counted, its sheet giving each pebble's reading in turn; a closing
 note on what is reckoned.
@@ -1549,8 +1550,9 @@ Points 21 and 23–25 (the old who died, the dead, the burning, the grave
 site) reckon a dead person's year and age (the notes, pp. 532–533): they
 stand in the dead's view (§5.9.4), for each relative who has died, from
 the dead's birth year and year of age at death, under "The thirty
-starting points for the dead". The screen (§10.11): "The thirty starting points" in
-the Reckonings list with the year's white and black count; a row for each
+starting points for the dead". The screen (§10.11): "The thirty starting points" under
+"Other counts for this year" in the year of age with that year's white and
+black count, reckoned for the year shown there (ROADMAP U33); a row for each
 point, its pebbles drawn by groups ("upper ○×○ · lower ××○ · middle ○○"),
 its sheet giving the eight checks' readings and then the board's. Tested
 by `ThirtyTest`.
@@ -1780,9 +1782,9 @@ and 142):
   reckoned: the red and black star («དེ་སོགས», "and the like", names no
   rule), the inner goat horn, the casting's water hour (a casting).
 
-The screen (§10.11): "The small reckonings" in the Reckonings list
-("Your 51st year · 3 checks cut"), stepped by year as the year of age
-is; under "The four starting points" a row for each with its start, the
+The screen (§10.11): "The small reckonings" under "Other counts for this
+year" in the year of age ("Your 51st year · 3 checks cut"), opened at the
+year shown there and stepped by year as the year of age is; under "The four starting points" a row for each with its start, the
 year reached and its four checks ○ ×, the sheet giving each cut's
 reading; under "The rounds by age" a row for each of the person's
 rounds, its cuts or its sign opening their readings, a round with
@@ -5242,10 +5244,9 @@ reckoning in Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   good", "You and Dolma · Kinds mixed", "Your household · More black
   pebbles than white"); under "When something happens" "Someone fell
   ill", "A dream", "A death" and "A question or a sign", each with an
-  icon of its own (a pulse, a moon, a butter lamp, a question mark);
-  under "Other counts for this year" the thirteen circles, the thirty
-  starting points and the checks by age, with their counts, until they
-  move into the year (U33). With no one chosen the card says the
+  icon of its own (a pulse, a moon, a butter lamp, a question mark).
+  The thirteen circles, the thirty starting points and the checks by age
+  are counts of the year and open from it (U33, below). With no one chosen the card says the
   reckonings are made from a birth date with "Add a birth date", which
   opens People, and the illness, the dream and the question still open.
   The names are D42's; each opened view keeps the book's name in the
@@ -5355,28 +5356,50 @@ reckoning in Tibetan, and no reckoning in it is cast, as Mo is not (T4).
   trigrams and years and the one born. Without the mother's birth year,
   a line that the birth is reckoned from her trigram and the way to
   People.
-- **The year of age** (§5.9.1): its header has Back, the title, the
-  Tibetan year as its sign and civil span ("Fire Horse year ·
-  2026–2027"), and the year before and after; the year before the
-  person's birth year cannot be reached. Under it: the person's age and
-  signs; under "Together" the year together and each graded obstacle
-  ("Your great tomb · a great danger", "meets your life force as
-  identity"), or a line that it needs the gender; the signs of the year (the mewa of the year of age with the
-  natal one, and with a gender the trigram and the progressed sign with
-  its place); under the pebbles, first what matters most for the person
-  (§5.9.1, *What to do*), then for each aspect its predictive pebble, the
-  one that matters most marked "matters most for you", with under it the
-  stage its element's energy stands in ("Life force · energy: death
-  stage"); all four alike; then the pebbles as a grid, drawn as the
-  charts draw them (○ white, × black), a row for each basic sign and a
-  column for each aspect as chart 6.2 lays them, the white and black
-  places counted under it ("White · black places"), each predictive
-  pebble white, black or speckled with its places ("Destiny: predictive
-  pebble speckled · White places 3 · black places 3"), and the hour of reckoning, the kept one (D43
-  above), named with the day it was kept, and "Reckon again"; and the year's obstacles, or a line saying there are
-  none. Every row and cell opens its reading with its
-  workings. Without a gender, or the mother's birth year, a row asks for it (U31). A year
-  stepped to is reckoned from its place in the sixty-year cycle
+- **The year of age** (§5.9.1), in the form of ROADMAP U32 (built
+  2026-12-19): its header has Back, the title, the Tibetan year as its
+  sign and civil span ("Fire Horse year · 2026–2027"), and the year before
+  and after; the year before the person's birth year cannot be reached.
+  Under it the person's age and signs, then five parts in this order:
+  - **The answer**, a card: the year together's verdict in a sentence
+    with its mark ("Lucky: the aspect that matters most for you is white
+    this year…"), the figure it rests on ("Destiny: predictive pebble
+    white · White places 3 · black places 3") and the four aspects with
+    their marks, the one that matters most in bold; a tap opens the year
+    together's sheet. Without a gender the card is a row asking for it
+    (U31).
+  - **What to do**: the remedies the year together gathers, each in its
+    reading's words, the first three and the rest behind "4 more", opened
+    in place; or a line that the reading names none.
+  - **What to watch**: each obstacle graded by its meeting with the four
+    aspects ("Your great tomb · a great danger", "meets your life force as
+    identity"); or a line that none of the year's obstacles weighs
+    against them, or that none falls this year.
+  - **Read further**, each section folded to a line with its count of
+    readings and the marks of its rows, opened in place: "Signs of the
+    year" (the mewa of the year of age with the natal one, and with a
+    gender the trigram and the progressed sign with its place, with the
+    rows that ask for the gender or the mother's birth year); "The
+    pebbles" (first what matters most for the person, §5.9.1 *What to
+    do*, then for each aspect its predictive pebble, the one that matters
+    most marked "matters most for you", with under it the stage its
+    element's energy stands in, "Life force · energy: death stage"; all
+    four alike); "Building a house this year" when the year has a door to keep
+    shut; "Obstacles" (the year's obstacles, or a line saying there are
+    none); and "Other counts for this year" (ROADMAP U33): the thirteen
+    circles (§5.9.6), the thirty starting points (§5.9.7) and the checks
+    by age (§5.9.8), each with its count and opened at the year shown,
+    Back returning to the year.
+  - **How it is reckoned**, folded too: what the element reckoning is,
+    the pebbles as a grid drawn as the charts draw them (○ white, ×
+    black), a row for each basic sign and a column for each aspect as
+    chart 6.2 lays them, the white and black places counted under it
+    ("White · black places"), each predictive pebble white, black or
+    speckled with its places, and the hour of reckoning, the kept one
+    (D43 above), named with the day it was kept, and "Reckon again".
+
+  Every row and cell opens its reading with its workings. A year stepped
+  to is reckoned from its place in the sixty-year cycle
   (`YearOfLife.yearSign`), the same as from any day in it
   (`ReckoningsTest`).
 - **The household round** (§5.9.10, ROADMAP R9): after the year of age,

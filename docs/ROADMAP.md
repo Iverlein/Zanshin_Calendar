@@ -165,7 +165,7 @@ moves up as soon as it is unblocked.
 | <a id="block-104"></a>104 | [X16](#x16) The 旧暦 page — built 2026-12-16 | — | [99](#block-99), [101](#block-101) | Built: the stations, lodges, stars, markers and selected days. Was: Build block 104: X16, the stations, lodges, stars, markers and selected days in the 六曜's manner. |
 | <a id="block-105"></a>105 | [X17](#x17) The reckonings — built 2026-12-16 | A, B | [99](#block-99)–[104](#block-104); D36 | Built: some 190 families with their line under the title, crossed readings composed, 36 words explained, eleven long notes cut. Was: Build block 105: X17, the reckonings' readings, section by section, the most repeated first. |
 | <a id="block-106"></a>106 | [U30](#u30) + [U31](#u31) The Reckonings' front page, and what is missing asked for where it is missing — built 2026-12-19 | — | — (D37, D42, D43 decided) | Build block 106: U30 and U31, the front page with the year first, the family and what happened under it, each row with its verdict, and a missing birth year asked for from its own row. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
-| <a id="block-107"></a>107 | [U32](#u32) + [U33](#u33) One form for every reckoning, the year first, with its counts gathered into it | — | [106](#block-106) (D38, D39 decided) | Build block 107: U32 on the year of age and U33, the answer, what to do, what to watch, the sections folded, the workings last, and the circles, the starting points and the small reckonings opened from the year. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
+| <a id="block-107"></a>107 | [U32](#u32) + [U33](#u33) One form for every reckoning, the year first, with its counts gathered into it — built 2026-12-19 | — | [106](#block-106) (D38, D39 decided) | Build block 107: U32 on the year of age and U33, the answer, what to do, what to watch, the sections folded, the workings last, and the circles, the starting points and the small reckonings opened from the year. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-108"></a>108 | [U32](#u32) The form on the birth, the match, the household, the dead and the moment | — | [107](#block-107) and [the check with people](#u30-35) (D39, D41 decided) | Build block 108: U32 on the other five, the birth first. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page | — | [107](#block-107) (D40 decided) | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
@@ -4063,8 +4063,33 @@ each; blocks 106–109 wait on no further decision.
 - **Done when** the answer and what to do are on the first screen of each,
   no screen is longer than 1.5 with its sections folded, and a count of the
   rows before and after is the same.
+- **Built on the year** 2026-12-19, block 107 (SPEC §10.11): the shared
+  parts in `ui/ReckoningForm.kt`, `AnswerCard` (the mark on the verdict's
+  first line, the figure under it, the marks of a row of names), `WhatToDo`
+  (the remedies of the catalog keys a reading gathers, each in its
+  reading's words), `Fold` (a heading with its count of readings and the
+  marks of its rows, opened in place and kept open across a turn of the
+  screen) and `FirstLine`; `YearOfAge` rebuilt on them. The answer is the
+  year together's verdict with the chief aspect's pebble and its places;
+  what to watch is the graded obstacles, which stood under "Together";
+  "Signs of the year", "The pebbles", "Building a house this year",
+  "Obstacles", the year's other counts (U33) and "How it is reckoned"
+  (the paragraph on the element reckoning, the grid, the kept hour and
+  "Reckon again") fold. Rows before and after: every row of the year
+  stands in it still, the year together's row now the card. The year
+  together gathers up to seven remedies, which put the folded year near
+  two screens: what to do shows three and "4 more", opened in place.
+  **Checked** with `scales.py OUT s10,s20,land,land20 en,ru reckonings`,
+  the walk now opening a fold, the year's other counts, the thirteen
+  circles and Back: at 1.0 upright the answer and the first remedies
+  stand on the first screen and the folded year on about one and a half;
+  a fold opens in place without the page jumping; in the eight cases
+  nothing is clipped, the card's mark stays on the verdict's first line,
+  and "Белых мест 3 · чёрных мест 0" no longer leaves its 0 alone on a
+  line. The birth, the match, the household, the dead and the moment wait
+  for block 108.
 
-#### <a id="u33"></a>U33 The year gathers its counts — block [107](#block-107)
+#### <a id="u33"></a>U33 The year gathers its counts — block [107](#block-107), built 2026-12-19
 
 - **Gap.** 1: four rows for one year.
 - **Build.** By D38: "Other counts for this year" in the year, with the
@@ -4072,6 +4097,12 @@ each; blocks 106–109 wait on no further decision.
   stepped with the year (the circles and the points know only the present
   one now).
 - **Done when** the three open from the year and on the year shown.
+- **Built** 2026-12-19, block 107 (SPEC §5.9.6–§5.9.8, §10.11): "Other
+  counts for this year" a folded section of the year with the three rows
+  and their counts for the year shown; the circles and the thirty starting
+  points take the year (`CirclesScreen`, `ThirtyScreen`), the small
+  reckonings open on it; Back from any of them returns to the year. The
+  front page no longer lists them.
 
 #### <a id="u34"></a>U34 The illness asked before it is read — block [109](#block-109)
 
@@ -4136,7 +4167,9 @@ each block is built from this text, with nothing to recover.
 
 #### <a id="u30-35-looks"></a>Large text, landscape and Russian: required of every block
 
-**Block 106 looked at all eight** (2026-12-19), with `scales.py OUT
+**Block 107 looked at all eight** (2026-12-19) on the year, its folds
+and the counts opened from it. **Block 106 looked at all eight**
+(2026-12-19), with `scales.py OUT
 s10,s20,land,land20 en,ru reckonings`: the front page in the three
 states, the year, the birth and the match. At 2.0 upright "Reckon again"
 broke a letter to a line and a mark stood between two lines of a verdict,

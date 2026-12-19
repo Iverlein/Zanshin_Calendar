@@ -51,7 +51,9 @@ readings of that day and sunrise, solar noon and sunset for your place.
   hour it was reckoned at, kept until reckoned again, and what to do;
   then the birth, the match and the household, each with its verdict;
   then an illness, a dream, a death and a question or a sign; what a
-  reckoning lacks is asked for where it is missing. The year of age, year by year, with its
+  reckoning lacks is asked for where it is missing. The year of age, year by year, opening on
+  its answer, what to do and what to watch, the rest folded under them, the
+  year's circles, starting points and small reckonings opened from it; with its
   mewa, trigram and progressed sign, the aspect that matters most for the
   person, the pebbles with their predictions, the stage of each aspect's
   energy, and the year's obstacles, each with the remedies the White
