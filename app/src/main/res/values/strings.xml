@@ -958,6 +958,15 @@
     <string name="menu_reckonings_subtitle">Your year, your family, and when something happens</string>
     <!-- the Reckonings screen's first line: a pebble is a counter laid by the elements' relation, not a throw (docs/sources/reckonings.md) -->
     <string name="reckonings_note">The element reckoning (འབྱུང་རྩིས, \'byung rtsis) lays white and black pebbles by how the elements of your signs meet those of the time; nothing in it is cast by chance.</string>
+    <string name="form_what_to_do">What to do</string>
+    <string name="form_no_remedy">This year\'s reading names no remedy.</string>
+    <string name="form_what_to_watch">What to watch</string>
+    <string name="form_read_further">Read further</string>
+    <string name="form_how_reckoned">How it is reckoned</string>
+    <plurals name="form_readings">
+        <item quantity="one">%d reading</item>
+        <item quantity="other">%d readings</item>
+    </plurals>
     <string name="reckonings_change">Change</string>
     <string name="reckonings_your_year">Your %1$s year</string>
     <string name="reckonings_match_name">You and %1$s</string>

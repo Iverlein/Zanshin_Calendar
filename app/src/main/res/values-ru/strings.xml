@@ -835,6 +835,17 @@
     <string name="menu_reckonings">Расчёты</string>
     <string name="menu_reckonings_subtitle">Ваш год, ваша семья и случившееся</string>
     <string name="reckonings_note">Расчёт по стихиям (འབྱུང་རྩིས, \'byung rtsis) выкладывает белые и чёрные камни по тому, как стихии ваших знаков встречаются со стихиями времени; ничего в нём не выпадает случайно.</string>
+    <string name="form_what_to_do">Что делать</string>
+    <string name="form_no_remedy">Толкование этого года не называет средства.</string>
+    <string name="form_what_to_watch">На что смотреть</string>
+    <string name="form_read_further">Читать дальше</string>
+    <string name="form_how_reckoned">Как это считается</string>
+    <plurals name="form_readings">
+        <item quantity="one">%d толкование</item>
+        <item quantity="few">%d толкования</item>
+        <item quantity="many">%d толкований</item>
+        <item quantity="other">%d толкования</item>
+    </plurals>
     <string name="reckonings_change">Сменить</string>
     <string name="reckonings_your_year">Ваш %1$s-й год</string>
     <string name="reckonings_match_name">Вы и %1$s</string>

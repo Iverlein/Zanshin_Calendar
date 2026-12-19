@@ -97,7 +97,15 @@ fun ReckoningsScreen(
     var ask by remember { mutableStateOf<Ask?>(null) }
     // The year of age's year, stepped on its own view; never before the person's first year.
     var shownYear by rememberSaveable(person?.birth) { mutableStateOf(person?.let { maxOf(year, Reckonings.birthYear(it)) } ?: year) }
-    val back = { if (shown != null && opened == null) shown = null else onBack() }
+    // A count opened from the year goes back to the year (U33).
+    var fromYear by rememberSaveable { mutableStateOf(false) }
+    val back = {
+        when {
+            fromYear -> { shown = Reckoning.YEAR_OF_AGE; fromYear = false }
+            shown != null && opened == null -> shown = null
+            else -> onBack()
+        }
+    }
     BackHandler(onBack = back)
 
     // The moment the shown year was first reckoned at, kept with the person and the year (D43); the present one until
@@ -122,11 +130,11 @@ fun ReckoningsScreen(
             null -> FrontPage(person, shownYear, reckoned, hour, zone, onPeople, back, open, onAsk, reckonAgain) { shown = it }
             Reckoning.BIRTH -> BirthView(person, onPeople, back, open, onAsk)
             Reckoning.MATCH -> MatchView(person, onPeople, back, open, onAsk)
-            Reckoning.YEAR_OF_AGE -> YearOfAgeView(person, shownYear, hour, reckoned, onYear = { shownYear = it }, onPeople, back, open, onAsk, reckonAgain)
+            Reckoning.YEAR_OF_AGE -> YearOfAgeView(person, shownYear, hour, reckoned, onYear = { shownYear = it }, onPeople, back, open, onAsk, reckonAgain) { fromYear = true; shown = it }
             Reckoning.HOUSEHOLD -> HouseholdView(person, shownYear, hour, onYear = { shownYear = it }, onPeople, back, open, onAsk)
             Reckoning.DEAD -> DeadView(person, onPeople, back, open, onAsk)
-            Reckoning.THIRTY -> ThirtyScreen(person, onPeople, back, open)
-            Reckoning.CIRCLES -> CirclesScreen(person, onPeople, back, open)
+            Reckoning.THIRTY -> ThirtyScreen(person, shownYear, onPeople, back, open)
+            Reckoning.CIRCLES -> CirclesScreen(person, shownYear, onPeople, back, open)
             Reckoning.SMALL -> SmallView(person, shownYear, onYear = { shownYear = it }, onPeople, back, open)
             Reckoning.MOMENT -> MomentView(person, zone, onPeople, back, open) { shown = Reckoning.DREAM }
             Reckoning.ILLNESS -> IllnessView(person, zone, onPeople, back, open)
@@ -335,27 +343,6 @@ private fun FrontPage(
             }
             FrontRow(Icons.Question, stringResource(R.string.reckonings_moment_name), null, stringResource(R.string.reckonings_moment_line), ask = false) { onShow(Reckoning.MOMENT) }
 
-            // The year's other counts, until block 107 moves them into the year (U33).
-            Section(stringResource(R.string.reckonings_section_counts))
-            val age = YearOfLife.age(Reckonings.birthYear(person), Reckonings.presentYear())
-            val circles = Circles.all(Reckonings.birthSign(person), age)
-            FrontRow(
-                Icons.Pebbles, stringResource(R.string.circles_title), Tone.NEUTRAL,
-                labels.string(R.string.reckonings_circles_subtitle, labels.ordinal(age), circles.sumOf { c -> c.pebbles.values.count { it == PebbleColour.WHITE } }, circles.sumOf { c -> c.pebbles.values.count { it == PebbleColour.BLACK } }),
-                ask = false,
-            ) { onShow(Reckoning.CIRCLES) }
-            val points = Thirty.all(Reckonings.birthSign(person), age)
-            FrontRow(
-                Icons.Pebbles, stringResource(R.string.thirty_title), Tone.NEUTRAL,
-                labels.string(R.string.reckonings_circles_subtitle, labels.ordinal(age), points.sumOf { p -> p.pebbles.count { it == PebbleColour.WHITE } }, points.sumOf { p -> p.pebbles.count { it == PebbleColour.BLACK } }),
-                ask = false,
-            ) { onShow(Reckoning.THIRTY) }
-            val smallAge = YearOfLife.age(Reckonings.birthYear(person), year)
-            FrontRow(
-                Icons.Pebbles, stringResource(R.string.reckonings_small_name), Tone.NEUTRAL,
-                labels.string(R.string.reckonings_small_subtitle, labels.ordinal(smallAge), SmallReckonings.startingPoints(Reckonings.birthSign(person), smallAge).sumOf { it.cut.size }),
-                ask = false,
-            ) { onShow(Reckoning.SMALL) }
         } else {
             FrontRow(Icons.Question, stringResource(R.string.reckonings_moment_name), null, stringResource(R.string.reckonings_moment_line), ask = false) { onShow(Reckoning.MOMENT) }
         }
@@ -370,13 +357,6 @@ private fun householdAsk(person: Person, h: zanshin.app.HouseholdReading, labels
         else labels.string(R.string.reckonings_ask_member, first.name.ifBlank { relativeLabel(person.relatives, first, labels) }) to Ask.Kin(first)
     }
     return labels.string(R.string.reckonings_ask_household, h.members.size, HouseholdRound.FEWEST) to Ask.Kin(null, household = true)
-}
-
-/** [mark] centred on the first line of a text beside it whose line height is [lineHeight], at any font scale. */
-@Composable
-private fun FirstLine(lineHeight: androidx.compose.ui.unit.TextUnit, mark: @Composable () -> Unit) {
-    val height = with(androidx.compose.ui.platform.LocalDensity.current) { lineHeight.toDp() }
-    androidx.compose.foundation.layout.Box(Modifier.height(height), contentAlignment = Alignment.Center) { mark() }
 }
 
 /** A raised card on the front page. */
@@ -492,9 +472,9 @@ private fun FrontRow(icon: androidx.compose.ui.graphics.vector.ImageVector, titl
     }
 }
 
-/** The thirty starting points of [person] in the present year (SPEC §5.9.7, ROADMAP R2v). */
+/** The thirty starting points of [person] in the Tibetan year [year], opened from the year of age (U33) (SPEC §5.9.7, ROADMAP R2v). */
 @Composable
-private fun ThirtyScreen(person: Person?, onPeople: () -> Unit, onBack: () -> Unit, onOpen: (Annotation) -> Unit) {
+private fun ThirtyScreen(person: Person?, year: Int, onPeople: () -> Unit, onBack: () -> Unit, onOpen: (Annotation) -> Unit) {
     Header(stringResource(R.string.thirty_title), person?.let { personLabel(it) }, onBack)
     Body {
         if (person == null) {
@@ -502,14 +482,14 @@ private fun ThirtyScreen(person: Person?, onPeople: () -> Unit, onBack: () -> Un
             return@Body
         }
         val birth = Reckonings.birthSign(person)
-        val age = YearOfLife.age(Reckonings.birthYear(person), Reckonings.presentYear())
+        val age = YearOfLife.age(Reckonings.birthYear(person), year)
         ThirtyView(person, birth, age, remember(person, age) { Thirty.all(birth, age) }, onOpen)
     }
 }
 
-/** The thirteen circles of [person] in the present year (SPEC §5.9.6, ROADMAP R2u). */
+/** The thirteen circles of [person] in the Tibetan year [year], opened from the year of age (U33) (SPEC §5.9.6, ROADMAP R2u). */
 @Composable
-private fun CirclesScreen(person: Person?, onPeople: () -> Unit, onBack: () -> Unit, onOpen: (Annotation) -> Unit) {
+private fun CirclesScreen(person: Person?, year: Int, onPeople: () -> Unit, onBack: () -> Unit, onOpen: (Annotation) -> Unit) {
     Header(stringResource(R.string.circles_title), person?.let { personLabel(it) }, onBack)
     Body {
         if (person == null) {
@@ -517,7 +497,7 @@ private fun CirclesScreen(person: Person?, onPeople: () -> Unit, onBack: () -> U
             return@Body
         }
         val birth = Reckonings.birthSign(person)
-        val age = YearOfLife.age(Reckonings.birthYear(person), Reckonings.presentYear())
+        val age = YearOfLife.age(Reckonings.birthYear(person), year)
         CirclesView(person, birth, age, remember(person, age) { Circles.all(birth, age) }, onOpen)
     }
 }
@@ -688,6 +668,7 @@ private fun YearOfAgeView(
     onOpen: (Annotation) -> Unit,
     onAsk: (Ask) -> Unit,
     onReckonAgain: () -> Unit,
+    onCount: (Reckoning) -> Unit,
 ) {
     val labels = LocalLabels.current
     val sign = YearOfLife.yearSign(year)
@@ -708,6 +689,6 @@ private fun YearOfAgeView(
         }
     }
     Body {
-        if (person == null || r == null) NoPerson(onPeople) else YearOfAge(person, r, reckoned, onOpen, onAsk, onReckonAgain)
+        if (person == null || r == null) NoPerson(onPeople) else YearOfAge(person, r, reckoned, onOpen, onAsk, onReckonAgain, onCount)
     }
 }
