@@ -150,4 +150,32 @@ class ReckoningsTest {
         assertEquals(zanshin.core.tibetan.Animal.SHEEP, w.man.animal)
         assertEquals(zanshin.core.tibetan.Animal.DRAGON, w.woman.animal)
     }
+
+    /** D43: the moment a person's year was first reckoned at is kept by person and year, read back as saved, and replaced by "Reckon again". */
+    @Test
+    fun `the hour of reckoning is kept by person and year`() {
+        val other = Person("Dolma", LocalDate.of(1980, 3, 1), Gender.FEMALE)
+        val hours = ReckoningHours().keep(person, 2153, 1_000L).keep(other, 2153, 2_000L).keep(person, 2154, 3_000L)
+        assertEquals(1_000L, hours.at(person, 2153))
+        assertEquals(2_000L, hours.at(other, 2153))
+        assertNull(hours.at(person, 2155))
+        val again = hours.keep(person, 2153, 4_000L)
+        assertEquals(4_000L, again.at(person, 2153))
+        assertEquals(again, ReckoningHours.decode(again.encode()))
+        assertEquals(ReckoningHours(), ReckoningHours.decode("broken\nno\ttime\n"))
+        val many = (1..ReckoningHours.MAX + 5).fold(ReckoningHours()) { h, y -> h.keep(person, y, y.toLong()) }
+        assertEquals(ReckoningHours.MAX, many.kept.size)
+        assertNull(many.at(person, 1))
+        assertEquals(ReckoningHours.MAX + 5L, many.at(person, ReckoningHours.MAX + 5))
+    }
+
+    /** U30: the birth's verdict on the front page needs the mother's birth year and the person's gender. */
+    @Test
+    fun `the birth is weighed whole only with the mother and a gender`() {
+        assertNull(Reckonings.birthWhole(person))
+        val mother = Relative(1, null, Relation.MOTHER, birth = Moment(1950))
+        val withMother = person.copy(relatives = Relatives(listOf(mother)))
+        assertEquals(true, Reckonings.birthWhole(withMother) != null)
+        assertNull(Reckonings.birthWhole(withMother.copy(gender = null)))
+    }
 }

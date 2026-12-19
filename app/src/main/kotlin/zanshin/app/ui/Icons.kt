@@ -60,6 +60,15 @@ object Icons {
     /** A white pebble and a black one as the reckonings' charts draw them, a nought and a cross, for the Reckonings. */
     val Pebbles = stroke("M8.5 8.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M14.5 9l6 6M20.5 9l-6 6", 1.7f)
 
+    /** A crescent moon, for a dream (ROADMAP U30). */
+    val Moon = stroke("M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z", 1.7f)
+
+    /** A butter lamp with its flame, for a death (ROADMAP U30). */
+    val Lamp = stroke("M12 3.5c1.5 1.9 1.9 3.2 1.9 4.1a1.9 1.9 0 0 1-3.8 0c0-.9.4-2.2 1.9-4.1zM5 11.5h14c0 2.9-3.1 4.8-7 4.8s-7-1.9-7-4.8zM12 16.3v3.2M8.5 20.5h7", 1.7f)
+
+    /** A question mark in a circle, for a question or a sign (ROADMAP U30). */
+    val Question = stroke("M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M9.6 9.5a2.4 2.4 0 1 1 3.4 2.2c-.7.3-1 .8-1 1.5v.5M12 16.7v.3", 1.7f)
+
     /** A head and shoulders, for the saved people. */
     val Person = stroke("M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8M4.5 20c.6-3.6 3.6-6 7.5-6s6.9 2.4 7.5 6", 1.7f)
     val Pencil = stroke("M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4", 1.7f)

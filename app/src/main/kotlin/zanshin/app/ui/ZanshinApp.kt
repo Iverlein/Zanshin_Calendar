@@ -155,6 +155,8 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
     // open straight on, from the year's balloon, or none for their list.
     var reckoningsYear by remember { mutableStateOf(0) }
     var reckoningsOpened by remember { mutableStateOf<Reckoning?>(null) }
+    // The moments each person's years were first reckoned at (ROADMAP U30, D43).
+    var reckoningHours by remember { mutableStateOf(settings.reckoningHours) }
     // The menu's groups, open or closed as each was last left (ROADMAP H3).
     var openGroups by remember { mutableStateOf(MenuGroup.entries.associateWith(settings::menuGroupOpen)) }
     val zone = place?.place?.zone ?: ZoneId.systemDefault()
@@ -339,6 +341,12 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
                     zone = zone,
                     place = place?.place,
                     person = people.current,
+                    hours = reckoningHours,
+                    onHours = {
+                        reckoningHours = it
+                        settings.reckoningHours = it
+                    },
+                    onSavePerson = { p -> people.active?.let { savePeople(people.replace(it, p)) } },
                     onPeople = ::openPeople,
                     onBack = { screen = Screen.DAYS },
                 )
@@ -854,13 +862,13 @@ private fun SideMenu(
                 // The election, under the two calendars, for the one shown: the Tibetan day's weighing read across
                 // days (ROADMAP E2), or the 旧暦 annotations listed across days (E5).
                 MenuRow(Icons.Search, stringResource(R.string.menu_election), stringResource(R.string.menu_election_subtitle), onElection)
-                // Health, the Tibetan day's illness, the la and the person's element on a screen of their own (SPEC §10.10).
-                MenuRow(Icons.Pulse, stringResource(R.string.menu_health), stringResource(R.string.menu_health_subtitle), onHealth)
             }
             MenuSeparator()
-            // The element reckonings for the person chosen, a screen of their own (SPEC §10.11).
+            // The element reckonings for the person chosen, a screen of their own (SPEC §10.11), and Health beside them,
+            // the Tibetan day's illness, the la and the person's element (§10.10; ROADMAP U30).
             MenuGroupSection(MenuGroup.RECKONINGS, stringResource(R.string.menu_reckonings_group), openGroups, onGroup) {
                 MenuRow(Icons.Pebbles, stringResource(R.string.menu_reckonings), stringResource(R.string.menu_reckonings_subtitle), onReckonings)
+                MenuRow(Icons.Pulse, stringResource(R.string.menu_health), stringResource(R.string.menu_health_subtitle), onHealth)
             }
             MenuSeparator()
             // Practice: the meditation timer and the mindfulness bell (SPEC §10.9), the prayer wheel (§10.12).

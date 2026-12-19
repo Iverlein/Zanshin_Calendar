@@ -201,10 +201,11 @@ fun RelativesDialog(owner: String, relatives: Relatives, onChange: (Relatives) -
 /**
  * Enters a relative under [of] (null: the person [owner]) or changes [initial]: the relation among those still open
  * there, a name that may stay blank, the gender where the relation does not give it, the birth, living or died with
- * the death, and the household. A birth year or a year of death is needed to save.
+ * the death, and the household. A birth year or a year of death is needed to save. A new one starts as
+ * [presetRelation] where it is open, [presetDied] and of the [presetHousehold]: a reckoning asking for what it lacks (ROADMAP U31).
  */
 @Composable
-private fun RelativeDialog(
+internal fun RelativeDialog(
     tree: Relatives,
     owner: String,
     initial: Relative?,
@@ -212,16 +213,20 @@ private fun RelativeDialog(
     onSave: (Relative) -> Unit,
     onDelete: (() -> Unit)?,
     onDismiss: () -> Unit,
+    presetRelation: Relation? = null,
+    presetDied: Boolean = false,
+    presetHousehold: Boolean = false,
 ) {
     val labels = LocalLabels.current
     val free = tree.relationsFree(of, keeping = initial)
-    var relation by remember { mutableStateOf(initial?.relation ?: free.first()) }
+    val asked = presetRelation?.takeIf { it in free }
+    var relation by remember { mutableStateOf(initial?.relation ?: asked ?: free.first()) }
     var name by remember { mutableStateOf(initial?.name ?: "") }
     var gender by remember { mutableStateOf(initial?.gender) }
     var birth by remember { mutableStateOf(initial?.birth) }
-    var died by remember { mutableStateOf(initial?.died ?: false) }
+    var died by remember { mutableStateOf(initial?.died ?: presetDied) }
     var death by remember { mutableStateOf(initial?.death) }
-    var household by remember { mutableStateOf(initial?.household ?: false) }
+    var household by remember { mutableStateOf(initial?.household ?: (presetHousehold || asked == Relation.HOUSEHOLD)) }
     val ofLabel = of?.let(tree::byId)?.let { relativeLabel(tree, it, labels) } ?: owner
     val thisYear = LocalDate.now().year
     val datesFit = birth == null || death == null || death!!.year >= birth!!.year

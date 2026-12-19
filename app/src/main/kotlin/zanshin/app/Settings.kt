@@ -83,6 +83,11 @@ class Settings(context: Context) {
             .remove(KEY_BIRTH)
             .apply()
 
+    /** The moments each person's years were first reckoned at (ROADMAP U30, D43). */
+    var reckoningHours: ReckoningHours
+        get() = ReckoningHours.decode(prefs.getString(KEY_RECKONING_HOURS, null).orEmpty())
+        set(value) = prefs.edit().putString(KEY_RECKONING_HOURS, value.encode()).apply()
+
     /** The personal 九星気学 row of the 旧暦 view (ROADMAP R2); off by default. */
     var kigaku: Boolean
         get() = prefs.getBoolean(KEY_KIGAKU, false)
@@ -154,6 +159,7 @@ class Settings(context: Context) {
         /** The opens of each page that show its first-run line. */
         const val FIRST_RUN_OPENS = 3
         private const val KEY_LANGUAGE = "language"
+        private const val KEY_RECKONING_HOURS = "reckoning_hours"
         private const val KEY_NOTICE = "notice"
         private const val KEY_NOTICE_TIME = "notice_time"
         private const val KEY_NOTICE_NEXT = "notice_next"

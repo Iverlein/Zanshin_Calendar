@@ -31,22 +31,23 @@ import zanshin.core.tibetan.PebbleColour
 /**
  * The reckoning for the dead (SPEC §5.9.4, ROADMAP R2n): for each of [person]'s relatives who has died, [dead] with
  * its first examination where it can be reckoned, whether the time of death had come: the whole, then each aspect's
- * deciding pebble with its reading and the roots it was counted from; or what it needs.
+ * deciding pebble with its reading and the roots it was counted from; or what it needs, asked for through [onAsk].
  */
 @Composable
-fun DeadReckoningView(person: Person, dead: List<Pair<Relative, DeadReckoning?>>, onPeople: () -> Unit, onOpen: (Annotation) -> Unit) {
+fun DeadReckoningView(person: Person, dead: List<Pair<Relative, DeadReckoning?>>, onAsk: (Ask) -> Unit, onOpen: (Annotation) -> Unit) {
     val labels = LocalLabels.current
     val muted = body.copy(fontSize = 13.sp, color = Palette.muted, lineHeight = 19.sp)
     Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
         if (dead.isEmpty()) {
             Text(stringResource(R.string.dead_none), style = body.copy(fontSize = 15.sp, lineHeight = 21.sp, color = Palette.muted))
-            ScreenLinkRow(stringResource(R.string.menu_people), stringResource(R.string.health_choose_person), onPeople, Icons.Person)
+            AskRow(stringResource(R.string.reckonings_ask_dead)) { onAsk(Ask.Kin(null, died = true)) }
         }
         dead.forEach { (relative, r) ->
             val name = listOf(relativeLabel(person.relatives, relative, labels), relative.name).filter { it.isNotBlank() }.joinToString(" · ")
             Section(labels.string(R.string.dead_section, name, relative.birth?.encode() ?: "–", relative.death?.encode()?.replace("T", " ") ?: "–"))
             if (r == null) {
                 Text(stringResource(R.string.dead_needed_one), style = muted)
+                AskRow(labels.string(R.string.reckonings_ask_complete, relativeLabel(person.relatives, relative, labels))) { onAsk(Ask.Kin(relative)) }
                 return@forEach
             }
             DeadTogether(r, onOpen)

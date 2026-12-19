@@ -68,7 +68,7 @@ import java.time.ZonedDateTime
  * its reading through [onOpen].
  */
 @Composable
-fun YearOfAge(person: Person, r: YearReckoning, onOpen: (Annotation) -> Unit) {
+fun YearOfAge(person: Person, r: YearReckoning, reckoned: ZonedDateTime, onOpen: (Annotation) -> Unit, onAsk: (Ask) -> Unit, onReckonAgain: () -> Unit) {
     val labels = LocalLabels.current
     fun name(s: Sign) = labels.string(R.string.element_animal, gloss(s.element), gloss(s.animal))
 
@@ -83,7 +83,7 @@ fun YearOfAge(person: Person, r: YearReckoning, onOpen: (Annotation) -> Unit) {
         Section(stringResource(R.string.year_section_signs))
         AnnotationRow(mewaAnnotation(r, labels), onOpen)
         if (r.gender == null) {
-            Text(stringResource(R.string.year_gender_needed), style = body.copy(fontSize = 13.sp, color = Palette.muted, lineHeight = 19.sp))
+            AskRow(stringResource(R.string.reckonings_ask_gender)) { onAsk(Ask.Gender) }
         } else {
             AnnotationRow(trigramAnnotation(r, labels), onOpen)
             AnnotationRow(logMenAnnotation(r, labels), onOpen)
@@ -91,7 +91,7 @@ fun YearOfAge(person: Person, r: YearReckoning, onOpen: (Annotation) -> Unit) {
         val mother = kin.firstOrNull { it.role == KinRole.MOTHER && it.birthYear != null }
         val natal = mother?.let { KinReckoning.natalTrigram(it.birthYear!!, r.birthYear) }
         if (natal == null) {
-            Text(stringResource(R.string.year_natal_needed), style = body.copy(fontSize = 13.sp, color = Palette.muted, lineHeight = 19.sp))
+            AskRow(stringResource(R.string.reckonings_ask_mother)) { onAsk(Ask.mother(person)) }
         } else {
             AnnotationRow(natalTrigramAnnotation(r.birthYear, natal, mother, labels), onOpen)
         }
@@ -99,6 +99,7 @@ fun YearOfAge(person: Person, r: YearReckoning, onOpen: (Annotation) -> Unit) {
         // The pebbles as the White Beryl weighs them: whose aspect matters most, then each aspect's predictive pebble,
         // the year's verdict on it, with the stage its element's energy stands in; the six signs' pebbles under them.
         Section(stringResource(R.string.year_section_pebbles))
+        Text(stringResource(R.string.reckonings_note), style = body.copy(fontSize = 13.sp, lineHeight = 19.sp, color = Palette.muted))
         val care = Care.of(r.gender, r.age)
         AnnotationRow(careAnnotation(care, labels), onOpen)
         Force.entries.forEach { force ->
@@ -138,9 +139,10 @@ fun YearOfAge(person: Person, r: YearReckoning, onOpen: (Annotation) -> Unit) {
         PebbleGrid(r, labels, onOpen)
         r.hour?.let { h ->
             Text(
-                stringResource(R.string.year_hour_note, hourName(h, labels), hourSpan(h), name(h.sign)),
+                stringResource(R.string.year_hour_note, reckoned.format(labels.headerDate), hourName(h, labels), hourSpan(h), name(h.sign)),
                 style = body.copy(fontSize = 13.sp, color = Palette.muted, lineHeight = 19.sp),
             )
+            AskRow(stringResource(R.string.reckonings_reckon_again), onReckonAgain)
         }
 
         // Building a house this year (ROADMAP R3c; WB vol. 2, ch. 28, p. 42): the year and the owner's signs on the doors.
@@ -178,40 +180,8 @@ fun YearOfAge(person: Person, r: YearReckoning, onOpen: (Annotation) -> Unit) {
 private fun YearTogetherSection(r: YearReckoning, person: Person, kin: List<Kin>, labels: Labels, onOpen: (Annotation) -> Unit) {
     val muted = body.copy(fontSize = 13.sp, color = Palette.muted, lineHeight = 19.sp)
     Section(stringResource(R.string.match_section_together))
-    val chief = Care.of(r.gender, r.age).force
-    if (!r.complete || chief == null) {
-        Text(stringResource(R.string.year_together_needed), style = muted)
-    } else {
-        val colours = Force.entries.associateWith { r.predictive(it)!! }
-        val bad = buildList {
-            (listOf(chief) + Force.entries.filter { it != chief }).forEach { f ->
-                colours.getValue(f).takeIf { it != PebbleColour.WHITE }?.let { add(Texts.yearPredictive(f, it)) }
-            }
-            if (colours.values.all { it == PebbleColour.BLACK }) add(Texts.yearPredictive(null, PebbleColour.BLACK))
-            r.sectors.filter { !it.sector.good }.forEach { add(Texts.yearSector(it.sector, it.force)) }
-            r.standing.forEach { add(Texts.harsh(it)) }
-            if (r.nineMultiple) add(Texts.nineMultiple(r.gender!!, r.age))
-            r.smeBaObstacles.forEach { add(Texts.mewaObstacle(it)) }
-            KinReckoning.obstacles(r, kin).forEach { add(Texts.kinObstacle(it.obstacle)) }
-        }
-        val remedies = gatheredRemedies(bad)
-        val first = colours.getValue(chief)
-        AnnotationRow(
-            Annotation(
-                title = labels.string(R.string.birth_share_title, labels.string(R.string.year_together_title), colourWord(first, labels)),
-                english = "",
-                tone = when (first) {
-                    PebbleColour.WHITE -> Tone.GOOD
-                    PebbleColour.BLACK -> Tone.BAD
-                    PebbleColour.SPECKLED -> Tone.MIXED
-                },
-                reading = Texts.yearTogether(first, remedies),
-                subtitle = Force.entries.joinToString(" · ") { labels.string(R.string.year_predictive_title, it.english.replaceFirstChar(Char::uppercase), colourWord(colours.getValue(it), labels)) },
-                titleIsKanji = false,
-            ),
-            onOpen,
-        )
-    }
+    val together = yearTogetherAnnotation(r, kin, labels)
+    if (together == null) Text(stringResource(R.string.year_together_needed), style = muted) else AnnotationRow(together, onOpen)
     val graded = r.together
     graded.forEach { g ->
         val also = g.met.filter { it != Force.VITALITY }
@@ -236,7 +206,46 @@ private fun YearTogetherSection(r: YearReckoning, person: Person, kin: List<Kin>
     if (graded.isEmpty() && r.harsh.isNotEmpty() && r.standing.isEmpty()) Text(stringResource(R.string.year_together_clear), style = muted)
 }
 
-private fun colourWord(c: PebbleColour, labels: Labels): String = labels.string(
+/**
+ * The year together's row (ROADMAP R4, D17): the chief aspect's colour, the verdict read by it with the remedies of
+ * every black or speckled pebble, bad stage and obstacle the notes do not clear gathered, the four aspects' colours
+ * under it; null while the pebbles are not complete, without a gender. The front page's card opens it as "What to
+ * do this year" (U30).
+ */
+internal fun yearTogetherAnnotation(r: YearReckoning, kin: List<Kin>, labels: Labels): Annotation? {
+    val chief = Care.of(r.gender, r.age).force
+    if (!r.complete || chief == null) return null
+    val colours = Force.entries.associateWith { r.predictive(it)!! }
+    val bad = buildList {
+        (listOf(chief) + Force.entries.filter { it != chief }).forEach { f ->
+            colours.getValue(f).takeIf { it != PebbleColour.WHITE }?.let { add(Texts.yearPredictive(f, it)) }
+        }
+        if (colours.values.all { it == PebbleColour.BLACK }) add(Texts.yearPredictive(null, PebbleColour.BLACK))
+        r.sectors.filter { !it.sector.good }.forEach { add(Texts.yearSector(it.sector, it.force)) }
+        r.standing.forEach { add(Texts.harsh(it)) }
+        if (r.nineMultiple) add(Texts.nineMultiple(r.gender!!, r.age))
+        r.smeBaObstacles.forEach { add(Texts.mewaObstacle(it)) }
+        KinReckoning.obstacles(r, kin).forEach { add(Texts.kinObstacle(it.obstacle)) }
+    }
+    val first = colours.getValue(chief)
+    return Annotation(
+        title = labels.string(R.string.birth_share_title, labels.string(R.string.year_together_title), colourWord(first, labels)),
+        english = "",
+        tone = colourTone(first),
+        reading = Texts.yearTogether(first, gatheredRemedies(bad)),
+        subtitle = Force.entries.joinToString(" · ") { labels.string(R.string.year_predictive_title, it.english.replaceFirstChar(Char::uppercase), colourWord(colours.getValue(it), labels)) },
+        titleIsKanji = false,
+    )
+}
+
+/** A pebble colour's tone: white lucky, black unlucky, speckled mixed. */
+internal fun colourTone(c: PebbleColour): Tone = when (c) {
+    PebbleColour.WHITE -> Tone.GOOD
+    PebbleColour.BLACK -> Tone.BAD
+    PebbleColour.SPECKLED -> Tone.MIXED
+}
+
+internal fun colourWord(c: PebbleColour, labels: Labels): String = labels.string(
     when (c) {
         PebbleColour.WHITE -> R.string.year_colour_white
         PebbleColour.BLACK -> R.string.year_colour_black
@@ -245,8 +254,7 @@ private fun colourWord(c: PebbleColour, labels: Labels): String = labels.string(
 )
 
 /** The present two-hour period, from the hare hour at 05:00, of the Tibetan day it falls in: the hour of reckoning. */
-internal fun hourOfReckoning(zone: ZoneId): HourSign {
-    val now = ZonedDateTime.now(zone)
+internal fun hourOfReckoning(zone: ZoneId, now: ZonedDateTime = ZonedDateTime.now(zone)): HourSign {
     val dayStart = if (now.toLocalTime() < LocalTime.of(5, 0)) now.toLocalDate().minusDays(1) else now.toLocalDate()
     val minutes = java.time.Duration.between(dayStart.atTime(5, 0).atZone(zone), now).toMinutes().toInt()
     val signs = Forces.signs(TibetanCalendar.of(dayStart))

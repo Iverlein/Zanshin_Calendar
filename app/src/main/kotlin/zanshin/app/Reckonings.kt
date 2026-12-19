@@ -11,6 +11,9 @@ import zanshin.core.tibetan.Weekday
 import zanshin.core.tibetan.BirthChild
 import zanshin.core.tibetan.BirthOmen
 import zanshin.core.tibetan.BirthReckoning
+import zanshin.core.tibetan.BirthWhole
+import zanshin.core.tibetan.MatchReckoning
+import zanshin.core.tibetan.MatchWhole
 import zanshin.core.tibetan.Element
 import zanshin.core.tibetan.Forces
 import zanshin.core.tibetan.HourSign
@@ -84,6 +87,37 @@ data class HouseholdReading(
     val round: HouseholdRound?,
 )
 
+/**
+ * The moments each person's years were first reckoned at (ROADMAP U30, D43): the year's verdict rests on the hour of
+ * reckoning, one of its six signs, so the hour at which a person's year is first opened is kept with it, by person and
+ * Tibetan year, until "Reckon again" takes the present one. [kept] maps [key] to the epoch second.
+ */
+data class ReckoningHours(val kept: Map<String, Long> = emptyMap()) {
+    fun at(person: Person, year: Int): Long? = kept[key(person, year)]
+
+    /** [epochSecond] kept for [person]'s [year], the newest last; no more than [MAX] are kept, the oldest dropped. */
+    fun keep(person: Person, year: Int, epochSecond: Long): ReckoningHours =
+        ReckoningHours((kept - key(person, year) + (key(person, year) to epochSecond)).entries.toList().takeLast(MAX).associate { it.key to it.value })
+
+    /** One line per year kept: the key, a tab and the epoch second. */
+    fun encode(): String = kept.entries.joinToString("\n") { "${it.key}\t${it.value}" }
+
+    companion object {
+        const val MAX = 200
+
+        /** A person by their birth date and name, which is how they are told apart, and the year. */
+        fun key(person: Person, year: Int): String = "${person.birth.toEpochDay()}|${People.clean(person.name)}|$year"
+
+        /** Reads [encode]'s lines; a malformed line is skipped. */
+        fun decode(text: String): ReckoningHours = ReckoningHours(
+            text.lineSequence().mapNotNull { line ->
+                val fields = line.split('\t')
+                if (fields.size != 2) null else fields[1].toLongOrNull()?.let { fields[0] to it }
+            }.toList().takeLast(MAX).toMap(),
+        )
+    }
+}
+
 /** What the Reckonings section reckons for a person, apart from the screen that shows it. */
 object Reckonings {
     /** The reckonings the section lists for [person]: all of them need a birth date, so none without one. */
@@ -124,6 +158,21 @@ object Reckonings {
             BirthReckoning.omens(natal, birth.animal, person.gender, mother.birth!!.animal, fatherTrigram),
         )
     }
+
+    /**
+     * How [person]'s birth weighs as a whole (WB vol. 1, p. 349; ROADMAP R4), for the front page (U30): null without
+     * the mother's birth year or the person's gender, which the hundred needs.
+     */
+    fun birthWhole(person: Person): BirthWhole? {
+        val b = birth(person) ?: return null
+        val gender = person.gender ?: return null
+        val h = BirthReckoning.hundred(b.birth, b.birthYear, Forces.signs(TibetanCalendar.of(person.birth)).month, gender, b.mother.birthYear!!, b.father?.birth) ?: return null
+        return BirthReckoning.whole(h)
+    }
+
+    /** The match of [m] taken whole (WB vol. 1, ch. 23, p. 355; ROADMAP R4), for the front page (U30). */
+    fun matchWhole(m: MatchReading): MatchWhole =
+        MatchReckoning.together(MatchReckoning.kinds(Forces.of(m.man.element, m.man.animal), Forces.of(m.woman.element, m.woman.animal)))
 
     /**
      * The marriage match of [person] with the first spouse entered under them whose birth year is known (ROADMAP

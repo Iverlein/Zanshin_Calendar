@@ -788,7 +788,6 @@
     <!-- "Tenzin · 51st year of age · Fire Horse year, born in the Fire Dragon year" -->
     <string name="year_subtitle">%1$s · %2$s year of age · %3$s year, born in the %4$s year</string>
     <string name="year_section_signs">Signs of the year</string>
-    <string name="year_gender_needed">The trigram (སྤར་ཁ, spar kha) and the progressed sign (ལོག་མེན, log men) count differently for men and women: set the gender in People to see them and the full pebbles.</string>
     <string name="year_mewa_title">Mewa (སྨེ་བ, sme ba) %1$d %2$s</string>
     <string name="year_mewa_subtitle">Born under %1$d %2$s</string>
     <string name="year_detail_natal_mewa">Natal mewa</string>
@@ -801,7 +800,6 @@
     <string name="year_natal_trigram_title">Natal trigram: %1$s</string>
     <!-- %1$s the mother's year of age at the birth, as an ordinal: "27th" -->
     <string name="year_natal_trigram_subtitle">Your mother\'s trigram in the year of your birth, her %1$s year</string>
-    <string name="year_natal_needed">The natal trigram is your mother\'s trigram in the year of your birth: enter her birth year among your relatives in People to see it and the secret obstacle.</string>
     <string name="year_detail_mother_born">Mother\'s birth year</string>
     <string name="year_log_men_title">Progressed sign (ལོག་མེན, log men): %1$s</string>
     <string name="year_section_pebbles">The pebbles</string>
@@ -818,7 +816,7 @@
     <string name="year_predictive_incomplete">not all six pebbles are reckoned</string>
     <string name="year_all_white">All four predictive pebbles white</string>
     <string name="year_all_black">All four predictive pebbles black</string>
-    <string name="year_hour_note">The hour of reckoning is the present one, the %1$s (%2$s), its sign the %3$s.</string>
+    <string name="year_hour_note">Reckoned on %1$s, in the %2$s (%3$s), its sign the %4$s. The hour of reckoning is one of the year\'s six signs, and it is kept with the year until the year is reckoned again.</string>
     <string name="year_sector_title">%1$s · energy: %2$s</string>
     <string name="year_sector_subtitle">%1$s takes breath at the %2$s; this is a year of the %3$s</string>
     <!-- the first row of the pebbles: whose aspect the White Beryl holds the most precious, %1$s the aspect -->
@@ -956,14 +954,41 @@
 
     <!-- The Reckonings (SPEC §10.5, §10.11; ROADMAP R1) -->
     <string name="menu_reckonings_group">RECKONINGS</string>
-    <string name="menu_reckonings">Element reckoning</string>
-    <string name="menu_reckonings_subtitle">Your year of age and its pebbles</string>
+    <string name="menu_reckonings">Reckonings</string>
+    <string name="menu_reckonings_subtitle">Your year, your family, and when something happens</string>
     <!-- the Reckonings screen's first line: a pebble is a counter laid by the elements' relation, not a throw (docs/sources/reckonings.md) -->
     <string name="reckonings_note">The element reckoning (འབྱུང་རྩིས, \'byung rtsis) lays white and black pebbles by how the elements of your signs meet those of the time; nothing in it is cast by chance.</string>
+    <string name="reckonings_change">Change</string>
+    <string name="reckonings_your_year">Your %1$s year</string>
+    <string name="reckonings_match_name">You and %1$s</string>
+    <string name="reckonings_match_plain">Your marriage</string>
+    <string name="reckonings_birth_name">Your birth</string>
+    <string name="reckonings_household_name">Your household</string>
+    <string name="reckonings_dead_name">A death</string>
+    <string name="reckonings_illness_name">Someone fell ill</string>
+    <string name="reckonings_dream_name">A dream</string>
+    <string name="reckonings_moment_name">A question or a sign</string>
+    <string name="reckonings_small_name">Checks by age</string>
+    <string name="reckonings_section_family">You and your family</string>
+    <string name="reckonings_section_happens">When something happens</string>
+    <string name="reckonings_section_counts">Other counts for this year</string>
+    <string name="reckonings_reckoned">Reckoned on %1$s, in the %2$s</string>
+    <string name="reckonings_reckon_again">Reckon again</string>
+    <string name="reckonings_what_to_do">What to do this year</string>
+    <string name="reckonings_household_black">More black pebbles than white</string>
+    <string name="reckonings_household_white">No more black pebbles than white</string>
+    <string name="reckonings_moment_line">By the moment it is asked or seen</string>
+    <string name="reckonings_ask_gender">Add your gender</string>
+    <string name="reckonings_ask_mother">Add your mother\'s birth year</string>
+    <string name="reckonings_ask_spouse">Add your spouse\'s birth year</string>
+    <string name="reckonings_ask_household">Add who lives with you: %1$d of %2$d</string>
+    <string name="reckonings_ask_member">Add the birth year and gender of %1$s</string>
+    <string name="reckonings_ask_dead">Add a relative who has died</string>
+    <string name="reckonings_ask_complete">Add the birth year, gender and date of death of %1$s</string>
+    <string name="reckonings_ask_birth">Add a birth date</string>
+    <string name="match_needed_short">Reckoned for a man and a woman</string>
     <string name="reckonings_no_person">The reckonings are made from a birth date.</string>
-    <string name="reckonings_section_built">Your reckonings</string>
     <!-- the year of age's row in the list: "Your 51st year · Fire Horse year" -->
-    <string name="reckonings_year_subtitle">Your %1$s year · %2$s year</string>
     <!-- the year of age's header: "Fire Horse year · 2026–2027", the Tibetan year from its new year in the first civil year -->
     <string name="reckonings_year_header">%1$s year · %2$d–%3$d</string>
     <string name="reckonings_year_before">Year before</string>
@@ -971,7 +996,6 @@
     <string name="birth_title">The birth</string>
     <string name="dead_title">The dead</string>
     <string name="moment_title">The moment</string>
-    <string name="reckonings_moment_subtitle">Now: %1$s · mewa %2$d</string>
     <string name="moment_subtitle">%1$s, the %2$s date of the %3$s month, %4$s after dawn</string>
     <string name="moment_trigram_title">The moment\'s trigram · %1$s</string>
     <string name="moment_mewa_title">The moment\'s mewa · %1$d %2$s</string>
@@ -1177,8 +1201,6 @@
     <string name="asking_signs_none">The month, the date and the hour show none of the signs against you.</string>
     <string name="asking_signs_night">By night the hour has no power: only the demons\' door, which needs the month and the date, is reckoned.</string>
     <string name="household_title">The household round</string>
-    <string name="reckonings_household_subtitle">%1$d of the household in the round</string>
-    <string name="reckonings_household_needed">Needs four of the household</string>
     <string name="household_needed">The round needs at least four people of one house, each with a birth year and a gender. Mark relatives as living in the household in People.</string>
     <string name="household_missing">Not counted, for want of a birth year or a gender: %1$s</string>
     <string name="household_you">you</string>
@@ -1235,8 +1257,7 @@
     <string name="thirty_drawn">upper %1$s · lower %2$s · middle %3$s</string>
     <string name="thirty_note">These points are read for the year of age you have reached. Each is for one kind of person or thing, so open the one you ask about. ○ is a good pebble, × a bad one. Eight pebbles answer eight questions, and then the whole board is read.</string>
     <string name="reckonings_dead_subtitle">The time of death of %1$d who have died</string>
-    <string name="reckonings_dead_needed">Needs a relative who has died, with a birth year and the date of death</string>
-    <string name="dead_none">No relative of this person is entered as having died. Enter one in People with a birth year, a gender and the date of death.</string>
+    <string name="dead_none">No relative of this person is entered as having died.</string>
     <string name="dead_needed_one">Needs the birth year, the gender and the whole date of death.</string>
     <string name="dead_section">%1$s · born %2$s, died %3$s</string>
     <string name="dead_places">%1$d places white, %2$d black</string>
@@ -1289,13 +1310,11 @@
     <string name="birth_detail_mother">Mother: trigram and year</string>
     <string name="birth_detail_father">Father: trigram and year</string>
     <string name="birth_detail_child">The one born</string>
-    <string name="birth_natal_needed">The birth is reckoned from the natal trigram, your mother\'s trigram in the year of your birth: enter her birth year among your relatives in People to see it.</string>
+    <string name="birth_natal_needed">The birth is reckoned from the natal trigram, your mother\'s trigram in the year of your birth, which needs her birth year.</string>
     <string name="birth_father_needed">With your father\'s birth year among your relatives, the readings that ask for his trigram are read too.</string>
     <string name="birth_gender_needed">Some readings of the parents\' trigrams are for a son or a daughter: set the gender in People to see them.</string>
     <string name="birth_parents_none">None of the readings of the parents\' trigrams holds for this birth.</string>
     <string name="birth_note">Read here is what follows from the dates of the birth and the parents: the year\'s destiny, luck triad and place, the cuts among its aspects, the five by the natal trigram, the parents\' trigrams and the hundred pebbles.</string>
-    <string name="reckonings_birth_subtitle">Natal trigram %1$s · %2$s</string>
-    <string name="reckonings_birth_needed">Needs your mother\'s birth year</string>
     <string name="birth_section_year">The birth year</string>
     <string name="birth_section_cuts">The cutting and tearing</string>
     <string name="birth_year_subtitle">Life force %1$s · destiny %2$s</string>
@@ -1325,9 +1344,7 @@
     <string name="birth_line_needed">With your father\'s birth year among your relatives, and his father\'s entered under him, the line of births counts their life force onto your year.</string>
     <string name="match_title">The marriage match</string>
     <string name="match_spouse">your spouse</string>
-    <string name="reckonings_match_subtitle">With %1$s</string>
-    <string name="reckonings_match_needed">Needs your gender and a spouse\'s birth year</string>
-    <string name="match_needed">The marriage match sets your birth year against your spouse\'s: set your gender and enter your spouse\'s birth year among your relatives in People to see it.</string>
+    <string name="match_needed">The marriage match sets your birth year against your spouse\'s, and needs your gender and your spouse\'s birth year.</string>
     <string name="match_subtitle">The man born in the %1$s year, the woman in the %2$s year</string>
     <string name="match_section_single">The single match</string>
     <string name="match_aspect_subtitle">The man\'s %1$s · the woman\'s %2$s</string>
