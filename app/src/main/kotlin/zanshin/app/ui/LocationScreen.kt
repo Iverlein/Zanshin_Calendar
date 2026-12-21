@@ -11,6 +11,8 @@ import android.content.pm.PackageManager
 import android.location.Location
 import android.location.LocationManager
 import android.os.Build
+import android.os.Handler
+import android.os.Looper
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
@@ -37,6 +39,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -55,7 +58,9 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
+import androidx.core.location.LocationListenerCompat
 import androidx.core.location.LocationManagerCompat
+import androidx.core.location.LocationRequestCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
@@ -96,10 +101,16 @@ fun LocationScreen(current: SavedPlace?, cities: Cities, onBack: () -> Unit, onC
         )
     }
 
+    // The request under way, stopped when the screen goes: a GPS search left running drains the battery.
+    var stopLocating by remember { mutableStateOf<(() -> Unit)?>(null) }
+    DisposableEffect(Unit) { onDispose { stopLocating?.invoke() } }
+
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { granted ->
         if (granted.values.any { it }) {
             status = context.getString(R.string.loc_locating)
-            currentLocation(context) { location ->
+            stopLocating?.invoke()
+            stopLocating = currentLocation(context) { location ->
+                stopLocating = null
                 if (location != null) chooseDevice(location) else status = context.getString(R.string.loc_unavailable)
             }
         } else {
@@ -259,9 +270,24 @@ private fun Modifier.drawBottomLine(): Modifier = drawBehind {
     drawLine(Palette.line, Offset(0f, size.height), Offset(size.width, size.height), 1.dp.toPx())
 }
 
-/** One reading from the best available provider; offline GPS works when fine location is granted. */
+/** A fix this recent is taken at once, without asking for a new one. */
+private const val FRESH_FIX_MILLIS = 60 * 60 * 1000L
+
+/** How long to wait for a new fix: without network location a first GPS fix can take a minute or more. */
+private const val LOCATE_TIMEOUT_MILLIS = 2 * 60 * 1000L
+
+/** The oldest fix taken when no new one comes; sunrise and sunset barely move with a few kilometres. */
+private const val STALE_FIX_MILLIS = 7 * 24 * 60 * 60 * 1000L
+
+/**
+ * One reading of where the phone is, for "Use my location". A fix of the last hour is taken at once; otherwise
+ * every enabled provider is asked together and the first fix wins: on phones without Google services there is
+ * often no network location, only GPS or Android's own fused provider over it. Should none answer within
+ * [LOCATE_TIMEOUT_MILLIS], the newest fix of the last week is taken, if there is one. Returns what stops the
+ * request; [onResult] is not called once it has been stopped.
+ */
 @SuppressLint("MissingPermission")
-private fun currentLocation(context: Context, onResult: (Location?) -> Unit) {
+private fun currentLocation(context: Context, onResult: (Location?) -> Unit): () -> Unit {
     val manager = context.getSystemService(LocationManager::class.java)
     val fine = ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
     val providers = buildList {
@@ -271,16 +297,48 @@ private fun currentLocation(context: Context, onResult: (Location?) -> Unit) {
         if (fine && manager.isProviderEnabled(LocationManager.GPS_PROVIDER)) add(LocationManager.GPS_PROVIDER)
         if (manager.isProviderEnabled(LocationManager.NETWORK_PROVIDER)) add(LocationManager.NETWORK_PROVIDER)
     }
-    val recent = providers.mapNotNull { runCatching { manager.getLastKnownLocation(it) }.getOrNull() }
-        .filter { System.currentTimeMillis() - it.time < 60 * 60 * 1000 }
+    val now = System.currentTimeMillis()
+    val known = (providers + LocationManager.PASSIVE_PROVIDER)
+        .mapNotNull { runCatching { manager.getLastKnownLocation(it) }.getOrNull() }
+        .filter { now - it.time < STALE_FIX_MILLIS }
         .maxByOrNull { it.time }
-    if (recent != null) return onResult(recent)
-    val provider = providers.firstOrNull() ?: return onResult(null)
-    LocationManagerCompat.getCurrentLocation(
-        manager,
-        provider,
-        null as android.os.CancellationSignal?,
-        ContextCompat.getMainExecutor(context),
-        androidx.core.util.Consumer<Location?> { onResult(it) },
-    )
+    if (known != null && now - known.time < FRESH_FIX_MILLIS) {
+        onResult(known)
+        return {}
+    }
+
+    val main = Handler(Looper.getMainLooper())
+    val listeners = mutableListOf<LocationListenerCompat>()
+    var over = false
+    lateinit var timeout: Runnable
+    fun stop() {
+        over = true
+        main.removeCallbacks(timeout)
+        listeners.forEach { runCatching { LocationManagerCompat.removeUpdates(manager, it) } }
+    }
+    fun finish(location: Location?) {
+        if (over) return
+        stop()
+        onResult(location)
+    }
+    timeout = Runnable { finish(known) }
+
+    val request = LocationRequestCompat.Builder(1000L)
+        .setQuality(LocationRequestCompat.QUALITY_HIGH_ACCURACY)
+        .setMaxUpdates(1)
+        .setDurationMillis(LOCATE_TIMEOUT_MILLIS)
+        .build()
+    for (provider in providers) {
+        val listener = LocationListenerCompat { finish(it) }
+        val asked = runCatching {
+            LocationManagerCompat.requestLocationUpdates(manager, provider, request, ContextCompat.getMainExecutor(context), listener)
+        }.isSuccess
+        if (asked) listeners += listener
+    }
+    if (listeners.isEmpty()) {
+        finish(known)
+        return {}
+    }
+    main.postDelayed(timeout, LOCATE_TIMEOUT_MILLIS)
+    return ::stop
 }
