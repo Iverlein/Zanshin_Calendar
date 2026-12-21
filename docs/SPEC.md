@@ -3868,7 +3868,13 @@ canvas "Zanshin Calendar — basic design".
   each tone is drawn in a shape of its own (§10.7), the second cue WCAG
   1.4.1 asks for; the colours cannot be that cue as well, since bad
   standing 3:1 from the text and 4.5:1 as text on the raised cells would
-  take 13.5:1 between text and cell, and no theme has more than 12.4. The window is drawn in the theme's
+  take 13.5:1 between text and cell, and no theme has more than 12.4.
+  **Multicolour marks** (ROADMAP A4, built 2026-12-21), a switch in the
+  Theme dialog, off by default, give good back its green on any theme:
+  each theme keeps the green it had before D25 (`ZanshinColors.green`,
+  drawn by `tones(multicolour)`), and nothing else changes, the shapes
+  and the half-height periods included, so the colours are the second
+  cue and not the only one. The window is drawn in the theme's
   page before Compose (`themes.xml`, a style per theme, Maroon's on
   Ink's, Sepia's on Paper's, System's by `values-night`), the status and navigation bar icons dark on a light
   page, and from Android 13 the splash of the next launch takes the
@@ -4676,7 +4682,10 @@ its stay, opening §53's reading with the course as a row. Each 干支
   dialog staying so that they can be compared, and Done closes it. The
   menu row names the theme. Stored as the `theme` preference (the
   theme's name), Ink when unset; System follows the phone's dark setting
-  as it changes.
+  as it changes. Under the themes, the **Multicolour marks** switch
+  (§10.1, ROADMAP A4): on, good is green on every theme, in the swatches
+  too; stored as `multicolour`, off when unset; it applies at once to
+  the app and the widget.
 - **Nine-star reading**, a switch, off by default: adds the 九星気学 row of
   §10.4. Switching it on with no one chosen asks for a person (the list, or
   adding one when none is saved); cancelling leaves it off.
@@ -4785,7 +4794,8 @@ page does (`DayInfo`, `DaySummary`), nothing weighed anew:
 The widget takes the app's theme (§10.5): its page, text and tones are
 the theme's, the strip's tones laid over the page as the hours row lays
 them, a period to avoid at half the cell's height, and each tone's mark in
-its shape as on the page (§10.7, ROADMAP U22). System follows the phone's dark setting by itself from Android 12
+its shape as on the page (§10.7, ROADMAP U22); good is green when
+Multicolour marks are on (ROADMAP A4). System follows the phone's dark setting by itself from Android 12
 (each colour given for day and night); before it, the setting at the
 last update stands until the next. It takes the app's language. Its text
 follows the font scale up to 1.15, at which both sizes' lines fit their

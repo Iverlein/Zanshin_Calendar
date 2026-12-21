@@ -51,6 +51,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 28 | [U27–U29](#u27-29) The fourth UX review: the day as a leaf — planned and built 2026-12-13 (blocks 96–98) | M | The third review took the colours off the common day and left its forty-odd marks on one screen. Of five front pages built as prototypes the owner chose the leaf and the drawer (D29): the first screen holds the date, the month and year, the day's statement and the hour strip, and everything else stands in a drawer whose edge names the sections; both pages (D30), the In brief row first in the drawer (D31) | D29–D31, decided |
 | 29 | [X11–X18](#x11-18) The readings for a beginner — built 2026-12-16 (blocks 99–105); X18's two readers are still to read ten sheets | L | The texts say what the verse says and not what it means: terms, rites and spirits are never explained, five families of the day pages repeat most of their words, and the strongest voices answer in images. A card per term, class texts written once, the day pages reworded, then the reckonings | D32–D36; four small readings |
 | 30 | [U30–U35](#u30-35) The fifth UX review: the reckonings and Health — planned 2026-12-17 (blocks 106–109) | L | The Reckonings are a list of eleven in the White Beryl's chapter order, ten of them under one icon, and each opens on up to five screens of rows of one weight; the illness is reckoned unasked for the moment the screen is opened. The front page leads with the year's verdict, each reckoning with its answer and what to do, and an illness is asked about before it is read | D37–D43 decided 2026-12-17, the recommended option of each |
+| 31 | [A4](#a4) Multicolour marks — asked and built 2026-12-21 (block 110) | S | The new design's colours (U22, D25: good in the text's colour) suit not everyone; a switch in the Theme dialog gives good back its green on any theme, the shapes kept | D44, decided 2026-12-21 |
 
 ## Blocks
 
@@ -168,6 +169,7 @@ moves up as soon as it is unblocked.
 | <a id="block-107"></a>107 | [U32](#u32) + [U33](#u33) One form for every reckoning, the year first, with its counts gathered into it — built 2026-12-19 | — | [106](#block-106) (D38, D39 decided) | Build block 107: U32 on the year of age and U33, the answer, what to do, what to watch, the sections folded, the workings last, and the circles, the starting points and the small reckonings opened from the year. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-108"></a>108 | [U32](#u32) The form on the birth, the match, the household, the dead and the moment | — | [107](#block-107) and [the check with people](#u30-35) (D39, D41 decided) | Build block 108: U32 on the other five, the birth first. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page — built 2026-12-19 | — | [107](#block-107) (D40 decided) | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
+| <a id="block-110"></a>110 | [A4](#a4) Multicolour marks — built 2026-12-21 | — | — (D44 decided) | Built: the switch under the themes, each theme's green kept as `green`, the widget and the swatches following it. Was: Build block 110: A4. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -7168,6 +7170,36 @@ groups it shows (`tools/emulator/store_shots.py`).
   twelve-station sheets, no raw keys. No store shot was retaken:
   Ink and Paper draw as before. The listing and README name the six
   themes.
+
+### <a id="a4"></a>A4. Multicolour marks — asked and built 2026-12-21 (SPEC §10.1, §10.5, §10.6)
+
+- **Asked.** The owner, 2026-12-21: "New design and color scheme is good,
+  but not for all. Make the color theme switch and optional switch
+  between multicolor and current interface." The theme switch was there
+  (A1); what was missing was a way back to the green of before U22.
+- **D44, decided 2026-12-21: colours only, in the Theme dialog** (the
+  recommended option of each). (a) *Colours only:* good green again, the
+  tones' shapes and the half-height periods kept, the leaf and the drawer
+  kept. (b) The colours and the old page without the drawer: two layouts
+  to keep and look at in every case. (c) The colours without the shapes.
+  Placement: (a) a switch under the themes, for every theme; (b) its own
+  menu row.
+- **Work.** `ZanshinColors.green` holds each theme's green of before D25
+  (Ink and Night `9CCB98`, Paper `1A4F23`, Maroon `B0E0A6`, Sepia
+  `2A4A14`); `tones(multicolour)` puts it in good's place and changes
+  nothing else; `AppTheme.colors` takes the switch. `Settings.multicolour`
+  (`multicolour`, off when unset), read before the first frame with the
+  theme (`ThemeWindow.prepare`); the switch applies it at once and redraws
+  the widget, which takes it for both of System's sets. The dialog's
+  swatches follow it, and the dialog scrolls, since in landscape six
+  themes and the switch are taller than it.
+- **Checked.** `PaletteTest` runs every contrast and lightness check on
+  the ten palettes, both settings of the five themes, and holds that
+  multicolour changes good alone, to a green. On the emulator: the switch
+  on Ink and Paper, the leaf, the drawer and the hour strip green, the
+  setting kept over a restart, off again back to the text's colour;
+  Russian, portrait and landscape. Off by default, so no store shot
+  changes.
 
 ### <a id="a2"></a>A2. Large font and landscape — planned 2026-10-11, built 2026-10-16 (SPEC §10.1)
 

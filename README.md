@@ -133,7 +133,8 @@ readings of that day and sunrise, solar noon and sunset for your place.
 - Six themes: Ink (dark, the default), Paper (light), Night (black, for
   OLED screens), Maroon (the robe's maroon with saffron), Sepia (a
   parchment page for the evening) and the phone's own dark or light
-  setting.
+  setting; on any of them, good can be marked in green beside bad in
+  red (Multicolour marks).
 - One leaf a day: the first screen holds the date, the month and the year,
   the day's tone (on the 旧暦 page its 六曜) and the hour strip; everything
   else stands in a drawer at the foot of the page, whose edge names the

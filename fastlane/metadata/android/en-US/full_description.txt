@@ -72,7 +72,7 @@ Glyphs and dials: the little glyphs are there for a quick look at what the day f
 
 Languages: English and Russian, set in the menu or taken from the phone.
 
-Themes: Ink is the dark default, Paper a light page with dark ink, Night black for OLED screens, Maroon the robe's colour with saffron, and Sepia a parchment page for the evening. The app can also follow the phone's own dark or light setting.
+Themes: Ink is the dark default, Paper a light page with dark ink, Night black for OLED screens, Maroon the robe's colour with saffron, and Sepia a parchment page for the evening. The app can also follow the phone's own dark or light setting. On any theme, a switch marks good in green beside bad in red.
 
 One leaf a day: the first screen holds the date, the day's tone or its rokuyō, and the hours. The readings stand in a panel at the foot of the page: pull it up, or tap a section's name.
 
