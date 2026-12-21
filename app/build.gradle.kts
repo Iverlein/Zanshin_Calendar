@@ -11,8 +11,8 @@ android {
         applicationId = "io.github.iverlein.zanshin"
         minSdk = 26
         targetSdk = 37
-        versionCode = 24
-        versionName = "3.9"
+        versionCode = 25
+        versionName = "3.10"
     }
 
     buildTypes {

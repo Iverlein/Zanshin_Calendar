@@ -1,0 +1,1 @@
+Multicolour marks: a switch in the Theme dialog puts good days and hours in green again, beside bad in red, on any theme. "Use my location" works on phones without Google services, such as LineageOS and GrapheneOS: it waits for GPS up to two minutes and, should no fix come, takes the phone's last position of the past week.
