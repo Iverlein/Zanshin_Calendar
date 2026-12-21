@@ -18,7 +18,7 @@ paths:
 
 `app/` is Compose UI. Package `zanshin.app`, application id and `R` namespace `io.github.iverlein.zanshin`; interface text in `res/values/strings.xml`, translations in `res/values-<lang>/` (Weblate, [docs/weblate.md](docs/weblate.md)), checked by `src/test/.../TranslationsTest.kt`. `bell/`: the meditation timer's service, the mindfulness bell's alarms and its ring service with the bell's notice, the synthesised bells (SPEC §10.9) and the morning notice's alarm and notification (`MorningNotice`, SPEC §10.5), tested by `BellTest`. `wheel/`: the prayer wheel (SPEC §10.12): `WheelPlan` the turning and layout without Android, tested by `WheelTest`, `WheelPainter` one canvas painter for the screen and the wallpaper, `WheelWallpaper` the live wallpaper; a test that force-stops the app drops the wallpaper. Keeping the screen on, for the wheel alone and for a sitting, uses the window's flag: `view.keepScreenOn` stays set after a trip to the home screen. `widget/`: the home-screen widget (`DayWidget`, SPEC §10.6), plain RemoteViews drawn by its own alarm, `WidgetTest` for its times; every row's visibility is set on each update, since the launcher applies an update to the views it already holds.
 
-`tools/emulator/` drives the app on the `zanshin-test` emulator: `emu.py` (preferences, also into the release build by root, language, taps by on-screen text, the day page's drawer pulled up or let down (`drawer()`, before a tap on a row that stands in it), screenshots with their text, the two widgets placed on the home screen), `tour.py` (a fixed tour to compare two builds), `russian_tour.py` (the language switch and a Russian read-through), `store_shots.py` (the ten store screenshots in one language), `scales.py` (both pages and the screens at font scales 1.0 to 2.0, in landscape and at a tablet's 800 dp, SPEC §10.1).
+`tools/emulator/` drives the app on the `zanshin-test` emulator: `emu.py` (preferences, also into the release build by root, language, taps by on-screen text, the day page's drawer pulled up or let down (`drawer()`, before a tap on a row that stands in it), screenshots with their text, the two widgets placed on the home screen), `tour.py` (a fixed tour to compare two builds), `russian_tour.py` (the language switch and a Russian read-through), `store_shots.py` (the ten store screenshots in one language), `scales.py` (both pages and the screens at font scales 1.0 to 2.0, in landscape and at a tablet's 800 dp, SPEC §10.1). `location.py` ("Use my location" on `zanshin-aosp`, the plain AOSP emulator without Google services: a test provider in place of GPS, a stale fix, a late one and the screen left while locating, SPEC §10.5).
 
 ## Rules
 
@@ -39,6 +39,14 @@ paths:
   changed dates, preferences and languages all go to `zanshin-test`. The
   emulator is one for all sessions: queue for `emulator-5554` by message and
   restore the snapshot's preferences and language when done.
+- **Work without Google services** (LineageOS without microG, GrapheneOS):
+  `zanshin-test` carries Google Play services and hides what they supply.
+  A change to location, alarms, notifications or anything else a phone
+  might get from Google is tried on `zanshin-aosp` too (AOSP image, port
+  5556 when `zanshin-test` holds 5554, `ZANSHIN_SERIAL=emulator-5556`): no
+  network location there, only gps, fused and passive. Its GPS replays
+  the last `geo fix` even after a restart; `tools/emulator/location.py`
+  puts a test provider in its place.
 - **Nothing is installed on the phone**: since 3.0 it takes the app from
   F-Droid only (the owner, 2026-10-31). Always pass `-s <serial>` to adb.
 - **Check a layout change at font scale 2.0 and in landscape** (SPEC §10.1,

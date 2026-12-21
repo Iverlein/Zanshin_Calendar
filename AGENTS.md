@@ -54,7 +54,8 @@ adb -s <serial> install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 The toolchain on MONOLITH (JDK 21 pin, SDK in `~/Android/Sdk`, the
-`zanshin-test` emulator) is described in `~/RUNBOOK.md` §7. Always pass
+`zanshin-test` emulator and `zanshin-aosp`, the same without Google
+services) is described in `~/RUNBOOK.md` §7. Always pass
 `-s <serial>` to adb: the phone and the emulator are often attached together.
 **Test on the emulator only**, never on the owner's phone; nothing is
 installed on the phone either: since 3.0 it takes the app from F-Droid only.
