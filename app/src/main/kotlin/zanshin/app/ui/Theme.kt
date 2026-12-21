@@ -50,6 +50,8 @@ data class ZanshinColors(
     // other in lightness as well as hue, and each tone has a shape of its own ([ToneDot]), its second cue.
     val bad: Color,
     val mixed: Color,
+    // The green good of the themes before D25, drawn in its place when the reader turns multicolour on.
+    val green: Color,
     val good: Color = text,
     val scrim: Color = Color(0x99000000),
     val onAccent: Color = ink,
@@ -72,6 +74,7 @@ val InkColors = ZanshinColors(
     vermilion = Color(0xFFEC8468),
     bad = Color(0xFFE8826F),
     mixed = Color(0xFFD9B45C),
+    green = Color(0xFF9CCB98),
 )
 
 /** Night: Ink on a black page, for OLED screens; the sheets and cells a step above black. */
@@ -105,6 +108,7 @@ val PaperColors = ZanshinColors(
     vermilion = Color(0xFFA8361C),
     bad = Color(0xFFAD3019),
     mixed = Color(0xFF6A4C00),
+    green = Color(0xFF1A4F23),
     scrim = Color(0x66000000),
 )
 
@@ -129,6 +133,7 @@ val MaroonColors = ZanshinColors(
     vermilion = Color(0xFFFFAC80),
     bad = Color(0xFFFFA07C),
     mixed = Color(0xFFEAC66A),
+    green = Color(0xFFB0E0A6),
 )
 
 /**
@@ -151,6 +156,7 @@ val SepiaColors = ZanshinColors(
     vermilion = Color(0xFF9C3418),
     bad = Color(0xFF9E2A14),
     mixed = Color(0xFF5E4500),
+    green = Color(0xFF2A4A14),
     scrim = Color(0x66000000),
 )
 
@@ -163,8 +169,16 @@ enum class AppTheme { SYSTEM, INK, PAPER, NIGHT, MAROON, SEPIA }
  */
 val Sumi = Color(0xFF1F1D19)
 
-/** The colours [theme] draws with, [systemDark] deciding System between Ink and Paper. */
-fun AppTheme.colors(systemDark: Boolean): ZanshinColors = when (this) {
+/**
+ * The palette with good in its green when [multicolour] is on (SPEC §10.5): the reader's choice of the look before
+ * D25, the shapes of the tones and the half-height periods kept.
+ */
+fun ZanshinColors.tones(multicolour: Boolean): ZanshinColors = if (multicolour) copy(good = green) else this
+
+/** The colours [theme] draws with, [systemDark] deciding System between Ink and Paper, good green if [multicolour]. */
+fun AppTheme.colors(systemDark: Boolean, multicolour: Boolean = false): ZanshinColors = baseColors(systemDark).tones(multicolour)
+
+private fun AppTheme.baseColors(systemDark: Boolean): ZanshinColors = when (this) {
     AppTheme.SYSTEM -> if (systemDark) InkColors else PaperColors
     AppTheme.INK -> InkColors
     AppTheme.PAPER -> PaperColors

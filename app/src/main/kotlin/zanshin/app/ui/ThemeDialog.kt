@@ -6,6 +6,7 @@ package zanshin.app.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -15,8 +16,13 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -57,17 +63,27 @@ private fun AppTheme.note(): Int = when (this) {
 
 /**
  * The colour themes (SPEC §10.5, ROADMAP A1), each shown as a swatch of its page, its text and the three tone dots;
- * a tap applies the theme at once and the dialog stays, so the themes can be compared on it.
+ * a tap applies the theme at once and the dialog stays, so the themes can be compared on it. Under them the
+ * multicolour switch: good in green, as before D25, on any theme.
  */
 @Composable
-fun ThemeDialog(current: AppTheme, onChoose: (AppTheme) -> Unit, onDismiss: () -> Unit) {
+fun ThemeDialog(
+    current: AppTheme,
+    multicolour: Boolean,
+    onChoose: (AppTheme) -> Unit,
+    onMulticolour: (Boolean) -> Unit,
+    onDismiss: () -> Unit,
+) {
     AlertDialog(
         onDismissRequest = onDismiss,
         containerColor = Palette.surface,
         title = { Text(stringResource(R.string.menu_theme), style = body.copy(fontSize = 20.sp, fontWeight = FontWeight.SemiBold)) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                for (theme in AppTheme.entries) ThemeRow(theme, theme == current) { onChoose(theme) }
+            // Scrolled: on a phone on its side the six themes and the switch are taller than the dialog.
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                for (theme in AppTheme.entries) ThemeRow(theme, theme == current, multicolour) { onChoose(theme) }
+                HorizontalDivider(Modifier.padding(vertical = 6.dp), color = Palette.line)
+                MulticolourRow(multicolour, onMulticolour)
             }
         },
         confirmButton = {
@@ -77,7 +93,7 @@ fun ThemeDialog(current: AppTheme, onChoose: (AppTheme) -> Unit, onDismiss: () -
 }
 
 @Composable
-private fun ThemeRow(theme: AppTheme, selected: Boolean, onClick: () -> Unit) {
+private fun ThemeRow(theme: AppTheme, selected: Boolean, multicolour: Boolean, onClick: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
@@ -87,7 +103,7 @@ private fun ThemeRow(theme: AppTheme, selected: Boolean, onClick: () -> Unit) {
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        ThemeSwatch(theme)
+        ThemeSwatch(theme, multicolour)
         Column(Modifier.weight(1f)) {
             Text(stringResource(theme.label()), style = body.copy(fontSize = 16.sp))
             Text(stringResource(theme.note()), style = body.copy(fontSize = 13.sp, color = Palette.muted))
@@ -100,19 +116,48 @@ private fun ThemeRow(theme: AppTheme, selected: Boolean, onClick: () -> Unit) {
     }
 }
 
+@Composable
+private fun MulticolourRow(checked: Boolean, onChange: (Boolean) -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 56.dp)
+            .toggleable(value = checked, role = Role.Switch, onValueChange = onChange)
+            .padding(horizontal = 4.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(14.dp),
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(R.string.theme_multicolour), style = body.copy(fontSize = 16.sp))
+            Text(stringResource(R.string.theme_multicolour_note), style = body.copy(fontSize = 13.sp, color = Palette.muted))
+        }
+        Switch(
+            checked = checked,
+            onCheckedChange = null,
+            colors = SwitchDefaults.colors(
+                checkedThumbColor = Palette.onAccent,
+                checkedTrackColor = Palette.vermilion,
+                uncheckedThumbColor = Palette.muted,
+                uncheckedTrackColor = Palette.raised,
+                uncheckedBorderColor = Palette.lineStrong,
+            ),
+        )
+    }
+}
+
 /** The theme's page with a line of its text and its good, mixed and bad dots; System split into Ink and Paper. */
 @Composable
-private fun ThemeSwatch(theme: AppTheme) {
+private fun ThemeSwatch(theme: AppTheme, multicolour: Boolean) {
     Canvas(Modifier.size(width = 56.dp, height = 40.dp)) {
         val corner = CornerRadius(8.dp.toPx())
         val box = Path().apply { addRoundRect(androidx.compose.ui.geometry.RoundRect(0f, 0f, size.width, size.height, corner)) }
         if (theme == AppTheme.SYSTEM) {
             clipPath(box) {
-                swatch(InkColors, 0f, size.width / 2)
-                swatch(PaperColors, size.width / 2, size.width)
+                swatch(InkColors.tones(multicolour), 0f, size.width / 2)
+                swatch(PaperColors.tones(multicolour), size.width / 2, size.width)
             }
         } else {
-            clipPath(box) { swatch(theme.colors(systemDark = true), 0f, size.width) }
+            clipPath(box) { swatch(theme.colors(systemDark = true, multicolour), 0f, size.width) }
         }
         drawRoundRect(Palette.lineStrong, cornerRadius = corner, style = Stroke(1.dp.toPx()))
     }

@@ -37,6 +37,7 @@ import zanshin.app.ui.InkColors
 import zanshin.app.ui.PaperColors
 import zanshin.app.ui.ZanshinColors
 import zanshin.app.ui.colors
+import zanshin.app.ui.tones
 import zanshin.core.kyureki.DayMark
 import zanshin.core.kyureki.Tone
 import zanshin.core.texts.Catalog
@@ -174,7 +175,7 @@ object DayWidget {
         val date = Days.today(calendar, zone, now)
         val info = DayInfo.of(date, zone, settings.people.current?.birth)
         val v = RemoteViews(context.packageName, if (wide) R.layout.widget_wide else R.layout.widget_small)
-        val paint = Paint(v, settings.theme, context)
+        val paint = Paint(v, settings.theme, settings.multicolour, context)
         val spoken = mutableListOf<String>()
 
         paint.tint(R.id.widget_page) { it.ink }
@@ -437,13 +438,15 @@ object DayWidget {
     /**
      * Colours on the views by the app's theme (ROADMAP A1). System follows the phone's dark setting: from Android 12
      * each colour is given for both, Paper by day and Ink by night, and the launcher switches them as the phone
-     * does; before it the setting at the update stands until the next.
+     * does; before it the setting at the update stands until the next. Good is green in both if multicolour is on.
      */
-    private class Paint(private val views: RemoteViews, theme: AppTheme, context: Context) {
+    private class Paint(private val views: RemoteViews, theme: AppTheme, multicolour: Boolean, context: Context) {
         private val both = theme == AppTheme.SYSTEM && Build.VERSION.SDK_INT >= 31
-        private val day: ZanshinColors = if (both) PaperColors else theme.colors(
+        private val day: ZanshinColors = if (both) PaperColors.tones(multicolour) else theme.colors(
             context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES,
+            multicolour,
         )
+        private val night: ZanshinColors = InkColors.tones(multicolour)
 
         fun text(id: Int, role: (ZanshinColors) -> Color) = set(id, "setTextColor", role)
 
@@ -451,7 +454,7 @@ object DayWidget {
 
         private fun set(id: Int, method: String, role: (ZanshinColors) -> Color) {
             if (both && Build.VERSION.SDK_INT >= 31) {
-                views.setColorInt(id, method, role(day).toArgb(), role(InkColors).toArgb())
+                views.setColorInt(id, method, role(day).toArgb(), role(night).toArgb())
             } else {
                 views.setInt(id, method, role(day).toArgb())
             }

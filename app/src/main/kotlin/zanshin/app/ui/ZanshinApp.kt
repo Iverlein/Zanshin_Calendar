@@ -101,6 +101,7 @@ import zanshin.app.ThemeWindow
 import zanshin.app.TodayRequest
 import zanshin.app.bell.BellHours
 import zanshin.app.bell.MorningNotice
+import zanshin.app.widget.DayWidget
 import zanshin.core.astro.SunTimes
 import zanshin.core.kyureki.Kigaku
 import zanshin.core.tibetan.TibetanCalendar
@@ -130,6 +131,7 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
     val language = remember { AppLanguage.current(activity) }
     var languageDialog by remember { mutableStateOf(false) }
     var theme by remember { mutableStateOf(settings.theme) }
+    var multicolour by remember { mutableStateOf(settings.multicolour) }
     var themeDialog by remember { mutableStateOf(false) }
     // The morning notice (SPEC §10.5): its switch, its time and the next one, which each notice sets anew while away.
     var notice by remember { mutableStateOf(settings.notice) }
@@ -576,10 +578,18 @@ fun ZanshinApp(settings: Settings, cities: Cities, meditationRequests: Int = 0, 
         if (themeDialog) {
             ThemeDialog(
                 current = theme,
+                multicolour = multicolour,
                 onChoose = {
                     theme = it
                     settings.theme = it
-                    with(ThemeWindow) { (activity as ComponentActivity).apply(it) }
+                    with(ThemeWindow) { (activity as ComponentActivity).apply(it, multicolour) }
+                    DayWidget.updateLater(activity)
+                },
+                onMulticolour = {
+                    multicolour = it
+                    settings.multicolour = it
+                    with(ThemeWindow) { (activity as ComponentActivity).apply(theme, it) }
+                    DayWidget.updateLater(activity)
                 },
                 onDismiss = { themeDialog = false },
             )

@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         val settings = Settings(this)
         // The stored theme before the first frame (ROADMAP A1): the window's style, the bars and the palette.
-        prepare(settings.theme)
+        prepare(settings.theme, settings.multicolour)
         super.onCreate(savedInstanceState)
         val cities = Cities(applicationContext)
         val labels = Labels(resources)

@@ -23,9 +23,12 @@ import kotlin.math.cbrt
  * drawn by setting [Palette.colors], as the app does, so [toneColor] and the printed colours are read as drawn.
  */
 class PaletteTest {
-    private val themes = mapOf(
+    private val plain = mapOf(
         "Ink" to InkColors, "Night" to NightColors, "Paper" to PaperColors, "Maroon" to MaroonColors, "Sepia" to SepiaColors,
     )
+
+    /** Each theme twice: as D25 set it, and with the multicolour switch on, good in its green. */
+    private val themes = plain + plain.map { (name, c) -> "$name multicolour" to c.tones(multicolour = true) }
 
     private fun contrast(a: Color, b: Color): Double {
         val (light, dark) = listOf(a.luminance(), b.luminance()).sortedDescending()
@@ -120,8 +123,21 @@ class PaletteTest {
      */
     @Test
     fun `good is the text colour and every tone has a shape of its own`() {
-        forEachTheme { name, c -> assertEquals(c.text, c.good, name) }
+        for ((name, c) in plain) assertEquals(c.text, c.good, name)
         assertEquals(Tone.entries.size, Tone.entries.map(::toneShape).distinct().size)
+    }
+
+    /** The multicolour switch (SPEC §10.5) puts each theme's green in good's place and changes nothing else. */
+    @Test
+    fun `multicolour changes good alone, to a green`() {
+        for ((name, c) in plain) {
+            val m = c.tones(multicolour = true)
+            assertEquals(c.copy(good = c.green), m, name)
+            val h = hue(m.good)
+            assertTrue(h in 100.0..160.0, "$name multicolour good: hue %.0f degrees, not a green".format(h))
+        }
+        assertEquals(InkColors.tones(multicolour = true), AppTheme.SYSTEM.colors(systemDark = true, multicolour = true))
+        assertEquals(SepiaColors.tones(multicolour = true), AppTheme.SEPIA.colors(systemDark = false, multicolour = true))
     }
 
     @Test

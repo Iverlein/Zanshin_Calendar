@@ -319,6 +319,8 @@
     <string name="theme_maroon_note">Тёмная, бордовый цвет одеяний с шафраном</string>
     <string name="theme_sepia">Сепия</string>
     <string name="theme_sepia_note">Светлая, пергамент для вечера</string>
+    <string name="theme_multicolour">Многоцветные отметки</string>
+    <string name="theme_multicolour_note">Хорошее зелёным рядом с плохим красным; без них хорошее цветом текста</string>
     <string name="theme_done">Готово</string>
     <string name="menu_about">О приложении и источниках</string>
     <string name="menu_about_subtitle">Формулы, шрифты, GeoNames</string>

@@ -370,6 +370,8 @@
     <string name="theme_maroon_note">Dark, the robe\'s maroon with saffron</string>
     <string name="theme_sepia">Sepia</string>
     <string name="theme_sepia_note">Light, a parchment page for the evening</string>
+    <string name="theme_multicolour">Multicolour marks</string>
+    <string name="theme_multicolour_note">Good in green beside bad in red; off, good is in the colour of the text</string>
     <string name="theme_done">Done</string>
     <string name="menu_about">About &amp; sources</string>
     <string name="menu_about_subtitle">Formulas, fonts, GeoNames</string>

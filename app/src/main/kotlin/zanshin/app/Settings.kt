@@ -132,6 +132,14 @@ class Settings(context: Context) {
             prefs.edit().putString(KEY_THEME, value.name).commit()
         }
 
+    /** Good marked in green rather than in the text's colour (SPEC §10.5); off by default, as D25 set the look. */
+    var multicolour: Boolean
+        get() = prefs.getBoolean(KEY_MULTICOLOUR, false)
+        // Committed at once, as the theme: the launch reads it back before the first frame.
+        set(value) {
+            prefs.edit().putBoolean(KEY_MULTICOLOUR, value).commit()
+        }
+
     /** The morning notice (SPEC §10.5, ROADMAP N1): one silent notification a day with the day in brief; off by default. */
     var notice: Boolean
         get() = prefs.getBoolean(KEY_NOTICE, false)
@@ -164,6 +172,7 @@ class Settings(context: Context) {
         private const val KEY_NOTICE_TIME = "notice_time"
         private const val KEY_NOTICE_NEXT = "notice_next"
         private const val KEY_THEME = "theme"
+        private const val KEY_MULTICOLOUR = "multicolour"
         private const val KEY_PINNED_WORKS = "pinned_works"
         private const val KEY_BIRTH = "birth"
         private const val KEY_PEOPLE = "people"

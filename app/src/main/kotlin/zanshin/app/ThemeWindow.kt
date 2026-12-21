@@ -35,17 +35,17 @@ object ThemeWindow {
         resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
 
     /** Before `super.onCreate`: the window's style, so that the first frame is the theme's page. */
-    fun ComponentActivity.prepare(theme: AppTheme) {
+    fun ComponentActivity.prepare(theme: AppTheme, multicolour: Boolean) {
         setTheme(style(theme))
-        apply(theme)
+        apply(theme, multicolour)
     }
 
     /**
-     * Draws [theme] at once: the palette every screen reads, the bars' icons dark on a light page, the window behind
+     * Draws [theme], good in green if [multicolour], at once: the palette every screen reads, the bars' icons dark on a light page, the window behind
      * Compose, and from Android 13 the splash of the next launch (on Android 12 the splash stays the manifest's Ink).
      */
-    fun ComponentActivity.apply(theme: AppTheme) {
-        val colors = theme.colors(systemDark())
+    fun ComponentActivity.apply(theme: AppTheme, multicolour: Boolean) {
+        val colors = theme.colors(systemDark(), multicolour)
         Palette.colors = colors
         val transparent = android.graphics.Color.TRANSPARENT
         val bars = if (colors.light) SystemBarStyle.light(transparent, transparent) else SystemBarStyle.dark(transparent)
