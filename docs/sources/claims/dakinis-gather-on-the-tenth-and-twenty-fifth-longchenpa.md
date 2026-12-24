@@ -14,4 +14,4 @@ Longchenpa (ཀློང་ཆེན་པ, klong chen pa), in the essence-extra
 - This is the one passage read that names the twenty-fifth beside a mantra of the syllables «ཧ་རི་ནི་ས». It names the twenty-fifth together with the tenth and "the like", as times of the ḍākinīs' gathering; it does not make the mantra the mantra of that day, and its mantra has «ཨ», not «བཾ», before the four.
 - In the life of Machig Labdrön (མ་གཅིག་ལབ་སྒྲོན, ma gcig lab sgron) her mother hears the child in the womb count «ཨ» and recite «ཧ་རི་ནི་ས» from the twenty-fifth of the hare month on (pgz:p9): a date in a life, not a rule.
 - No passage of the second rank read in this reading sets the syllables, or the ḍākinīs they stand for, on a day: Mipham's entry in the hundred mantras (lg:i123-124) and the three rites of Rtsa gsum gling pa's treasures (tsl.2:i335, tsl.20:i456-457, tsl.21:i191) name no day.
-- Karma chags med's verse on the month's days gives the twenty-fifth the heroes and ḍākinīs, as it does the tenth (rcz:p286-288), and names no mantra.
+- Karma chags med's verse on the month's days gives the twenty-fifth the ḍākas and ḍākinīs, as it does the tenth (rcz:p286-288), and names no mantra.

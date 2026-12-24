@@ -13,7 +13,7 @@ Karma chags med's retreat manual (RCZ, pp. 286–288, read on the scan) gives in
 | Day | Who | What the verse says of it |
 | --- | --- | --- |
 | 8th | the Medicine Buddha (སྨན་བླ, sman bla) comes; White Tārā (སྒྲོལ་དཀར, sgrol dkar), Tshe ring ma (ཚེ་རིང་མ) and Kurukullā guard the field | with the 23rd, the servants of the Four Great Kings (རྒྱལ་ཆེན་སྡེ་བཞི, rgyal chen sde bzhi) roam and write down virtue and evil |
-| 10th and 25th (the tenth of each half) | Padmasambhava (པད་འབྱུང, pad 'byung), the wrathful Sow (ཕག་ཁྲོས, phag khros), Cakrasaṃvara (བདེ་མཆོག, bde mchog), Maning (མ་ནིང, ma ning), all heroes and ḍākinīs | at sunrise the one of Oḍḍiyāna comes |
+| 10th and 25th (the tenth of each half) | Padmasambhava (པད་འབྱུང, pad 'byung), the wrathful Sow (ཕག་ཁྲོས, phag khros), Cakrasaṃvara (བདེ་མཆོག, bde mchog), Maning (མ་ནིང, ma ning), all ḍākas and ḍākinīs | at sunrise the one of Oḍḍiyāna comes |
 | 14th and 29th | the sons of the Four Great Kings roam | — |
 | 15th | Amitābha (འོད་དཔག་མེད, 'od dpag med) | the Four Great Kings and Indra roam themselves |
 | 9th, 19th, 29th ("the three nines") | all gods and demons roam | — |

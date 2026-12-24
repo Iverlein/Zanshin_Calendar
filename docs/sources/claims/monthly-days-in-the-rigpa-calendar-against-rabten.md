@@ -13,7 +13,7 @@ The calendar that students of Rigpa publish after Rigpa's printed Tibetan calend
 | Day | The calendar's mark | RCZ | Edition Rabten, now in the app (SPEC §5.8) |
 | --- | --- | --- | --- |
 | 8th | Medicine Buddha day and Tārā day | the Medicine Buddha comes; White Tārā guards the field | a day for the eight precepts |
-| 10th | Guru Rinpoche day | Padmasambhava and the heroes and ḍākinīs | a day for the feast (ཚོགས, tshogs) |
+| 10th | Guru Rinpoche day | Padmasambhava and the ḍākas and ḍākinīs | a day for the feast (ཚོགས, tshogs) |
 | 15th | Amitābha Buddha day | the time of Amitābha | the full moon: the eight precepts, the monks' confession |
 | 25th | Ḍākinī day | "the tenth of the waning half", the same deities as the 10th | a day for the feast |
 | 29th | the Dharma protectors' day | all the Protector's kind roam | — |
