@@ -34,6 +34,20 @@ paths:
   text, the name alone after it; in code `Ewts.named(english, wylie)`.
   `CatalogTest` and `TranslationsTest` check it. Identify an abbreviated
   title from the source or a catalogue (BDRC, 84000), never from memory.
+- **དཔའ་བོ (dpa' bo) is a ḍāka, not a hero** (the owner, 2026-12-24): "not
+  heroes and dakinis, but dakas and dakinis, as it is more traditional to
+  translate pavo as daka"; the heroic, even daring character is meant in
+  the word, and stays in it unsaid. So the ones who gather with the
+  ḍākinīs, come with Guru Rinpoche on the tenth and are offered to at the
+  feast are "the ḍākas (དཔའ་བོ, dpa' bo) and ḍākinīs", in Russian «даки и
+  дакини»: in the catalog, the interface, the listing and the pool's own
+  English alike (`CatalogTest`). དཔའ་མོ (dpa' mo) beside them is a ḍākinī
+  as well, never a "heroine": དཔའ་བོ་དང་དཔའ་མོ is "the ḍākas and ḍākinīs"
+  (the owner, the same day, on "ḍākas and heroines"). A hero of the world
+  stays one: the yoga
+  named Hero, the hero's tiger funeral, the fighting ground, the hero
+  among the five qualities of ground, and Mañjuśrī the solitary hero in a
+  tantra's title.
 - **Every reading in the shape of SPEC §8.1** (*The shape of a reading*,
   13 rules): the ruling first in a paragraph of 20–60 words, every other
   fact a row in the fixed order and labels, *How it falls* today's line

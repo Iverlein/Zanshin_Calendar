@@ -160,6 +160,15 @@ class CatalogTest {
     private fun present(key: String) = assertNotNull(english[key], "missing from texts.properties: $key")
 
     @Test
+    fun `the ones who gather with the dakinis are dakas, not heroes`() {
+        // The owner, 2026-12-24: dpa' bo beside the ḍākinīs is a ḍāka in both languages (SPEC §8.1, rule 6).
+        val wrong = english.filter { (_, v) -> "ḍākinī" in v && Regex("\\bhero(es)?\\b").containsMatchIn(v) }.keys +
+            Catalog.entries("_ru").filter { (_, v) -> "дакини" in v && Regex("геро[йяюеи]").containsMatchIn(v) }.keys.map { "$it (ru)" }
+        assertTrue(wrong.isEmpty(), "heroes beside ḍākinīs: $wrong")
+        assertTrue("ḍākas (དཔའ་བོ, dpa' bo)" in english.getValue("reading.SpecialDay.TENTH"))
+    }
+
+    @Test
     fun `every term has its English`() {
         val terms: List<Enum<*>> = listOf(
             IndianElement.entries, Weekday.entries, Mansion.entries, Yoga.entries, Karana.entries, ElementPair.entries,

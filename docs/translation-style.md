@@ -113,6 +113,9 @@ answer holds in every block, old and new.
   монашескую общину».
 - **A word the Russian has from the White Beryl but the English lacks** is
   added to the English, not taken out of the Russian.
+- **ḍākas** (དཔའ་བོ, dpa' bo) are «даки», never «герои» (the owner,
+  2026-12-24, for both languages): «приходит с даками и дакини»; དཔའ་མོ
+  (dpa' mo) beside them is «дакини», never «героиня».
 
 ## The essays' rules (Riding the Boar, 2026-11-19 and 2026-11-20)
 
