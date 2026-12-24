@@ -209,9 +209,8 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd452"></a>[RD452](sources/readings/rd452.md) | Which way the thirteen syllables of Machig Labdrön's mantra circle, in every source at hand | open | SPEC §10.12 | 1 to settle | 0 |
 
-428 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
+428 readings done and 33 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 
