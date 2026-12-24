@@ -7,6 +7,8 @@ Sigla, numbering and quoting rules are in [README.md](../../README.md);
 the shape of this file, [STRUCTURE.md](../../STRUCTURE.md). Passages in the
 text's order, each under its id, with its `*Read:*` line.
 
+Read by RD449 (2026-12-24): Mipham I4530 img. 123-124 and I1KG8551 img. 703; Rtsa gsum gling pa's treasures I1PD108809 img. 191, I1PD108808 img. 456-457 and 481, I1PD108790 img. 335; the syllables ཧ་རི་ནི་ས of pgz:p9.
+
 ## <a id="tsl-30-i4-5"></a>tsl.30:i4-5 The modern editor's preface to vol. 30: Rtsa gsum gling pa born in the twelfth Rab byung's wood-dog year (1694), the first treasure in the fire-monkey year (1716)
 
 *Read: scan, 2026-11-24 (RD411): the dated clauses read on the scan of images 4-5 (front-matter folios 1-2, typeset); modern matter, quoted no further than the dates.*

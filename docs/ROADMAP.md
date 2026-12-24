@@ -209,9 +209,8 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd449"></a>[RD449](sources/readings/rd449.md) | The ḍākinīs' mantra བཾ་ཧ་རི་ནི་ས: its printed form and whose it is (q1816, q1817) | open | block-111 | 2 to settle | 0 |
 
-426 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
+427 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 

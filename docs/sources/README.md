@@ -3799,8 +3799,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1813.md](questions/q1813.md) | question q1813 | WB ch. 13 model almanac: the stage word of the 2nd month's box 5, byis or smin | parked; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
 | [questions/q1814.md](questions/q1814.md) | question q1814 | WB ch. 13 model almanac: the 2nd month's box 25, the first two stacks and pho phying | dropped; cites wb.1:p159u, wb.1:p159v, wb.1:p160g, wb.1:p161a, wb.1:p164k, wb.1:p155a |
 | [questions/q1815.md](questions/q1815.md) | question q1815 | How is a day screened: is the skull with its rider, or the animal on another, made, painted or pictured? | parked; cites wb.2:p367-368 |
-| [questions/q1816.md](questions/q1816.md) | question q1816 | The ḍākinīs' mantra of five syllables, བཾ་ཧ་རི་ནི་ས: how a ranked source prints it | open; cites pgz:p9, kcm:p679-682, mph.128:i189-192 |
-| [questions/q1817.md](questions/q1817.md) | question q1817 | Whose mantra ཧ་རི་ནི་ས is, and whether a source sets it on the 25th | open; cites pgz:p9, rcz:p286-288 |
+| [questions/q1816.md](questions/q1816.md) | question q1816 | The ḍākinīs' mantra of five syllables, བཾ་ཧ་རི་ནི་ས: how a ranked source prints it | answered; cites pgz:p9, kcm:p679-682, mph.128:i189-192, mph.212:i703, tsl.21:i191, zbc.8:i150, plg:p453-454, lg:i123-124 |
+| [questions/q1817.md](questions/q1817.md) | question q1817 | Whose mantra ཧ་རི་ནི་ས is, and whether a source sets it on the 25th | answered; cites pgz:p9, rcz:p286-288, lg:i123-124, tsl.20:i456-457, tsl.20:i481, tsl.2:i335, plg:p453-454, kcn.2:p22, kcn.2:p134, kns:p10 |
 | [questions/q1818.md](questions/q1818.md) | question q1818 | Amitābha's mantra as a ranked source prints it | answered; cites rcz:p286-288, kcn.4:p99-100, kcn.4:p171-172, dnd:p356, lg:i99-101, lg:i125 |
 | [questions/q1819.md](questions/q1819.md) | question q1819 | The hundred mantras, img. 99: the clogged stacks of the dhāraṇī's homage and ཀཱིརྟི | parked; cites lg:i99-101 |
 | [questions/q1820.md](questions/q1820.md) | question q1820 | The hundred mantras, img. 99: the ring on the dhāraṇī's ཨོཾ | parked; cites lg:i99-101 |
@@ -3811,6 +3811,19 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1825.md](questions/q1825.md) | question q1825 | Karma chags med's six syllables on a block print or manuscript | parked; cites kcn.4:p99-100, kcn.4:p171-172, dnd:p356 |
 | [questions/q1826.md](questions/q1826.md) | question q1826 | The head of Karma chags med's Sukhāvatī prayer in other prints: ཧྲཱིཿ or ཧཱུྃ, or no mantra | parked; cites dnd:p356, kcn.4:p171-172 |
 | [questions/q1827.md](questions/q1827.md) | question q1827 | ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ in a vase empowerment of the Bka' ma shin tu rgyas pa: which text | parked; cites lg:i125 |
+| [questions/q1828.md](questions/q1828.md) | question q1828 | Mipham's note on Dorje Yudrönma's mirror divination: the syllable after ཙིཏྟ on the blocks | parked; cites mph.212:i703 |
+| [questions/q1829.md](questions/q1829.md) | question q1829 | Which Heart Essence text holds བཾ་ཧ་རི་ནི་ས་བཛྲ་པྲ་མོ་ཧ, quoted by Mipham | parked; cites mph.212:i703 |
+| [questions/q1830.md](questions/q1830.md) | question q1830 | The hundred mantras, img. 123: ཧ or ཧྭ in the ḍākinīs' six syllables, and བརྡ་ལས | parked; cites lg:i123-124 |
+| [questions/q1831.md](questions/q1831.md) | question q1831 | Which text Mipham's six syllables of the ḍākinīs and their gloss come from | parked; cites lg:i123-124 |
+| [questions/q1832.md](questions/q1832.md) | question q1832 | The Tröma rite in Rtsa gsum gling pa's treasures: its arrangers and which lines are the treasure's own | parked; cites tsl.20:i456-457, tsl.20:i481 |
+| [questions/q1833.md](questions/q1833.md) | question q1833 | The titles of the cleansing rite and the Red Razor rite in Rtsa gsum gling pa's treasures | parked; cites tsl.2:i335, tsl.21:i191 |
+| [questions/q1834.md](questions/q1834.md) | question q1834 | The Secret Wisdom ḍākinī's mantra with two བཾ in Rtsa gsum gling pa's treasures: on which image | parked; cites tsl.20:i456-457 |
+| [questions/q1835.md](questions/q1835.md) | question q1835 | The five syllables alone as a mantra in a print of the second rank | parked; cites zbc.8:i150 |
+| [questions/q1836.md](questions/q1836.md) | question q1836 | Padma lung rtogs rgya mtsho, author of the Chöd manual: who and when | parked; cites plg:p453-454 |
+| [questions/q1837.md](questions/q1837.md) | question q1837 | The author of the preparation of the Hundred Chöd empowerments in the Ding ri collection | parked; cites zbc.8:i150 |
+| [questions/q1838.md](questions/q1838.md) | question q1838 | Karma chags med, kcn.2:p22: the text's title and its "great text of the sādhana" | parked; cites kcn.2:p22 |
+| [questions/q1839.md](questions/q1839.md) | question q1839 | Karma chags med's fire offering, p. 425: the sign on བཾ in ll. 3-4, the title and colophon on the scan | parked; cites kcn.6:p425 |
+| [questions/q1840.md](questions/q1840.md) | question q1840 | Longchenpa's essence-extraction, p. 10: the sign on the last ཧཱུྃ and the title page | parked; cites kns:p10 |
 
 <!-- end pool index -->
 
