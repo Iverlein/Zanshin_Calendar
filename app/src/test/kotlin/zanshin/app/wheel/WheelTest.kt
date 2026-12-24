@@ -8,6 +8,10 @@ import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
+import zanshin.core.tibetan.SpecialDay
+import zanshin.core.tibetan.TibetanCalendar
+import zanshin.core.tibetan.TibetanFestival
+import java.time.LocalDate
 import kotlin.math.hypot
 
 /** The prayer wheel's turning, its layout and its colours (SPEC §10.12). */
@@ -231,6 +235,68 @@ class WheelTest {
                 WheelColours.EARTH, WheelColours.IRON,
             ),
             dark,
+        )
+    }
+
+    @Test
+    fun `every practice day has a figure, and a festival's stands before it`() {
+        val expected = mapOf(
+            SpecialDay.EIGHTH to WheelDay.MEDICINE,
+            SpecialDay.NINTH to WheelDay.PROTECTORS,
+            SpecialDay.TENTH to WheelDay.GURU,
+            SpecialDay.FULL_MOON to WheelDay.AMITABHA,
+            SpecialDay.TWENTY_FOURTH to WheelDay.PROTECTORS,
+            SpecialDay.TWENTY_FIFTH to WheelDay.DAKINIS,
+            SpecialDay.TWENTY_NINTH to WheelDay.PROTECTORS,
+            SpecialDay.NEW_MOON to WheelDay.SHAKYAMUNI,
+        )
+        for (day in SpecialDay.entries) assertEquals(expected.getValue(day), WheelDay.of(null, day), day.name)
+        assertEquals(null, WheelDay.of(null, null))
+        // The Buddha's festivals on a full moon turn Śākyamuni's, not Amitābha's; the Guru's birth and the thanksgiving their own.
+        assertEquals(WheelDay.SHAKYAMUNI, WheelDay.of(TibetanFestival.SAGA_DAWA_DUCHEN, SpecialDay.FULL_MOON))
+        assertEquals(WheelDay.SHAKYAMUNI, WheelDay.of(TibetanFestival.LHABAB_DUCHEN, null))
+        assertEquals(WheelDay.GURU, WheelDay.of(TibetanFestival.GURU_BIRTH, SpecialDay.TENTH))
+        assertEquals(WheelDay.PROTECTORS, WheelDay.of(TibetanFestival.PROTECTORS, SpecialDay.TWENTY_NINTH))
+        // A festival of no one figure leaves the practice day's, or none.
+        assertEquals(WheelDay.AMITABHA, WheelDay.of(TibetanFestival.ZAMLING_CHISANG, SpecialDay.FULL_MOON))
+        assertEquals(WheelDay.PROTECTORS, WheelDay.of(TibetanFestival.MIPHAM, SpecialDay.TWENTY_NINTH))
+        assertEquals(null, WheelDay.of(TibetanFestival.LOSAR, null))
+        assertEquals(null, WheelDay.of(TibetanFestival.DUDJOM, null))
+    }
+
+    @Test
+    fun `a year's days carry the figures of their practice days and festivals`() {
+        var marked = 0
+        var day = LocalDate.of(2026, 1, 1)
+        while (day.year == 2026) {
+            val tibetan = TibetanCalendar.of(day)
+            val figure = WheelDay.of(tibetan)
+            if (figure != null) marked++
+            if (tibetan.holiday == null) {
+                assertEquals(tibetan.specialDay?.let { WheelDay.of(null, it) }, figure, "$day")
+            }
+            if (tibetan.holiday?.festival == TibetanFestival.SAGA_DAWA_DUCHEN) assertEquals(WheelDay.SHAKYAMUNI, figure)
+            day = day.plusDays(1)
+        }
+        // Eight practice days a month, less the dates the calendar skips, and the festivals off them.
+        assertTrue(marked in 90..110, "$marked marked days in 2026")
+    }
+
+    @Test
+    fun `each figure turns a mantra of its own in script, the protectors none, on a pair of the list`() {
+        for (day in WheelDay.entries) {
+            if (day == WheelDay.PROTECTORS) {
+                assertEquals(null, day.mantra)
+            } else {
+                assertTrue(day.mantra != null && day.mantra != WheelMantra.OWN && day.mantra!!.text != null, day.name)
+            }
+            assertTrue(WheelColours.contrast(day.colours.script, day.colours.ground) >= 4.5, day.name)
+        }
+        assertEquals(WheelMantra.MEDICINE, WheelDay.MEDICINE.mantra)
+        assertEquals(WheelColours.AZURE_ON_LAPIS, WheelDay.MEDICINE.colours)
+        assertEquals(
+            setOf(WheelColours.AZURE_ON_LAPIS, WheelColours.GOLD_ON_RED, WheelColours.ROSE_ON_CRIMSON, WheelColours.FLAME_ON_BLACK),
+            WheelColours.entries.filter { it.group == WheelColourGroup.DAYS }.toSet(),
         )
     }
 }

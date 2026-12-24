@@ -5,6 +5,9 @@
 package zanshin.app.wheel
 
 import zanshin.app.bell.BellSettings
+import zanshin.core.tibetan.SpecialDay
+import zanshin.core.tibetan.TibetanDay
+import zanshin.core.tibetan.TibetanFestival
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.ceil
@@ -18,12 +21,13 @@ import kotlin.math.min
 enum class WheelForm { DRUM, RING }
 
 /** The groups the wheel's colours are offered in (SPEC §10.12). */
-enum class WheelColourGroup { DARK, LIGHT, ELEMENTS }
+enum class WheelColourGroup { DARK, LIGHT, ELEMENTS, DAYS }
 
 /**
  * The wheel's colours, chosen as one pair of script and ground (SPEC §10.12), each standing 4.5:1 or better. The dark
  * pairs keep the colours of the script and ground once chosen apart; the five elements are the colours the Tibetan page
- * gives them (Berzin 4), in their generating order.
+ * gives them (Berzin 4), in their generating order; the days' pairs are those the practice days turn by default
+ * ([WheelDay]), after the frames painted for the same days (§10.3), and can be chosen on any day.
  */
 enum class WheelColours(val group: WheelColourGroup, val script: Int, val ground: Int) {
     GOLD_ON_BLACK(WheelColourGroup.DARK, 0xFFE3A94F.toInt(), 0xFF000000.toInt()),
@@ -43,6 +47,10 @@ enum class WheelColours(val group: WheelColourGroup, val script: Int, val ground
     EARTH(WheelColourGroup.ELEMENTS, 0xFF5A1018.toInt(), 0xFFE7B93C.toInt()),
     IRON(WheelColourGroup.ELEMENTS, 0xFF1F3A7A.toInt(), 0xFFF4F1EA.toInt()),
     WATER(WheelColourGroup.ELEMENTS, 0xFFF2EEE4.toInt(), 0xFF1F4E9A.toInt()),
+    AZURE_ON_LAPIS(WheelColourGroup.DAYS, 0xFF6FB7F0.toInt(), 0xFF0B1E4F.toInt()),
+    GOLD_ON_RED(WheelColourGroup.DAYS, 0xFFF4CF7A.toInt(), 0xFF8E1B1B.toInt()),
+    ROSE_ON_CRIMSON(WheelColourGroup.DAYS, 0xFFF6C9C0.toInt(), 0xFF5A0F2E.toInt()),
+    FLAME_ON_BLACK(WheelColourGroup.DAYS, 0xFFF0803C.toInt(), 0xFF0A0605.toInt()),
     ;
 
     /** Whether dark text and icons read better over the ground than light ones: black stands more against it than white. */
@@ -108,7 +116,9 @@ enum class WheelColours(val group: WheelColourGroup, val script: Int, val ground
 
 /**
  * The mantras offered (SPEC §10.12), each as printed in the work the claim wheel-mantras names for it, in script alone;
- * [OWN] is the user's own line. Their names are the interface's (`wheel_mantra_*`).
+ * [OWN] is the user's own line. Their names are the interface's (`wheel_mantra_*`). [DAKINIS] is the five syllables the
+ * owner set for the ḍākinīs' day, spelled as Mipham and the treasures of Rtsa gsum gling pa print them inside longer
+ * mantras; [AMITABHA] Karma chags med's six syllables.
  */
 enum class WheelMantra(val text: String?) {
     MANI(BellSettings.MANTRA),
@@ -118,8 +128,59 @@ enum class WheelMantra(val text: String?) {
     VAJRAPANI("ཨོཾ་བཛྲ་པཱ་ཎི་ཧཱུྃ"),
     MEDICINE("ཏདྱ་ཐཱ། ཨོཾ་བྷཻ་ཥ་ཛྱེ་བྷཻ་ཥ་ཛྱེ། མ་ཧཱ་བྷཻ་ཥ་ཛྱེ། བྷཻ་ཥ་ཛྱེ་རཱ་ཛཱ་ཡ། ས་མུངྒ་ཏེ་སྭཱ་ཧཱ"),
     SHAKYAMUNI("ཏདྱ་ཐཱ། ཨོཾ་མུ་ནེ་མུ་ནེ་མ་ཧཱ་མུ་ན་ཡེ་སྭཱ་ཧཱ"),
+    AMITABHA("ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ"),
+    DAKINIS("བཾ་ཧ་རི་ནི་ས"),
     OWN(null),
 }
+
+/**
+ * The figures whose days the wheel can follow (SPEC §10.12): each with the mantra and the pair its days turn unless
+ * the user sets others, [mantra] none where the chosen mantra stays, as on the protectors' days, whose mantras are
+ * not offered. The days are the practice days of the month (§5.8) and the festivals with one plain figure (§5.7).
+ */
+enum class WheelDay(val mantra: WheelMantra?, val colours: WheelColours) {
+    MEDICINE(WheelMantra.MEDICINE, WheelColours.AZURE_ON_LAPIS),
+    GURU(WheelMantra.VAJRA_GURU, WheelColours.GOLD_ON_MAROON),
+    AMITABHA(WheelMantra.AMITABHA, WheelColours.GOLD_ON_RED),
+    DAKINIS(WheelMantra.DAKINIS, WheelColours.ROSE_ON_CRIMSON),
+    PROTECTORS(null, WheelColours.FLAME_ON_BLACK),
+    SHAKYAMUNI(WheelMantra.SHAKYAMUNI, WheelColours.GOLD_ON_BLACK),
+    ;
+
+    companion object {
+        /** The figure of a calendar day, if it has one. */
+        fun of(day: TibetanDay): WheelDay? = of(day.holiday?.festival, day.specialDay)
+
+        /**
+         * A festival's figure stands before the practice day's, as its frame does on the page (§10.3); a festival
+         * with no one figure, Losar, Zamling Chisang and the masters' days, leaves the practice day's.
+         */
+        fun of(festival: TibetanFestival?, practice: SpecialDay?): WheelDay? = festival?.let(::of) ?: practice?.let(::of)
+
+        private fun of(festival: TibetanFestival): WheelDay? = when (festival) {
+            TibetanFestival.CHOTRUL_DUCHEN, TibetanFestival.BIRTH, TibetanFestival.SAGA_DAWA_DUCHEN,
+            TibetanFestival.CHOKHOR_DUCHEN, TibetanFestival.ENTRY_INTO_WOMB, TibetanFestival.LHABAB_DUCHEN,
+            -> SHAKYAMUNI
+            TibetanFestival.GURU_BIRTH -> GURU
+            TibetanFestival.PROTECTORS -> PROTECTORS
+            TibetanFestival.LOSAR, TibetanFestival.ZAMLING_CHISANG, TibetanFestival.MIPHAM, TibetanFestival.JIGME_LINGPA,
+            TibetanFestival.DUDJOM, TibetanFestival.LONGCHENPA,
+            -> null
+        }
+
+        private fun of(practice: SpecialDay): WheelDay = when (practice) {
+            SpecialDay.EIGHTH -> MEDICINE
+            SpecialDay.TENTH -> GURU
+            SpecialDay.FULL_MOON -> AMITABHA
+            SpecialDay.TWENTY_FIFTH -> DAKINIS
+            SpecialDay.NINTH, SpecialDay.TWENTY_FOURTH, SpecialDay.TWENTY_NINTH -> PROTECTORS
+            SpecialDay.NEW_MOON -> SHAKYAMUNI
+        }
+    }
+}
+
+/** Where a wheel is shown, each following the day or not by its own switch (SPEC §10.12). */
+enum class WheelSurface { WALLPAPER, SCREEN }
 
 /**
  * What the painter needs: the words, the form and the two colours, and whether the wheel turns [reversed],

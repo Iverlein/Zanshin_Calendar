@@ -35,8 +35,12 @@ class WheelWallpaper : WallpaperService() {
         private val painter = WheelPainter(this@WheelWallpaper)
         private val motion = WheelMotion()
         private val finger = WheelFinger(motion, ViewConfiguration.get(this@WheelWallpaper).scaledTouchSlop.toFloat())
-        private var look = settings.look
-        private var colours = settings.colours
+        private var day = settings.dayOn(WheelSurface.WALLPAPER)
+        private var look = settings.look(day)
+        private var colours = settings.colours(day)
+
+        /** When the Tibetan day turns next, in milliseconds of the wall clock: the figure is looked up anew then. */
+        private var dayTurn = settings.dayTurn().toEpochMilli()
         private var width = 0
         private var height = 0
         private var seen = false
@@ -77,9 +81,18 @@ class WheelWallpaper : WallpaperService() {
         }
 
         override fun onSharedPreferenceChanged(prefs: SharedPreferences?, key: String?) {
-            if (!WheelSettings.isWheelKey(key)) return
-            look = settings.look
-            val now = settings.colours
+            if (WheelSettings.isWheelKey(key)) today()
+        }
+
+        /**
+         * What the wheel shows now: the day's figure if the wallpaper follows the day, else what was chosen. Looked up
+         * when the settings change, when the wallpaper comes into sight and when the Tibetan day turns under it.
+         */
+        private fun today() {
+            day = settings.dayOn(WheelSurface.WALLPAPER)
+            dayTurn = settings.dayTurn().toEpochMilli()
+            look = settings.look(day)
+            val now = settings.colours(day)
             if (now != colours) {
                 colours = now
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) notifyColorsChanged()
@@ -111,6 +124,7 @@ class WheelWallpaper : WallpaperService() {
         override fun onVisibilityChanged(visible: Boolean) {
             seen = visible
             if (visible) {
+                today()
                 motion.nudge()
                 start()
             } else {
@@ -159,6 +173,7 @@ class WheelWallpaper : WallpaperService() {
                 motion.step(seconds)
             }
             lastFrame = now
+            if (System.currentTimeMillis() >= dayTurn) today()
             if (motion.speed > WheelMotion.REST * 4 || now - lastDrawn >= SLOW_FRAME_MILLIS) {
                 lastDrawn = now
                 draw()

@@ -1574,6 +1574,8 @@
     <string name="wheel_mantra_vajrapani">Vajrapāṇi</string>
     <string name="wheel_mantra_medicine">Medicine Buddha</string>
     <string name="wheel_mantra_shakyamuni">Śākyamuni</string>
+    <string name="wheel_mantra_amitabha">Amitābha</string>
+    <string name="wheel_mantra_dakinis">The ḍākinīs</string>
     <string name="wheel_mantra_own">Your own</string>
     <string name="wheel_own_title">Your own line</string>
     <string name="wheel_own_hint">The words the wheel carries, in any script; empty for the first mantra.</string>
@@ -1586,6 +1588,7 @@
     <string name="wheel_colours_dark">Dark</string>
     <string name="wheel_colours_light">Light</string>
     <string name="wheel_colours_elements">Five elements</string>
+    <string name="wheel_colours_days">Practice days</string>
     <string name="wheel_colours_gold_on_black">Gold on black</string>
     <string name="wheel_colours_gold_on_maroon">Gold on maroon</string>
     <string name="wheel_colours_white_on_maroon">White on maroon</string>
@@ -1603,6 +1606,10 @@
     <string name="wheel_colours_earth">Earth: maroon on yellow</string>
     <string name="wheel_colours_iron">Iron: blue on white</string>
     <string name="wheel_colours_water">Water: white on blue</string>
+    <string name="wheel_colours_azure_on_lapis">Azure on lapis</string>
+    <string name="wheel_colours_gold_on_red">Gold on red</string>
+    <string name="wheel_colours_rose_on_crimson">Rose on crimson</string>
+    <string name="wheel_colours_flame_on_black">Flame on black</string>
     <string name="wheel_element_wood">Wood</string>
     <string name="wheel_element_fire">Fire</string>
     <string name="wheel_element_earth">Earth</string>
@@ -1614,6 +1621,31 @@
     <string name="wheel_keep_on_subtitle">While only the wheel is shown</string>
     <string name="wheel_set_wallpaper">Set as wallpaper</string>
     <string name="wheel_wallpaper_note">The wallpaper carries what is chosen here, and speeds up at a touch on the home screen.</string>
+    <string name="wheel_section_day">THE DAY</string>
+    <string name="wheel_follow">Follow the day</string>
+    <string name="wheel_follow_subtitle">On practice days and festivals the wheel takes the day\'s mantra and colours</string>
+    <string name="wheel_follow_today">Today: %1$s</string>
+    <string name="wheel_follow_wallpaper">On the wallpaper</string>
+    <string name="wheel_follow_wallpaper_subtitle">The live wallpaper changes with the day</string>
+    <string name="wheel_follow_screen">On this screen</string>
+    <string name="wheel_follow_screen_subtitle">The wheel here changes with the day</string>
+    <string name="wheel_day_medicine">Medicine Buddha</string>
+    <string name="wheel_day_medicine_days">The 8th</string>
+    <string name="wheel_day_guru">Guru Rinpoche</string>
+    <string name="wheel_day_guru_days">The 10th and the Guru\'s birth</string>
+    <string name="wheel_day_amitabha">Amitābha</string>
+    <string name="wheel_day_amitabha_days">The 15th</string>
+    <string name="wheel_day_dakinis">The ḍākinīs</string>
+    <string name="wheel_day_dakinis_days">The 25th</string>
+    <string name="wheel_day_protectors">The Dharma protectors</string>
+    <string name="wheel_day_protectors_days">The 29th, the 9th and 24th, and the thanksgiving to the protectors</string>
+    <string name="wheel_day_shakyamuni">Śākyamuni</string>
+    <string name="wheel_day_shakyamuni_days">The new moon and the Buddha\'s festivals</string>
+    <string name="wheel_day_mantra">Mantra</string>
+    <string name="wheel_day_mantra_named">Mantra: %1$s</string>
+    <string name="wheel_day_mantra_kept">The mantra of other days</string>
+    <string name="wheel_day_as_chosen">As on other days</string>
+    <string name="wheel_day_change">Change the mantra and colours</string>
     <!-- the wheel in the system's list of live wallpapers -->
     <string name="wheel_wallpaper_description">A mantra turning slowly by itself; a tap or a swipe speeds it, a held finger holds it. Chosen in Zanshin, under Practice.</string>
     <!-- describes the turning wheel for screen readers -->

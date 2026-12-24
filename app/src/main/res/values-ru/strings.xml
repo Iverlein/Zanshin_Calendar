@@ -1426,6 +1426,8 @@
     <string name="wheel_mantra_vajrapani">Ваджрапани</string>
     <string name="wheel_mantra_medicine">Будда Медицины</string>
     <string name="wheel_mantra_shakyamuni">Шакьямуни</string>
+    <string name="wheel_mantra_amitabha">Амитабха</string>
+    <string name="wheel_mantra_dakinis">Дакини</string>
     <string name="wheel_mantra_own">Своя</string>
     <string name="wheel_own_title">Своя строка</string>
     <string name="wheel_own_hint">Слова на колесе, любым письмом; если пусто, первая мантра.</string>
@@ -1459,6 +1461,7 @@
     <string name="wheel_colours_dark">Тёмные</string>
     <string name="wheel_colours_light">Светлые</string>
     <string name="wheel_colours_elements">Пять стихий</string>
+    <string name="wheel_colours_days">Дни практики</string>
     <string name="wheel_colours_gold_on_black">Золотой на чёрном</string>
     <string name="wheel_colours_gold_on_maroon">Золотой на бордовом</string>
     <string name="wheel_colours_white_on_maroon">Белый на бордовом</string>
@@ -1476,6 +1479,10 @@
     <string name="wheel_colours_earth">Земля: бордовый на жёлтом</string>
     <string name="wheel_colours_iron">Железо: синий на белом</string>
     <string name="wheel_colours_water">Вода: белый на синем</string>
+    <string name="wheel_colours_azure_on_lapis">Лазурный на лазуритовом</string>
+    <string name="wheel_colours_gold_on_red">Золотой на красном</string>
+    <string name="wheel_colours_rose_on_crimson">Розовый на малиновом</string>
+    <string name="wheel_colours_flame_on_black">Огненный на чёрном</string>
     <string name="wheel_element_wood">Дерево</string>
     <string name="wheel_element_fire">Огонь</string>
     <string name="wheel_element_earth">Земля</string>
@@ -1487,6 +1494,31 @@
     <string name="wheel_keep_on_subtitle">Пока на экране только колесо</string>
     <string name="wheel_set_wallpaper">Поставить на обои</string>
     <string name="wheel_wallpaper_note">Обои показывают то, что выбрано здесь, и ускоряются от касания главного экрана.</string>
+    <string name="wheel_section_day">ДЕНЬ</string>
+    <string name="wheel_follow">Следовать дню</string>
+    <string name="wheel_follow_subtitle">В дни практики и в праздники колесо берёт мантру и цвета дня</string>
+    <string name="wheel_follow_today">Сегодня: %1$s</string>
+    <string name="wheel_follow_wallpaper">На обоях</string>
+    <string name="wheel_follow_wallpaper_subtitle">Живые обои меняются вместе с днём</string>
+    <string name="wheel_follow_screen">На этом экране</string>
+    <string name="wheel_follow_screen_subtitle">Колесо здесь меняется вместе с днём</string>
+    <string name="wheel_day_medicine">Будда Медицины</string>
+    <string name="wheel_day_medicine_days">8-е число</string>
+    <string name="wheel_day_guru">Гуру Ринпоче</string>
+    <string name="wheel_day_guru_days">10-е число и рождение Гуру Ринпоче</string>
+    <string name="wheel_day_amitabha">Амитабха</string>
+    <string name="wheel_day_amitabha_days">15-е число</string>
+    <string name="wheel_day_dakinis">Дакини</string>
+    <string name="wheel_day_dakinis_days">25-е число</string>
+    <string name="wheel_day_protectors">Защитники Дхармы</string>
+    <string name="wheel_day_protectors_days">29-е, 9-е и 24-е числа и благодарение защитникам</string>
+    <string name="wheel_day_shakyamuni">Шакьямуни</string>
+    <string name="wheel_day_shakyamuni_days">Новолуние и праздники Будды</string>
+    <string name="wheel_day_mantra">Мантра</string>
+    <string name="wheel_day_mantra_named">Мантра: %1$s</string>
+    <string name="wheel_day_mantra_kept">Мантра остальных дней</string>
+    <string name="wheel_day_as_chosen">Как в остальные дни</string>
+    <string name="wheel_day_change">Изменить мантру и цвета</string>
     <!-- the wheel in the system's list of live wallpapers -->
     <string name="wheel_wallpaper_description">Мантра медленно вращается сама; касание или взмах ускоряет её, прижатый палец останавливает. Выбирается в Zanshin, в разделе «Практика».</string>
     <!-- describes the turning wheel for screen readers -->
