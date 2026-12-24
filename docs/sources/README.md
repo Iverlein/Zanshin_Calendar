@@ -3840,6 +3840,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1851.md](questions/q1851.md) | question q1851 | Whether the Kālacakra holds the line on the four letters ha ri ni sa quoted as its own | parked; cites zbc.1:i216 |
 | [questions/q1852.md](questions/q1852.md) | question q1852 | The long form of the mantra that the liturgy of Tröma of the five families shortens | parked; cites zbc.11:i628 |
 | [questions/q1853.md](questions/q1853.md) | question q1853 | Zhi byed collection vol. 10 image 398: the third syllable after ཧ་རི་ནི་ས་གཉིས and what the passage counts | parked; cites zbc.10:i202 |
+| [questions/q1854.md](questions/q1854.md) | question q1854 | Which way the thirteen syllables of Machig Labdrön's mantra circle | open; cites zbc.11:i229-236, zbc.9:i545-546, zbc.8:i59, zbc.11:i628, zbc.7:i567-568 |
 
 <!-- end pool index -->
 
