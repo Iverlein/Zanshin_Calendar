@@ -52,7 +52,7 @@ with the one that gives it a use. "Later" is not ranked.
 | 29 | [X11–X18](#x11-18) The readings for a beginner — built 2026-12-16 (blocks 99–105); X18's two readers are still to read ten sheets | L | The texts say what the verse says and not what it means: terms, rites and spirits are never explained, five families of the day pages repeat most of their words, and the strongest voices answer in images. A card per term, class texts written once, the day pages reworded, then the reckonings | D32–D36; four small readings |
 | 30 | [U30–U35](#u30-35) The fifth UX review: the reckonings and Health — planned 2026-12-17 (blocks 106–109) | L | The Reckonings are a list of eleven in the White Beryl's chapter order, ten of them under one icon, and each opens on up to five screens of rows of one weight; the illness is reckoned unasked for the moment the screen is opened. The front page leads with the year's verdict, each reckoning with its answer and what to do, and an illness is asked about before it is read | D37–D43 decided 2026-12-17, the recommended option of each |
 | 31 | [A4](#a4) Multicolour marks — asked and built 2026-12-21 (block 110) | S | The new design's colours (U22, D25: good in the text's colour) suit not everyone; a switch in the Theme dialog gives good back its green on any theme, the shapes kept | D44, decided 2026-12-21 |
-| 32 | [M4](#m4) The wheel follows the day — planned 2026-12-24 (block 111) | M | The wheel set as a wallpaper is the same every day while the page beside it marks the practice days and festivals; on those days it turns the day's mantra in the day's colours, each to change by hand | D45, decided 2026-12-24; RD449, RD450 for the two new mantras |
+| 32 | [M4](#m4) The wheel follows the day — planned and built 2026-12-24 (block 111) | M | The wheel set as a wallpaper is the same every day while the page beside it marks the practice days and festivals; on those days it turns the day's mantra in the day's colours, each to change by hand | D45, decided 2026-12-24; RD449, RD450 for the two new mantras |
 
 ## Blocks
 
@@ -171,7 +171,7 @@ moves up as soon as it is unblocked.
 | <a id="block-108"></a>108 | [U32](#u32) The form on the birth, the match, the household, the dead and the moment | — | [107](#block-107) and [the check with people](#u30-35) (D39, D41 decided) | Build block 108: U32 on the other five, the birth first. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-109"></a>109 | [U34](#u34) + [U35](#u35) The illness asked before it is read, and Health on one page — built 2026-12-19 | — | [107](#block-107) (D40 decided) | Build block 109: U34 and U35, who fell ill and when before any reading, and the Health screen without its tabs. **Not done until** looked at in large text, landscape and Russian ([the screens to look at](#u30-35-looks)). |
 | <a id="block-110"></a>110 | [A4](#a4) Multicolour marks — built 2026-12-21 | — | — (D44 decided) | Built: the switch under the themes, each theme's green kept as `green`, the widget and the swatches following it. Was: Build block 110: A4. |
-| <a id="block-111"></a>111 | [M4](#m4) The wheel follows the day: the practice days' and festivals' mantras and colours — planned 2026-12-24 | RD449 (the ḍākinīs' mantra), RD450 (Amitābha's) | [92](#block-92) (D45 decided) | Build block 111: M4, a switch that lets the wheel take the day's mantra and colours on the practice days and the festivals of the Buddha, the Guru and the protectors, with one switch each for the wallpaper and the screen, every day's mantra and colours to change by hand, and the days' pairs as a fourth group of colours. |
+| <a id="block-111"></a>111 | [M4](#m4) The wheel follows the day: the practice days' and festivals' mantras and colours — planned and built 2026-12-24 | RD449 (the ḍākinīs' mantra), RD450 (Amitābha's) | [92](#block-92) (D45 decided) | Build block 111: M4, a switch that lets the wheel take the day's mantra and colours on the practice days and the festivals of the Buddha, the Guru and the protectors, with one switch each for the wallpaper and the screen, every day's mantra and colours to change by hand, and the days' pairs as a fourth group of colours. |
 | <a id="block-71"></a>71 | [R2](#r) Who does not handle the corpse — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 93's offices by the mewa and the trigram of death. |
 | <a id="block-70"></a>70 | [R2](#r) The death's eye, in part — built 2026-11-06 | — (read: RD33) | [31](#block-31) | Built: p. 94's eight sending places by the trigram of death, and the living of the dead's year animal and its seventh named. |
 | <a id="block-69"></a>69 | [R9](#r9) The mewa's copper vessel — built 2026-11-06 | — (read: RD30) | [58](#block-58) | Built: pp. 54–55's readings for a birth mewa half the household or more share, a section of the household round. |
@@ -2764,7 +2764,7 @@ colours are often given to Bon; each choice is a circle of the ground with
   paper. Store shot 10 shows the wheel and the mantras, not the swatches:
   kept.
 
-### <a id="m4"></a>M4. The wheel follows the day — planned 2026-12-24 (SPEC §10.12)
+### <a id="m4"></a>M4. The wheel follows the day — planned and built 2026-12-24 (SPEC §10.12)
 
 - **Asked.** The owner, 2026-12-24: the wheel set as a wallpaper changes
   its colours "according to the colors of a lunar day, especially the
@@ -2790,7 +2790,7 @@ colours are often given to Bon; each choice is a circle of the ground with
   | --- | --- | --- | --- | --- |
   | The Medicine Buddha | the 8th | the Medicine Buddha's | azure `6FB7F0` on lapis `0B1E4F` | 7.4 |
   | Guru Rinpoche | the 10th; the Guru's birth | Padmasambhava's | gold `E3A94F` on maroon `3A1117` (M3's pair) | 7.9 |
-  | Amitābha | the 15th | Amitābha's, once read (RD450); until then the colours alone | gold `F4CF7A` on red `8E1B1B` | 6.1 |
+  | Amitābha | the 15th | Amitābha's, ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ (RD450) | gold `F4CF7A` on red `8E1B1B` | 6.1 |
   | The ḍākinīs | the 25th | བཾ་ཧ་རི་ནི་ས, as a source prints it (RD449) | rose `F6C9C0` on crimson `5A0F2E` | 9.1 |
   | The protectors | the 29th, the 9th and 24th; the thanksgiving to the protectors | none: the chosen mantra stays | flame `F0803C` on black `0A0605` | 7.5 |
   | Śākyamuni | the new moon; Chötrul Düchen, the Birth, Saga Dawa Düchen, Chökhor Düchen, the entry into the womb, Lhabab Düchen | Śākyamuni's | gold `E3A94F` on black `000000` (M3's default) | 10.1 |
@@ -2798,7 +2798,8 @@ colours are often given to Bon; each choice is a circle of the ground with
   The colours follow the frames painted for the same days (§10.3: the
   lapis aureole, the red-gold rays, the rainbow leaning to red, the wreath
   of fire, the gold aureole on the dark moon). Losar, Zamling Chisang and
-  the masters' days change nothing: no one figure is theirs.
+  the masters' days have no one figure: they leave the practice day's
+  where they fall on one, and change nothing otherwise.
 - **Work.** `WheelDay`, the six figures, found for a calendar day from
   `TibetanDay.specialDay` and its festival, on the Tibetan page's own day
   boundary; `WheelSettings`: `wheel_follow` (off by default),
@@ -2816,7 +2817,23 @@ colours are often given to Bon; each choice is a circle of the ground with
   Machig's life from the 25th on, pgz:p9, in Karma chags med's dream
   rite, kcm:p679-682, and in Mipham's quotation of Nyang's Khros nag,
   mph.128:i189-192, none of them with བཾ). RD450: Amitābha's mantra as
-  printed (q1818).
+  printed (q1818). Both done 2026-12-24: Amitābha's six syllables are
+  Karma chags med's, printed alike in three places; the ḍākinīs' five
+  stand in the prints of the second rank (Mipham, the treasures of Rtsa
+  gsum gling pa) only inside longer mantras, the four syllables those of
+  the ḍākinīs of the four families after the central lady's བཾ, and
+  Mipham's own mantra of all the ḍākinīs is ཨ་ཧ་རི་ནི་ས་ཧཱུྃ. The five
+  stay, the owner's choice, listed as "The ḍākinīs".
+- **Built 2026-12-24.** As planned, the section "The day" last on the
+  wheel's screen. Checked: `WheelTest` (the figure of every practice day
+  and festival, a festival before its practice day, a year's days, each
+  figure's mantra and pair, every pair at 4.5:1 or better); on the
+  emulator in Kyoto, each figure's wheel on its day of January 2027 and a
+  common day unchanged, the wallpaper and the screen turning from the
+  7th's wheel to the Medicine Buddha's as the clock passed 05:00 of the
+  place, a figure changed by hand and kept over a restart, "As on other
+  days" for the mantra and for the colours, the two switches, both
+  languages, font scale 2.0 and landscape; no `INTERNET` permission.
 
 ## UX
 

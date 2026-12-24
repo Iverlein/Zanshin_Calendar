@@ -60,10 +60,11 @@ Zanshin Calendar opens on today and shows it as a Tibetan almanac or the old Jap
 <b>Prayer wheel</b>
 <ul>
 <li>The wheel turns slowly on its own and shows a mantra in Tibetan script, with nothing drawn around it: tap to nudge it faster, swipe to send it spinning, hold a finger on it to stop it</li>
-<li>Pick one of seven mantras or type your own line, and that line can turn counter-clockwise if that is what your lama gave</li>
-<li>Drum from the side or ring from above, in one of seventeen colour pairs: dark, light, or the five elements' own colours</li>
+<li>Pick one of nine mantras or type your own line, and that line can turn counter-clockwise if that is what your lama gave</li>
+<li>Drum from the side or ring from above, in one of twenty-one colour pairs: dark, light, the five elements' own colours, or those of the practice days</li>
 <li>Only the wheel: everything else goes away, and the screen can stay on if you ask</li>
 <li>Live wallpaper: the same wheel on your home screen, and it draws only while you can see it</li>
+<li>Follow the day: on practice days and festivals the wheel takes the day's mantra and colours, the Medicine Buddha's in azure on lapis on the 8th, Guru Rinpoche's on the 10th. Switch it on for the wallpaper, the screen or both, and change any day's mantra and colours by hand</li>
 </ul>
 
 Terms you can open: Tibetan words carry their English, script and Wylie, and a tap adds how to say them. Kanji give their English on a tap. An almanac line opens to what it means, what it favours, what to avoid and how to remedy it. The readings all come from published sources, listed under About & sources.

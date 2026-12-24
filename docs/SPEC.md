@@ -3482,6 +3482,10 @@ and the reckonings are written so since 2026-12-16 (X11–X17).
    keep their names, since they are terms and not verdicts: white work,
    virtuous work, fierce rites, harsh work. Not used for a ruling:
    auspicious, succeeds, turns out well, shunned, given up, prosper.
+   The ones who gather with the ḍākinīs are the ḍākas (དཔའ་བོ, dpa' bo),
+   not "heroes" (the owner, 2026-12-24: the traditional rendering; the
+   heroic, daring character is meant in the word and left unsaid), in
+   Russian «даки»; `CatalogTest` holds it.
 7. **A verse's image is marked as an image and never opens.** The
    headword of a verse, "death in prison", "meeting a woman friend",
    "understand it as pounding", goes after the ruling as "its image is
@@ -5485,13 +5489,21 @@ OpenGL.
   choice, as the bell's message in §10.9), with no drum, frame or
   ornament drawn. Nothing on the screen says what turning a wheel
   does: no such text has a source in the pool (§8).
-- **Mantras:** seven, named by whose they are (Avalokiteśvara,
+- **Mantras:** nine, named by whose they are (Avalokiteśvara,
   Padmasambhava, Tārā, Mañjuśrī, Vajrapāṇi, the Medicine Buddha,
-  Śākyamuni), each as printed on a page read on the scan
+  Śākyamuni, Amitābha, the ḍākinīs), each as printed on a page read on the scan
   ([sources/claims/wheel-mantras.md](sources/claims/wheel-mantras.md)):
   Mañjuśrī's from WB, the Medicine Buddha's the Four Tantras' full form,
-  Padmasambhava's from the prayer of 'Jam dbyangs mkhyen brtse'i dbang po (འཇམ་དབྱངས་མཁྱེན་བརྩེའི་དབང་པོ), the others Mipham's, Vajrapāṇi's so
-  without the closing phaṭ (ཕཊ, phaT); and a line of the user's own in any script, up to 120
+  Padmasambhava's from the prayer of 'Jam dbyangs mkhyen brtse'i dbang po (འཇམ་དབྱངས་མཁྱེན་བརྩེའི་དབང་པོ), Amitābha's the six syllables
+  of Karma chags med (ཀརྨ་ཆགས་མེད), the others Mipham's, Vajrapāṇi's so
+  without the closing phaṭ (ཕཊ, phaT). The ḍākinīs' is the owner's choice
+  (2026-12-24), བཾ་ཧ་རི་ནི་ས: the five syllables as Mipham and the treasures
+  of Rtsa gsum gling pa (རྩ་གསུམ་གླིང་པ) print them inside longer mantras,
+  the four of the ḍākinīs of the four families after the central lady's བཾ;
+  no print of that rank has the five standing alone, and Mipham's own
+  mantra of all the ḍākinīs is another, ཨ་ཧ་རི་ནི་ས་ཧཱུྃ
+  ([the forms](sources/claims/ha-ri-ni-sa-as-printed.md),
+  [whose they are](sources/claims/ha-ri-ni-sa-the-dakinis-of-the-four-families.md)). And a line of the user's own in any script, up to 120
   characters, the user's text as in §10.9; left empty the first mantra
   stands.
 - **Form:** a **drum** seen from the side, the script bent over its
@@ -5514,7 +5526,7 @@ OpenGL.
 - **Counter-clockwise:** under "Your own" alone, with a line entered, a
   switch off by default turns the whole wheel the other way, on the screen
   and the wallpaper, with everything a finger does unchanged
-  (`WheelLook.reversed`, the owner, 2026-11-04). The seven all turn
+  (`WheelLook.reversed`, the owner, 2026-11-04). The nine all turn
   clockwise, and the app proposes no direction for a line. Beside the
   switch stands the owner's caution, the one text here on what the turning
   means, the exception to *The wheel* above: "The direction of a mantra is
@@ -5529,16 +5541,18 @@ OpenGL.
   leaving. Android itself shows a one-time notice on how to leave full screen,
   the first time on each device.
 - **Colours** (the owner, 2026-12-08): the script and the ground are
-  chosen together, as one of seventeen ready pairs, never with a free
+  chosen together, as one of twenty-one ready pairs, never with a free
   picker; every pair stands 4.5:1 or better (`WheelTest`), so no choice
-  hides the mantra. Three groups under one heading "Colours": **dark**
+  hides the mantra. Four groups under one heading "Colours": **dark**
   (gold on black, the default; gold on maroon, white on maroon, white on
   indigo, turquoise on indigo, green on forest, red on ink, gold on
   umber), **light** (maroon on paper, red on paper, indigo on white, ink
-  on saffron) and **the five elements** in their generating order, in the
+  on saffron), **the five elements** in their generating order, in the
   colours the Tibetan page gives them (Berzin 4): wood white on green,
   fire white on red, earth maroon on yellow, iron blue on white, water
-  white on blue. Not the prayer flags' colours: no Buddhist passage in the
+  white on blue, and **the practice days** (2026-12-24: azure on lapis,
+  gold on red, rose on crimson, flame on black, the pairs of *Following
+  the day* below, to choose on any day). Not the prayer flags' colours: no Buddhist passage in the
   pool gives them, and they are often given to Bon. Each swatch is a
   circle of the ground with ཨོཾ in the script's colour, the chosen one
   ringed in saffron; the elements are named under theirs, and every
@@ -5548,6 +5562,43 @@ OpenGL.
   the first dark pair on the same ground, and the old keys go
   (`WheelTest`: all thirty-six earlier combinations). The screen's frame
   keeps the app's theme.
+- **Following the day** (the owner, 2026-12-24; ROADMAP M4): a switch
+  "Follow the day", the last thing on the screen and off by default. With
+  it on, the wheel takes the mantra and the colours of the day's figure on
+  the practice days of the month (§5.8) and on the festivals that have one
+  figure (§5.7), and shows what was chosen on every other day. Under the
+  switch, as the owner asked ("the whole switch first, and which screens
+  to switch next"), stand one switch for the wallpaper and one for this
+  screen, each on at first, then today's figure if the day has one
+  ("Today: Medicine Buddha"), then the six figures, each a row with its
+  pair's swatch, its days and its mantra (`WheelDay`):
+
+  | Figure | Days | Mantra | Pair |
+  | --- | --- | --- | --- |
+  | The Medicine Buddha | the 8th | the Medicine Buddha's | azure on lapis |
+  | Guru Rinpoche | the 10th; Guru Rinpoche's birth | Padmasambhava's | gold on maroon |
+  | Amitābha | the 15th | Amitābha's | gold on red |
+  | The ḍākinīs | the 25th | the ḍākinīs' | rose on crimson |
+  | The Dharma protectors | the 29th, the 9th and 24th; the thanksgiving to the protectors | the one chosen | flame on black |
+  | Śākyamuni | the new moon; Chötrul Düchen, the Birth, Saga Dawa Düchen, Chökhor Düchen, the entry into the womb, Lhabab Düchen | Śākyamuni's | gold on black |
+
+  The pairs follow the frames painted for the same days (§10.3). A
+  festival's figure stands before the practice day's, as its frame does;
+  Losar, Zamling Chisang and the masters' days have no one figure and
+  leave the practice day's where they fall on one. The protectors' days
+  change the colours alone: most of their mantras are secret (the owner),
+  so none is offered. A tap on a row opens the figure's own choice, which
+  the owner asked for ("ability to set each color and mantra by hand"):
+  any mantra of the list, the user's own line once there is one, or "As
+  on other days", and any pair or "As on other days"; each applies at
+  once. The day is the Tibetan page's (§4): it turns at 05:00 on the
+  clock of the saved place. The wallpaper looks the figure up when it
+  comes into sight, when a setting changes and as the day turns under it,
+  and tells Android its colours again; the screen does the same while it
+  is open. Preferences: `wheel_follow`, `wheel_follow_wallpaper`,
+  `wheel_follow_screen`, and per figure `wheel_day_<FIGURE>_mantra` and
+  `_colours`, written only once changed by hand (a name of the list, or
+  `AS_CHOSEN`).
 - **Wallpaper:** "Set as wallpaper" opens Android's own page for it. It
   shows what the screen has chosen, at once when that changes, and draws
   only while seen, at about thirty frames a second at the slow turn. A

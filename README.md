@@ -118,13 +118,18 @@ readings of that day and sunrise, solar noon and sunset for your place.
   day, at fixed or random times within set hours, showing a message of
   your own while it rings. The bells are
   synthesised on the phone, so no sound file is bundled.
-- **Prayer wheel:** a mantra in Tibetan script alone, seven to choose
+- **Prayer wheel:** a mantra in Tibetan script alone, nine to choose
   from or a line of your own, which can turn counter-clockwise if that is
-  what your lama gave, on a drum or a ring in one of seventeen colour
-  pairs (dark, light, or the five elements' own),
+  what your lama gave, on a drum or a ring in one of twenty-one colour
+  pairs (dark, light, the five elements' own, or the practice days'),
   turning slowly by itself; a tap quickens it a bit, a swipe a lot,
   and a finger held on it holds it until released. Shown alone on the whole screen if you wish, the screen kept on
   if you ask. Also a live wallpaper, the same wheel on the home screen.
+  If you switch it on, the wheel follows the day: on the practice days and
+  festivals it takes the day's mantra and colours, the Medicine Buddha's in
+  azure on lapis on the 8th, Amitābha's in gold on red at the full moon,
+  on the wallpaper, the screen or both, and each day's mantra and colours
+  can be changed by hand.
 - The readings of the day and of the reckonings are written for a beginner: one line
   on what the thing is, then what it means for you; the almanac's omens for a birth or a death are folded
   below, and the rites and spirits a sheet names are explained at its foot.
