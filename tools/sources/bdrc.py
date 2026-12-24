@@ -11,6 +11,15 @@
                                           page images of one volume, numbered as
                                           BDRC labels them ("img. N", which can
                                           differ from the canvas's place)
+  bdrc.py find ETEXTDIR IE_ID REGEX [--ctx N] [--vol N]
+                                          search an instance's fetched etexts: per
+                                          hit the volume, the etext page (the image
+                                          number where the registry says so), the
+                                          title of the part and the context; line
+                                          breaks and spaces are removed before
+                                          matching, so a phrase broken over a line
+                                          is found. The outline is fetched once
+                                          into ETEXTDIR/IE_ID.refs.json
 
 The IE id is on the work's library.bdrc.io page ("Open in Etext Viewer"), and
 so is its MW id. VOLUME is an image-group id (I…) or a number
@@ -85,6 +94,56 @@ def etext_volumes(ie):
     return [v["@id"] for v in json.loads(get(REFS.format(ie)))["volumes"]]
 
 
+MARK = re.compile(r"\n?\[p(\d+)\]\n?")
+
+
+def etext_pages(path):
+    """A fetched etext without its page markers, and the page starts as (offset, page)."""
+    raw = Path(path).read_text()
+    out, pages, pos, last = [], [], 0, 0
+    for m in MARK.finditer(raw):
+        piece = raw[last:m.start()]
+        out.append(piece)
+        pos += len(piece)
+        pages.append((pos, int(m.group(1))))
+        last = m.end()
+    out.append(raw[last:])
+    return "".join(out), pages
+
+
+def find(etdir, ie, pattern, ctx=70, only=None):
+    """Every match of pattern in the instance's etexts under etdir; the total."""
+    refs = Path(etdir) / f"{ie}.refs.json"
+    if not refs.exists():
+        refs.write_bytes(get(REFS.format(ie)))
+    rx, total = re.compile(pattern), 0
+    for vol in json.loads(refs.read_text())["volumes"]:
+        n = vol["volumeNumber"]
+        if only and n != only:
+            continue
+        path = Path(etdir) / (vol["@id"] + ".txt")
+        if not path.exists():
+            print(f"vol {n}: no etext file (bdrc.py etext {etdir} {vol['@id']})")
+            continue
+        text, pages = etext_pages(path)
+        keep = [i for i, c in enumerate(text) if not c.isspace()]
+        sq = "".join(text[i] for i in keep)
+        hits = list(rx.finditer(sq))
+        total += len(hits)
+        print(f"== vol {n}: {len(hits)} hits")
+        for m in hits:
+            off = keep[m.start()]
+            page = next((p for start, p in reversed(pages) if start <= off), None)
+            part = next((e for e in vol.get("etexts", []) if e["cstart"] <= off <= e["cend"]), None)
+            title = part.get("prefLabel_bo_x_ewts", "?") if part else "?"
+            num = part["etextNumber"] if part else "?"
+            a, b = max(0, m.start() - ctx), min(len(sq), m.end() + ctx)
+            print(f"v{n} p{page} [{num}: {title[:90]}]")
+            print(f"    {sq[a:m.start()]}«{m.group(0)}»{sq[m.end():b]}")
+    print("total", total)
+    return total
+
+
 def volumes(mw):
     coll = json.loads(get(COLLECTION.format(mw)))
     result = []
@@ -134,6 +193,17 @@ def main(argv):
         for given in argv[2:]:
             for ve in etext_volumes(given):
                 etext(ve, Path(argv[1]) / f"{ve}.txt")
+    elif len(argv) >= 4 and argv[0] == "find":
+        ctx, only = 70, None
+        for flag in ("--ctx", "--vol"):
+            if flag in argv:
+                i = argv.index(flag)
+                value = int(argv[i + 1])
+                argv = argv[:i] + argv[i + 2:]
+                ctx, only = (value, only) if flag == "--ctx" else (ctx, value)
+        if len(argv) != 4:
+            sys.exit(__doc__)
+        find(argv[1], argv[2], argv[3], ctx, only)
     elif len(argv) == 2 and argv[0] == "volumes":
         for i, (group, label) in enumerate(volumes(argv[1]), 1):
             print(i, group, label)

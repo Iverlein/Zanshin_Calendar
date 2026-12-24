@@ -97,6 +97,9 @@ All of these worked on 2026-10-03. The scripts are in `tools/sources/`
 scratch directory, not in the repository:
 
 - `bdrc.py etext DIR IE…` — the etexts below, with page markers;
+  `bdrc.py find DIR IE… REGEX [--vol N]` — a search of the fetched etexts of
+  a whole instance, each hit with its volume, page and the title of its part
+  (BDRC's own full-text search cannot be limited to one work);
   `bdrc.py volumes MW…` and `bdrc.py scans DIR I… 21-67` — page images.
 - `scans.py crop | row | stack` — enlarged crops, one region across many
   images (heading cells, or one word wherever it occurs), stacked folios.
