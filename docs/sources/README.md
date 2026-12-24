@@ -1707,7 +1707,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/wbz-p98-bkra-ro.md](claims/wbz-p98-bkra-ro.md) | claim, note | P. 98's «bkra ngo» is «bkra ro» on the blocks | cites wbz:i768, wb.2:p97-100; feeds block-31 |
 | [claims/wbz-shi-sgab.md](claims/wbz-shi-sgab.md) | claim, note | The run of deaths is «sgab» on the Zhol blocks | cites wbz:i778, wbz:i784, wb.2:p104-105, wb.2:p107-108; feeds block-31 |
 | [claims/wbz-thirty-ban-de-sngags.md](claims/wbz-thirty-ban-de-sngags.md) | claim, note | The thirty's «ban de sngags pha» and «lnga 'dra» on the Taikhang | cites wbz:i605-607, wbz:i608-627, wb.1:p454-455, wb.1:p457-458; feeds block-31 |
-| [claims/wheel-mantras.md](claims/wheel-mantras.md) | claim, list | The mantras of the prayer wheel, as printed | cites wb.2:p128-129, lg:i42, lg:i63, lg:i103, mgz.6:p4, mgz.28:p182, mcw.32:p289, sk.13:p258, st:p92, ak:p268, bk.1:p613; feeds SPEC §10.12 |
+| [claims/wheel-mantras.md](claims/wheel-mantras.md) | claim, list | The mantras of the prayer wheel, as printed | cites wb.2:p128-129, lg:i42, lg:i63, lg:i103, mgz.6:p4, mgz.28:p182, mcw.32:p289, sk.13:p258, st:p92, ak:p268, bk.1:p613, kcn.4:p99-100, kcn.4:p171-172, dnd:p356, lg:i123-124, mph.212:i703, tsl.21:i191; feeds SPEC §10.12 |
 | [claims/yamagashu-first-dream-poem-two-texts.md](claims/yamagashu-first-dream-poem-two-texts.md) | claim, conflict | The 山家集 first-dream poem: the common text and the old 異本 text differ in headnote and in the third line | cites skf:p3, skf:p4, skf:p5, skf:p1, skf:p2; feeds S3 |
 | [claims/year-of-age-five-and-eight-kind-against-kind-zg.md](claims/year-of-age-five-and-eight-kind-against-kind-zg.md) | claim, rule | ZG: the progressed sign's five and eight up and down, each place fought kind against kind by the reckoned one | cites zg:p298-299; feeds — |
 | [claims/year-of-age-sons-place-is-speckled-by-the-notes-count.md](claims/year-of-age-sons-place-is-speckled-by-the-notes-count.md) | claim, rule | The son's place in the year of age counts speckled by the notes' own rule: one white against one black is equal | cites wb.2:p490, wb.1:p380, wb.2:p495c; feeds O19 |
@@ -3824,6 +3824,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1838.md](questions/q1838.md) | question q1838 | Karma chags med, kcn.2:p22: the text's title and its "great text of the sādhana" | parked; cites kcn.2:p22 |
 | [questions/q1839.md](questions/q1839.md) | question q1839 | Karma chags med's fire offering, p. 425: the sign on བཾ in ll. 3-4, the title and colophon on the scan | parked; cites kcn.6:p425 |
 | [questions/q1840.md](questions/q1840.md) | question q1840 | Longchenpa's essence-extraction, p. 10: the sign on the last ཧཱུྃ and the title page | parked; cites kns:p10 |
+| [questions/q1841.md](questions/q1841.md) | question q1841 | The ḍākinīs' syllables བཾ་ཧ་རི་ནི་ས elsewhere in the Zhi byed collection of Ding ri | open; cites zbc.8:i150 |
+| [questions/q1842.md](questions/q1842.md) | question q1842 | A mantra of Machig Labdrön's own in the Zhi byed collection of Ding ri | open; cites zbc.8:i150, pgz:p9 |
 
 <!-- end pool index -->
 
