@@ -2141,6 +2141,32 @@ rczp:
   locator: image
   notes: "scans open, 4800 px a folio; the etext's [pN] is the image number (img. 415 prints 411); the hand-lettered text and the etext's OCR differ in places, the scan was read; practice days, 2026-11-21 (rd-c)"
 
+kcn:
+  title: "Mkhas grub karma chags med kyi gsung 'bum las nyer mkho phyogs bsgrigs (a selection of the needed texts from Karma chags med's collected works)"
+  author: "Gnas mdo Karma chags med (Rāga asya; see rcz and kcm, 1613–1678)"
+  edition: "Gnas mdo gsang sngags chos 'phel gling gi dpe rnying nyams gso khang, Nang chen, 10 vols (computer-set pecha, six lines a side)"
+  bdrc: {work: MW2PD20252}
+  licence: public-domain
+  rank: 3
+  role: source
+  volumes:
+    4:
+      scan: I2PD20750
+      etext: VEIE0OPI43643BD3_I2PD20750
+      image_offset: 8
+      notes: "scans open, 4000 px; the etext's [pN] is the image number, good OCR; the liturgy of the Gnam chos Sukhāvatī accomplishment (Bde chen zhing sgrub kyi 'don cha) pp. 91–103 (img. 99–111), Karma chags med's notes on it (Gnam chos bde chen zhing sgrub zin bris) from p. 164 (img. 172), the colophon of the notes p. 179 (img. 187, etext only); images 107–108, 110, 111 and 179–180 read on the scan 2026-12-24 (RD450)"
+
+dnd:
+  title: "Dbyar gnas 'don cha dang smon lam skor sna tshogs (a collection of rains-retreat liturgies and prayers); in it Karma chags med's Rnam dag bde chen zhing gi smon lam, the prayer for birth in Sukhāvatī"
+  author: "the prayer: Gnas mdo Karma chags med (Rāga asya; see rcz); the collection's compiler not stated in BDRC's record"
+  edition: "[s.l., s.n.], 548 pp. (computer-set pecha, six lines a side)"
+  bdrc: {work: MW2PD20781, etext: VEIE0OPI606EBA1E_I2PD20829, scans: [I2PD20829]}
+  licence: public-domain
+  rank: 3
+  role: source
+  locator: page
+  notes: "scans open, 4000 px; printed page = image − 4 (p. 356 = img. 360); the etext's [pN] is the image number; the prayer's title page p. 355 (img. 359, etext only), its head p. 356 read on the scan 2026-12-24 (RD450); many other prints of the prayer on BDRC (MW3CN545, MW00EGS1016761, MW3CN4982, MW3CN5120, MW1KG8929, MW1PD100944_DD3058, MW21982), not read"
+
 ygr:
   title: "Yongs 'dzin Ye shes rgyal mtshan gyi rnam thar thub bstan pad+mo rgyas pa'i nyin byed (life of Yongs 'dzin Ye shes rgyal mtshan, Tshe mchog gling)"
   author: "The eighth Dalai Lama 'Jam dpal rgya mtsho (1758-1804, by BDRC's authorship statement)"

@@ -1241,3 +1241,9 @@ Still open, not advanced here: the Sanskrit word at MMK 15.52 and the Vaidya rea
 - BDRC phrase «དེས་ན་བསྙེན་གནས་ཉིན་ཞག་གི་མཐའ་ཅན་དུ་ངེས» (the quoted sentence, to find its source): «Server error»; not an absence.
 - BDRC phrase «བརྒྱ་བྱིན་ཏུ་སྐྱེ» (the Indra phrase): «Server error» on the first run; the tenth and eleventh passes read its 37 hits, and no Kangyur link has been found among those shown.
 - The Vaidya volume and its Sanskrit verse (q1592): not reached this pass; the eleventh pass's dead end stands.
+
+## RD450 (2026-12-24): Amitābha's mantra looked for in Mipham's collected works (q1818); none found
+
+*Read: no page of this print. BDRC's full-text search with the Author facet of Mipham, 2026-12-24, and the etext of the guide to Sukhāvatī (mph.104); no model run.*
+
+Mipham's collected works, as BDRC indexes them, hold no short mantra of Amitābha, Immeasurable Light (འོད་དཔག་མེད, 'od dpag med): no «ཨ་མི་དྷེ» outside the hundred mantras, no «ཨ་མི་དེ» and no «ཨ་མི་ཏཱ་བྷ». In this print the search finds only «ཨོཾ་ཨ་མི་ཏེ་ཧཱུྃ་ཕཊ» in the manual of the action and conduct mantras (BDRC part MW1PD76231_AC82E8, the text at the head of vol. 23), the mantra recited over the action vase (ལས་བུམ, las bum) in a rite of the vases, not given as Amitābha's; the snippet was not read on the page. What Mipham prints for Amitābha is the dhāraṇī of the hundred mantras, lg:i99-101, and the name «ཨ་མི་དྷེ་ཝ» in lg:i125. The searches, with their counts, and the six-syllable mantra «ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ» of Karma chags med are in [corpus/lg/lg.md](../lg/lg.md), *Amitābha's mantra as printed (q1818) (RD450)*.
