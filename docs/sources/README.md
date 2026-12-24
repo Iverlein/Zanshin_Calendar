@@ -264,6 +264,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/clear-lamp-root-five-topics.md](claims/clear-lamp-root-five-topics.md) | claim, list | The five topics of the Clear Lamp's root are its five roots, earth-examination the fourth | cites kd.1:p643-646, wb.1:p249; feeds — |
 | [claims/daigoji-nio-e-date-1915-and-the-old-date.md](claims/daigoji-nio-e-date-1915-and-the-old-date.md) | claim, note | Daigo-ji's Nio-e on the 23rd of the second month in a 1915 guide; no Edo date found | cites cdb:box8; feeds — |
 | [claims/daizassho-tokygk-no-dream-table-seen.md](claims/daizassho-tokygk-no-dream-table-seen.md) | claim, note | The two Tokyo Gakugei Daizassho prints (1780, 1828) show no day table for a dream on the sheets | cites mdz:i100408974; feeds S4 |
+| [claims/dakinis-gather-on-the-tenth-and-twenty-fifth-longchenpa.md](claims/dakinis-gather-on-the-tenth-and-twenty-fifth-longchenpa.md) | claim, note | Longchenpa: the tenth and the twenty-fifth are times the ḍākinīs gather, with the ḍākinīs of the five classes and a mantra of ཧ་རི་ནི་ས | cites kns:p10, pgz:p9, rcz:p286-288, lg:i123-124, tsl.2:i335, tsl.20:i456-457, tsl.21:i191; feeds SPEC §10.12, block-111 |
 | [claims/dbyangs-char-dream-verses-prints-agree-against-the-derge-etext.md](claims/dbyangs-char-dream-verses-prints-agree-against-the-derge-etext.md) | claim, conflict | The Narthang and Peking prints agree against the Derge etext at the dream verses: fire, not «absent», and the red things' dream as «rmi ba» | cites dyc:p121-122, dyc:i121-122, dycn:i127-128, dycp:i119-120, dycg:i176-178; feeds block-73 |
 | [claims/dbyangs-char-half-watch-verse-and-the-eight-planet-naga-pairs.md](claims/dbyangs-char-half-watch-verse-and-the-eight-planet-naga-pairs.md) | claim, note | The Dbyangs 'char's half-watch verse in the 'Bri lugs bang mdzod and the eight planet-nāga pairs in the later books (RD326) | cites svo:p271w, svo:p271x; feeds block-73 |
 | [claims/dbyangs-char-half-watches-eight-by-day-and-eight-by-night.md](claims/dbyangs-char-half-watches-eight-by-day-and-eight-by-night.md) | claim, note | The Dbyangs 'char's half-watches are eight by day and eight by night, equal within each (RD326, q946) | cites svo:p271w, svo:p271x, svo:p271y; feeds block-73 |
@@ -590,6 +591,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [claims/gurus-tenth-days-in-the-calendars-follow-jigme-lingpas-months.md](claims/gurus-tenth-days-in-the-calendars-follow-jigme-lingpas-months.md) | claim, table | The Guru's tenth days in Jeff Watt's list follow 'Jigs med gling pa's months; the houses keep the birth on 5/10 | cites har:p1, ksl:p2, mdb:p177, mlc:p1, tbc:p1; feeds SPEC, §5.7, T6.4, block-90 |
 | [claims/gza-lag-is-mercury.md](claims/gza-lag-is-mercury.md) | claim, definition | «gza' lag» in the Mchog dga's dream list is Mercury: the book gives it as lord of Gemini and Virgo and writes it «gza' lhag» in the root (q1019) | cites kd.3:p84-85, kd.3:p129-130, dyc:p121-122, kd.3:p177-179; feeds block-73 |
 | [claims/gzhob-sel-gung-phur-bon-rites.md](claims/gzhob-sel-gung-phur-bon-rites.md) | claim, note | «གཞོབ་སེལ», «གུང་ཕུར», «ཤ་རུ», «ཤ་རི་བྷྱོ», «མ་ཏྲམ»: what the dictionaries and BDRC give | cites wb.2:p105-106, wb.2:p107-108, wb.2:p112-114, wb.2:p517; feeds block-31 |
+| [claims/ha-ri-ni-sa-as-printed.md](claims/ha-ri-ni-sa-as-printed.md) | claim, list | The ḍākinīs' syllables ཧ་རི་ནི་ས as printed: with བཾ inside longer mantras, Mipham's six syllables ཨ་ཧ་རི་ནི་ས་ཧཱུྃ | cites lg:i123-124, mph.212:i703, tsl.21:i191, tsl.20:i456-457, tsl.20:i481, tsl.2:i335, zbc.8:i150, plg:p453-454, kcn.6:p425, kns:p10, pgz:p9, kcm:p679-682, mph.128:i189-192; feeds SPEC §10.12, block-111 |
+| [claims/ha-ri-ni-sa-the-dakinis-of-the-four-families.md](claims/ha-ri-ni-sa-the-dakinis-of-the-four-families.md) | claim, definition | ཧ་རི་ནི་ས are the syllables of the ḍākinīs of the four families, one each; བཾ is the chief lady's | cites lg:i123-124, tsl.20:i456-457, tsl.20:i481, tsl.2:i335, plg:p453-454, kcn.2:p22, kcn.2:p134, kns:p10, mph.212:i703, tsl.21:i191; feeds SPEC §10.12, block-111 |
 | [claims/hand-reckoning-kung-a-lead.md](claims/hand-reckoning-kung-a-lead.md) | claim, note | The kung of the hand reckoning is told by no text; one lead: gung, noon | cites wb.2:p538-539, wb.2:p531; feeds — |
 | [claims/hatsuyume-edo-calendar-not-stated.md](claims/hatsuyume-edo-calendar-not-stated.md) | claim, note | No open Edo source reached that names the calendar of the 初夢 night of 2 January | cites nip:p1, mdz:i31, mdz:i72; feeds S3 |
 | [claims/hatsuyume-night-history.md](claims/hatsuyume-night-history.md) | claim, rule | The night of the first dream: from 節分 to 2 January | cites nip:p1, skf:p1; feeds S3 |
@@ -1790,7 +1793,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kbs/kbs.md](corpus/kbs/kbs.md) | corpus | KBS | 2 passages: 2 machine |
 | [corpus/kcd/kcd.md](corpus/kcd/kcd.md) | corpus | KCD | 9 passages: 5 machine, 4 etext |
 | [corpus/kcm/kcm.md](corpus/kcm/kcm.md) | corpus | KCM | 2 passages: 1 scan, 1 machine |
-| [corpus/kcn/kcn.md](corpus/kcn/kcn.md) | corpus | KCN, Karma chags med's selected works (nyer mkho phyogs bsgrigs) | 4 passages: 4 scan |
+| [corpus/kcn/kcn.md](corpus/kcn/kcn.md) | corpus | KCN, Karma chags med's selected works (nyer mkho phyogs bsgrigs) | 7 passages: 7 scan |
 | [corpus/kcs/kcs.md](corpus/kcs/kcs.md) | corpus | Karma chags med, Rmi lam lung bstan gyi bstab pa tshigs bcad | 1 passages: 1 machine |
 | [corpus/kd/kd.md](corpus/kd/kd.md) | corpus | KD | 43 passages: 43 etext |
 | [corpus/kd/v1-almanac.md](corpus/kd/v1-almanac.md) | corpus | KD vol. 1, Tshul khrims rgyal mtshan's account of the almanac | 7 passages: 7 etext |
@@ -1804,6 +1807,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/kgy/kgy.md](corpus/kgy/kgy.md) | corpus | KGY | 1 passages: 1 etext |
 | [corpus/kho/kho.md](corpus/kho/kho.md) | corpus | KHO | 4 passages: 4 scan |
 | [corpus/kls/kls.md](corpus/kls/kls.md) | corpus | KLS | 1 passages: 1 etext |
+| [corpus/kns/kns.md](corpus/kns/kns.md) | corpus | KNS, Klong chen pa's essence-extraction of the five families (Mkha' 'gro snying thig) | 1 passages: 1 scan |
 | [corpus/kp/kp.md](corpus/kp/kp.md) | corpus | KP, the *Kun phan me long*: its prose | 50 passages: 38 scan, 12 machine |
 | [corpus/kpd/kpd.md](corpus/kpd/kpd.md) | corpus | KPD | 1 passages: 1 scan |
 | [corpus/kps/kps.md](corpus/kps/kps.md) | corpus | KPS | 1 passages: 1 machine |
@@ -1816,7 +1820,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/lcb/lcb.md](corpus/lcb/lcb.md) | corpus | LCB, Longchenpa's Dispelling the Darkness, the Larung print: the commitments | 2 passages: 2 scan |
 | [corpus/lcg/lcg.md](corpus/lcg/lcg.md) | corpus | LCG | 1 passages: 1 etext |
 | [corpus/lcm/lcm.md](corpus/lcm/lcm.md) | corpus | LCM, Longchenpa's Dispelling the Darkness: the rite of the ground | 1 passages: 1 etext |
-| [corpus/lg/lg.md](corpus/lg/lg.md) | corpus | LG, Mipham's hundred mantras (Las sgrib rgyun gcod kyi sngags brgya pa) | 5 passages: 5 scan |
+| [corpus/lg/lg.md](corpus/lg/lg.md) | corpus | LG, Mipham's hundred mantras (Las sgrib rgyun gcod kyi sngags brgya pa) | 6 passages: 6 scan |
 | [corpus/lgd/lgd.md](corpus/lgd/lgd.md) | corpus | LGD | 18 passages: 12 scan, 4 machine, 2 etext |
 | [corpus/lhq/lhq.md](corpus/lhq/lhq.md) | corpus | Sde srid Sangs rgyas rgya mtsho, Man ngag lhan thabs (Qinghai 1991) | 1 passages: 1 etext |
 | [corpus/ljz/ljz.md](corpus/ljz/ljz.md) | corpus | LJZ | 1 passages: 1 etext |
@@ -1838,7 +1842,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/mmb/mmb.md](corpus/mmb/mmb.md) | corpus | MMB | 2 passages: 2 etext |
 | [corpus/mmk/mmk.md](corpus/mmk/mmk.md) | corpus | MMK | 49 passages: 9 scan, 3 machine, 37 etext |
 | [corpus/mnb/mnb.md](corpus/mnb/mnb.md) | corpus | Man ngag rgyud, the Instruction Tantra in the Bhutan print of Bum thang chos 'khor rab brtan | 2 passages: 1 scan, 1 etext |
-| [corpus/mph/mph.md](corpus/mph/mph.md) | corpus | MPH | 14 passages: 4 scan, 8 machine, 2 etext |
+| [corpus/mph/mph.md](corpus/mph/mph.md) | corpus | MPH | 15 passages: 5 scan, 8 machine, 2 etext |
 | [corpus/mrs/mrs.md](corpus/mrs/mrs.md) | corpus | MRS, the short life of Mipham by Dilgo Khyentse | 2 passages: 2 etext |
 | [corpus/mta/mta.md](corpus/mta/mta.md) | corpus | MTA, the Men-Tsee-Khang's almanac of the iron dragon year (2000) | 2 passages: 2 scan |
 | [corpus/mtk/mtk.md](corpus/mtk/mtk.md) | corpus | MTK | 1 passages: 1 etext |
@@ -1860,6 +1864,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/pk/pk.md](corpus/pk/pk.md) | corpus | PK | 1 passages: 1 machine |
 | [corpus/pkm/pkm.md](corpus/pkm/pkm.md) | corpus | PKM | 1 passages: 1 etext |
 | [corpus/pl/pl.md](corpus/pl/pl.md) | corpus | PL: the Mchog dga' in the Mongolian dbu can print | 1 passages: 1 machine |
+| [corpus/plg/plg.md](corpus/plg/plg.md) | corpus | PLG, Padma lung rtogs rgya mtsho's instruction manual of the close-lineage Chöd | 1 passages: 1 scan |
 | [corpus/pn1871/pn1871.md](corpus/pn1871/pn1871.md) | corpus | PN1871 | 4 passages: 4 scan |
 | [corpus/pn2730/pn2730.md](corpus/pn2730/pn2730.md) | corpus | PN2730 | 1 passages: 1 scan |
 | [corpus/pn673/pn673.md](corpus/pn673/pn673.md) | corpus | PN673 | 2 passages: 2 scan |
@@ -1912,7 +1917,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/tmz/tmz.md](corpus/tmz/tmz.md) | corpus | TMZ | 13 passages: 13 etext |
 | [corpus/trt/trt.md](corpus/trt/trt.md) | corpus | TRT | 2 passages: 2 etext |
 | [corpus/tsd/tsd.md](corpus/tsd/tsd.md) | corpus | TSD | 2 passages: 2 etext |
-| [corpus/tsl/tsl.md](corpus/tsl/tsl.md) | corpus | TSL | 52 passages: 13 scan, 39 etext |
+| [corpus/tsl/tsl.md](corpus/tsl/tsl.md) | corpus | TSL | 56 passages: 17 scan, 39 etext |
 | [corpus/tsr/tsr.md](corpus/tsr/tsr.md) | corpus | TSR | 1 passages: 1 etext |
 | [corpus/ttn/ttn.md](corpus/ttn/ttn.md) | corpus | TTN | 1 passages: 1 etext |
 | [corpus/ut/ch1-results.md](corpus/ut/ch1-results.md) | corpus | UT, the first part: the particular examination of the pebbles | 2 passages: 2 etext |
@@ -1974,7 +1979,7 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [corpus/ys/thirty-circles.md](corpus/ys/thirty-circles.md) | corpus | Removing the Tarnish: the regent's replies on the thirty and the circles | 7 passages: 6 scan, 1 machine |
 | [corpus/ysn/ysn.md](corpus/ysn/ysn.md) | corpus | YSN | 1 passages: 1 etext |
 | [corpus/yyt/yyt.md](corpus/yyt/yyt.md) | corpus | YYT | 2 passages: 2 machine |
-| [corpus/zbc/zbc.md](corpus/zbc/zbc.md) | corpus | ZBC, the Zhi byed collection of Ding ri, vol. 5: Phadampa Sangye's life | 4 passages: 3 scan, 1 etext |
+| [corpus/zbc/zbc.md](corpus/zbc/zbc.md) | corpus | ZBC, the Zhi byed collection of Ding ri, vol. 5: Phadampa Sangye's life | 5 passages: 4 scan, 1 etext |
 | [corpus/zg/zg.md](corpus/zg/zg.md) | corpus | ZG, Zhechen Gyaltsab's *Garland of White Utpalas*: the pebbles of the thirteen circles | 8 passages: 6 scan, 1 machine, 1 etext |
 | [corpus/zgp/zgp.md](corpus/zgp/zgp.md) | corpus | ZGP | 3 passages: 1 scan, 2 machine |
 | [corpus/zgt/zgt.md](corpus/zgt/zgt.md) | corpus | ZGT, Zhe chen rgyal tshab's collected works: the days of the feast gathering | 7 passages: 4 scan, 3 etext |
@@ -3856,6 +3861,8 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | **RCZP** | Karma chags med, *Ri chos mtshams kyi zhal gdams*, the Palampur print: the same verse of the month's days, read for the line on Palden Lhamo and its note (img. 415). A witness | Palampur, Sungrab Nyamso Junphel Parkhang, 1970 | BDRC MW23700; etext VEIE0OPI3BB19C62_I2496 ([pN] = image number); scans I2496, open, 4800 px; img. 415 prints 411 |
 | **KCN** | Karma chags med, texts of the Gnam chos Sukhāvatī accomplishment in the selection from his collected works, vol. 4: the liturgy he arranged from the Gnam chos (pp. 91–103) and his notes on it (from p. 164), with Amitābha's mantra in its middle, condensed and extended forms | *Mkhas grub karma chags med kyi gsung 'bum las nyer mkho phyogs bsgrigs*, Gnas mdo gsang sngags chos 'phel gling gi dpe rnying nyams gso khang, Nang chen, 10 vols, cited by volume | BDRC MW2PD20252; vol. 4: etext VEIE0OPI43643BD3_I2PD20750 ([pN] = image number), scans I2PD20750, open, 4000 px; printed page = image − 8; read on the scan 2026-12-24 (RD450) |
 | **DND** | Karma chags med, *Rnam dag bde chen zhing gi smon lam* (the prayer for birth in Sukhāvatī), its head with Amitābha's mantra and the author's note (p. 356) | *Dbyar gnas 'don cha dang smon lam skor sna tshogs*, [s.l., s.n.], 548 pp. | BDRC MW2PD20781; etext VEIE0OPI606EBA1E_I2PD20829 ([pN] = image number); scans I2PD20829, open, 4000 px; printed page = image − 4; read on the scan 2026-12-24 (RD450) |
+| **PLG** | Padma lung rtogs rgya mtsho, *Nye brgyud gcod kyi khrid yig gsal bar bkod pa legs bshad bdud rtsi'i rol mtsho* (an instruction manual of the close-lineage Chöd of Bdud 'joms gling pa's treasures): the mantra of the wrathful black Mother explained syllable by syllable (pp. 453–454) | in Bdud 'joms gling pa's *Gter chos*, Lama Kuenzang Wangdue, Thimphu 2004, vol. 20 (wa) | BDRC MW28732_4C6962; etext VEIE0OPI7770D117_I4635 ([pN] = image number); scans I4635, open, 4352 px; printed page = image − 6; read on the scan 2026-12-24 (RD449) |
+| **KNS** | Klong chen rab 'byams (Dri med 'od zer), *Rigs lnga'i bcud len bdud rtsi'i thigs pa* (the essence-extraction of the five families), of the *Mkha' 'gro snying thig*: the pills consecrated on the tenth, the twenty-fifth and the other times the ḍākinīs gather (p. 10) | *Snying thig ya bzhi*, [s.l., s.n.], 4 vols, typeset; vol. 1 | BDRC MW2PD19078; etext VEIE0OPI6685101E_I2PD19082 ([pN] = image number); scans I2PD19082, open, 1400 px; printed page = image − 12; read on the scan 2026-12-24 (RD449) |
 | **YGR** | The eighth Dalai Lama, *Yongs 'dzin Ye shes rgyal mtshan gyi rnam thar* (life of Ye shes rgyal mtshan, Tshe mchog gling): the monastery's round of the month's days, img. 374 | Ser gtsug nang bstan dpe rnying 'tshol bsdu phyogs sgrig khang, 2009 | BDRC MW1KG25056; etext VEIE0OPIF21A2EA6_I1KG25058 ([pN] = image number); scans I1KG25058, open, 1990 px |
 | **DTN** | Co ne Grags pa bshad sgrub (1675–1748), *Dus tshigs kyi rnam gzhag legs par bshad pa'i phreng ba*: why the 8th, 15th and 30th are good days, the multiplied merit of the four great festivals | in his *Gsung 'bum*, computer-set print, pp. 284–303 of its volume | BDRC MW1KG13759_ECAEFD; etext VEIE0OPIB80F7850_I1KG15429, img. 316 (the print's p. 302) read on the scan on 2026-11-16; scans I1KG15429, open, 1123 px |
 | **DGK** | the catalogue of the Sde dge Bstan 'gyur («…གཏམ་ངོ་མཚར་ཆུ་གཏེར་འཕེལ་བའི་ཟླ་བ་གསར་པ»): the four great festivals by their months | Sde dge Bstan 'gyur, Delhi Karmapae Choedhey reprint 1982–1985 | BDRC MW23703, etext VE23703_1531, read as etext only |

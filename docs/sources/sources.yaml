@@ -508,6 +508,9 @@ tsl:
   rank: 2
   role: source
   volumes:
+    2: {scan: I1PD108790, notes: "typeset pecha, 8674 px, five lines a side; image = printed page + 17 at image 335 (printed p. 318, read on the scan 2026-12-24, RD449); a cleansing rite whose title page was not read; no page-aligned etext of this volume (the search-only OCR of MW4CZ42297 finds the place)"}
+    20: {scan: I1PD108808, notes: "typeset pecha, 8836 px; image = printed page + 21 at images 456-457 (printed pp. 435-436, read on the scan 2026-12-24, RD449); the rite of the wrathful black Mother (Khros ma) that BDRC's outline lists as Rje btsun khros ma'i phrin las chog khrigs ye shes sgo 'byed on images 449-482; its colophon on image 481 (printed p. 460, read on the scan the same day): arranged by the holder of the teaching Rig 'dzin Padma lhun grub rnam rol with the text reordered and supplements from kindred texts, a faulty dbu med copy then corrected and newly outlined by Gnam lcags gu hya; so an arrangement in the lineage, not the bare treasure text"}
+    21: {scan: I1PD108809, notes: "typeset pecha, 8818 px; image = printed page + 23 at image 191 (printed p. 168, read on the scan 2026-12-24, RD449); the rite of the Lion-faced dakini that its closing lines call the cycle of the Most Profound Red Razor (Yang zab spu gri dmar po'i skor) ends there; BDRC's outline of the volume lists no parts"}
     27: {scan: I1PD108815, image_offset: 0, notes: "etext (IE0OPI46409446) pN = image N; printed page = image - 11 at the places first checked, but image - 7 at images 190 and 211 (printed 183 and 204, read on the scan 2026-11-14), so check the page number on the image before computing; modern compilation by Mkhan chen Dpal ldan shes rab of the treasure teachings' instruction texts (Grol byed khrid kyi rim pa phyogs bsdus, Theg mchog rtse mor 'jug pa'i them skas), verses of the treasure quoted in it; his own prose facts only"}
     28: {scan: I1PD108816, image_offset: 0, notes: "etext (IE0OPI46409446, volume VEIE0OPI46409446_I1PD108816, 662 pages) pN = image N, printed page = image - 10 (image 72 carries the printed folio 61-62); the volume's own title page and thematic heading: Zab gter pod nyer brgyad pa, 'from the profound treasure of Pad rgyal gling pa, who keeps the border of the Lord's (Rtsa gsum gling pa's) treasures, set down as supplements' with the Gnam lcags thor bu them skas; i.e. mostly the treasure of the successor Gter chen Pad rgyal gling pa (Gar dbang 'gro 'dul gling pa), not of Rtsa gsum gling pa himself (the Dgongs 'dus colophons at pp. 72 and 79; the prayers against the skag kinds of year, month, day and time at pp. 612-637); read in the etext only, image 72 seen on the scan for its layout"}
     29: {scan: I1PD108817, image_offset: 0, notes: "prayers and sadhanas, 46 etext parts (the table is in the etext refs of IE0OPI46409446); pN = image N"}
@@ -561,6 +564,7 @@ zbc:
   role: source
   volumes:
     5: {scan: I1KG22169, image_offset: 0, notes: "image N = etext page N; the folio numbers not read"}
+    8: {scan: I1KG22172, image_offset: 0, notes: "vol. 8, 5120 px, typeset pecha, six lines a side; image N = etext page N (VEIE0OPI956399FF_I1KG22172); image 150 carries the printed page 142 (read on the scan 2026-12-24, RD449); the preparation of the Chöd empowerments known as the Hundred (Gcod dbang brgya rtsar grags pa'i dbang gi sta gon blun rmongs mun sel), title on etext p. 131, its author not read"}
   locator: image
   notes: "RD411 (2026-11-24): the passing chapter («zhi ba mya ngan las 'das pa'i che ba», the ninth) from image 114, read in the etext and on the scan at images 123, 152, 157; the collection is the Ding ri tradition's own (published by the Glang skor temple, the seat at Ding ri)"
 
@@ -1409,6 +1413,9 @@ mph:
     128:
       scan: I1PD84592
       notes: "Gzhung 'grel skor vol. 28 (etext VEIE0OPI08B0BB3C_I1PD84592, [pN] = image N); Las sna tshogs pa'i sngags kyi be bum dgos 'dod kun 'byung gter gyi bum pa bzang po"
+    212:
+      scan: I1KG8551
+      notes: "the Gangtok collection of his works (Sonam Topgay Kazi, 15 vols, BDRC MW5062, reproduced from block prints and manuscripts), vol. 12, given here as 212; the same image group as `mp`; 2403 px, bi-level, six lines a side, printed page = image − 11 (img. 703 = p. 692); etext VEIE0OPI44A9BBFC_I1KG8551, [pN] = image N; the mirror-divination rite of Rdo rje g.yu sgron ma (Rdo rje g.yu sgron ma'i pra sgrub snang gsal me long, title as the etext has it) ends on image 703, l. 2, read on the scan 2026-12-24 (RD449); the same closing lines typeset in Pra sgrub dang pra dpyad phyogs bsgrigs (BDRC MW2PD17646, scans I2PD19253, image 38 = printed p. 30, read on the scan the same day; its etext VEIE0OPI2E1D58B7_I2PD19253 misreads the mantra)"
 
 dhd:
   title: "The Dunhuang Tibetan dream-interpretation manuscripts (Pelliot tibétain and Stein), as edited and as imaged by the International Dunhuang Project and Gallica"
@@ -2150,11 +2157,21 @@ kcn:
   rank: 3
   role: source
   volumes:
+    2:
+      scan: I2PD20748
+      etext: VEIE0OPI43643BD3_I2PD20748
+      image_offset: 6
+      notes: "scans open, 4000 px; the etext's [pN] is the image number; printed page = image − 6 (p. 22 = img. 28, p. 134 = img. 140, read on the scan 2026-12-24, RD449); p. 134 stands in the text on the mantra tablets and torma arrangement of the moon-coloured Jambhala of five deities (Smug 'dzin zla ba'i mdog can lha lnga'i sngags byang gtor ma'i bca' thabs gsang rgya can), whose title is on p. 132 (img. 138) in the etext, not read on the scan; the title of the text of p. 22 was not read"
     4:
       scan: I2PD20750
       etext: VEIE0OPI43643BD3_I2PD20750
       image_offset: 8
       notes: "scans open, 4000 px; the etext's [pN] is the image number, good OCR; the liturgy of the Gnam chos Sukhāvatī accomplishment (Bde chen zhing sgrub kyi 'don cha) pp. 91–103 (img. 99–111), Karma chags med's notes on it (Gnam chos bde chen zhing sgrub zin bris) from p. 164 (img. 172), the colophon of the notes p. 179 (img. 187, etext only); images 107–108, 110, 111 and 179–180 read on the scan 2026-12-24 (RD450)"
+    6:
+      scan: I2PD20752
+      etext: VEIE0OPI43643BD3_I2PD20752
+      image_offset: 8
+      notes: "scans open, 4000 px; the etext's [pN] is the image number; printed page = image − 8 (p. 425 = img. 433, read on the scan 2026-12-24, RD449); the very short fire offering for the Chöd instruction given by the fifth Zhwa dmar (Rje zhwa dmar lnga pas bstsal ba'i gcod khrid la mkho ba'i me mchod shin tu bsdus pa'i zin bris), title on p. 423 and the colophon «ཀརྨ་ཨ་རཱ་གས་བཀོད་པའོ» on p. 426 in the etext, neither read on the scan"
 
 dnd:
   title: "Dbyar gnas 'don cha dang smon lam skor sna tshogs (a collection of rains-retreat liturgies and prayers); in it Karma chags med's Rnam dag bde chen zhing gi smon lam, the prayer for birth in Sukhāvatī"
@@ -2166,6 +2183,29 @@ dnd:
   role: source
   locator: page
   notes: "scans open, 4000 px; printed page = image − 4 (p. 356 = img. 360); the etext's [pN] is the image number; the prayer's title page p. 355 (img. 359, etext only), its head p. 356 read on the scan 2026-12-24 (RD450); many other prints of the prayer on BDRC (MW3CN545, MW00EGS1016761, MW3CN4982, MW3CN5120, MW1KG8929, MW1PD100944_DD3058, MW21982), not read"
+
+# --- RD449 (2026-12-24): the witnesses of the syllables ha ri ni sa and of the dakinis' days.
+plg:
+  title: "Nye brgyud gcod kyi khrid yig gsal bar bkod pa legs bshad bdud rtsi'i rol mtsho (the Ocean of Nectar of Good Explanation, a clear instruction manual of the close-lineage Chöd), on the Chöd of Bdud 'joms gling pa's treasures"
+  author: "Padma lung rtogs rgya mtsho, as the volume's own list of contents names him (etext p. 749, «ཆོས་བདག་པདྨ་ལུང་རྟོགས་རྒྱ་མཚོས་མཛད་པ», not read on the scan); BDRC's record names no author"
+  edition: "in Bdud 'joms gling pa's Gter chos (Zab gter gsang ba'i chos sde), Lama Kuenzang Wangdue, Thimphu 2004, 21 vols (computer-set pecha, six lines a side), vol. 20 (wa), images 7–748 as BDRC places it"
+  bdrc: {work: MW28732_4C6962, etext: VEIE0OPI7770D117_I4635, scans: [I4635]}
+  licence: "the author's dates not read: facts only, the mantra and the gloss of its syllables quoted, until they are; the 2004 edition's own matter copyrighted"
+  rank: 3
+  role: source
+  locator: page
+  notes: "RD449 (2026-12-24): scans open, 4352 px; printed page = image − 6 (p. 453 = img. 459, p. 454 = img. 460, read on the scan); the etext's [pN] is the image number, good OCR; the explanation of the mantra of the wrathful black Mother (Khros ma) on pp. 453–454; the author's dates not read"
+
+kns:
+  title: "Rigs lnga'i bcud len bdud rtsi'i thigs pa (the Drop of Nectar, the essence-extraction of the five families), a text of the Mkha' 'gro snying thig cycle in the Snying thig ya bzhi"
+  author: "Dri med 'od zer (Klong chen rab 'byams), who names himself in the opening verses and at the end of each part (etext pp. 19 and 23)"
+  edition: "Snying thig ya bzhi, [s.l., s.n.] (Snga 'gyur dpe tshogs on the title page), 4 vols, typeset book; vol. 1, the Mkha' 'gro snying thig, pp. 7 ff."
+  bdrc: {work: MW2PD19078, etext: VEIE0OPI6685101E_I2PD19082, scans: [I2PD19082]}
+  licence: public-domain
+  rank: 3
+  role: source
+  locator: page
+  notes: "RD449 (2026-12-24): scans open, 1400 px; printed page = image − 12 (p. 10 = img. 22, read on the scan); the etext's [pN] is the image number; the part on the essence of water (Chu yi bcud len bde chen rgya mtsho) ends on p. 11; the same edition's vol. 3 is dds volume 1"
 
 ygr:
   title: "Yongs 'dzin Ye shes rgyal mtshan gyi rnam thar thub bstan pad+mo rgyas pa'i nyin byed (life of Yongs 'dzin Ye shes rgyal mtshan, Tshe mchog gling)"

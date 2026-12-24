@@ -7,6 +7,14 @@ Sigla, numbering and quoting rules are in [README.md](../../README.md);
 the shape of this file, [STRUCTURE.md](../../STRUCTURE.md). Passages in the
 text's order, each under its id, with its `*Read:*` line.
 
+## <a id="kcn-2-p22"></a>kcn.2:p22 A note: ཧ་རི་ནི་ས meditated at the hearts of the ḍākinīs of the four families
+
+*Read: scan, 2026-12-24.*
+
+> རིགས་བཞིའི་ཌཱ་ཀི་ཐུགས་ཀར་ཧ་རི་ནི་ས་བསྒོམ་པ་ནི་སྒྲུབ་ཐབས་གཞུང་ཆེན་ནས་བྱུང་བའོ།
+
+Image 28 (printed p. 22), l. 6, in small type, read by eye on the scan (computer-set pecha, 4000 px, enlarged 1.3×), with Yigdzin-1's and MITRA's readings beside it. A note of Karma Chakme (ཀརྨ་ཆགས་མེད, karma chags med) in a text on the recitation of the Great Compassionate One (ཐུགས་རྗེ་ཆེན་པོ, thugs rje chen po), after the notes on the mantra garlands at the hearts of the male and the female deities (ll. 5–6, read by the models only): "to meditate «ཧ་རི་ནི་ས» at the hearts of the ḍākinīs of the four families (རིགས་བཞིའི་ཌཱ་ཀི, rigs bzhi'i DA ki) comes from the great text of the sādhana". One syllable for each of the four; no «བཾ». The title of the text was not read.
+
 ## <a id="kcn-4-p99-100"></a>kcn.4:p99-100 The Sky Teaching's Sukhāvatī liturgy: the middle root mantra ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ and its two condensed forms
 
 *Read: scan, 2026-12-24.*
@@ -37,6 +45,14 @@ The seed syllable of the second mantra, written twice on l. 4 (after «ཨོཾ
 
 P. 103 (img. 111), ll. 3–4, read by eye on the scan against BDRC's etext: the colophon of the liturgy. This liturgy of the accomplishment of the realm of great bliss (བདེ་ཆེན་ཞིང་སྒྲུབ, bde chen zhing sgrub) was gathered from the text of the Sky Teaching and arranged by Rāga asya (རཱ་ག་ཨ་སྱ, rA ga a sya), the treasure's minister, to fulfil the intent of the treasure revealer; the attendant Kun dga' (ཀུན་དགའ, kun dga') set it down in writing; any fault or contradiction is confessed to the deity, and the virtue is dedicated to the birth in the realm of great bliss of all beings connected with it. Rāga asya is Karma chags med: the running title of this volume of his works is «ཨ་རཱ་གའི་བཀའ་འབུམ» (etext), and the prayer for birth in Sukhāvatī, whose head note speaks as Chags med, names Rāga asya as its author on its title page (dnd:p356).
 
+## <a id="kcn-2-p134"></a>kcn.2:p134 The wheels of the four ḍākinīs: ཧ་རི་ནི་ས at the hub, one syllable each
+
+*Read: scan, 2026-12-24.*
+
+> མཁའ་འགྲོ་བཞི་ལ་ལྟེ་བར་ཧ་རི་ནི་ས་འབྲུ་རེ་རེ།
+
+Image 140 (printed p. 134), l. 3, read by eye on the scan (computer-set pecha, 4000 px), with Yigdzin-1's and MITRA's readings beside it. From Karma Chakme's (ཀརྨ་ཆགས་མེད, karma chags med) notes on the wheels to be drawn for a Jambhala of five deities: when the figures cannot be made in relief, the wheel of the chief carries the syllable «ཛཾ» at its hub (l. 2, read by the models only), and "for the four ḍākinīs (མཁའ་འགྲོ་བཞི, mkha' 'gro bzhi), at the hub, «ཧ་རི་ནི་ས», one syllable each". The four ḍākinīs are the retinue of this maṇḍala; no «བཾ».
+
 ## <a id="kcn-4-p171-172"></a>kcn.4:p171-172 Karma chags med's notes on the Sukhāvatī accomplishment: the mantra garland ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ, the short mantras, the six syllables the profound one
 
 *Read: scan, 2026-12-24.*
@@ -48,3 +64,11 @@ P. 171 (img. 179), ll. 5–6, from the section mark «༈», to p. 172 (img. 180
 Oneself is the white Lord of the World (འཇིག་རྟེན་དབང་ཕྱུག, 'jig rten dbang phyug), with one face and four hands, the first pair joined, the lower pair holding a crystal rosary and a white lotus; at the heart, on a moon, a white «ཧྲཱིཿ» is ringed by the six syllables. From the light of the six syllables turning to the right a white garland of the mantra's letters, like crystal, leaves one's heart and dissolves into the Buddha's heart, calling on his compassion and his pledge. From the root of the mantra garland at his heart a garland of the mantra «ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ», like a rosary of coral, comes out of his mouth, enters one's own mouth and dissolves into the «ཧྲཱིཿ» at one's heart, and compassion and blessing enter. So one meditates that the white garland goes out and the red garland comes back in an unbroken round, and recites the mantra: this is the yoga tantra's way. The mantra to recite up to here is that one, and «ཨོཾ་ཨཱཿཧྲཱིཿསྭཱ་ཧཱ», «ཨོཾ་ཧྲཱིཿསྭཱ་ཧཱ», «ཧྲཱིཿསྭཱ་ཧཱ»; "though it is said that reciting whichever of these is wished will do, the six syllables «ཨ་མི་དྷེ་ཝ» are themselves the profound one".
 
 The print's signs are those of kcn.4:p99-100: «ཨོཾ» with a plain ring, «དྷེ», «ཝ», «ཧྲཱིཿ» with the visarga; the mantra breaks after «ཝ» at the end of l. 1 and «ཧྲཱིཿ» opens l. 2. Karma chags med counts the mantra as six syllables.
+
+## <a id="kcn-6-p425"></a>kcn.6:p425 The short fire offering of the Chöd instruction: the mantras with བཾ and ཧ་རི་ནི་ས
+
+*Read: scan, 2026-12-24.*
+
+> ཨོཾ་མ་ཧཱ་གུ་རུ་བཾ་ཌཱ་ཀི་ནཱི་ཧ་རི་ནི་ས་པུཥྤེ་དྷཱུ་པེ་ཨཱ་ལོ་ཀེ་གནྡྷེ་ནཻ་ཝི་དྱ་ཤབྡ་ཨཱཿཧཱུྃ། … ཨོཾ་ཨཱཿཧཱུྃ་བཾ་གུ་རུ་ཧ་རི་ནི་ས་ཨགྣེ་ཡེ་བོ་དྷི་བྲིཀྵ་ཡེ་གཟི་བརྗིད་ཕུན་སུམ་ཚོགས་པ་སིདྡྷི་ཧཱུྃ། … དེ་ནས་རྫས་ཐམས་ཅད་ལ་སྔགས་འདི་ཁོ་ནས་བརྒྱ་རྩ་བརྒྱད་རེ་འབུལ་ལོ། །ཨོཾ་ཨཱཿཧཱུྃ་གུ་རུ་དྷེ་ཝ་ཌཱ་ཀི་ནཱི་བཾ་ཧ་རི་ནི་ས་ཛྭ་ལ་རཾ་ཨགྣ་ཡེ་པཱུ་ཛ་ཧོཿ
+
+Image 433 (printed p. 425), ll. 3–5, read by eye on the scan (computer-set pecha, 4000 px, the lines cut in three at 1.0×, the «བཾ» of l. 5 at 4×), with Yigdzin-1's and MITRA's readings beside it. From Karma Chakme's (ཀརྨ་ཆགས་མེད, karma chags med) very short fire offering for the Chöd (གཅོད, gcod) instruction: the mantra of the offerings to the guru and the ḍākinī, the mantra with which the firewood is offered, and "then, for all the substances, a hundred and eight of each are offered with this mantra alone", the last of the three. In l. 5 the five syllables «བཾ་ཧ་རི་ནི་ས» stand together after «ཌཱ་ཀི་ནཱི»; in ll. 3 and 4 «བཾ» stands apart from the four, before «ཌཱ་ཀི་ནཱི» or before «གུ་རུ». The «བཾ» of l. 5 has the plain ring; the readers part on the signs of this page («བཾ» and «བྃ», «ཨོཾ» and «ཨོྃ»), and those of ll. 3 and 4 were not enlarged. The title of the text and its colophon, which names Karma Arāga, stand in the etext (pp. 423 and 426) and were not read on the scan.

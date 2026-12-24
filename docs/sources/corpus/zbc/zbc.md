@@ -15,6 +15,14 @@ text's order, each under its id, with its `*Read:*` line.
 
 (The ninth chapter of the life, «the greatness of the peaceful passing beyond sorrow» (ཞི་བ་མྱ་ངན་ལས་འདས་པའི་ཆེ་བ, zhi ba mya ngan las 'das pa'i che ba), which opens at image 114; image 123, printed p. 115.) "'It is true: for me the two, living and dying, are like the egg of the garuḍa,' he said. Then, in the fire-female-bird year (མེ་མོ་བྱའི་ལོ, me mo bya'i lo), on the day that fell on the fourth (ཚེས་བཞི, tshes bzhi) of the middle winter month (དགུན་ཟླ་འབྲིང་པོ, dgun zla 'bring po), when the evening came, the precious Dam pa said: 'I am ill.'" The year agrees with the Blue Annals' year of his passing (dsn.2:i402). The month is named by its season, not numbered.
 
+## <a id="zbc-8-i150"></a>zbc.8:i150 The preparation of the Hundred Chöd empowerments: བྃ་ཧ་རི་ནི་ས said three times over the vase water
+
+*Read: scan, 2026-12-24.*
+
+> དེ་ནས་བླ་མས་རྣམ་རྒྱལ་བུམ་པའི་ཆུ་དང་གཞན་མང་པོ་ཞིག་བསྲེས་ལ། བྃ་ཧ་རི་ནི་ས། ལན་གསུམ་གྱིས་ཆུ་ནུས་ལྡན་དུ་གྱུར་པར་བསམས་ལ།
+
+Image 150 (printed p. 142), the end of l. 1 and l. 2, read by eye on the scan (typeset pecha, 5120 px, at 1.0×, the sign of «བྃ» at 5×); Yigdzin-1 and MITRA agree on every syllable of the page. From the preparation of the Chöd (གཅོད, gcod) empowerments known as the Hundred, in the Zhi byed collection of Ding ri: the guru mixes the water of the victory vase with much other water and, saying «བྃ་ཧ་རི་ནི་ས» three times, thinks that the water has become potent; the disciples then drink it in three sips to cleanse their wrongs (ll. 2–5, read by the models only). This is the one place read on a scan where the five syllables stand alone as a mantra, between two shad, with nothing before or after them. The sign over «བ» is the ring in a crescent. The author of the text was not read.
+
 ## <a id="zbc-5-i152"></a>zbc.5:i152 The passing chapter: four days of signs, then at dawn on the tenth the body wrapped in white silk
 
 *Read: scan, 2026-11-24 (RD411): the quoted words read on the scan.*
