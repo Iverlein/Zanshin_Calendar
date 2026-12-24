@@ -30,3 +30,13 @@ Folio side img. 63, ll. 3–5. On the blocks ཨོཾ carries a plain ring and 
 > ཨོཾ་ཏཱ་རེ་ཏུཏྟཱ་རེ་ཏུ་རེ་སྭཱ་ཧཱ། སྒྲོལ་མའི་སྙིང་པོ་ཡི་གེ་བཅུ་པ་སྡིག་པ་དང་རྒུད་པ་ཐམས་ཅད་ལས་སྒྲོལ་བ་འཇིག་རྟེན་གསུམ་དགུག་ཅིང་བྲན་དུ་བྱེད་པ་ལས་སྣ་ཚོགས་འགྲུབ་པའོ། །
 
 Folio side img. 103, ll. 2–3. The heart of Tārā (སྒྲོལ་མ, sgrol ma), of ten syllables: it frees from every wrong and every decline, draws the three worlds and makes them servants, and accomplishes works of many kinds. The same spelling is clean in his typeset print, mgz.28:p182.
+
+
+## The ḍākinīs' mantra བཾ་ཧ་རི་ནི་ས: its printed form and whose it is (q1816, q1817) (RD449)
+
+Nothing read yet: RD449's passages, with the English beside them, go here.
+
+
+## Amitābha's mantra as printed (q1818) (RD450)
+
+Nothing read yet: RD450's passages, with the English beside them, go here.
