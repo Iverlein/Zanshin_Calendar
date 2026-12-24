@@ -3823,12 +3823,23 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1834.md](questions/q1834.md) | question q1834 | The Secret Wisdom ḍākinī's mantra with two བཾ in Rtsa gsum gling pa's treasures: on which image | parked; cites tsl.20:i456-457 |
 | [questions/q1835.md](questions/q1835.md) | question q1835 | The five syllables alone as a mantra in a print of the second rank | parked; cites zbc.8:i150 |
 | [questions/q1836.md](questions/q1836.md) | question q1836 | Padma lung rtogs rgya mtsho, author of the Chöd manual: who and when | parked; cites plg:p453-454 |
-| [questions/q1837.md](questions/q1837.md) | question q1837 | The author of the preparation of the Hundred Chöd empowerments in the Ding ri collection | parked; cites zbc.8:i150 |
+| [questions/q1837.md](questions/q1837.md) | question q1837 | The author of the preparation of the Hundred Chöd empowerments in the Ding ri collection | answered; cites zbc.8:i150, zbc.8:i161 |
 | [questions/q1838.md](questions/q1838.md) | question q1838 | Karma chags med, kcn.2:p22: the text's title and its "great text of the sādhana" | parked; cites kcn.2:p22 |
 | [questions/q1839.md](questions/q1839.md) | question q1839 | Karma chags med's fire offering, p. 425: the sign on བཾ in ll. 3-4, the title and colophon on the scan | parked; cites kcn.6:p425 |
 | [questions/q1840.md](questions/q1840.md) | question q1840 | Longchenpa's essence-extraction, p. 10: the sign on the last ཧཱུྃ and the title page | parked; cites kns:p10 |
-| [questions/q1841.md](questions/q1841.md) | question q1841 | The ḍākinīs' syllables བཾ་ཧ་རི་ནི་ས elsewhere in the Zhi byed collection of Ding ri | open; cites zbc.8:i150 |
-| [questions/q1842.md](questions/q1842.md) | question q1842 | A mantra of Machig Labdrön's own in the Zhi byed collection of Ding ri | open; cites zbc.8:i150, pgz:p9 |
+| [questions/q1841.md](questions/q1841.md) | question q1841 | The ḍākinīs' syllables བཾ་ཧ་རི་ནི་ས elsewhere in the Zhi byed collection of Ding ri | answered; cites zbc.8:i150, zbc.5:i669, zbc.8:i462, zbc.11:i229-236, zbc.9:i545-546, zbc.9:i728, zbc.1:i81, zbc.12:i653 |
+| [questions/q1842.md](questions/q1842.md) | question q1842 | A mantra of Machig Labdrön's own in the Zhi byed collection of Ding ri | answered; cites zbc.8:i150, pgz:p9, zbc.11:i229-236, zbc.9:i545-546, zbc.9:i592, zbc.11:i211, zbc.8:i59, zbc.8:i200, zbc.11:i628, zbc.7:i567-568, zbc.9:i728, zbc.11:i576 |
+| [questions/q1843.md](questions/q1843.md) | question q1843 | Vol. 13 of the Zhi byed collection of Ding ri: not searched, no etext | parked; cites zbc.8:i150 |
+| [questions/q1844.md](questions/q1844.md) | question q1844 | The source of Machig's saying on reciting the thirteen letters | parked; cites zbc.11:i229-236 |
+| [questions/q1845.md](questions/q1845.md) | question q1845 | Karma chags med's sādhana of the Chöd instruction on one seat in his collected works: the sign over བ | parked; cites zbc.11:i229-236 |
+| [questions/q1846.md](questions/q1846.md) | question q1846 | The monk Mañjughoṣa of the ten door-openings: who and when | parked; cites zbc.9:i592 |
+| [questions/q1847.md](questions/q1847.md) | question q1847 | The authors of the Zhi byed collection's texts whose title pages and colophons were not read | parked; cites zbc.8:i161 |
+| [questions/q1848.md](questions/q1848.md) | question q1848 | The signs of the hits of ཧ་རི་ནི་ས not read on the scan in the Zhi byed collection | parked; cites zbc.9:i545-546, zbc.8:i462 |
+| [questions/q1849.md](questions/q1849.md) | question q1849 | The fire-monkey year of the preparation of the Hundred Chöd empowerments and its author's dates | parked; cites zbc.8:i161 |
+| [questions/q1850.md](questions/q1850.md) | question q1850 | The count after the five hundred thousand in the sādhana of Vajradhātvīśvarī's ten goddesses | parked; cites zbc.8:i59 |
+| [questions/q1851.md](questions/q1851.md) | question q1851 | Whether the Kālacakra holds the line on the four letters ha ri ni sa quoted as its own | parked; cites zbc.1:i216 |
+| [questions/q1852.md](questions/q1852.md) | question q1852 | The long form of the mantra that the liturgy of Tröma of the five families shortens | parked; cites zbc.11:i628 |
+| [questions/q1853.md](questions/q1853.md) | question q1853 | Zhi byed collection vol. 10 image 398: the third syllable after ཧ་རི་ནི་ས་གཉིས and what the passage counts | parked; cites zbc.10:i202 |
 
 <!-- end pool index -->
 

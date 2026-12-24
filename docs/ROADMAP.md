@@ -209,9 +209,8 @@ tools/sources/readings.py table`) and lists the readings not finished.
 
 | # | Reading | State | For | Questions | Passes |
 | --- | --- | --- | --- | --- | --- |
-| <a id="rd451"></a>[RD451](sources/readings/rd451.md) | The Zhi byed collection of Ding ri: the ḍākinīs' five syllables and a mantra of Machig Labdrön's own | open | SPEC §10.12 | 2 to settle | 0 |
 
-427 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
+428 readings done and 32 closed, each in its file under [sources/readings/](sources/readings/).
 
 <!-- end readings -->
 
