@@ -118,9 +118,11 @@ enum class WheelColours(val group: WheelColourGroup, val script: Int, val ground
  * The mantras offered (SPEC §10.12), each as printed in the work the claim wheel-mantras names for it, in script alone;
  * [OWN] is the user's own line. Their names are the interface's (`wheel_mantra_*`). [DAKINIS] is the five syllables the
  * owner set for the ḍākinīs' day, spelled as Mipham and the treasures of Rtsa gsum gling pa print them inside longer
- * mantras; [AMITABHA] Karma chags med's six syllables.
+ * mantras; [AMITABHA] Karma chags med's six syllables; [MACHIG] the thirteen syllables recited in his sādhana where
+ * Machig Labdrön is the deity, which hold those five. [reversible] marks the lines that may turn counter-clockwise if the
+ * user says so: the user's own, and Machig's, whose author has the garlands of her rites turn to the left.
  */
-enum class WheelMantra(val text: String?) {
+enum class WheelMantra(val text: String?, val reversible: Boolean = false) {
     MANI(BellSettings.MANTRA),
     VAJRA_GURU("ཨོཾ་ཨཱཿཧཱུྃ་བཛྲ་གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ"),
     TARA("ཨོཾ་ཏཱ་རེ་ཏུཏྟཱ་རེ་ཏུ་རེ་སྭཱ་ཧཱ"),
@@ -130,7 +132,8 @@ enum class WheelMantra(val text: String?) {
     SHAKYAMUNI("ཏདྱ་ཐཱ། ཨོཾ་མུ་ནེ་མུ་ནེ་མ་ཧཱ་མུ་ན་ཡེ་སྭཱ་ཧཱ"),
     AMITABHA("ཨོཾ་ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ"),
     DAKINIS("བཾ་ཧ་རི་ནི་ས"),
-    OWN(null),
+    MACHIG("ཨཱོཾ་ཨཱཿཧཱུྃ་བཾ་གུ་རུ་ཧ་རི་ནི་ས་སིདྡྷི་ཧཱུྃ", reversible = true),
+    OWN(null, reversible = true),
 }
 
 /**

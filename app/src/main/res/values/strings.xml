@@ -1576,6 +1576,7 @@
     <string name="wheel_mantra_shakyamuni">Śākyamuni</string>
     <string name="wheel_mantra_amitabha">Amitābha</string>
     <string name="wheel_mantra_dakinis">The ḍākinīs</string>
+    <string name="wheel_mantra_machig">Machig Labdrön</string>
     <string name="wheel_mantra_own">Your own</string>
     <string name="wheel_own_title">Your own line</string>
     <string name="wheel_own_hint">The words the wheel carries, in any script; empty for the first mantra.</string>

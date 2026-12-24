@@ -29,10 +29,18 @@ class WheelSettings(context: Context) {
         get() = prefs.getString(KEY_OWN, null).orEmpty()
         set(value) = prefs.edit().putString(KEY_OWN, BellSettings.cleanMessage(value)).apply()
 
-    /** Whether a line of the user's own turns counter-clockwise; off by default, never for an offered mantra. */
-    var ownReversed: Boolean
-        get() = prefs.getBoolean(KEY_OWN_REVERSED, false)
-        set(value) = prefs.edit().putBoolean(KEY_OWN_REVERSED, value).apply()
+    /**
+     * Whether [mantra] turns counter-clockwise: off by default, kept apart for the user's own line and for each
+     * [WheelMantra.reversible] mantra, and never on for any other.
+     */
+    fun reversed(mantra: WheelMantra): Boolean = mantra.reversible && prefs.getBoolean(reversedKey(mantra), false)
+
+    fun setReversed(mantra: WheelMantra, value: Boolean) {
+        if (mantra.reversible) prefs.edit().putBoolean(reversedKey(mantra), value).apply()
+    }
+
+    private fun reversedKey(mantra: WheelMantra): String =
+        if (mantra == WheelMantra.OWN) KEY_OWN_REVERSED else KEY_REVERSED + mantra.name
 
     var form: WheelForm
         get() = enumOf(KEY_FORM, WheelForm.DRUM)
@@ -104,7 +112,9 @@ class WheelSettings(context: Context) {
         val words = day?.let(::mantraOf) ?: mantra
         val text = words.text ?: ownLine.ifEmpty { WheelMantra.MANI.text.orEmpty() }
         val pair = colours(day)
-        return WheelLook(text, form, pair.script, pair.ground, words == WheelMantra.OWN && ownLine.isNotEmpty() && ownReversed)
+        // An own line left empty shows the first mantra, which never turns the other way.
+        val turnsBack = reversed(words) && (words != WheelMantra.OWN || ownLine.isNotEmpty())
+        return WheelLook(text, form, pair.script, pair.ground, turnsBack)
     }
 
     private val WheelSurface.key: String
@@ -120,6 +130,7 @@ class WheelSettings(context: Context) {
         private const val KEY_MANTRA = "wheel_mantra"
         private const val KEY_OWN = "wheel_own"
         private const val KEY_OWN_REVERSED = "wheel_own_reversed"
+        private const val KEY_REVERSED = "wheel_reversed_"
         private const val KEY_FORM = "wheel_form"
         private const val KEY_COLOURS = "wheel_colours"
 

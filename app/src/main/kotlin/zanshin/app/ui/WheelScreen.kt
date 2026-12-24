@@ -106,6 +106,7 @@ private val MANTRA_NAMES = listOf(
     WheelMantra.SHAKYAMUNI to R.string.wheel_mantra_shakyamuni,
     WheelMantra.AMITABHA to R.string.wheel_mantra_amitabha,
     WheelMantra.DAKINIS to R.string.wheel_mantra_dakinis,
+    WheelMantra.MACHIG to R.string.wheel_mantra_machig,
     WheelMantra.OWN to R.string.wheel_mantra_own,
 )
 private val COLOUR_NAMES = mapOf(
@@ -298,7 +299,7 @@ private fun Options(settings: WheelSettings, onChange: () -> Unit, onAlone: () -
     var colours by remember { mutableStateOf(settings.colours) }
     var editingOwn by remember { mutableStateOf(false) }
     var keepOn by remember { mutableStateOf(settings.keepScreenOn) }
-    var reversed by remember { mutableStateOf(settings.ownReversed) }
+    var reversed by remember(mantra) { mutableStateOf(settings.reversed(mantra)) }
     val wallpapers = context.packageManager.hasSystemFeature(PackageManager.FEATURE_LIVE_WALLPAPER)
     Column(
         modifier.verticalScroll(rememberScrollState()).padding(top = 12.dp, bottom = 32.dp),
@@ -325,11 +326,12 @@ private fun Options(settings: WheelSettings, onChange: () -> Unit, onAlone: () -
                 }
             }
         }
-        // Only a line of one's own may turn the other way; the owner's caution stands beside the switch (SPEC §10.12).
-        if (mantra == WheelMantra.OWN) {
+        // A line of one's own and Machig's mantra may turn the other way; the owner's caution stands beside the
+        // switch (SPEC §10.12).
+        if (mantra.reversible) {
             Toggle(stringResource(R.string.wheel_reversed), stringResource(R.string.wheel_reversed_note), reversed) {
                 reversed = it
-                settings.ownReversed = it
+                settings.setReversed(mantra, it)
                 onChange()
             }
         }

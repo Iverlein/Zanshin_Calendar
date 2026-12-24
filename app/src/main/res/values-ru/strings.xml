@@ -1428,6 +1428,7 @@
     <string name="wheel_mantra_shakyamuni">Шакьямуни</string>
     <string name="wheel_mantra_amitabha">Амитабха</string>
     <string name="wheel_mantra_dakinis">Дакини</string>
+    <string name="wheel_mantra_machig">Мачиг Лабдрон</string>
     <string name="wheel_mantra_own">Своя</string>
     <string name="wheel_own_title">Своя строка</string>
     <string name="wheel_own_hint">Слова на колесе, любым письмом; если пусто, первая мантра.</string>

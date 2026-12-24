@@ -173,6 +173,21 @@ class WheelTest {
     }
 
     @Test
+    fun `Machig's mantra holds the ḍākinīs' five syllables, in their order`() {
+        val machig = wheelClusters(WheelMantra.MACHIG.text!!).map { it.trimEnd('་') }
+        // Thirteen syllables as the texts count them; eleven pieces, ཨཱཿ having no tsheg after it and སིདྡྷི being one stack.
+        assertEquals(11, machig.size)
+        val five = wheelClusters(WheelMantra.DAKINIS.text!!).map { it.trimEnd('་') }
+        assertEquals(five, machig.filter { it in five })
+    }
+
+    @Test
+    fun `only the own line and Machig's mantra may turn counter-clockwise`() {
+        assertEquals(listOf(WheelMantra.MACHIG, WheelMantra.OWN), WheelMantra.entries.filter { it.reversible })
+        assertEquals(-30.0, WheelLook("x", WheelForm.DRUM, 0, 0, reversed = true).drawn(30.0), 0.0)
+    }
+
+    @Test
     fun `a drum fills the width and stays within the height`() {
         for ((advance, tall) in listOf(4f to 1.3f, 2.5f to 1.3f, 16f to 1.3f)) {
             for ((w, h) in listOf(1080f to 1000f, 1080f to 400f, 400f to 1000f)) {
