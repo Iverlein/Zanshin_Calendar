@@ -3796,7 +3796,16 @@ The corpus, claim and question files of [STRUCTURE.md](STRUCTURE.md), listed by
 | [questions/q1815.md](questions/q1815.md) | question q1815 | How is a day screened: is the skull with its rider, or the animal on another, made, painted or pictured? | parked; cites wb.2:p367-368 |
 | [questions/q1816.md](questions/q1816.md) | question q1816 | The ḍākinīs' mantra of five syllables, བཾ་ཧ་རི་ནི་ས: how a ranked source prints it | open; cites pgz:p9, kcm:p679-682, mph.128:i189-192 |
 | [questions/q1817.md](questions/q1817.md) | question q1817 | Whose mantra ཧ་རི་ནི་ས is, and whether a source sets it on the 25th | open; cites pgz:p9, rcz:p286-288 |
-| [questions/q1818.md](questions/q1818.md) | question q1818 | Amitābha's mantra as a ranked source prints it | open; cites rcz:p286-288 |
+| [questions/q1818.md](questions/q1818.md) | question q1818 | Amitābha's mantra as a ranked source prints it | answered; cites rcz:p286-288, kcn.4:p99-100, kcn.4:p171-172, dnd:p356, lg:i99-101, lg:i125 |
+| [questions/q1819.md](questions/q1819.md) | question q1819 | The hundred mantras, img. 99: the clogged stacks of the dhāraṇī's homage and ཀཱིརྟི | parked; cites lg:i99-101 |
+| [questions/q1820.md](questions/q1820.md) | question q1820 | The hundred mantras, img. 99: the ring on the dhāraṇī's ཨོཾ | parked; cites lg:i99-101 |
+| [questions/q1821.md](questions/q1821.md) | question q1821 | The hundred mantras, img. 99: སྣང་མཐའ or སྣང་མཐའི before རྗེས་སུ་དྲན་པས | parked; cites lg:i99-101 |
+| [questions/q1822.md](questions/q1822.md) | question q1822 | Which text Mipham's dhāraṇī of Amitābha and its benefits come from | parked; cites lg:i99-101 |
+| [questions/q1823.md](questions/q1823.md) | question q1823 | The hundred mantras, img. 124-125: the liberation-on-hearing string on the blocks | parked; cites lg:i125 |
+| [questions/q1824.md](questions/q1824.md) | question q1824 | Karma chags med's Sukhāvatī liturgy, p. 102: the seed syllable of the second mantra | parked; cites kcn.4:p102 |
+| [questions/q1825.md](questions/q1825.md) | question q1825 | Karma chags med's six syllables on a block print or manuscript | parked; cites kcn.4:p99-100, kcn.4:p171-172, dnd:p356 |
+| [questions/q1826.md](questions/q1826.md) | question q1826 | The head of Karma chags med's Sukhāvatī prayer in other prints: ཧྲཱིཿ or ཧཱུྃ, or no mantra | parked; cites dnd:p356, kcn.4:p171-172 |
+| [questions/q1827.md](questions/q1827.md) | question q1827 | ཨ་མི་དྷེ་ཝ་ཧྲཱིཿ in a vase empowerment of the Bka' ma shin tu rgyas pa: which text | parked; cites lg:i125 |
 
 <!-- end pool index -->
 
