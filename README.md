@@ -118,9 +118,9 @@ readings of that day and sunrise, solar noon and sunset for your place.
   day, at fixed or random times within set hours, showing a message of
   your own while it rings. The bells are
   synthesised on the phone, so no sound file is bundled.
-- **Prayer wheel:** a mantra in Tibetan script alone, nine to choose
-  from or a line of your own, which can turn counter-clockwise if that is
-  what your lama gave, on a drum or a ring in one of twenty-one colour
+- **Prayer wheel:** a mantra in Tibetan script alone, ten to choose
+  from or a line of your own (that line and Machig Labdrön's mantra can
+  turn counter-clockwise if that is what your lama gave), on a drum or a ring in one of twenty-one colour
   pairs (dark, light, the five elements' own, or the practice days'),
   turning slowly by itself; a tap quickens it a bit, a swipe a lot,
   and a finger held on it holds it until released. Shown alone on the whole screen if you wish, the screen kept on

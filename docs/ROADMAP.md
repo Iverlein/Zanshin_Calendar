@@ -2834,6 +2834,19 @@ colours are often given to Bon; each choice is a circle of the ground with
   place, a figure changed by hand and kept over a restart, "As on other
   days" for the mantra and for the colours, the two switches, both
   languages, font scale 2.0 and landscape; no `INTERNET` permission.
+- **A tenth mantra, 2026-12-24.** The owner, after RD451 on the Zhi byed
+  collection of Ding ri (q1841, q1842): "Add the thirteen syllables as
+  Machig's mantra, keep my five". The thirteen syllables of Karma chags
+  med's sādhana, ཨཱོཾ་ཨཱཿཧཱུྃ་བཾ་གུ་རུ་ཧ་རི་ནི་ས་སིདྡྷི་ཧཱུྃ
+  (zbc.11:i229-236), join the list as "Machig Labdrön", to choose on any
+  day or for any figure by hand; no day turns them by itself and the
+  25th keeps the five. On "Does that Machig mantra rotate
+  counterclockwise?" the direction was put to RD452 (q1854: no text
+  read gives the thirteen a direction; their author turns Machig's
+  garland to the left), and the owner decided the same day: "Make the reverse switch available for
+  Machig's mantra too". The switch of the user's own line, with its
+  caution, stands under Machig's mantra as well, off by default and kept
+  apart from the own line's.
 
 ## UX
 

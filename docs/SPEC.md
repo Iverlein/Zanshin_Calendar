@@ -5489,9 +5489,9 @@ OpenGL.
   choice, as the bell's message in §10.9), with no drum, frame or
   ornament drawn. Nothing on the screen says what turning a wheel
   does: no such text has a source in the pool (§8).
-- **Mantras:** nine, named by whose they are (Avalokiteśvara,
+- **Mantras:** ten, named by whose they are (Avalokiteśvara,
   Padmasambhava, Tārā, Mañjuśrī, Vajrapāṇi, the Medicine Buddha,
-  Śākyamuni, Amitābha, the ḍākinīs), each as printed on a page read on the scan
+  Śākyamuni, Amitābha, the ḍākinīs, Machig Labdrön), each as printed on a page read on the scan
   ([sources/claims/wheel-mantras.md](sources/claims/wheel-mantras.md)):
   Mañjuśrī's from WB, the Medicine Buddha's the Four Tantras' full form,
   Padmasambhava's from the prayer of 'Jam dbyangs mkhyen brtse'i dbang po (འཇམ་དབྱངས་མཁྱེན་བརྩེའི་དབང་པོ), Amitābha's the six syllables
@@ -5503,7 +5503,17 @@ OpenGL.
   no print of that rank has the five standing alone, and Mipham's own
   mantra of all the ḍākinīs is another, ཨ་ཧ་རི་ནི་ས་ཧཱུྃ
   ([the forms](sources/claims/ha-ri-ni-sa-as-printed.md),
-  [whose they are](sources/claims/ha-ri-ni-sa-the-dakinis-of-the-four-families.md)). And a line of the user's own in any script, up to 120
+  [whose they are](sources/claims/ha-ri-ni-sa-the-dakinis-of-the-four-families.md)).
+  Machig Labdrön's (མ་གཅིག་ལབ་སྒྲོན, ma gcig lab sgron) is the thirteen
+  syllables ཨཱོཾ་ཨཱཿཧཱུྃ་བཾ་གུ་རུ་ཧ་རི་ནི་ས་སིདྡྷི་ཧཱུྃ,
+  added on the owner's word (2026-12-24): as the Zhi byed collection of
+  Ding ri prints them in Karma chags med's sādhana of the Chöd (གཅོད, gcod)
+  instruction on one seat, where she is the deity and a saying given as
+  her own speaks of reciting "the thirteen letters". They are the
+  ḍākinīs' five with oṃ āḥ hūṃ before, guru between the first and the
+  four, and siddhi hūṃ after; no text read calls them her name mantra
+  ([the thirteen syllables](sources/claims/machig-labdron-the-thirteen-syllables.md)).
+  No day turns them by itself: the 25th keeps the five. And a line of the user's own in any script, up to 120
   characters, the user's text as in §10.9; left empty the first mantra
   stands.
 - **Form:** a **drum** seen from the side, the script bent over its
@@ -5523,11 +5533,19 @@ OpenGL.
   frees it. Nothing else stops it, a finger against the turning counts as
   with it, and it never runs backwards. From a quickened speed it eases
   back with a time constant of 5 s (`WheelMotion`).
-- **Counter-clockwise:** under "Your own" alone, with a line entered, a
-  switch off by default turns the whole wheel the other way, on the screen
-  and the wallpaper, with everything a finger does unchanged
-  (`WheelLook.reversed`, the owner, 2026-11-04). The nine all turn
-  clockwise, and the app proposes no direction for a line. Beside the
+- **Counter-clockwise:** under "Your own", with a line entered, and
+  under "Machig Labdrön", a switch off by default, kept for each of the
+  two apart, turns the whole wheel the other way, on the screen and the
+  wallpaper, with everything a finger does unchanged
+  (`WheelLook.reversed`, the owner, 2026-11-04; for Machig's mantra
+  2026-12-24: "Make the reverse switch available for Machig's mantra
+  too"). It holds wherever that mantra turns, a day set to it by hand
+  included. The other nine always turn clockwise, and the app proposes
+  no direction: no text read gives the thirteen syllables one, while
+  Karma chags med, the author of their sādhana, sets the garland at
+  Machig's heart clockwise and turns it to the left in his Chöd feast,
+  and other rites of the same collection turn theirs to the right
+  ([the directions read](sources/claims/machig-mantra-garland-direction.md)). Beside the
   switch stands the owner's caution, the one text here on what the turning
   means, the exception to *The wheel* above: "The direction of a mantra is
   the one given by your lama with the practice. Reverse it only if that is

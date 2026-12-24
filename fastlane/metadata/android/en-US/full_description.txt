@@ -60,7 +60,7 @@ Zanshin Calendar opens on today and shows it as a Tibetan almanac or the old Jap
 <b>Prayer wheel</b>
 <ul>
 <li>The wheel turns slowly on its own and shows a mantra in Tibetan script, with nothing drawn around it: tap to nudge it faster, swipe to send it spinning, hold a finger on it to stop it</li>
-<li>Pick one of nine mantras or type your own line, and that line can turn counter-clockwise if that is what your lama gave</li>
+<li>Pick one of ten mantras or type your own line. Your own line and Machig Labdrön's mantra can turn counter-clockwise if that is what your lama gave</li>
 <li>Drum from the side or ring from above, in one of twenty-one colour pairs: dark, light, the five elements' own colours, or those of the practice days</li>
 <li>Only the wheel: everything else goes away, and the screen can stay on if you ask</li>
 <li>Live wallpaper: the same wheel on your home screen, and it draws only while you can see it</li>
